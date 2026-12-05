@@ -14,6 +14,8 @@ Run `u8Edit.exe` from a writable folder on Windows with .NET Framework 4.8. The 
 .\u8Edit.exe "C:\Notes\meeting.md" "C:\Logs\application.log"
 ```
 
+Opening files from File Explorer or PowerShell brings the running editor forward and opens each file in its own tab. If a file is already open, its tab is selected in the window that contains it.
+
 Use **+** on the tab strip to create a document. A dot beside a filename marks unsaved changes. The status bar shows the file state, caret position, selection length, encoding and line endings. Choose **View → Dark theme** to switch palettes.
 
 **File → New window** opens an independent window. **File → Open folder** opens a folder tree. Double-click a file in the tree to edit it.

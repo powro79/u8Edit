@@ -10,6 +10,7 @@ using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Documents;
 using System.Windows.Input;
+using System.Windows.Interop;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Threading;
@@ -28,13 +29,30 @@ namespace U8Edit
         [STAThread]
         public static void Main(string[] args)
         {
-            EmbeddedFiles.RegisterAssemblies();
-            RunEditor(args);
+            ExternalOpen.ResolvePaths(args);
+            try
+            {
+                using (var external = new ExternalOpen("u8Edit"))
+                {
+                    if (!external.TakeOwnershipOrForward(args))
+                        return;
+                    EmbeddedFiles.RegisterAssemblies();
+                    RunEditor(args, external);
+                }
+            }
+            catch (IOException ex)
+            {
+                MessageBox.Show(ex.Message, "u8Edit", MessageBoxButton.OK, MessageBoxImage.Error);
+            }
+            catch (UnauthorizedAccessException ex)
+            {
+                MessageBox.Show(ex.Message, "u8Edit", MessageBoxButton.OK, MessageBoxImage.Error);
+            }
         }
 
         // Install the resolver before the JIT binds any editor types.
         [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.NoInlining)]
-        static void RunEditor(string[] args)
+        static void RunEditor(string[] args, ExternalOpen external)
         {
             var app = new Application();
             app.DispatcherUnhandledException += (s, e) =>
@@ -42,7 +60,31 @@ namespace U8Edit
                 MessageBox.Show(e.Exception.Message, "u8Edit", MessageBoxButton.OK, MessageBoxImage.Error);
                 e.Handled = true;
             };
-            app.Run(new MainWindow(args));
+            var window = new MainWindow(args);
+            external.Listen(paths =>
+            {
+                var open = app.Dispatcher.BeginInvoke(DispatcherPriority.Background,
+                    new Action(() => OpenExternalFiles(app, paths)));
+                if (open.Status == DispatcherOperationStatus.Aborted)
+                    throw new InvalidOperationException();
+            });
+            app.Run(window);
+        }
+
+        static void OpenExternalFiles(Application app, string[] paths)
+        {
+            var windows = app.Windows.OfType<MainWindow>().Where(w => w.IsVisible).ToArray();
+            var target = windows.FirstOrDefault(w => w.IsActive) ?? windows.FirstOrDefault();
+            if (target == null)
+                return;
+
+            var window = target;
+            foreach (string path in paths)
+            {
+                window = windows.FirstOrDefault(w => w.HasOpenOrQueuedPath(path)) ?? target;
+                window.QueueExternalFile(path);
+            }
+            ExternalOpen.BringToForeground(new WindowInteropHelper(window).Handle);
         }
     }
 
@@ -68,6 +110,7 @@ namespace U8Edit
         readonly Dictionary<Sheet, Tuple<DateTime, long>> observed = new Dictionary<Sheet, Tuple<DateTime, long>>();
         readonly Dictionary<Sheet, byte[]> declined = new Dictionary<Sheet, byte[]>();
         readonly Dictionary<KeyGesture, Action> keys = new Dictionary<KeyGesture, Action>();
+        readonly Queue<string> externalFiles = new Queue<string>();
         bool working, checking, closing;
         int untitled;
         MenuItem recents;
@@ -328,6 +371,7 @@ namespace U8Edit
             {
                 working = false;
                 Refresh();
+                DrainExternalFiles();
             }
         }
 
@@ -355,10 +399,41 @@ namespace U8Edit
             s.Active.Focus();
         }
 
+        internal bool HasOpenOrQueuedPath(string path)
+        {
+            return FindOpenPath(path) != null || externalFiles.Contains(path, StringComparer.OrdinalIgnoreCase);
+        }
+
+        internal void QueueExternalFile(string path)
+        {
+            externalFiles.Enqueue(path);
+            if (externalFiles.Count == 1)
+                Dispatcher.BeginInvoke(DispatcherPriority.Background, new Action(DrainExternalFiles));
+        }
+
+        void DrainExternalFiles()
+        {
+            if (working || checking || closing || externalFiles.Count == 0)
+                return;
+            Run(async () =>
+            {
+                while (externalFiles.Count != 0)
+                {
+                    await OpenPaths(new[] { externalFiles.Peek() });
+                    externalFiles.Dequeue();
+                }
+            });
+        }
+
+        Sheet FindOpenPath(string path)
+        {
+            return Sheets.FirstOrDefault(s => string.Equals(s.Path, path, StringComparison.OrdinalIgnoreCase));
+        }
+
         internal async Task<Sheet> OpenPath(string input, TextFormat encoding = null)
         {
             string path = Path.GetFullPath(input);
-            var existing = Sheets.FirstOrDefault(s => string.Equals(s.Path, path, StringComparison.OrdinalIgnoreCase));
+            var existing = FindOpenPath(path);
             if (existing != null)
             {
                 Activate(existing);
@@ -366,6 +441,13 @@ namespace U8Edit
             }
 
             var loaded = await Load(path, encoding);
+            // A search result can open a file while another open is awaiting disk I/O.
+            existing = FindOpenPath(path);
+            if (existing != null)
+            {
+                Activate(existing);
+                return existing;
+            }
             var blank = Current;
             var page = new Sheet(this, null, path, loaded.Item2, loaded.Item1);
             if (blank != null && blank.Path == null && !blank.Dirty && blank.Doc.TextLength == 0 && Sheets.Length == 1)
@@ -631,6 +713,7 @@ namespace U8Edit
             finally
             {
                 checking = false;
+                DrainExternalFiles();
             }
         }
 

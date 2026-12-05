@@ -1,0 +1,28 @@
+<Project ToolsVersion="Current" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition="'$(Configuration)'==''">Release</Configuration>
+    <OutputType>WinExe</OutputType><AssemblyName>u8Edit</AssemblyName><RootNamespace>U8Edit</RootNamespace>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion><LangVersion>7.3</LangVersion>
+    <ApplicationManifest>app.manifest</ApplicationManifest><OutputPath>bin\$(Configuration)\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit><Optimize Condition="'$(Configuration)'=='Release'">true</Optimize>
+    <DebugType>none</DebugType><DebugSymbols>false</DebugSymbols>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System"/><Reference Include="System.Core"/><Reference Include="System.Xml"/><Reference Include="System.Xml.Linq"/><Reference Include="System.Web"/>
+    <Reference Include="WindowsBase"/><Reference Include="System.Xaml"/><Reference Include="PresentationCore"/><Reference Include="PresentationFramework"/>
+    <Reference Include="ReachFramework"/><Reference Include="System.Printing"/><Reference Include="System.Windows.Forms"/>
+    <Reference Include="lib\*.dll"><Private>false</Private></Reference>
+    <Compile Include="src\*.cs"/>
+    <EmbeddedResource Include="lib\*.dll">
+      <LogicalName>managed/%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="lib\x86\WebView2Loader.dll"><LogicalName>native/x86/WebView2Loader.dll</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="lib\x64\WebView2Loader.dll"><LogicalName>native/x64/WebView2Loader.dll</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="lib\arm64\WebView2Loader.dll"><LogicalName>native/arm64/WebView2Loader.dll</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="assets\*"><LogicalName>assets/%(Filename)%(Extension)</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="licenses\*"><LogicalName>licenses/%(Filename)%(Extension)</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="LICENSE"><LogicalName>licenses/u8Edit.txt</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="README.md"><LogicalName>README.md</LogicalName></EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets"/>
+</Project>

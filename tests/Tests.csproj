@@ -1,0 +1,12 @@
+<Project ToolsVersion="Current" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup><Configuration>Release</Configuration><OutputType>Exe</OutputType><AssemblyName>Tests</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion><LangVersion>7.3</LangVersion><Prefer32Bit>false</Prefer32Bit><OutputPath>..\bin\Tests\</OutputPath></PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System"/><Reference Include="System.Core"/><Reference Include="System.Xml"/><Reference Include="System.Xml.Linq"/>
+    <Reference Include="WindowsBase"/><Reference Include="System.Xaml"/><Reference Include="PresentationCore"/><Reference Include="PresentationFramework"/>
+    <Reference Include="u8Edit"><HintPath>..\bin\Release\u8Edit.exe</HintPath></Reference>
+    <Reference Include="..\lib\*.dll"><Private>false</Private></Reference>
+    <Compile Include="Tests.cs"/>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets"/>
+</Project>

@@ -1,0 +1,482 @@
+using System;
+using System.IO;
+using System.Linq;
+using System.Xml.Linq;
+using System.Text;
+using System.Threading;
+using System.Threading.Tasks;
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Threading;
+using System.Collections.Generic;
+using ICSharpCode.AvalonEdit.Document;
+
+namespace U8Edit
+{
+    internal static class Tests
+    {
+        static int passed;
+        static string temp;
+        static void Check(bool value, string label)
+        {
+            if (!value)
+                throw new Exception(label);
+            passed++;
+        }
+
+        static void Reject<T>(Action action, string label)
+            where T : Exception
+        {
+            try
+            {
+                action();
+            }
+            catch (T)
+            {
+                passed++;
+                return;
+            }
+
+            throw new Exception(label);
+        }
+
+        [STAThread]
+        static int Main(string[] args)
+        {
+            EmbeddedFiles.RegisterAssemblies();
+            return Run(args);
+        }
+
+        [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.NoInlining)]
+        static int Run(string[] args)
+        {
+            temp = Path.Combine(Path.GetTempPath(), "u8edit-test-" + Guid.NewGuid().ToString("N"));
+            Directory.CreateDirectory(temp);
+            Preferences.FileName = Path.Combine(temp, "u8Edit.config.xml");
+            try
+            {
+                foreach (string name in new[] { "ICSharpCode.AvalonEdit", "BouncyCastle.Cryptography", "Newtonsoft.Json", "DiffPlex",
+                    "Microsoft.Web.WebView2.Wpf", "Microsoft.Web.WebView2.Core" })
+                    Check(System.Reflection.Assembly.Load(name).Location == "", name + " loaded from the executable");
+                Check(EmbeddedFiles.LicenseNotices().Contains("MIT License"), "Embedded license notices");
+                Files();
+                Tools();
+                Encryption();
+                Folders();
+                Settings();
+                if (args.Contains("--ui"))
+                    Gui();
+                Console.WriteLine(passed + " checks passed.");
+                return 0;
+            }
+            catch (Exception ex)
+            {
+                Console.Error.WriteLine(ex);
+                return 1;
+            }
+            finally
+            {
+                Directory.Delete(temp, true);
+            }
+        }
+
+        static void Files()
+        {
+            string path = Path.Combine(temp, "sample.txt");
+            foreach (var f in TextFormat.Choices)
+            {
+                string sample = f.Encoding.CodePage == 20127 ? "abc\r\n2\n3\rEND\t " : "café\r\n2\n3\rEND\t ";
+                if (f.Encoding.CodePage == 932)
+                    sample = "日本語\r\n2\n3\rEND\t ";
+                byte[] original = f.Prefix.Concat(f.Encoding.GetBytes(sample)).ToArray();
+                File.WriteAllBytes(path, original);
+                var disk = DiskFile.Read(path, f);
+                Check(disk.Text == sample && disk.Endings.Label == "Mixed", "Mixed endings and explicit decoding");
+                DiskFile.Save(path, new StringTextSource(disk.Text), disk.Format, disk.Hash);
+                Check(File.ReadAllBytes(path).SequenceEqual(original), "Byte-exact save " + f.Name);
+            }
+
+            var b = TextFormat.Utf8;
+            File.WriteAllText(path, "a\r\nb\nc", b.Encoding);
+            var baseline = DiskFile.Read(path);
+            Reject<EncoderFallbackException>(() => DiskFile.Save(path, new StringTextSource("🚀"), new TextFormat(Encoding.ASCII), baseline.Hash), "Lossy save accepted");
+            Check(File.ReadAllText(path) == "a\r\nb\nc", "Original changed after failed encode");
+            File.WriteAllText(path, "external");
+            Reject<IOException>(() => DiskFile.Save(path, new StringTextSource("bad"), b, baseline.Hash), "Stale save accepted");
+            Check(File.ReadAllText(path) == "external", "External data overwritten");
+            File.WriteAllBytes(path, new byte[] { 0xc3, 0x28 });
+            Reject<DecoderFallbackException>(() => DiskFile.Read(path, b), "Invalid UTF-8 accepted");
+            foreach (var encoding in new[]
+            {
+                Encoding.UTF8,
+                Encoding.Unicode,
+                Encoding.BigEndianUnicode,
+                Encoding.UTF32,
+                new UTF32Encoding(true, true)
+            }
+
+            )
+            {
+                File.WriteAllBytes(path, encoding.GetPreamble().Concat(encoding.GetBytes("a😀\n")).ToArray());
+                var d = DiskFile.Read(path);
+                Check(d.Format.Encoding.CodePage == encoding.CodePage && d.Format.Bom && d.Text == "a😀\n", "BOM detection");
+            }
+
+            string longText = new string ('x', 16383) + "😀" + new string ('y', 32768);
+            string longPath = Path.Combine(temp, "long.txt");
+            DiskFile.Save(longPath, new StringTextSource(longText), TextFormat.Utf8, null);
+            Check(File.ReadAllText(longPath) == longText, "Surrogate pair across streaming buffer");
+            string log = Path.Combine(temp, "tail.log");
+            File.WriteAllText(log, "start\r", new UTF8Encoding(false));
+            var prefix = DiskFile.Read(log);
+            using (var writer = new FileStream(log, FileMode.Append, FileAccess.Write, FileShare.ReadWrite))
+            {
+                var part = Encoding.UTF8.GetBytes("\n€");
+                writer.Write(part, 0, 2);
+                writer.Flush();
+                Reject<DecoderFallbackException>(() => DiskFile.ReadAppend(log, prefix), "Partial UTF-8 appeared as corrupted text");
+                writer.Write(part, 2, 2);
+                writer.Flush();
+                var delta = DiskFile.ReadAppend(log, prefix);
+                Check(delta.Text == "\n€" && delta.Hash.SequenceEqual(DiskFile.HashFile(log)), "Tail append with active writer and split code point");
+            }
+
+            File.WriteAllText(log, "rewritten and longer", new UTF8Encoding(false));
+            Check(DiskFile.ReadAppend(log, prefix) == null, "Rewritten prefix detected");
+            string shared = Path.Combine(temp,"concurrent.txt");
+            File.WriteAllText(shared,"original");
+            var expected = DiskFile.HashFile(shared);
+            int saved = 0, rejected = 0;
+            Parallel.For(0, 4, i =>
+            {
+                try
+                {
+                    DiskFile.Save(shared,new StringTextSource("edit "+i),TextFormat.Utf8,expected);
+                    Interlocked.Increment(ref saved);
+                }
+                catch (IOException) { Interlocked.Increment(ref rejected); }
+            });
+            Check(saved == 1 && rejected == 3, "Concurrent stale saves are rejected");
+        }
+
+        static void Tools()
+        {
+            Func<string, string, string> run = (op, text) => Transforms.Run(op, text, 4);
+            Check(run("Remove duplicate lines", "b\r\na\nb") == "b\r\na", "Duplicate final line");
+            Check(run("Sort ascending", "b\r\na\n") == "a\r\nb\n", "Sort preserves terminators");
+            Check(run("Remove empty lines", "\r\na\r\n\r\nb") == "a\r\nb", "Empty lines");
+            Check(run("Tabs to spaces", "a\tb") == "a   b" && run("Spaces to tabs", "a   b") == "a\tb", "Tab stops");
+            Check(run("Trim trailing whitespace", "a \r\n b\t") == "a\r\n b", "Trailing whitespace");
+            const string original = "{\"n\":1.000000000000000000000000001e+32,\"n\":2,\"s\":\"\\\\\\\"\",\"a\":[true,null]}";
+            Check(run("Minify JSON", run("Format JSON", original)) == original, "Lossless JSON tokens");
+            foreach (var bad in new[]
+            {
+                "[1,]",
+                "{]",
+                "{\"x\":}",
+                "true true",
+                "[01]",
+                "",
+                "\"\t\""
+            }
+
+            )
+                Reject<FormatException>(() => run("Format JSON", bad), "Invalid JSON " + bad);
+            Check(run("Unescape JSON string", run("Escape JSON string", "a\n\"😀")) == "a\n\"😀", "JSON string round trip");
+            Check(run("Base64 decode", run("Base64 encode", "Δ🎈")) == "Δ🎈", "Base64 UTF-8");
+            Check(run("URL decode", run("URL encode", "/a+b &😀")) == "/a+b &😀", "URL UTF-8");
+            Reject<DecoderFallbackException>(() => run("URL decode", "%FF"), "Malformed UTF-8 URL accepted");
+            Reject<System.Xml.XmlException>(() => run("Format XML", "<!DOCTYPE r><r/>"), "XML DTD accepted");
+            Check(run("Minify XML", "<r><i/> <b/> mixed</r>") == "<r><i /> <b /> mixed</r>", "XML mixed content");
+        }
+
+        static void Encryption()
+        {
+            var o = new CryptoOptions
+            {
+                Secret = "pässword",
+                Salt = "00112233445566778899aabbccddeeff",
+                IV = new string ('0', 24),
+                OutputFormat = "Hex",
+                Iterations = 4096
+            };
+            string cipher = Crypto.Transform("café 🚀", o, true);
+            Check(cipher == "DEDE93D8E2598675060F" && o.Tag == "2D52DAE70CA1724D78F25F10E34C1959", "Independent Node/OpenSSL AES-GCM/PBKDF2 vector");
+            Check(Crypto.Transform(cipher, o, false) == "café 🚀", "GCM round trip");
+            o.Tag = new string ('0', 32);
+            Reject<FormatException>(() => Crypto.Transform(cipher, o, false), "Wrong tag accepted");
+            o = new CryptoOptions
+            {
+                Algorithm = "Triple DES",
+                Secret = "0123456789abcdeffedcba987654321089abcdef01234567",
+                KeyMode = "Raw key",
+                KeyFormat = "Hex",
+                OutputFormat = "Hex",
+                IV = new string ('0', 16)
+            };
+            Check(Crypto.Transform("café 🚀", o, true) == "CB72A71B1986C1FBB60FB401DA6094A2", "OpenSSL 3DES vector");
+            foreach (string algo in CryptoOptions.Algorithms)
+            {
+                var p = new CryptoOptions
+                {
+                    Algorithm = algo,
+                    Iterations = 1000,
+                    Secret = "sample password"
+                };
+                var a = Crypto.Transform("a\nb", p, true);
+                Check(Crypto.Transform(a, p, false) == "a\nb", "Round trip " + algo);
+                Check(p.Salt.Length == 32 && p.IV.Length == p.IvSize * 2, "Generated parameters");
+            }
+
+            Reject<FormatException>(() => Crypto.Transform("abc", new CryptoOptions { KeyMode = "Raw key", KeyFormat = "Hex", Secret = "ab" }, true), "Invalid AES key");
+            var aad = new CryptoOptions
+            {
+                KeyMode = "Raw key",
+                KeyFormat = "Hex",
+                Secret = new string ('a', 64),
+                AssociatedData = "ABCD",
+                TagBytes = 12
+            };
+            string authenticated = Crypto.Transform("data", aad, true);
+            Check(aad.Tag.Length == 24 && Crypto.Transform(authenticated, aad, false) == "data", "AAD and truncated tag");
+            aad.AssociatedData = "ABCE";
+            Reject<FormatException>(() => Crypto.Transform(authenticated, aad, false), "Modified AAD accepted");
+        }
+
+        static void Folders()
+        {
+            var outline = Outline.Parse("# One\nA\n## Two\nB\n~~~md\n# literal\n~~~\n# Three\nC\n", true, CancellationToken.None);
+            Check(outline.Headings.Count == 3 && outline.Folds.Count == 3, "Markdown nested folding and fenced content");
+            Check(outline.Folds[0].EndOffset == outline.Folds[1].EndOffset, "Heading scopes");
+            Check(Outline.Parse("# C#\n", true, CancellationToken.None).Headings[0].Title == "C#", "Literal trailing hash in heading");
+            Check(Outline.Parse("{\r\n\"x\": [\n1\n]\n}", false, CancellationToken.None).Folds.Count == 2, "Nested code folding");
+            var cf = Preview.ClipboardHtml("<b>é🚀</b>");
+            var bytes = Encoding.UTF8.GetBytes(cf);
+            var lines = cf.Split('\n');
+            int start = int.Parse(lines[3].Split(':')[1]), end = int.Parse(lines[4].Split(':')[1]);
+            Check(Encoding.UTF8.GetString(bytes, start, end - start) == "<b>é🚀</b>", "Unicode clipboard byte offsets");
+        }
+
+        static void Settings()
+        {
+            for (int i = 0; i < 23; i++)
+                Preferences.Remember("example" + i);
+            Preferences.Remember("example4");
+            var p = Preferences.Load();
+            Check(p.Recent.Count == 20 && p.Recent[0] == "example4", "MRU order and cap");
+            var root = XElement.Load(Preferences.FileName);
+            Check(root.Elements().Select(x => x.Name.LocalName).SequenceEqual(new[] { "fontFamily", "fontSize", "theme", "tabWidth", "recentFiles" }), "Five settings only");
+            File.Delete(Preferences.FileName);
+            p = Preferences.Load();
+            Check(p.Font == "Consolas" && !p.Dark && p.Tab == 4 && p.Recent.Count == 0, "Reset defaults");
+        }
+
+        static void Gui()
+        {
+            var app = new Application();
+            Exception failure = null;
+            var w = new MainWindow(new string[0])
+            {
+                ShowInTaskbar = false,
+                ShowActivated = false,
+                WindowStartupLocation = WindowStartupLocation.Manual,
+                Left = -12000,
+                Top = 0
+            };
+            w.ContentRendered += async (s, e) =>
+            {
+                try
+                {
+                    var sheet = w.Current;
+                    Check(sheet != null && sheet.Doc.Text == "" && sheet.MarkdownView == null, "Fresh editor");
+                    var menu = Children<Menu>(w).Single();
+                    var tabs = Children<TabControl>(w).Single();
+                    double menuBottom = menu.TranslatePoint(new Point(0, menu.ActualHeight), w).Y;
+                    Check(Math.Abs(tabs.TranslatePoint(new Point(0, 0), w).Y - menuBottom) < 1, "Document tabs directly below the menu");
+                    string path = Path.Combine(temp, "example.md");
+                    string ticks = new string ((char)96, 3);
+                    File.WriteAllBytes(Path.Combine(temp, "pixel.png"), Convert.FromBase64String("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+a0scAAAAASUVORK5CYII="));
+                    File.WriteAllText(path, "# One\n\n| A | B |\n|---|---|\n| 1 | 2 |\n\n- [x] Done\n\n" + ticks + "mermaid\nflowchart LR\n A[First] --> B[Second]\n" + ticks + "\n\n" + ticks + "mermaid\ninvalid diagram\n" + ticks + "\n\nLast paragraph.\n\n![Local picture](pixel.png)\n\n<script>throw 1</script>\n", new UTF8Encoding(false));
+                    sheet = await w.OpenPath(path);
+                    Check(sheet.Eols.Label == "LF" && !sheet.Dirty, "Opened document");
+                    sheet.Split("Vertical");
+                    Check(sheet.Panes.Count() == 2 && sheet.Panes.All(pane => pane.Document == sheet.Doc), "Split shared document");
+                    string before = sheet.Doc.Text;
+                    sheet.Doc.Insert(0, "X\r");
+                    Check(sheet.Eols.Label == "Mixed" && sheet.Dirty, "Incremental endings/dirty");
+                    sheet.Active.Undo();
+                    Check(sheet.Doc.Text == before && !sheet.Dirty && sheet.Eols.Label == "LF", "Shared undo/save point");
+                    sheet.SetNewline("\r\n");
+                    Check(sheet.Eols.Label == "CRLF" && sheet.Newline == "\r\n", "Explicit EOL conversion");
+                    sheet.Active.Undo();
+                    Check(sheet.Doc.Text == before && !sheet.Dirty && sheet.Newline == "\n", "Undo EOL conversion");
+                    sheet.SetFormat(new TextFormat(Encoding.Unicode, true));
+                    sheet.Active.Undo();
+                    Check(sheet.Format.Name == "UTF-8" && !sheet.Dirty, "Undo encoding conversion");
+                    var p = new Preview(sheet, () =>
+                    {
+                    });
+                    sheet.MarkdownView = p;
+                    sheet.Layout.ColumnDefinitions.Add(new ColumnDefinition());
+                    Grid.SetColumn(p.Panel, 1);
+                    sheet.Layout.Children.Add(p.Panel);
+                    var html = Path.Combine(temp, "render.html");
+                    await p.Use("HTML", html);
+                    string source = File.ReadAllText(html);
+                    Check(source.Contains("<table>") && source.Contains("checkbox"), "GFM table and task list");
+                    Check(source.Contains("<svg") && source.Contains("First") && source.Contains("Second"), "Mermaid rendered as vector SVG");
+                    Check(source.Contains("data:image/png;base64,"), "Portable local Markdown image");
+                    Check(source.Contains("diagram-error") && source.Contains("Last paragraph.") && !source.Contains("<script>"), "Isolated Mermaid error and inert HTML");
+                    var pdf = Path.Combine(temp, "render.pdf");
+                    await p.Use("PDF", pdf);
+                    Check(Encoding.ASCII.GetString(File.ReadAllBytes(pdf), 0, 5) == "%PDF-", "WebView2 PDF export");
+                    string proofs = Environment.GetEnvironmentVariable("U8EDIT_TEST_PROOFS");
+                    if (!string.IsNullOrEmpty(proofs))
+                    {
+                        Directory.CreateDirectory(proofs);
+                        File.Copy(pdf, Path.Combine(proofs, "markdown.pdf"), true);
+                        await CaptureThemes(w, proofs, path);
+                    }
+                    await SearchAndTail(w);
+                    bool printed = false;
+                    var inspectPreview = w.Dispatcher.BeginInvoke(DispatcherPriority.ApplicationIdle, new Action(() =>
+                    {
+                        var preview = w.OwnedWindows.Cast<Window>().First(win => win.Content is DocumentViewer);
+                        var viewer = (DocumentViewer)preview.Content;
+                        printed = viewer.Document.DocumentPaginator.PageCount > 0;
+                        preview.Close();
+                    }));
+                    w.Print(true);
+                    await inspectPreview.Task;
+                    Check(printed, "Paginated print preview");
+                    await CheckLargeDocument(w);
+                }
+                catch (Exception ex)
+                {
+                    failure = ex;
+                }
+                finally
+                {
+                    foreach (var sh in w.Sheets)
+                        sh.Doc.UndoStack.MarkAsOriginalFile();
+                    w.Close();
+                }
+            };
+            app.Run(w);
+            if (failure != null)
+                throw failure;
+        }
+
+        static IEnumerable<T> Children<T>(DependencyObject parent)
+            where T : DependencyObject
+        {
+            foreach (var value in LogicalTreeHelper.GetChildren(parent))
+            {
+                var child = value as DependencyObject;
+                if (child == null)
+                    continue;
+                if (child is T)
+                    yield return (T)child;
+                foreach (var nested in Children<T>(child))
+                    yield return nested;
+            }
+        }
+
+        static async Task CaptureThemes(MainWindow owner, string directory, string path)
+        {
+            foreach (bool dark in new[] {false,true})
+            {
+                Preferences.Update(p => p.Dark = dark);
+                var window = new MainWindow(new string[0]) { ShowActivated = false, ShowInTaskbar = false,
+                    WindowStartupLocation = WindowStartupLocation.Manual, Left = -12000, Top = 0, Width = 820, Height = 490 };
+                window.Show();
+                await window.OpenPath(path);
+                await Task.Delay(150);
+                var panel = (FrameworkElement)window.Content;
+                var bitmap = new System.Windows.Media.Imaging.RenderTargetBitmap((int)panel.ActualWidth,(int)panel.ActualHeight,96,96,System.Windows.Media.PixelFormats.Pbgra32);
+                bitmap.Render(panel);
+                var encoder = new System.Windows.Media.Imaging.PngBitmapEncoder();
+                encoder.Frames.Add(System.Windows.Media.Imaging.BitmapFrame.Create(bitmap));
+                using(var file=File.Create(Path.Combine(directory,dark?"dark.png":"light.png")))encoder.Save(file);
+                window.Close();
+            }
+            Preferences.Update(p => p.Dark = false);
+        }
+
+        static async Task CheckLargeDocument(MainWindow w)
+        {
+            string path=Path.Combine(temp,"large.txt");
+            string line="Entry "+new string('x',100);
+            await Task.Run(()=>{
+                using(var output=new StreamWriter(path,false,new UTF8Encoding(false)))
+                    for(int i=0;i<200000;i++) output.WriteLine(line);
+            });
+            var sheet=await w.OpenPath(path);
+            Check(sheet.Doc.LineCount==200001 && sheet.Doc.TextLength>20000000,"Open a 20 MiB file through the editor");
+            var last=sheet.Doc.GetLineByNumber(200000);
+            sheet.Select(last.Offset,5);
+            Check(sheet.Active.SelectedText=="Entry","Navigate near the end of a large document");
+        }
+
+        static async Task Until(Func<bool> done, string name)
+        {
+            for (int i = 0; i < 150; i++)
+            {
+                if (done())
+                    return;
+                await Task.Delay(50);
+            }
+
+            throw new Exception("Timed out waiting for " + name);
+        }
+
+        static async Task SearchAndTail(MainWindow w)
+        {
+            string file = Path.Combine(temp, "find.log");
+            File.WriteAllText(file, "red 17\nred 42\n", new UTF8Encoding(false));
+            var sheet = await w.OpenPath(file);
+            sheet.Select(0, 6);
+            var find = new SearchWindow(w, true, false)
+            {
+                ShowInTaskbar = false
+            };
+            find.Show();
+            var boxes = Children<TextBox>(find.Fields).ToArray();
+            boxes[0].Text = @"red (\d+)";
+            boxes[1].Text = "blue $1";
+            Children<CheckBox>(find.Fields).First(c => (string)c.Content == "Regular expression").IsChecked = true;
+            var scope = Children<ComboBox>(find.Fields).First();
+            scope.SelectedItem = "Selection";
+            Action<string> click = name => Children<Button>(find).First(b => Equals(b.Content, name)).RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+            click("Count");
+            await Until(() => Children<TextBlock>(find.Fields).Any(b => b.Text == "1 match"), "selection count");
+            click("Find next");
+            await Until(() => sheet.Active.SelectedText == "red 17", "find next");
+            await Task.Delay(150);
+            click("Replace");
+            await Until(() => sheet.Doc.Text == "blue 17\nred 42\n", "regex group replacement");
+            sheet.Active.Undo();
+            Check(sheet.Doc.Text == "red 17\nred 42\n", "Regex replacement undo");
+            scope.SelectedItem = "All open documents";
+            click("Find all");
+            var hits = Children<ListBox>(find.Fields).First();
+            await Until(() => hits.Items.Count == 2, "all-document results");
+            scope.SelectedItem = "Folder";
+            boxes[2].Text = temp;
+            click("Find all");
+            await Until(() => hits.Items.Count == 2 && hits.Items[0].ToString().Contains(file), "folder results");
+            find.Close();
+            var tail = Children<MenuItem>(w).First(m => Equals(m.Header, "Tail mode"));
+            tail.RaiseEvent(new RoutedEventArgs(MenuItem.ClickEvent));
+            await Until(() => sheet.Tail, "enable tail");
+            Check(sheet.Active.IsReadOnly, "Tail view is read-only");
+            File.AppendAllText(file, "followed\n", new UTF8Encoding(false));
+            await Until(() => sheet.Doc.Text.EndsWith("followed\n"), "follow append");
+            File.WriteAllText(file, "rotated\n", new UTF8Encoding(false));
+            await Until(() => sheet.Doc.Text == "rotated\n", "follow rotation");
+            tail.RaiseEvent(new RoutedEventArgs(MenuItem.ClickEvent));
+            await Until(() => !sheet.Tail, "disable tail");
+            Check(!sheet.Dirty && !sheet.Active.IsReadOnly, "Return from tail to editing");
+        }
+    }
+}

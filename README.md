@@ -1,0 +1,84 @@
+# u8Edit
+
+u8Edit is a portable Windows text editor written in C# for .NET Framework 4.8. Each window starts with a fresh document. The document tabs sit directly below the menu bar.
+
+## Run
+
+Copy `u8Edit.exe` to a writable folder and run it. Pass one or more paths to open them in tabs.
+
+```powershell
+.\u8Edit.exe "C:\Notes\meeting.md" "C:\Logs\application.log"
+```
+
+**File → New window** opens an independent window. **File → Open folder** opens a temporary folder tree. Double-click a file in the tree to edit it.
+
+The editor runs on Windows with .NET Framework 4.8. Markdown preview and export use the installed Microsoft Edge WebView2 Runtime. The executable contains the editor libraries, rendering assets, Mermaid and the WebView2 SDK loaders. When you open a preview or export Markdown, u8Edit extracts the matching native loader to the user's temporary folder and starts the renderer with a temporary private profile.
+
+## Edit and save
+
+New documents use UTF-8 without a BOM and Windows line endings. Opening a file checks its BOM, looks for UTF-16 byte patterns, tries strict UTF-8, then falls back to the Windows ANSI code page. ASCII-only files are compatible with several encodings. **File → Reopen with encoding** lets you choose the interpretation. **Tools → Change encoding** chooses the encoding for a future save. Both commands accept a Windows code page number or encoding name.
+
+The status bar reports mixed line endings. Saving preserves individual line terminators, the BOM and the final newline as they are in the document. An unrepresentable character stops the save. Files are encoded to a sibling temporary file and replaced only after encoding succeeds and the destination has been checked.
+
+- **Alt + drag** selects a rectangular block. **Tab** inserts a tab. On multiple selected lines, **Tab** and **Shift + Tab** indent and unindent.
+- **View → Split editor** shows the same document twice. Both panes share edits and undo history. **Ctrl + mouse wheel** temporarily changes zoom.
+- **Ctrl + G** accepts a line and optional column, such as `120, 8`.
+- **Ctrl + F** and **Ctrl + H** open search and replace. Choose the document, all open documents, or the selection captured when the dialog opened. Folder search recursively reads text files. Double-click a result to navigate. Counts cover all matches, and the result list displays up to 2,000.
+- Regex search uses .NET syntax. Replacement expressions accept `$1`, `${name}` and `$$`. Replace All is one undo operation per affected document.
+- **File → Tail mode** follows a saved file, including appends and rotation. The document is read-only while following it. Disable tail mode to edit again.
+- **File → Compare with file** compares the current editor contents with another file. Red lines were removed and green lines were added.
+- **View → Check spelling** uses an installed Windows spelling dictionary for plain text and Markdown.
+- Use **Tools** or the editor context menu for text transformations. A normal selection limits the operation. An empty selection uses the entire document. Encryption takes one continuous range.
+
+## Markdown
+
+Open **View → Markdown preview** for a live preview next to the editor. **View → Markdown headings** jumps to a heading. Folding markers collapse heading sections. **Tools → Markdown** exports HTML or PDF, or copies formatted content to the clipboard for rich-text applications.
+
+Tables, task lists, fenced code and Mermaid diagrams render offline. HTML exports contain rendered SVG diagrams and embedded local images. Local PNG, JPEG, GIF and WebP files can be referenced by relative paths beneath the document folder. Images beyond the rendering budget and unavailable images show their alternative text. Raw HTML is displayed as text. External resources, diagram configuration overrides and interactive diagram actions are disabled. An invalid diagram displays its own error.
+
+## Encryption
+
+Choose **Encrypt** or **Decrypt** in the context menu. New dialogs default to AES-256-GCM and a UTF-8 password with PBKDF2-HMAC-SHA256, 600,000 iterations and a randomly generated 16-byte salt. Raw keys accept UTF-8, hex or Base64. Text plaintext uses strict UTF-8.
+
+| Algorithm | Raw key | IV or nonce | Authentication and padding |
+| --- | --- | --- | --- |
+| AES-256-GCM | 32 bytes | 12 random bytes by default | Separate 128-bit tag by default, optional associated data |
+| AES-128-CBC | 16 bytes | 16 bytes | Unauthenticated, PKCS7 or none |
+| AES-256-CBC | 32 bytes | 16 bytes | Unauthenticated, PKCS7 or none |
+| Triple DES CBC | 16 or 24 bytes | 8 bytes | Legacy, unauthenticated, PKCS7 or none |
+| DES CBC | 8 bytes | 8 bytes | Legacy, unauthenticated, PKCS7 or none |
+
+For interoperability, the replacement text contains **only the ciphertext**, encoded in the selected Base64 or hex representation. Before applying encryption, copy the public parameters needed for decryption. IVs, nonces, salts, associated data and tags are displayed in hex. GCM supports tag lengths from 96 to 128 bits in 8-bit increments. Java's `AES/GCM/NoPadding` expects the decoded ciphertext followed by the tag. A .NET GCM API with separate ciphertext and tag arguments accepts the two decoded values separately. Java's `PKCS5Padding` corresponds to PKCS7 for the supported CBC ciphers.
+
+Keep the password or raw key separately. An unsuccessful transform leaves the original selection intact. Plaintext may remain in undo history, previous files, backups or clipboard history.
+
+## Settings
+
+`u8Edit.config.xml` beside the executable stores the font family, font size, light or dark theme, tab width and up to 20 recent file paths. Defaults are Consolas, 11 points, Light, four columns and empty history. Delete this file to restore the defaults. **File → Recent files → Clear history** clears just the list.
+
+## Build and test
+
+Use Visual Studio or Visual Studio Build Tools with MSBuild and the .NET Framework 4.8 targeting pack. The build also recognizes Microsoft's reference-assembly package in the local NuGet cache. The repository includes its runtime dependencies for offline builds.
+
+```powershell
+.\build.ps1
+.\build.ps1 -Test
+.\build.ps1 -UiTest
+```
+
+The portable build produces `bin\Release\u8Edit.exe`. Both MSBuild and the build script embed the same dependencies and resources. The UI checks need a Windows desktop session and WebView2. Tests use a separate executable folder and temporary documents.
+
+## License and dependencies
+
+u8Edit is distributed under the MIT license. **Help → License notices** displays the embedded application and third-party licenses.
+
+| Component | Version | Purpose |
+| --- | --- | --- |
+| AvalonEdit | 6.3.1.120 | WPF text control, shared document, highlighting and folding |
+| Bouncy Castle C# | 2.7.0 | AES-GCM on .NET Framework |
+| DiffPlex | 1.9.0 | Line comparison |
+| Newtonsoft.Json | 13.0.3 | JSON strings and renderer messages |
+| Microsoft WebView2 SDK | 1.0.4370.26 | Local Markdown rendering and PDF printing |
+| Marked | 18.4.0 | GitHub Flavored Markdown |
+| DOMPurify | 3.5.1 | HTML and SVG sanitization |
+| Mermaid | 12.4.1 | Vector diagram rendering |

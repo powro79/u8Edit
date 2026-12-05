@@ -1,0 +1,5 @@
+bin/
+obj/
+.vs/
+*.user
+u8Edit.config.xml

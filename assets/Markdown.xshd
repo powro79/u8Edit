@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<SyntaxDefinition name="Markdown" extensions=".md;.markdown;.mdown" xmlns="http://icsharpcode.net/sharpdevelop/syntaxdefinition/2008">
+  <Color name="Heading" foreground="#34639a" fontWeight="bold"/>
+  <Color name="Code" foreground="#975226"/>
+  <Color name="Link" foreground="#276d79"/>
+  <Color name="Emphasis" fontStyle="italic" foreground="#794a7c"/>
+  <RuleSet>
+    <Span color="Code" multiline="true"><Begin>^\s*\x60{3,}.*$</Begin><End>^\s*\x60{3,}\s*$</End></Span>
+    <Span color="Code" multiline="true"><Begin>^\s*~{3,}.*$</Begin><End>^\s*~{3,}\s*$</End></Span>
+    <Rule color="Heading">^\s{0,3}\#{1,6}\s.*$</Rule>
+    <Rule color="Code">\x60[^\x60]*\x60</Rule>
+    <Rule color="Link">!?\[[^\]]+\]\([^)]+\)</Rule>
+    <Rule color="Emphasis">\*[^*]+\*</Rule>
+  </RuleSet>
+</SyntaxDefinition>

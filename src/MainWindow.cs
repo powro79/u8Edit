@@ -8,8 +8,10 @@ using System.Threading;
 using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Controls;
+using System.Windows.Documents;
 using System.Windows.Input;
 using System.Windows.Media;
+using System.Windows.Media.Imaging;
 using System.Windows.Threading;
 using System.Xml;
 using Microsoft.Win32;
@@ -55,10 +57,9 @@ namespace U8Edit
         };
         readonly TabControl tabs = new TabControl();
         readonly TreeView tree = new TreeView();
-        readonly TextBlock status = new TextBlock
-        {
-            Margin = new Thickness(9, 4, 9, 4)
-        };
+        readonly TextBlock status = new TextBlock { TextAlignment = TextAlignment.Right, TextTrimming = TextTrimming.CharacterEllipsis };
+        readonly TextBlock fileState = new TextBlock { Margin = new Thickness(7, 0, 16, 0) };
+        readonly System.Windows.Shapes.Ellipse stateDot = new System.Windows.Shapes.Ellipse { Width = 7, Height = 7 };
         readonly Menu menu = new Menu();
         readonly DispatcherTimer monitor = new DispatcherTimer
         {
@@ -75,26 +76,30 @@ namespace U8Edit
 
         public MainWindow(string[] args)
         {
-            Width = 1050;
-            Height = 740;
+            var workArea = SystemParameters.WorkArea;
+            Width = Math.Min(1240, workArea.Width);
+            Height = Math.Min(832, workArea.Height);
             MinWidth = 640;
             MinHeight = 420;
             WindowStartupLocation = WindowStartupLocation.CenterScreen;
             Title = "u8Edit";
+            FontFamily = new FontFamily("Inter, Segoe UI");
+            Resources.MergedDictionaries.Add(LoadStyles("Chrome.xaml"));
+            using (var stream = EmbeddedFiles.Open("assets/u8Edit.ico"))
+            {
+                var frames = new IconBitmapDecoder(stream, BitmapCreateOptions.PreservePixelFormat, BitmapCacheOption.OnLoad).Frames;
+                Icon = frames[frames.Count - 1];
+                BuildHeader(frames.First(f => f.PixelWidth == 48));
+            }
             using (var stream = EmbeddedFiles.Open("assets/Markdown.xshd"))
             using (var reader = XmlReader.Create(stream))
                 MarkdownSyntax = HighlightingLoader.Load(reader, HighlightingManager.Instance);
             Content = root;
-            DockPanel.SetDock(menu, Dock.Top);
-            root.Children.Add(menu);
-            var bottom = new Border
-            {
-                Child = status,
-                BorderThickness = new Thickness(0, 1, 0, 0),
-                BorderBrush = Brushes.Silver
-            };
-            DockPanel.SetDock(bottom, Dock.Bottom);
-            root.Children.Add(bottom);
+            BuildStatus();
+            tabs.SetResourceReference(Control.TemplateProperty, "DocumentTabs");
+            tabs.ItemContainerStyle = (Style)FindResource("DocumentTab");
+            CommandBindings.Add(new CommandBinding(ApplicationCommands.New, (s, e) => { if (!working) New(); },
+                (s, e) => e.CanExecute = !working));
             DockPanel.SetDock(folder, Dock.Left);
             root.Children.Add(folder);
             root.Children.Add(tabs);
@@ -180,6 +185,43 @@ namespace U8Edit
             };
         }
 
+        void BuildHeader(ImageSource mark)
+        {
+            var header = new DockPanel { MinHeight = 31 };
+            header.SetResourceReference(Panel.BackgroundProperty, "Paper");
+            var brand = new StackPanel { Orientation = Orientation.Horizontal, Margin = new Thickness(9, 0, 10, 0) };
+            brand.Children.Add(new Image { Source = mark, Width = 21, Height = 21 });
+            brand.Children.Add(new TextBlock { Text = "u8Edit", FontSize = 16, FontWeight = FontWeights.SemiBold,
+                VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(6, 0, 0, 0) });
+            header.Children.Add(brand);
+            var divider = new Border { Width = 1, Height = 16, Margin = new Thickness(0, 0, 4, 0) };
+            divider.SetResourceReference(Border.BackgroundProperty, "Outline");
+            header.Children.Add(divider);
+            menu.SetResourceReference(Control.TemplateProperty, "MenuRow");
+            header.Children.Add(menu);
+            var frame = new Border { Child = header, BorderThickness = new Thickness(0, 0, 0, 1) };
+            frame.SetResourceReference(Border.BorderBrushProperty, "Outline");
+            DockPanel.SetDock(frame, Dock.Top);
+            root.Children.Add(frame);
+        }
+
+        void BuildStatus()
+        {
+            var row = new DockPanel { Margin = new Thickness(12, 4, 12, 4) };
+            row.Children.Add(stateDot);
+            row.Children.Add(fileState);
+            status.FontFamily = new FontFamily("IBM Plex Mono, Consolas");
+            status.SetResourceReference(TextBlock.ForegroundProperty, "StatusInk");
+            status.VerticalAlignment = fileState.VerticalAlignment = VerticalAlignment.Center;
+            status.SetBinding(ToolTipProperty, new System.Windows.Data.Binding("Text") { Source = status });
+            row.Children.Add(status);
+            var bar = new Border { Child = row, MinHeight = 26 };
+            bar.SetResourceReference(TextElement.ForegroundProperty, "StatusInk");
+            bar.SetResourceReference(Border.BackgroundProperty, "StatusBar");
+            DockPanel.SetDock(bar, Dock.Bottom);
+            root.Children.Add(bar);
+        }
+
         public void Refresh()
         {
             var d = Current;
@@ -187,30 +229,50 @@ namespace U8Edit
                 sh.Caption();
             if (d == null || d.Active == null)
             {
-                status.Text = "";
+                fileState.Text = status.Text = "";
+                stateDot.Visibility = Visibility.Hidden;
                 return;
             }
 
             Title = (d.Path ?? d.Name) + (d.Dirty ? " *" : "") + " — u8Edit";
-            status.Text = d.Format.Name + "     " + (d.Eols.Label == "None" ? (d.Newline == "\n" ? "LF" : "CRLF") : d.Eols.Label) + "     Ln " + d.Active.TextArea.Caret.Line + "    Col " + d.Active.TextArea.Caret.Column + "     Selection " + d.Active.TextArea.Selection.Length + (d.Tail ? "     Tail" : d.ReadOnly ? "     Read-only" : "");
+            fileState.Text = d.Dirty ? "Modified" : d.Path == null ? "New file" : "Saved";
+            stateDot.Visibility = Visibility.Visible;
+            stateDot.Fill = (Brush)FindResource(d.Dirty ? "ModifiedDot" : "SavedDot");
+            string ending = d.Eols.Label == "None" ? (d.Newline == "\n" ? "LF" : "CRLF") : d.Eols.Label;
+            status.Text = (d.Tail ? "Tail   ·   " : d.ReadOnly ? "Read-only   ·   " : "") +
+                "Ln " + d.Active.TextArea.Caret.Line + ", Col " + d.Active.TextArea.Caret.Column +
+                "   ·   " + d.Active.TextArea.Selection.Length + " selected   ·   " + d.Format.Name + "   ·   " + ending;
+        }
+
+        static ResourceDictionary LoadStyles(string name)
+        {
+            using (var stream = EmbeddedFiles.Open("assets/" + name))
+                return (ResourceDictionary)System.Windows.Markup.XamlReader.Load(stream);
         }
 
         ResourceDictionary darkControls;
+        static void ApplyPreferences(Preferences preferences)
+        {
+            foreach (var window in Application.Current.Windows.OfType<MainWindow>())
+            {
+                window.Prefs = preferences;
+                window.ApplyTheme();
+            }
+        }
+
         void ApplyTheme()
         {
-            Brush bg = Prefs.Dark ? BrushesFor.Dark : SystemColors.ControlBrush, fg = Prefs.Dark ? Brushes.WhiteSmoke : Brushes.Black;
-            Background = root.Background = menu.Background = bg;
-            Foreground = menu.Foreground = fg;
             var res = Resources;
             if (Prefs.Dark && darkControls == null)
-            {
-                using (var stream = EmbeddedFiles.Open("assets/Dark.xaml"))
-                    darkControls = (ResourceDictionary)System.Windows.Markup.XamlReader.Load(stream);
-            }
+                darkControls = LoadStyles("Dark.xaml");
             if (Prefs.Dark && !res.MergedDictionaries.Contains(darkControls))
                 res.MergedDictionaries.Add(darkControls);
             else if (!Prefs.Dark && darkControls != null)
                 res.MergedDictionaries.Remove(darkControls);
+            var paper = (Brush)FindResource("Paper");
+            var ink = (Brush)FindResource("Ink");
+            Background = root.Background = menu.Background = paper;
+            Foreground = menu.Foreground = ink;
             foreach (var k in new[]
             {
                 SystemColors.ControlBrushKey,
@@ -221,7 +283,7 @@ namespace U8Edit
 
             )
                 if (Prefs.Dark)
-                    res[k] = BrushesFor.Dark;
+                    res[k] = paper;
                 else
                     res.Remove(k);
             foreach (var k in new[]
@@ -233,13 +295,17 @@ namespace U8Edit
 
             )
                 if (Prefs.Dark)
-                    res[k] = Brushes.WhiteSmoke;
+                    res[k] = ink;
                 else
                     res.Remove(k);
-            tabs.Background = tree.Background = Prefs.Dark ? BrushesFor.Dark : Brushes.White;
-            tree.Foreground = fg;
+            tree.Background = (Brush)FindResource("Surface");
+            tree.Foreground = ink;
             foreach (var page in Sheets)
+            {
                 page.Apply();
+                page.MarkdownView?.ApplyTheme();
+            }
+            Refresh();
         }
 
         internal async void Run(Func<Task> action)
@@ -593,21 +659,13 @@ namespace U8Edit
 
         void MakeFolder()
         {
-            var top = new DockPanel();
-            var hide = new Button
-            {
-                Content = "×",
-                ToolTip = "Close folder",
-                Padding = new Thickness(6, 0, 6, 0)
-            };
-            hide.Click += (s, e) =>
+            var top = new PaneHeader(new TextBlock { Text = "Folder" }, "Close folder", () =>
             {
                 folder.Visibility = Visibility.Collapsed;
                 tree.Items.Clear();
-            };
-            DockPanel.SetDock(hide, Dock.Right);
-            top.Children.Add(hide);
-            top.Children.Add(new TextBlock { Text = "Folder", Margin = new Thickness(7, 3, 7, 3) });
+            });
+            tree.BorderThickness = new Thickness(0, 0, 1, 0);
+            tree.SetResourceReference(Control.BorderBrushProperty, "Outline");
             DockPanel.SetDock(top, Dock.Top);
             folder.Children.Add(top);
             folder.Children.Add(tree);

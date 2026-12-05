@@ -3,7 +3,8 @@
     <Configuration Condition="'$(Configuration)'==''">Release</Configuration>
     <OutputType>WinExe</OutputType><AssemblyName>u8Edit</AssemblyName><RootNamespace>U8Edit</RootNamespace>
     <TargetFrameworkVersion>v4.8</TargetFrameworkVersion><LangVersion>7.3</LangVersion>
-    <ApplicationManifest>app.manifest</ApplicationManifest><OutputPath>bin\$(Configuration)\</OutputPath>
+    <ApplicationManifest>app.manifest</ApplicationManifest><ApplicationIcon>assets\u8Edit.ico</ApplicationIcon>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
     <Prefer32Bit>false</Prefer32Bit><Optimize Condition="'$(Configuration)'=='Release'">true</Optimize>
     <DebugType>none</DebugType><DebugSymbols>false</DebugSymbols>
   </PropertyGroup>

@@ -173,6 +173,9 @@ namespace U8Edit
                 tree.Items.Clear();
                 folder.Visibility = Visibility.Collapsed;
             });
+            Line(view);
+            Toggle(view, "Dark theme", () => Prefs.Dark, () =>
+                ApplyPreferences(Preferences.Update(p => p.Dark = !Prefs.Dark)));
             var tools = Group(menu, "_Tools");
             TransformMenus(tools);
             Line(tools);
@@ -196,13 +199,7 @@ namespace U8Edit
             {
                 var p = FormWindow.Settings(this, Prefs);
                 if (p != null)
-                {
-                    foreach (var w in Application.Current.Windows.OfType<MainWindow>())
-                    {
-                        w.Prefs = p;
-                        w.ApplyTheme();
-                    }
-                }
+                    ApplyPreferences(p);
             });
             var help = Group(menu, "_Help");
             Command(help, "License notices", () =>
@@ -215,7 +212,7 @@ namespace U8Edit
                 dialog.Button("Close", dialog.Close, true, true);
                 dialog.ShowDialog();
             });
-            Command(help, "About u8Edit", () => MessageBox.Show(this, "u8Edit\nPortable text editor for Windows\nMIT License · u8Edit contributors\n\nAlt + drag for column selection. Ctrl + mouse wheel to zoom.", "About u8Edit"));
+            Command(help, "_About u8Edit", () => new AboutWindow(this).ShowDialog());
         }
 
         void TransformMenus(ItemsControl rootMenu)
@@ -470,6 +467,8 @@ namespace U8Edit
             var list = new ListBox
             {
                 FontFamily = new FontFamily(Prefs.Font),
+                Background = (Brush)FindResource("Paper"),
+                Foreground = (Brush)FindResource("Ink"),
                 HorizontalContentAlignment = HorizontalAlignment.Stretch,
                 ItemsSource = model.Lines
             };
@@ -482,8 +481,8 @@ namespace U8Edit
             var style = new Style(typeof(ListBoxItem));
             foreach (var pair in new[]
             {
-                Tuple.Create(ChangeType.Inserted, Brushes.Honeydew),
-                Tuple.Create(ChangeType.Deleted, Brushes.MistyRose)
+                Tuple.Create(ChangeType.Inserted, (Brush)FindResource("DiffAdded")),
+                Tuple.Create(ChangeType.Deleted, (Brush)FindResource("DiffRemoved"))
             }
 
             )
@@ -494,7 +493,7 @@ namespace U8Edit
                     Value = pair.Item1
                 };
                 trigger.Setters.Add(new Setter(Control.BackgroundProperty, pair.Item2));
-                trigger.Setters.Add(new Setter(Control.ForegroundProperty, Brushes.Black));
+                trigger.Setters.Add(new Setter(Control.ForegroundProperty, (Brush)FindResource("Ink")));
                 style.Triggers.Add(trigger);
             }
 
@@ -512,6 +511,9 @@ namespace U8Edit
             {
                 Owner = this,
                 Title = "Compare files",
+                FontFamily = FontFamily,
+                Background = (Brush)FindResource("Surface"),
+                Foreground = (Brush)FindResource("Ink"),
                 Width = 850,
                 Height = 580,
                 WindowStartupLocation = WindowStartupLocation.CenterOwner,

@@ -7,6 +7,9 @@ using System.Threading;
 using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Controls;
+using System.Windows.Documents;
+using System.Windows.Media;
+using System.Windows.Media.Imaging;
 using System.Windows.Threading;
 using System.Collections.Generic;
 using ICSharpCode.AvalonEdit.Document;
@@ -288,11 +291,33 @@ namespace U8Edit
                 try
                 {
                     var sheet = w.Current;
+                    var area = SystemParameters.WorkArea;
+                    Check(w.Width == Math.Min(1240, area.Width) && w.Height == Math.Min(832, area.Height),
+                          "Default window fits the primary work area");
                     Check(sheet != null && sheet.Doc.Text == "" && sheet.MarkdownView == null, "Fresh editor");
                     var menu = Children<Menu>(w).Single();
                     var tabs = Children<TabControl>(w).Single();
                     double menuBottom = menu.TranslatePoint(new Point(0, menu.ActualHeight), w).Y;
-                    Check(Math.Abs(tabs.TranslatePoint(new Point(0, 0), w).Y - menuBottom) < 1, "Document tabs directly below the menu");
+                    Check(Math.Abs(tabs.TranslatePoint(new Point(0, 0), w).Y - menuBottom) <= 1.5, "Document tabs directly below the menu divider");
+                    var stateLabel = Children<TextBlock>(w).Single(b => b.Text == "New file");
+                    Check(w.Icon != null && menu.ActualHeight <= 36, "Branded compact menu");
+                    var aboutCommand = Children<MenuItem>(menu).Single(m => Equals(m.Header, "_About u8Edit"));
+                    var inspectAbout = w.Dispatcher.BeginInvoke(DispatcherPriority.ApplicationIdle, new Action(() =>
+                    {
+                        var about = w.OwnedWindows.OfType<AboutWindow>().Single();
+                        try
+                        {
+                            var links = Children<TextBlock>(about.Fields).SelectMany(b => b.Inlines.OfType<Hyperlink>());
+                            Check(links.Select(l => l.NavigateUri.OriginalString).SequenceEqual(
+                                new[] { "https://www.u8edit.com", "mailto:info@u8edit.com" }), "About website and email destinations");
+                        }
+                        finally { about.Close(); }
+                    }));
+                    aboutCommand.RaiseEvent(new RoutedEventArgs(MenuItem.ClickEvent, aboutCommand));
+                    await inspectAbout.Task;
+                    System.Windows.Input.ApplicationCommands.New.Execute(null, w);
+                    Check(w.Sheets.Length == 2 && w.Current != sheet, "New tab command");
+                    w.CloseSheet(w.Current);
                     string path = Path.Combine(temp, "example.md");
                     string ticks = new string ((char)96, 3);
                     File.WriteAllBytes(Path.Combine(temp, "pixel.png"), Convert.FromBase64String("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+a0scAAAAASUVORK5CYII="));
@@ -304,8 +329,13 @@ namespace U8Edit
                     string before = sheet.Doc.Text;
                     sheet.Doc.Insert(0, "X\r");
                     Check(sheet.Eols.Label == "Mixed" && sheet.Dirty, "Incremental endings/dirty");
+                    var dot = Children<System.Windows.Shapes.Ellipse>((Panel)sheet.Tab.Header).Single();
+                    var close = Children<Button>((Panel)sheet.Tab.Header).Single();
+                    Check(dot.Visibility == Visibility.Visible && close.Visibility == Visibility.Visible &&
+                          stateLabel.Text == "Modified", "Modified tab keeps a separate close button");
                     sheet.Active.Undo();
                     Check(sheet.Doc.Text == before && !sheet.Dirty && sheet.Eols.Label == "LF", "Shared undo/save point");
+                    Check(dot.Visibility == Visibility.Hidden && stateLabel.Text == "Saved", "Undo restores saved tab and status");
                     sheet.SetNewline("\r\n");
                     Check(sheet.Eols.Label == "CRLF" && sheet.Newline == "\r\n", "Explicit EOL conversion");
                     sheet.Active.Undo();
@@ -321,7 +351,11 @@ namespace U8Edit
                     Grid.SetColumn(p.Panel, 1);
                     sheet.Layout.Children.Add(p.Panel);
                     var html = Path.Combine(temp, "render.html");
+                    var themeCommand = Children<MenuItem>(menu).Single(m => Equals(m.Header, "Dark theme"));
+                    themeCommand.RaiseEvent(new RoutedEventArgs(MenuItem.ClickEvent, themeCommand));
                     await p.Use("HTML", html);
+                    var web = Children<Microsoft.Web.WebView2.Wpf.WebView2>(p.Panel).Single();
+                    Check(w.Prefs.Dark && await PreviewMatchesEditor(sheet, web), "Dark theme in the live preview");
                     string source = File.ReadAllText(html);
                     Check(source.Contains("<table>") && source.Contains("checkbox"), "GFM table and task list");
                     Check(source.Contains("<svg") && source.Contains("First") && source.Contains("Second"), "Mermaid rendered as vector SVG");
@@ -329,13 +363,16 @@ namespace U8Edit
                     Check(source.Contains("diagram-error") && source.Contains("Last paragraph.") && !source.Contains("<script>"), "Isolated Mermaid error and inert HTML");
                     var pdf = Path.Combine(temp, "render.pdf");
                     await p.Use("PDF", pdf);
+                    themeCommand.RaiseEvent(new RoutedEventArgs(MenuItem.ClickEvent, themeCommand));
+                    await p.Use(null, null);
+                    Check(!w.Prefs.Dark && await PreviewMatchesEditor(sheet, web), "Open preview follows light theme");
                     Check(Encoding.ASCII.GetString(File.ReadAllBytes(pdf), 0, 5) == "%PDF-", "WebView2 PDF export");
                     string proofs = Environment.GetEnvironmentVariable("U8EDIT_TEST_PROOFS");
                     if (!string.IsNullOrEmpty(proofs))
                     {
                         Directory.CreateDirectory(proofs);
                         File.Copy(pdf, Path.Combine(proofs, "markdown.pdf"), true);
-                        await CaptureThemes(w, proofs, path);
+                        await CaptureThemes(proofs);
                     }
                     await SearchAndTail(w);
                     bool printed = false;
@@ -382,23 +419,62 @@ namespace U8Edit
             }
         }
 
-        static async Task CaptureThemes(MainWindow owner, string directory, string path)
+        static async Task<bool> PreviewMatchesEditor(Sheet sheet, Microsoft.Web.WebView2.Wpf.WebView2 web)
         {
-            foreach (bool dark in new[] {false,true})
+            var color = ((System.Windows.Media.SolidColorBrush)sheet.Active.Background).Color;
+            string expected = string.Format("\"rgb({0}, {1}, {2})\"", color.R, color.G, color.B);
+            return await web.CoreWebView2.ExecuteScriptAsync("getComputedStyle(document.body).backgroundColor") == expected;
+        }
+
+        static async Task CaptureThemes(string directory)
+        {
+            var path = Path.Combine(temp, "field-notes.md");
+            File.WriteAllText(path, string.Join("\n", new[] {
+                "# Aurora field notes", "", "## North ridge", "",
+                "A pale green arc formed above the pines just after",
+                "midnight. A second band appeared to the east.", "",
+                "| Time | Observation |", "| --- | --- |", "| 00:12 | First green arc |",
+                "| 00:27 | Second band |", "| 00:41 | Clouds moved in |", "",
+                "## Next clear night", "", "- [x] Mark the tripod position",
+                "- [ ] Photograph the eastern horizon", "", "> Look for the gap between the two tall pines."
+            }), new UTF8Encoding(false));
+            foreach (bool dark in new[] { false, true })
             {
                 Preferences.Update(p => p.Dark = dark);
                 var window = new MainWindow(new string[0]) { ShowActivated = false, ShowInTaskbar = false,
-                    WindowStartupLocation = WindowStartupLocation.Manual, Left = -12000, Top = 0, Width = 820, Height = 490 };
+                    WindowStartupLocation = WindowStartupLocation.Manual, Left = -12000, Top = 0 };
                 window.Show();
-                await window.OpenPath(path);
-                await Task.Delay(150);
-                var panel = (FrameworkElement)window.Content;
-                var bitmap = new System.Windows.Media.Imaging.RenderTargetBitmap((int)panel.ActualWidth,(int)panel.ActualHeight,96,96,System.Windows.Media.PixelFormats.Pbgra32);
-                bitmap.Render(panel);
-                var encoder = new System.Windows.Media.Imaging.PngBitmapEncoder();
-                encoder.Frames.Add(System.Windows.Media.Imaging.BitmapFrame.Create(bitmap));
-                using(var file=File.Create(Path.Combine(directory,dark?"dark.png":"light.png")))encoder.Save(file);
-                window.Close();
+                try
+                {
+                    var sheet = await window.OpenPath(path);
+                    var command = Children<MenuItem>(window).Single(m => Equals(m.Header, "Markdown preview"));
+                    command.RaiseEvent(new RoutedEventArgs(MenuItem.ClickEvent, command));
+                    await sheet.MarkdownView.Use(null, null);
+                    var web = Children<Microsoft.Web.WebView2.Wpf.WebView2>(sheet.MarkdownView.Panel).Single();
+                    var panel = (FrameworkElement)window.Content;
+                    panel.UpdateLayout();
+                    var dpi = VisualTreeHelper.GetDpi(panel);
+                    var bitmap = new RenderTargetBitmap(
+                        (int)Math.Round(panel.ActualWidth * dpi.DpiScaleX), (int)Math.Round(panel.ActualHeight * dpi.DpiScaleY),
+                        dpi.PixelsPerInchX, dpi.PixelsPerInchY, PixelFormats.Pbgra32);
+                    bitmap.Render(panel);
+                    // The native browser surface is outside WPF's visual tree.
+                    using (var stream = new MemoryStream())
+                    {
+                        await web.CoreWebView2.CapturePreviewAsync(Microsoft.Web.WebView2.Core.CoreWebView2CapturePreviewImageFormat.Png, stream);
+                        stream.Position = 0;
+                        var preview = BitmapFrame.Create(stream, BitmapCreateOptions.None, BitmapCacheOption.OnLoad);
+                        var overlay = new DrawingVisual();
+                        using (var drawing = overlay.RenderOpen())
+                            drawing.DrawImage(preview, new Rect(web.TranslatePoint(new Point(), panel), web.RenderSize));
+                        bitmap.Render(overlay);
+                    }
+                    var encoder = new PngBitmapEncoder();
+                    encoder.Frames.Add(BitmapFrame.Create(bitmap));
+                    using (var file = File.Create(Path.Combine(directory, dark ? "dark.png" : "light.png")))
+                        encoder.Save(file);
+                }
+                finally { window.Close(); }
             }
             Preferences.Update(p => p.Dark = false);
         }

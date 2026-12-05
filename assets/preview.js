@@ -74,6 +74,10 @@ async function render(message) {
 }
 document.addEventListener("click", e => { if (e.target.closest("a")) e.preventDefault(); });
 chrome.webview.addEventListener("message", async ({data}) => {
+  if (typeof data.dark === "boolean") {
+    document.documentElement.classList.toggle("dark", data.dark);
+    return;
+  }
   if (data.images) {
     if (imageReply) imageReply(data.images);
     imageReply = undefined;

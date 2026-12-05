@@ -4,6 +4,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Controls;
+using System.Windows.Documents;
 using System.Windows.Media;
 
 namespace U8Edit
@@ -18,6 +19,7 @@ namespace U8Edit
         public FormWindow(Window owner, string title, double width = 430)
         {
             Owner = owner;
+            FontFamily = owner.FontFamily;
             Title = title;
             Width = width;
             SizeToContent = SizeToContent.Height;
@@ -25,8 +27,8 @@ namespace U8Edit
             WindowStartupLocation = WindowStartupLocation.CenterOwner;
             ShowInTaskbar = false;
             Resources.MergedDictionaries.Add(owner.Resources);
-            SetResourceReference(BackgroundProperty, SystemColors.ControlBrushKey);
-            SetResourceReference(ForegroundProperty, SystemColors.ControlTextBrushKey);
+            SetResourceReference(BackgroundProperty, "Paper");
+            SetResourceReference(ForegroundProperty, "Ink");
             var panel = new DockPanel
             {
                 Margin = new Thickness(14)
@@ -161,6 +163,53 @@ namespace U8Edit
             d.Button("Cancel", () => d.DialogResult = false, false, true);
             d.ShowDialog();
             return result;
+        }
+    }
+
+    internal sealed class AboutWindow : FormWindow
+    {
+        public AboutWindow(Window owner) : base(owner, "About u8Edit", 366)
+        {
+            const string website = "https://www.u8edit.com", email = "info@u8edit.com";
+            Icon = owner.Icon;
+            ResizeMode = ResizeMode.NoResize;
+            var header = new StackPanel { Orientation = Orientation.Horizontal, Margin = new Thickness(4, 0, 0, 13) };
+            header.Children.Add(new Image { Source = Icon, Width = 34, Height = 34, Margin = new Thickness(0, 0, 11, 0) });
+            var name = new StackPanel();
+            name.Children.Add(new TextBlock { Text = "u8Edit", FontSize = 19, FontWeight = FontWeights.SemiBold });
+            var description = new TextBlock { Text = "Text editor for Windows" };
+            description.SetResourceReference(TextBlock.ForegroundProperty, "MutedInk");
+            name.Children.Add(description);
+            header.Children.Add(name);
+            Fields.Children.Add(header);
+            AddLink("Website", website, website);
+            AddLink("Email", email, "mailto:" + email);
+            var license = Note("Released under the MIT License.");
+            license.Margin = new Thickness(4, 10, 0, 0);
+            license.SetResourceReference(TextBlock.ForegroundProperty, "MutedInk");
+            Button("Close", Close, true, true);
+        }
+
+        void AddLink(string label, string text, string target)
+        {
+            var row = new StackPanel { Orientation = Orientation.Horizontal, Margin = new Thickness(4, 4, 0, 5) };
+            var caption = new TextBlock { Text = label, Width = 69 };
+            caption.SetResourceReference(TextBlock.ForegroundProperty, "MutedInk");
+            row.Children.Add(caption);
+            var link = new Hyperlink(new Run(text)) { NavigateUri = new Uri(target) };
+            link.SetResourceReference(TextElement.ForegroundProperty, "AccentInk");
+            link.RequestNavigate += (s, e) =>
+            {
+                e.Handled = true;
+                try
+                {
+                    using (System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo(
+                        e.Uri.OriginalString) { UseShellExecute = true })) { }
+                }
+                catch (System.ComponentModel.Win32Exception ex) { Error(ex.Message); }
+            };
+            row.Children.Add(new TextBlock(link));
+            Fields.Children.Add(row);
         }
     }
 

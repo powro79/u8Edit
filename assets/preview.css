@@ -1,12 +1,20 @@
+:root { --paper: #fff; --ink: #1c2739; --surface: #f6f8fb; --line: #dae1e9; --muted: #56667c; --link: #2b53d3; --error: #972e27 }
+@media screen {
+  :root[data-preview] { --paper: #fffcf6; --ink: #302e3b; --surface: #f5f0f7; --line: #d9cfde; --muted: #61596b; --link: #70538d; --error: #893e48 }
+  :root.dark { color-scheme: dark; --paper: #25232d; --ink: #f2edf5; --surface: #2e2b37; --line: #554c61; --muted: #c8bdce; --link: #d5beeb; --error: #f9b8c2 }
+  :root.dark figure:not(.diagram-error) { background: white; padding: .5em; border-radius: 4px }
+  :root[data-preview] li:has(> input[type=checkbox]:first-child) { list-style: none }
+  :root[data-preview] li > input[type=checkbox]:first-child { margin-inline-start: -1.35em }
+}
 * { box-sizing: border-box }
-body { margin: 0; color: #24292f; background: white; font: 15px/1.6 "Segoe UI", Arial, sans-serif }
+body { margin: 0; color: var(--ink); background: var(--paper); font: 15px/1.6 "Segoe UI", Arial, sans-serif }
 main { max-width: 62rem; margin: auto; padding: 1.5rem 2rem; overflow-wrap: anywhere }
 h1,h2,h3,h4 { line-height: 1.25; margin: 1.4em 0 .55em }
 h1:first-child,h2:first-child { margin-top: 0 }
-h1,h2 { padding-bottom: .25em; border-bottom: 1px solid #d5dbe0 }
-table { border-collapse: collapse } td,th { padding: .3em .7em; border: 1px solid #c9cfd5 }
-code,pre { font-family: Consolas, monospace; background: #f3f5f7 } pre { padding: .75em; white-space: pre-wrap }
-blockquote { border-left: .25em solid #bdc5cc; margin-left: 0; padding-left: 1em; color: #46505a }
+h1,h2 { padding-bottom: .25em; border-bottom: 1px solid var(--line) }
+table { border-collapse: collapse } td,th { padding: .3em .7em; border: 1px solid var(--line) }
+code,pre { font-family: Consolas, monospace; background: var(--surface) } pre { padding: .75em; white-space: pre-wrap }
+blockquote { border-left: .25em solid var(--line); margin-left: 0; padding-left: 1em; color: var(--muted) }
 svg,img { max-width: 100%; height: auto } figure { margin: .8em 0; break-inside: avoid }
-.diagram-error { white-space: pre-wrap; color: #972e27 } a { color: #195e9a }
+.diagram-error { white-space: pre-wrap; color: var(--error) } a { color: var(--link) }
 @media print { main { padding: 0; max-width: none } thead { display: table-header-group } }

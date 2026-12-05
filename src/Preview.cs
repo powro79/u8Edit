@@ -21,7 +21,6 @@ namespace U8Edit
         readonly WebView2 web = new WebView2();
         readonly TextBlock status = new TextBlock
         {
-            Margin = new Thickness(6, 2, 6, 2),
             Text = "Loading preview…"
         };
         readonly Sheet sheet;
@@ -35,17 +34,11 @@ namespace U8Edit
         public Preview(Sheet owner, Action close)
         {
             sheet = owner;
-            var header = new DockPanel();
-            var button = new Button
-            {
-                Content = "×",
-                ToolTip = "Close preview",
-                Padding = new Thickness(7, 0, 7, 0)
-            };
-            button.Click += (s, e) => close();
-            DockPanel.SetDock(button, Dock.Right);
-            header.Children.Add(button);
-            header.Children.Add(status);
+            var divider = new Border { Width = 1 };
+            divider.SetResourceReference(Border.BackgroundProperty, "Outline");
+            DockPanel.SetDock(divider, Dock.Left);
+            Panel.Children.Add(divider);
+            var header = new PaneHeader(status, "Close preview", close) { BorderThickness = new Thickness(0, 0, 0, 1) };
             DockPanel.SetDock(header, Dock.Top);
             Panel.Children.Add(header);
             Panel.Children.Add(web);
@@ -129,7 +122,10 @@ namespace U8Edit
                         return;
                     var m = JObject.Parse(e.WebMessageAsJson);
                     if ((bool? )m["ready"] == true)
+                    {
                         ready.TrySetResult(true);
+                        ApplyTheme();
+                    }
                     else if ((int? )m["id"] == id && m["paths"] is JArray)
                     {
                         int request = id;
@@ -164,6 +160,12 @@ namespace U8Edit
                 if (!disposed)
                     status.Text = "Preview unavailable: " + ex.Message;
             }
+        }
+
+        internal void ApplyTheme()
+        {
+            if (!disposed && ready.Task.Status == TaskStatus.RanToCompletion)
+                web.CoreWebView2.PostWebMessageAsJson(JsonConvert.SerializeObject(new { dark = sheet.Dark }));
         }
 
         static Dictionary<string, string> ReadImages(string document, string[] references)

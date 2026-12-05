@@ -1,29 +1,29 @@
 # u8Edit
 
-u8Edit is a portable Windows text editor written in C# for .NET Framework 4.8. Each window starts with a fresh document. The document tabs sit directly below the menu bar.
+u8Edit is a text editor for Windows. Edit files in their original encoding, search across documents, and preview Markdown as you write.
 
-## Run
+![u8Edit showing Markdown field notes alongside their live preview](docs/editor.png)
 
-Copy `u8Edit.exe` to a writable folder and run it. Pass one or more paths to open them in tabs.
+[View the editor in dark mode](docs/editor-dark.png)
+
+## Getting started
+
+Run `u8Edit.exe` from a writable folder on Windows with .NET Framework 4.8. The editor opens with a new document. Press **Ctrl+O** to open a file, drag files into the window, or open several files from PowerShell.
 
 ```powershell
 .\u8Edit.exe "C:\Notes\meeting.md" "C:\Logs\application.log"
 ```
 
-**File → New window** opens an independent window. **File → Open folder** opens a temporary folder tree. Double-click a file in the tree to edit it.
+Use **+** on the tab strip to create a document. A dot beside a filename marks unsaved changes. The status bar shows the file state, caret position, selection length, encoding and line endings. Choose **View → Dark theme** to switch palettes.
 
-The editor runs on Windows with .NET Framework 4.8. Markdown preview and export use the installed Microsoft Edge WebView2 Runtime. The executable contains the editor libraries, rendering assets, Mermaid and the WebView2 SDK loaders. When you open a preview or export Markdown, u8Edit extracts the matching native loader to the user's temporary folder and starts the renderer with a temporary private profile.
+**File → New window** opens an independent window. **File → Open folder** opens a folder tree. Double-click a file in the tree to edit it.
 
-## Edit and save
+## Editing
 
-New documents use UTF-8 without a BOM and Windows line endings. Opening a file checks its BOM, looks for UTF-16 byte patterns, tries strict UTF-8, then falls back to the Windows ANSI code page. ASCII-only files are compatible with several encodings. **File → Reopen with encoding** lets you choose the interpretation. **Tools → Change encoding** chooses the encoding for a future save. Both commands accept a Windows code page number or encoding name.
-
-The status bar reports mixed line endings. Saving preserves individual line terminators, the BOM and the final newline as they are in the document. An unrepresentable character stops the save. Files are encoded to a sibling temporary file and replaced only after encoding succeeds and the destination has been checked.
-
-- **Alt + drag** selects a rectangular block. **Tab** inserts a tab. On multiple selected lines, **Tab** and **Shift + Tab** indent and unindent.
-- **View → Split editor** shows the same document twice. Both panes share edits and undo history. **Ctrl + mouse wheel** temporarily changes zoom.
-- **Ctrl + G** accepts a line and optional column, such as `120, 8`.
-- **Ctrl + F** and **Ctrl + H** open search and replace. Choose the document, all open documents, or the selection captured when the dialog opened. Folder search recursively reads text files. Double-click a result to navigate. Counts cover all matches, and the result list displays up to 2,000.
+- **Alt+drag** selects a rectangular block. **Tab** inserts a tab. On multiple selected lines, **Tab** and **Shift+Tab** indent and unindent.
+- **View → Split editor** shows the same document twice. Both panes share edits and undo history. **Ctrl+mouse wheel** temporarily changes zoom.
+- **Ctrl+G** accepts a line and optional column, such as `120, 8`.
+- **Search → Find** (**Ctrl+F**) and **Search → Replace** (**Ctrl+H**) work in the current document, all open documents, or the selection captured when the dialog opened. **Search → Find in folder** recursively reads text files. Double-click a result to navigate. Counts cover all matches, and the result list displays up to 2,000.
 - Regex search uses .NET syntax. Replacement expressions accept `$1`, `${name}` and `$$`. Replace All is one undo operation per affected document.
 - **File → Tail mode** follows a saved file, including appends and rotation. The document is read-only while following it. Disable tail mode to edit again.
 - **File → Compare with file** compares the current editor contents with another file. Red lines were removed and green lines were added.
@@ -32,7 +32,9 @@ The status bar reports mixed line endings. Saving preserves individual line term
 
 ## Markdown
 
-Open **View → Markdown preview** for a live preview next to the editor. **View → Markdown headings** jumps to a heading. Folding markers collapse heading sections. **Tools → Markdown** exports HTML or PDF, or copies formatted content to the clipboard for rich-text applications.
+Open **View → Markdown preview** for a live preview next to the editor. **View → Dark theme** switches the editor and open previews together. **View → Markdown headings** jumps to a heading. Folding markers collapse heading sections. **Tools → Markdown** exports HTML or PDF, or copies formatted content to the clipboard for rich-text applications.
+
+Preview and export use the installed Microsoft Edge WebView2 Runtime. The executable includes the editor libraries, rendering assets, Mermaid and WebView2 loaders. Opening a preview or exporting Markdown extracts the native loader to your temporary folder and starts the renderer with a temporary private profile.
 
 Tables, task lists, fenced code and Mermaid diagrams render offline. HTML exports contain rendered SVG diagrams and embedded local images. Local PNG, JPEG, GIF and WebP files can be referenced by relative paths beneath the document folder. Images beyond the rendering budget and unavailable images show their alternative text. Raw HTML is displayed as text. External resources, diagram configuration overrides and interactive diagram actions are disabled. An invalid diagram displays its own error.
 
@@ -52,13 +54,33 @@ For interoperability, the replacement text contains **only the ciphertext**, enc
 
 Keep the password or raw key separately. An unsuccessful transform leaves the original selection intact. Plaintext may remain in undo history, previous files, backups or clipboard history.
 
-## Settings
+## Keyboard shortcuts
+
+| Action | Shortcut |
+| --- | --- |
+| New, open, save | Ctrl+N, Ctrl+O, Ctrl+S |
+| New window | Ctrl+Shift+N |
+| Save as | Ctrl+Shift+S |
+| Undo, redo | Ctrl+Z, Ctrl+Y |
+| Cut, copy, paste | Ctrl+X, Ctrl+C, Ctrl+V |
+| Select all | Ctrl+A |
+| Find, replace | Ctrl+F, Ctrl+H |
+| Find in folder | Ctrl+Shift+F |
+| Go to line and column | Ctrl+G |
+| Print | Ctrl+P |
+| Close file | Ctrl+W |
+
+## Files and settings
+
+New documents use UTF-8 without a byte order mark (BOM) and Windows line endings. When opening a file, u8Edit checks its BOM, looks for UTF-16 byte patterns, tries strict UTF-8, then falls back to the Windows ANSI code page. ASCII-only files are compatible with several encodings. **File → Reopen with encoding** chooses how to read a file. **Tools → Change encoding** chooses the encoding for the next save. Both commands accept a Windows code page number or an encoding name.
+
+The status bar reports mixed line endings. Saving preserves individual line terminators, the BOM and the final newline. An unrepresentable character stops the save. u8Edit writes a temporary file beside the destination and replaces it after encoding succeeds and the destination has been checked.
 
 `u8Edit.config.xml` beside the executable stores the font family, font size, light or dark theme, tab width and up to 20 recent file paths. Defaults are Consolas, 11 points, Light, four columns and empty history. Delete this file to restore the defaults. **File → Recent files → Clear history** clears just the list.
 
 ## Build and test
 
-Use Visual Studio or Visual Studio Build Tools with MSBuild and the .NET Framework 4.8 targeting pack. The build also recognizes Microsoft's reference-assembly package in the local NuGet cache. The repository includes its runtime dependencies for offline builds.
+Run these commands from the project directory in PowerShell. Use Visual Studio or Visual Studio Build Tools with MSBuild and the .NET Framework 4.8 targeting pack. The build also recognizes Microsoft's reference-assembly package in the local NuGet cache. The repository includes its runtime dependencies for offline builds.
 
 ```powershell
 .\build.ps1
@@ -68,9 +90,16 @@ Use Visual Studio or Visual Studio Build Tools with MSBuild and the .NET Framewo
 
 The portable build produces `bin\Release\u8Edit.exe`. Both MSBuild and the build script embed the same dependencies and resources. The UI checks need a Windows desktop session and WebView2. Tests use a separate executable folder and temporary documents.
 
-## License and dependencies
+## Contact
 
-u8Edit is distributed under the MIT license. **Help → License notices** displays the embedded application and third-party licenses.
+You can also find these links in **Help → About u8Edit**.
+
+- Website — [https://www.u8edit.com](https://www.u8edit.com)
+- Email — [info@u8edit.com](mailto:info@u8edit.com)
+
+## License
+
+u8Edit is available under the [MIT License](LICENSE). **Help → License notices** displays the embedded application and third-party licenses.
 
 | Component | Version | Purpose |
 | --- | --- | --- |

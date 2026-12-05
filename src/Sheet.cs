@@ -23,9 +23,15 @@ namespace U8Edit
     internal sealed class Sheet : IDisposable
     {
         readonly MainWindow host;
+        Brush bracketBackground, matchBackground;
+        internal bool Dark => host.Prefs.Dark;
         public readonly TextDocument Doc;
         public readonly Grid Layout = new Grid(), Editors = new Grid();
         public readonly TabItem Tab = new TabItem();
+        readonly TextBlock tabName = new TextBlock { TextTrimming = TextTrimming.CharacterEllipsis,
+            FontWeight = FontWeights.SemiBold, VerticalAlignment = VerticalAlignment.Center };
+        readonly System.Windows.Shapes.Ellipse modifiedDot = new System.Windows.Shapes.Ellipse {
+            Width = 7, Height = 7, Margin = new Thickness(6, 0, 3, 0), Visibility = Visibility.Hidden };
         public TextEditor Active;
         readonly List<TextEditor> panes = new List<TextEditor>();
         readonly Dictionary<TextEditor, FoldingManager> folders = new Dictionary<TextEditor, FoldingManager>();
@@ -122,26 +128,30 @@ namespace U8Edit
             Layout.Children.Add(Editors);
             Tab.Content = Layout;
             Tab.Tag = this;
-            var caption = new StackPanel
-            {
-                Orientation = Orientation.Horizontal
-            };
-            caption.Children.Add(new TextBlock { VerticalAlignment = VerticalAlignment.Center });
+            var caption = new DockPanel();
+            var fileGlyph = new System.Windows.Shapes.Path { Width = 13, Height = 15, Stretch = Stretch.Uniform,
+                Margin = new Thickness(0, 0, 6, 0), StrokeThickness = 1.4, StrokeLineJoin = PenLineJoin.Round,
+                Data = Geometry.Parse("M3,1 H10 L15,6 V19 H3 Z M10,1 V6 H15 M6,10 H12 M6,13 H11") };
+            fileGlyph.SetResourceReference(FrameworkElement.StyleProperty, "DocumentGlyph");
+            caption.Children.Add(fileGlyph);
             var close = new Button
             {
-                Content = "×",
-                Padding = new Thickness(4, 0, 4, 0),
-                Margin = new Thickness(9, 0, 0, 0),
-                BorderThickness = new Thickness(0),
+                Style = (Style)host.FindResource("PaneClose"),
                 Focusable = false,
                 ToolTip = "Close tab"
             };
+            System.Windows.Automation.AutomationProperties.SetName(close, "Close tab");
             close.Click += (s, e) =>
             {
                 e.Handled = true;
                 host.CloseSheet(this);
             };
+            DockPanel.SetDock(close, Dock.Right);
             caption.Children.Add(close);
+            DockPanel.SetDock(modifiedDot, Dock.Right);
+            modifiedDot.SetResourceReference(System.Windows.Shapes.Shape.FillProperty, "AccentInk");
+            caption.Children.Add(modifiedDot);
+            caption.Children.Add(tabName);
             Tab.Header = caption;
             AddPane();
             Doc.Changing += (s, e) => CountChange(e.Offset, e.RemovalLength, -1);
@@ -267,7 +277,9 @@ namespace U8Edit
 
         public void Caption()
         {
-            ((TextBlock)((StackPanel)Tab.Header).Children[0]).Text = Name + (Dirty ? " *" : "");
+            tabName.Text = Name;
+            modifiedDot.Visibility = Dirty ? Visibility.Visible : Visibility.Hidden;
+            System.Windows.Automation.AutomationProperties.SetName(Tab, Dirty ? Name + ", modified" : Name);
             Tab.ToolTip = Path ?? Name;
         }
 
@@ -330,6 +342,11 @@ namespace U8Edit
             Editors.Children.Add(ed);
             Active = ed;
             folders[ed] = FoldingManager.Install(ed.TextArea);
+            var margin = ed.TextArea.LeftMargins.OfType<FoldingMargin>().Single();
+            margin.SetResourceReference(FoldingMargin.FoldingMarkerBrushProperty, "MutedInk");
+            margin.SetResourceReference(FoldingMargin.FoldingMarkerBackgroundBrushProperty, "Paper");
+            margin.SetResourceReference(FoldingMargin.SelectedFoldingMarkerBrushProperty, "AccentInk");
+            margin.SetResourceReference(FoldingMargin.SelectedFoldingMarkerBackgroundBrushProperty, "TabStrip");
             Apply();
         }
 
@@ -376,6 +393,8 @@ namespace U8Edit
 
         public void Apply()
         {
+            bracketBackground = (Brush)host.FindResource("Bracket");
+            matchBackground = (Brush)host.FindResource("Match");
             foreach (var ed in panes)
             {
                 var p = host.Prefs;
@@ -384,11 +403,14 @@ namespace U8Edit
                 ed.Options.IndentationSize = p.Tab;
                 ed.FontFamily = new FontFamily(p.Font);
                 ed.FontSize = Math.Max(6, p.Size + zoom) * 96 / 72;
-                ed.Background = p.Dark ? BrushesFor.Dark : Brushes.White;
-                ed.Foreground = p.Dark ? Brushes.WhiteSmoke : Brushes.Black;
-                ed.LineNumbersForeground = p.Dark ? Brushes.Silver : Brushes.SlateGray;
-                ed.TextArea.TextView.CurrentLineBackground = p.Dark ? BrushesFor.DarkLine : BrushesFor.LightLine;
-                ed.TextArea.TextView.CurrentLineBorder = null;
+                ed.Background = (Brush)host.FindResource("Paper");
+                ed.Foreground = (Brush)host.FindResource("Ink");
+                ed.LineNumbersForeground = (Brush)host.FindResource("MutedInk");
+                ed.TextArea.SelectionBrush = (Brush)host.FindResource("Selection");
+                ed.TextArea.SelectionForeground = (Brush)host.FindResource("SelectionInk");
+                ed.TextArea.SelectionBorder = null;
+                ed.TextArea.TextView.CurrentLineBackground = (Brush)host.FindResource("CurrentLine");
+                ed.TextArea.TextView.CurrentLineBorder = (Pen)host.FindResource("CurrentLineBorder");
                 ed.Options.ShowSpaces = ed.Options.ShowTabs = ed.Options.ShowEndOfLine = White;
                 var def = Markdown ? host.MarkdownSyntax : HighlightingManager.Instance.GetDefinitionByExtension(Extension);
                 if (ed.SyntaxHighlighting != def)
@@ -596,8 +618,8 @@ namespace U8Edit
                     if (p >= line.Offset && p < line.EndOffset)
                         ChangeLinePart(p, p + 1, e =>
                         {
-                            e.TextRunProperties.SetBackgroundBrush(Brushes.LightSkyBlue);
-                            e.TextRunProperties.SetForegroundBrush(Brushes.Black);
+                            e.TextRunProperties.SetBackgroundBrush(sheet.bracketBackground);
+                            e.TextRunProperties.SetForegroundBrush(ed.Foreground);
                         });
                 if (sheet.Speller != null && line.Length < 32768)
                 {
@@ -617,13 +639,13 @@ namespace U8Edit
             {
                 int a = Math.Max(line.Offset, offset), b = Math.Min(line.EndOffset, offset + length);
                 if (a < b)
-                    ChangeLinePart(a, b, e => e.TextRunProperties.SetBackgroundBrush(sheet.host.Prefs.Dark ? Brushes.DarkSlateBlue : Brushes.PaleGoldenrod));
+                    ChangeLinePart(a, b, e =>
+                    {
+                        e.TextRunProperties.SetBackgroundBrush(sheet.matchBackground);
+                        e.TextRunProperties.SetForegroundBrush(ed.Foreground);
+                    });
             }
         }
     }
 
-    internal static class BrushesFor
-    {
-        public static readonly Brush Dark = new SolidColorBrush(Color.FromRgb(32, 34, 38)), DarkLine = new SolidColorBrush(Color.FromRgb(47, 51, 58)), LightLine = new SolidColorBrush(Color.FromRgb(242, 246, 251));
-    }
 }

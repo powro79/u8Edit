@@ -1,81 +1,29 @@
 <ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
-  <SolidColorBrush x:Key="Surface" Color="#282B30"/>
-  <SolidColorBrush x:Key="Raised" Color="#353A40"/>
-  <SolidColorBrush x:Key="Outline" Color="#636A72"/>
-  <SolidColorBrush x:Key="Hover" Color="#445565"/>
-  <SolidColorBrush x:Key="Ink" Color="#F1F3F4"/>
+  <SolidColorBrush x:Key="Paper" Color="#25232D"/>
+  <SolidColorBrush x:Key="Surface" Color="#2E2B37"/>
+  <SolidColorBrush x:Key="Pressed" Color="#574962"/>
+  <SolidColorBrush x:Key="TabStrip" Color="#383141"/>
+  <SolidColorBrush x:Key="Outline" Color="#554C61"/>
+  <SolidColorBrush x:Key="Hover" Color="#493D59"/>
+  <SolidColorBrush x:Key="Ink" Color="#F2EDF5"/>
+  <SolidColorBrush x:Key="MutedInk" Color="#C8BDCE"/>
+  <SolidColorBrush x:Key="AccentInk" Color="#D5BEEB"/>
+  <SolidColorBrush x:Key="Selection" Color="#B8A0D1"/>
+  <SolidColorBrush x:Key="SelectionInk" Color="#2B2038"/>
+  <SolidColorBrush x:Key="Bracket" Color="#36534D"/>
+  <SolidColorBrush x:Key="Match" Color="#4D4139"/>
+  <SolidColorBrush x:Key="CurrentLine" Color="#34303A"/>
+  <SolidColorBrush x:Key="StatusBar" Color="#2B3938"/>
+  <SolidColorBrush x:Key="StatusInk" Color="#D3EBDD"/>
+  <SolidColorBrush x:Key="SavedDot" Color="#9CD4B6"/>
+  <SolidColorBrush x:Key="ModifiedDot" Color="#F0B995"/>
+  <SolidColorBrush x:Key="DiffAdded" Color="#304B40"/>
+  <SolidColorBrush x:Key="DiffRemoved" Color="#593E4D"/>
   <Style TargetType="ComboBox">
     <Setter Property="Foreground" Value="#17191B"/>
   </Style>
   <Style TargetType="ComboBoxItem">
     <Setter Property="Background" Value="{StaticResource Surface}"/><Setter Property="Foreground" Value="{StaticResource Ink}"/>
-  </Style>
-  <Style TargetType="Button">
-    <Setter Property="Background" Value="{StaticResource Raised}"/>
-    <Setter Property="Foreground" Value="{StaticResource Ink}"/>
-    <Setter Property="BorderBrush" Value="{StaticResource Outline}"/>
-    <Setter Property="BorderThickness" Value="1"/>
-    <Setter Property="Template">
-      <Setter.Value><ControlTemplate TargetType="Button">
-        <Border x:Name="Frame" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}"
-                BorderThickness="{TemplateBinding BorderThickness}" Padding="{TemplateBinding Padding}">
-          <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" RecognizesAccessKey="True"/>
-        </Border>
-        <ControlTemplate.Triggers>
-          <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Frame" Property="Background" Value="{StaticResource Hover}"/></Trigger>
-          <Trigger Property="IsPressed" Value="True"><Setter TargetName="Frame" Property="Background" Value="#536D82"/></Trigger>
-          <Trigger Property="IsEnabled" Value="False"><Setter Property="Opacity" Value=".55"/></Trigger>
-        </ControlTemplate.Triggers>
-      </ControlTemplate></Setter.Value>
-    </Setter>
-  </Style>
-  <Style TargetType="TabItem">
-    <Setter Property="Foreground" Value="{StaticResource Ink}"/>
-    <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="TabItem">
-      <Border x:Name="Frame" Background="{StaticResource Surface}" BorderBrush="{StaticResource Outline}" BorderThickness="1,1,1,0" Padding="7,3">
-        <ContentPresenter ContentSource="Header" VerticalAlignment="Center" RecognizesAccessKey="True"/>
-      </Border>
-      <ControlTemplate.Triggers>
-        <Trigger Property="IsSelected" Value="True"><Setter TargetName="Frame" Property="Background" Value="{StaticResource Raised}"/></Trigger>
-        <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Frame" Property="BorderBrush" Value="#96AFC1"/></Trigger>
-      </ControlTemplate.Triggers>
-    </ControlTemplate></Setter.Value></Setter>
-  </Style>
-  <Style TargetType="MenuItem">
-    <Setter Property="Foreground" Value="{StaticResource Ink}"/>
-    <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="MenuItem">
-      <Grid>
-        <Border x:Name="Frame" Background="{StaticResource Surface}" Padding="4,3">
-          <Grid>
-            <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
-            <TextBlock x:Name="Check" Width="18" Text="✓" Visibility="Hidden"/>
-            <ContentPresenter Grid.Column="1" ContentSource="Header" RecognizesAccessKey="True" VerticalAlignment="Center"/>
-            <TextBlock x:Name="Gesture" Grid.Column="2" Margin="18,0,0,0" Foreground="#C3C9D0" Text="{TemplateBinding InputGestureText}"/>
-            <TextBlock x:Name="Arrow" Grid.Column="3" Margin="9,0,0,0" Text="›" Visibility="Hidden"/>
-          </Grid>
-        </Border>
-        <Popup x:Name="PART_Popup" Placement="Right" PlacementTarget="{Binding RelativeSource={RelativeSource TemplatedParent}}"
-               IsOpen="{Binding IsSubmenuOpen,RelativeSource={RelativeSource TemplatedParent}}" Focusable="False" AllowsTransparency="True">
-          <Border Background="{StaticResource Surface}" BorderBrush="{StaticResource Outline}" BorderThickness="1" Padding="2">
-            <ScrollViewer VerticalScrollBarVisibility="Auto" CanContentScroll="True" MaxHeight="{Binding Source={x:Static SystemParameters.WorkArea},Path=Height}">
-              <ItemsPresenter KeyboardNavigation.DirectionalNavigation="Cycle"/>
-            </ScrollViewer>
-          </Border>
-        </Popup>
-      </Grid>
-      <ControlTemplate.Triggers>
-        <Trigger Property="HasItems" Value="True"><Setter TargetName="Arrow" Property="Visibility" Value="Visible"/></Trigger>
-        <Trigger Property="IsChecked" Value="True"><Setter TargetName="Check" Property="Visibility" Value="Visible"/></Trigger>
-        <Trigger Property="Role" Value="TopLevelHeader">
-          <Setter TargetName="Frame" Property="Background" Value="Transparent"/><Setter TargetName="Frame" Property="Padding" Value="7,2"/>
-          <Setter TargetName="Check" Property="Visibility" Value="Collapsed"/><Setter TargetName="Gesture" Property="Visibility" Value="Collapsed"/>
-          <Setter TargetName="Arrow" Property="Visibility" Value="Collapsed"/><Setter TargetName="PART_Popup" Property="Placement" Value="Bottom"/>
-        </Trigger>
-        <Trigger Property="IsHighlighted" Value="True"><Setter TargetName="Frame" Property="Background" Value="{StaticResource Hover}"/></Trigger>
-        <Trigger Property="IsSubmenuOpen" Value="True"><Setter TargetName="Frame" Property="Background" Value="{StaticResource Hover}"/></Trigger>
-        <Trigger Property="IsEnabled" Value="False"><Setter Property="Opacity" Value=".5"/></Trigger>
-      </ControlTemplate.Triggers>
-    </ControlTemplate></Setter.Value></Setter>
   </Style>
 </ResourceDictionary>

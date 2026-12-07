@@ -1,3 +1,4 @@
+using EditorIntegration;
 using System;
 using System.IO;
 using System.Linq;
@@ -143,6 +144,7 @@ namespace U8Edit
             tabs.ItemContainerStyle = (Style)FindResource("DocumentTab");
             CommandBindings.Add(new CommandBinding(ApplicationCommands.New, (s, e) => { if (!working) New(); },
                 (s, e) => e.CanExecute = !working));
+            BuildFindBar();
             DockPanel.SetDock(folder, Dock.Left);
             root.Children.Add(folder);
             root.Children.Add(tabs);
@@ -165,6 +167,14 @@ namespace U8Edit
             PreviewKeyDown += (s, e) =>
             {
                 var key = e.Key == Key.System ? e.SystemKey : e.Key;
+                if (key == Key.Escape && findBar.IsVisible)
+                {
+                    CloseFind();
+                    e.Handled = true;
+                    return;
+                }
+                if (findField.IsKeyboardFocusWithin && Keyboard.Modifiers == ModifierKeys.Control &&
+                    new[] { Key.A, Key.C, Key.V, Key.X, Key.Z, Key.Y }.Contains(key)) return;
                 foreach (var k in keys)
                     if (k.Key.Key == key && k.Key.Modifiers == Keyboard.Modifiers)
                     {
@@ -303,6 +313,33 @@ namespace U8Edit
             }
         }
 
+        private ResourceDictionary colourOverrides;
+        private void ApplyPaletteResources(Palette p)
+        {
+            if (colourOverrides != null) Resources.MergedDictionaries.Remove(colourOverrides);
+            colourOverrides = null;
+            if (p == null) return;
+            var colours = new Dictionary<string, int>
+            {
+                { "Paper", p.Paper }, { "Ink", p.Ink }, { "MutedInk", p.Muted }, { "AccentInk", p.Accent },
+                { "Surface", p.Surface }, { "TabStrip", p.Tabs }, { "Outline", p.Outline },
+                { "Hover", Palette.Blend(p.Paper, p.Accent, 16) }, { "Pressed", Palette.Blend(p.Paper, p.Accent, 25) },
+                { "Selection", p.Selection }, { "SelectionInk", p.SelectionInk },
+                { "CurrentLine", Palette.Blend(p.Paper, p.Accent, 9) }, { "Bracket", Palette.Blend(p.Paper, 0x55AA88, 30) },
+                { "Match", Palette.Blend(p.Paper, 0xD29E35, 28) }, { "StatusBar", p.Rail }, { "StatusInk", p.RailInk },
+                { "DiffAdded", Palette.Blend(p.Paper, 0x329956, 32) }, { "DiffRemoved", Palette.Blend(p.Paper, 0xC65065, 32) }
+            };
+            colourOverrides = new ResourceDictionary();
+            foreach (var entry in colours)
+            {
+                int rgb = entry.Value;
+                var brush = new SolidColorBrush(Color.FromRgb((byte)(rgb >> 16), (byte)(rgb >> 8), (byte)rgb));
+                brush.Freeze();
+                colourOverrides[entry.Key] = brush;
+            }
+            Resources.MergedDictionaries.Add(colourOverrides);
+        }
+
         void ApplyTheme()
         {
             var res = Resources;
@@ -312,6 +349,8 @@ namespace U8Edit
                 res.MergedDictionaries.Add(darkControls);
             else if (!Prefs.Dark && darkControls != null)
                 res.MergedDictionaries.Remove(darkControls);
+            var palette = Palette.Find(Prefs.ThemeName);
+            ApplyPaletteResources(palette);
             var paper = (Brush)FindResource("Paper");
             var ink = (Brush)FindResource("Ink");
             Background = root.Background = menu.Background = paper;
@@ -325,7 +364,7 @@ namespace U8Edit
             }
 
             )
-                if (Prefs.Dark)
+                if (Prefs.Dark || palette != null)
                     res[k] = paper;
                 else
                     res.Remove(k);
@@ -337,7 +376,7 @@ namespace U8Edit
             }
 
             )
-                if (Prefs.Dark)
+                if (Prefs.Dark || palette != null)
                     res[k] = ink;
                 else
                     res.Remove(k);
@@ -768,15 +807,59 @@ namespace U8Edit
                 Run(() => OpenPath(p));
         }
 
+        sealed class FormsOwner : Forms.IWin32Window
+        {
+            public IntPtr Handle { get; }
+            public FormsOwner(Window window) { Handle = new WindowInteropHelper(window).Handle; }
+        }
+
         internal string PickFolder()
         {
-            using (var d = new Forms.FolderBrowserDialog
+            var dialog = new FormWindow(this, "Open folder", 530);
+            var field = new TextBox { MinWidth = 250 };
+            dialog.Field("Folder path", field);
+            var note = dialog.Note("");
+            string result = null;
+            var browse = dialog.Button("Browse…", () =>
             {
-                ShowNewFolderButton = false
-            }
-
-            )
-                return d.ShowDialog() == Forms.DialogResult.OK ? d.SelectedPath : null;
+                using (var picker = new Forms.FolderBrowserDialog { ShowNewFolderButton = false })
+                    if (picker.ShowDialog(new FormsOwner(dialog)) == Forms.DialogResult.OK)
+                    {
+                        field.Text = picker.SelectedPath;
+                        field.Focus();
+                        field.SelectAll();
+                    }
+            });
+            Button open = null;
+            open = dialog.Button("Open", async () =>
+            {
+                string input = field.Text.Trim().Trim('"');
+                if (input.Length == 0) { note.Text = "Enter a folder path."; field.Focus(); return; }
+                open.IsEnabled = browse.IsEnabled = field.IsEnabled = false;
+                note.Text = "Opening folder…";
+                try
+                {
+                    string full = Path.GetFullPath(input);
+                    await Task.Run(() =>
+                    {
+                        if ((File.GetAttributes(full) & FileAttributes.Directory) == 0)
+                            throw new IOException("Choose a folder.");
+                    });
+                    if (dialog.IsVisible) { result = full; dialog.DialogResult = true; }
+                }
+                catch (Exception ex)
+                {
+                    if (dialog.IsVisible)
+                    {
+                        note.Text = ex.Message;
+                        open.IsEnabled = browse.IsEnabled = field.IsEnabled = true;
+                        field.Focus();
+                    }
+                }
+            }, true);
+            dialog.Button("Cancel", dialog.Close, false, true);
+            dialog.ContentRendered += (s, e) => field.Focus();
+            return dialog.ShowDialog() == true ? result : null;
         }
 
         void Folder()

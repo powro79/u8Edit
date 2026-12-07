@@ -1,3 +1,4 @@
+using EditorIntegration;
 using System;
 using System.IO;
 using System.Linq;
@@ -12,7 +13,12 @@ namespace U8Edit
     {
         public string Font = "Consolas";
         public double Size = 11;
-        public bool Dark;
+        public string ThemeName = "Light";
+        public bool Dark
+        {
+            get { return Palette.Find(ThemeName)?.Dark ?? (ThemeName == "Dark"); }
+            set { ThemeName = value ? "Dark" : "Light"; }
+        }
         public int Tab = 4;
         public List<string> Recent = new List<string>();
         internal static string FileName { get; set; } = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "u8Edit.config.xml");
@@ -29,7 +35,8 @@ namespace U8Edit
                 int t;
                 if (double.TryParse((string)root.Element("fontSize"), NumberStyles.Float, CultureInfo.InvariantCulture, out n) && n >= 6 && n <= 72)
                     p.Size = n;
-                p.Dark = (string)root.Element("theme") == "Dark";
+                string theme = (string)root.Element("theme");
+                if (theme == "Dark" || Palette.Find(theme) != null) p.ThemeName = theme;
                 if (int.TryParse((string)root.Element("tabWidth"), out t) && t >= 1 && t <= 16)
                     p.Tab = t;
                 p.Recent = root.Elements("recentFiles").Elements("file").Select(e => e.Value).Where(s => s.Length > 0).Distinct(StringComparer.OrdinalIgnoreCase).Take(20).ToList();
@@ -65,7 +72,7 @@ namespace U8Edit
                 {
                     var p = Load();
                     change(p);
-                    new XElement("u8Edit", new XElement("fontFamily", p.Font), new XElement("fontSize", p.Size), new XElement("theme", p.Dark ? "Dark" : "Light"), new XElement("tabWidth", p.Tab), new XElement("recentFiles", p.Recent.Take(20).Select(f => new XElement("file", f)))).Save(tmp);
+                    new XElement("u8Edit", new XElement("fontFamily", p.Font), new XElement("fontSize", p.Size), new XElement("theme", p.ThemeName), new XElement("tabWidth", p.Tab), new XElement("recentFiles", p.Recent.Take(20).Select(f => new XElement("file", f)))).Save(tmp);
                     if (File.Exists(FileName))
                         File.Replace(tmp, FileName, null);
                     else

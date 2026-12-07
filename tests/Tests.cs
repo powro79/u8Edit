@@ -67,6 +67,15 @@ namespace U8Edit
                 Encryption();
                 Folders();
                 Settings();
+                var chars = new TextDocument(" \u00A0\u200B\U0001F600\t");
+                Check(CharacterInfo.Describe(chars, 1, TextFormat.Utf8).Contains("NO-BREAK SPACE\nU+00A0") &&
+                      CharacterInfo.Describe(chars, 1, TextFormat.Utf8).EndsWith("C2 A0"), "Non-breaking space and UTF-8 bytes");
+                Check(CharacterInfo.Describe(chars, 2, TextFormat.Utf8).Contains("ZERO WIDTH SPACE"), "Zero-width space");
+                Check(CharacterInfo.Describe(chars, 4, TextFormat.Utf8).Contains("GRINNING FACE\nU+1F600"), "Low surrogate at caret");
+                Check(CharacterInfo.Describe(chars, 5, TextFormat.Utf8).Contains("CHARACTER TABULATION"), "Control alias");
+                Check(CharacterInfo.Describe(chars, 1, new TextFormat(Encoding.GetEncoding(1252))).EndsWith("A0") &&
+                      CharacterInfo.Describe(chars, 3, new TextFormat(Encoding.ASCII)).Contains("Cannot represent"), "Save encoding");
+                Check(CharacterInfo.Describe(chars, chars.TextLength, TextFormat.Utf8) == "End of document", "EOF inspection");
                 if (args.Contains("--ui"))
                     Gui();
                 Console.WriteLine(passed + " checks passed.");
@@ -246,6 +255,66 @@ namespace U8Edit
             Reject<FormatException>(() => Crypto.Transform(authenticated, aad, false), "Modified AAD accepted");
         }
 
+        static async Task NewEditorWorkflows(MainWindow w)
+        {
+            Action<string> command = header =>
+            {
+                var item = Children<MenuItem>(w).Single(m => Equals(m.Header, header));
+                item.RaiseEvent(new RoutedEventArgs(MenuItem.ClickEvent, item));
+            };
+            command("_New");
+            var left = w.Current;
+            left.Doc.Text = "typo one typo two typo";
+            left.Active.CaretOffset = 0;
+            command("_Find…");
+            var field = Children<TextBox>(w).Single(t =>
+                System.Windows.Automation.AutomationProperties.GetName(t) == "Find text");
+            field.Text = "typo";
+            command("Find next");
+            Check(left.Active.SelectionStart == 0 && left.Active.SelectedText == "typo", "Inline Find selects a match");
+            left.Active.SelectedText = "corrected";
+            command("Find next");
+            Check(left.Active.SelectionStart == 14 && left.Active.SelectedText == "typo", "F3 search resumes after a longer edit");
+            command("Find previous");
+            Check(left.Active.SelectionStart == 23, "Previous match wraps");
+            int caret = left.Active.CaretOffset;
+            Children<Button>(w).First(b => b.IsVisible && Equals(b.Content, "Close"))
+                .RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+            Check(left.Active.CaretOffset == caret && !field.IsVisible, "Closing Find preserves the live caret");
+
+            command("_New");
+            var right = w.Current;
+            right.Doc.Text = "comparison draft";
+            var choose = w.Dispatcher.BeginInvoke(DispatcherPriority.ApplicationIdle, new Action(() =>
+            {
+                var dialog = w.OwnedWindows.OfType<FormWindow>().Single();
+                var choices = Children<ComboBox>(dialog).Single();
+                var other = choices.Items.Cast<ComboBoxItem>().Single(i => i.Tag == left);
+                choices.SelectedItem = other;
+                Children<Button>(dialog).Single(btn => Equals(btn.Content, "Compare")).RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+            }));
+            command("Compare files…");
+            await choose.Task;
+            await Until(() => w.OwnedWindows.Cast<Window>().Any(win => Children<ListBox>(win).Any()), "comparison result");
+            var result = w.OwnedWindows.Cast<Window>().Single();
+            var lines = Children<ListBox>(result).Single().Items.Cast<object>().Select(d => (string)d.GetType().GetProperty("Text").GetValue(d)).ToArray();
+            Check(lines.Contains(right.Doc.Text) && lines.Contains(left.Doc.Text), "Both unsaved untitled buffers are compared");
+            result.Close();
+            await Task.Delay(20);
+
+            var enter = w.Dispatcher.BeginInvoke(DispatcherPriority.ApplicationIdle, new Action(() =>
+            {
+                var dialog = w.OwnedWindows.OfType<FormWindow>().Single();
+                var path = Children<TextBox>(dialog).Single();
+                path.Text = temp;
+                Children<Button>(dialog).Single(btn => Equals(btn.Content, "Open")).RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+            }));
+            command("Open _folder…");
+            await enter.Task;
+            var tree = Children<TreeView>(w).Single();
+            Check(tree.IsVisible && Equals(((TreeViewItem)tree.Items[0]).Tag, temp), "Typed folder path opens in the pane");
+        }
+
         static void Folders()
         {
             var outline = Outline.Parse("# One\nA\n## Two\nB\n~~~md\n# literal\n~~~\n# Three\nC\n", true, CancellationToken.None);
@@ -351,7 +420,7 @@ namespace U8Edit
                     Grid.SetColumn(p.Panel, 1);
                     sheet.Layout.Children.Add(p.Panel);
                     var html = Path.Combine(temp, "render.html");
-                    var themeCommand = Children<MenuItem>(menu).Single(m => Equals(m.Header, "Dark theme"));
+                    var themeCommand = Children<MenuItem>(menu).Single(m => Equals(m.Header, "Dark"));
                     themeCommand.RaiseEvent(new RoutedEventArgs(MenuItem.ClickEvent, themeCommand));
                     await p.Use("HTML", html);
                     var web = Children<Microsoft.Web.WebView2.Wpf.WebView2>(p.Panel).Single();
@@ -363,7 +432,8 @@ namespace U8Edit
                     Check(source.Contains("diagram-error") && source.Contains("Last paragraph.") && !source.Contains("<script>"), "Isolated Mermaid error and inert HTML");
                     var pdf = Path.Combine(temp, "render.pdf");
                     await p.Use("PDF", pdf);
-                    themeCommand.RaiseEvent(new RoutedEventArgs(MenuItem.ClickEvent, themeCommand));
+                    var light = Children<MenuItem>(menu).Single(m => Equals(m.Header, "Light"));
+                    light.RaiseEvent(new RoutedEventArgs(MenuItem.ClickEvent, light));
                     await p.Use(null, null);
                     Check(!w.Prefs.Dark && await PreviewMatchesEditor(sheet, web), "Open preview follows light theme");
                     Check(Encoding.ASCII.GetString(File.ReadAllBytes(pdf), 0, 5) == "%PDF-", "WebView2 PDF export");
@@ -374,6 +444,13 @@ namespace U8Edit
                         File.Copy(pdf, Path.Combine(proofs, "markdown.pdf"), true);
                         await CaptureThemes(proofs);
                     }
+                    var dos = Children<MenuItem>(menu).Single(m => Equals(m.Header, "DOS Blue"));
+                    dos.RaiseEvent(new RoutedEventArgs(MenuItem.ClickEvent, dos));
+                    await p.Use(null, null);
+                    Check(Preferences.Load().ThemeName == "DOS Blue" && await PreviewMatchesEditor(sheet, web) &&
+                          ((SolidColorBrush)sheet.Active.TextArea.SelectionBrush).Color == Color.FromRgb(255, 255, 85),
+                          "Named palette in editor, preview and settings");
+                    light.RaiseEvent(new RoutedEventArgs(MenuItem.ClickEvent, light));
                     await SearchAndTail(w);
                     bool printed = false;
                     var inspectPreview = w.Dispatcher.BeginInvoke(DispatcherPriority.ApplicationIdle, new Action(() =>
@@ -386,6 +463,7 @@ namespace U8Edit
                     w.Print(true);
                     await inspectPreview.Task;
                     Check(printed, "Paginated print preview");
+                    await NewEditorWorkflows(w);
                     await CheckLargeDocument(w);
                 }
                 catch (Exception ex)

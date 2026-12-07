@@ -165,7 +165,12 @@ namespace U8Edit
         internal void ApplyTheme()
         {
             if (!disposed && ready.Task.Status == TaskStatus.RanToCompletion)
-                web.CoreWebView2.PostWebMessageAsJson(JsonConvert.SerializeObject(new { dark = sheet.Dark }));
+            {
+                var p = sheet.ColourTheme;
+                var colours = p == null ? null : new { paper = p.Paper, ink = p.Ink, surface = p.Surface,
+                    line = p.Outline, muted = p.Muted, link = p.Accent };
+                web.CoreWebView2.PostWebMessageAsJson(JsonConvert.SerializeObject(new { dark = sheet.Dark, colours }));
+            }
         }
 
         static Dictionary<string, string> ReadImages(string document, string[] references)

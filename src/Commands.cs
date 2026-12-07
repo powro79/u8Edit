@@ -1,3 +1,4 @@
+using EditorIntegration;
 using System;
 using System.IO;
 using System.Linq;
@@ -93,11 +94,20 @@ namespace U8Edit
             Line(f);
             Command(f, "Copy file path", () => Clipboard.SetText(RequirePath()));
             Command(f, "Open containing folder", () => System.Diagnostics.Process.Start("explorer.exe", "/select,\"" + RequirePath() + "\""));
-            Item(f, "Compare with file…", Compare);
+            Item(f, "Compare files…", Compare);
             Item(f, "Tail mode", ToggleTail);
             Line(f);
             Command(f, "Print preview…", () => Print(true));
             Command(f, "_Print…", () => Print(false), "Ctrl+P");
+            var explorer = Group(f, "Explorer integration");
+            var integration = new ExplorerCommand("u8Edit");
+            var add = Item(explorer, "Add or update Explorer command", Sync(() => integration.SetEnabled(true)));
+            var remove = Item(explorer, "Remove Explorer command", Sync(() => integration.SetEnabled(false)));
+            explorer.SubmenuOpened += (s, e) =>
+            {
+                add.IsEnabled = !integration.PointsHere;
+                remove.IsEnabled = integration.Registered;
+            };
             Line(f);
             Command(f, "E_xit", () => Dispatcher.BeginInvoke(new Action(Close)));
             var edit = Group(menu, "_Edit");
@@ -128,7 +138,10 @@ namespace U8Edit
             Command(edit, "Indent selected lines", () => Indent(true));
             Command(edit, "Unindent selected lines", () => Indent(false));
             var search = Group(menu, "_Search");
-            Command(search, "_Find…", () => Search(false), "Ctrl+F");
+            Command(search, "_Find…", OpenFind, "Ctrl+F");
+            Command(search, "Find next", () => FindNext(false), "F3");
+            Command(search, "Find previous", () => FindNext(true), "Shift+F3");
+            Command(search, "Advanced find…", () => Search(false));
             Command(search, "_Replace…", () => Search(true), "Ctrl+H");
             Command(search, "Find all selected text", () => Search(false, true));
             Command(search, "Find in folder…", () => Search(false, false, true), "Ctrl+Shift+F");
@@ -174,11 +187,22 @@ namespace U8Edit
                 folder.Visibility = Visibility.Collapsed;
             });
             Line(view);
-            Toggle(view, "Dark theme", () => Prefs.Dark, () =>
-                ApplyPreferences(Preferences.Update(p => p.Dark = !Prefs.Dark)));
+            var themes = Group(view, "Colour theme");
+            Action<MenuItem, string> addTheme = (parent, name) =>
+                Toggle(parent, name, () => Prefs.ThemeName == name, () =>
+                    ApplyPreferences(Preferences.Update(p => p.ThemeName = name)));
+            addTheme(themes, "Light");
+            addTheme(themes, "Dark");
+            Line(themes);
+            foreach (var group in Palette.All.GroupBy(p => p.Group))
+            {
+                var category = Group(themes, group.Key);
+                foreach (var palette in group) addTheme(category, palette.Name);
+            }
             var tools = Group(menu, "_Tools");
             TransformMenus(tools);
             Line(tools);
+            Command(tools, "Inspect character…", InspectCharacter);
             Item(tools, "Document statistics", Statistics);
             Item(tools, "Change encoding…", () => EncodingCommand(false));
             var eol = Group(tools, "Change line endings");
@@ -456,14 +480,34 @@ namespace U8Edit
         async Task Compare()
         {
             var s = Current;
-            var d = new OpenFileDialog
+            var dialog = new FormWindow(this, "Compare files", 600);
+            dialog.Field("Left · current tab", new TextBox { IsReadOnly = true, Text = s.Path ?? s.Name });
+            var others = Sheets.Where(page => page != s).ToArray();
+            var choices = new ComboBox { MinHeight = 24 };
+            foreach (var page in others)
+                choices.Items.Add(new ComboBoxItem { Content = (page.Path ?? page.Name) + (page.Dirty ? " *" : ""), Tag = page });
+            if (choices.Items.Count > 0) choices.SelectedIndex = 0;
+            dialog.Field("Right · open tab or file on disk", choices);
+            dialog.Button("Browse…", () =>
             {
-                Title = "Compare " + s.Name + " with…"
-            };
-            if (d.ShowDialog(this) != true)
-                return;
+                var disk = new OpenFileDialog { Title = "Choose a file on disk" };
+                if (disk.ShowDialog(dialog) != true) return;
+                var entry = new ComboBoxItem { Content = disk.FileName + " (disk)", Tag = disk.FileName };
+                choices.Items.Add(entry);
+                choices.SelectedItem = entry;
+            });
+            var compare = dialog.Button("Compare", () => dialog.DialogResult = true, true);
+            compare.IsEnabled = choices.SelectedItem != null;
+            choices.SelectionChanged += (sender, args) => compare.IsEnabled = choices.SelectedItem != null;
+            dialog.Button("Cancel", dialog.Close, false, true);
+            if (dialog.ShowDialog() != true) return;
+            object target = ((ComboBoxItem)choices.SelectedItem).Tag;
+            var rightTab = target as Sheet;
+            var right = rightTab?.Doc.CreateSnapshot();
             var source = s.Doc.CreateSnapshot();
-            var model = await Task.Run(() => InlineDiffBuilder.Diff(source.Text, DiskFile.Read(d.FileName).Text, false, false));
+            string rightName = rightTab == null ? target + " (disk)" : (rightTab.Path ?? rightTab.Name) + " (open tab)";
+            var model = await Task.Run(() => InlineDiffBuilder.Diff(source.Text, right == null ?
+                DiskFile.Read((string)target).Text : right.Text, false, false));
             var list = new ListBox
             {
                 FontFamily = new FontFamily(Prefs.Font),
@@ -501,7 +545,7 @@ namespace U8Edit
             var panel = new DockPanel();
             var label = new TextBlock
             {
-                Text = "Removed (red)   " + s.Name + "       Added (green)   " + d.FileName,
+                Text = "Removed (red)   " + s.Name + "       Added (green)   " + rightName,
                 Margin = new Thickness(8)
             };
             DockPanel.SetDock(label, Dock.Top);

@@ -25,6 +25,7 @@ namespace U8Edit
         readonly MainWindow host;
         Brush bracketBackground, matchBackground;
         internal bool Dark => host.Prefs.Dark;
+        internal EditorIntegration.Palette ColourTheme => EditorIntegration.Palette.Find(host.Prefs.ThemeName);
         public readonly TextDocument Doc;
         public readonly Grid Layout = new Grid(), Editors = new Grid();
         public readonly TabItem Tab = new TabItem();

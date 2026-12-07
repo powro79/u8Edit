@@ -139,7 +139,7 @@ namespace U8Edit
             {
                 Text = p.Tab.ToString()
             };
-            var theme = Choice(new[] { "Light", "Dark" }, p.Dark ? "Dark" : "Light");
+            var theme = Choice(new[] { "Light", "Dark" }.Concat(EditorIntegration.Palette.All.Select(x => x.Name)), p.ThemeName);
             d.Field("Font family", font);
             d.Field("Font size (points)", size);
             d.Field("Theme", theme);
@@ -156,7 +156,7 @@ namespace U8Edit
                     x.Font = font.Text;
                     x.Size = n;
                     x.Tab = t;
-                    x.Dark = theme.Text == "Dark";
+                    x.ThemeName = theme.Text;
                 });
                 d.DialogResult = true;
             }, true);

@@ -76,6 +76,11 @@ document.addEventListener("click", e => { if (e.target.closest("a")) e.preventDe
 chrome.webview.addEventListener("message", async ({data}) => {
   if (typeof data.dark === "boolean") {
     document.documentElement.classList.toggle("dark", data.dark);
+    const style = document.documentElement.style;
+    for (const role of ["paper", "ink", "surface", "line", "muted", "link"]) {
+      if (data.colours) style.setProperty("--" + role, "#" + data.colours[role].toString(16).padStart(6, "0"));
+      else style.removeProperty("--" + role);
+    }
     return;
   }
   if (data.images) {

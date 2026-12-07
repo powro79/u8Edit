@@ -16,25 +16,29 @@ Run `u8Edit.exe` from a writable folder on Windows with .NET Framework 4.8. The 
 
 Opening files from File Explorer or PowerShell brings the running editor forward and opens each file in its own tab. If a file is already open, its tab is selected in the window that contains it.
 
-Use **+** on the tab strip to create a document. A dot beside a filename marks unsaved changes. The status bar shows the file state, caret position, selection length, encoding and line endings. Choose **View → Dark theme** to switch palettes.
+Use **+** on the tab strip to create a document. A dot beside a filename marks unsaved changes. The status bar shows the file state, caret position, selection length, encoding and line endings. Choose **View → Colour theme** for Light, Dark, or 24 palettes grouped under Classic, Seasons, Holidays, Places, and Elements.
 
-**File → New window** opens an independent window. **File → Open folder** opens a folder tree. Double-click a file in the tree to edit it.
+**File → New window** opens an independent window. **File → Open folder** focuses the path field. Type or paste a local folder or UNC share and press Enter, or choose **Browse**. The folder opens in the tree. Double-click a file in the tree to edit it.
+
+**File → Explorer integration → Add or update Explorer command** adds **Edit with u8Edit** for your Windows account. In Explorer, select one or more files, right-click, and choose the command under **Show more options** on Windows 11. Use **Remove Explorer command** to remove it, or add it again after moving the executable.
 
 ## Editing
 
 - **Alt+drag** selects a rectangular block. **Tab** inserts a tab. On multiple selected lines, **Tab** and **Shift+Tab** indent and unindent.
 - **View → Split editor** shows the same document twice. Both panes share edits and undo history. **Ctrl+mouse wheel** temporarily changes zoom.
 - **Ctrl+G** accepts a line and optional column, such as `120, 8`.
-- **Search → Find** (**Ctrl+F**) and **Search → Replace** (**Ctrl+H**) work in the current document, all open documents, or the selection captured when the dialog opened. **Search → Find in folder** recursively reads text files. Double-click a result to navigate. Counts cover all matches, and the result list displays up to 2,000.
+- **Ctrl+F** opens a compact Find bar for the active document. Enter searches forward and returns focus to the match. Edit the text and use **F3** or **Shift+F3** to continue in either direction. **Esc** closes the bar at the current caret.
+- **Search → Advanced find** and **Search → Replace** (**Ctrl+H**) work in the current document, all open documents, or the selection captured when the dialog opened. **Search → Find in folder** recursively reads text files. Double-click a result to navigate. Counts cover all matches, and the result list displays up to 2,000.
 - Regex search uses .NET syntax. Replacement expressions accept `$1`, `${name}` and `$$`. Replace All is one undo operation per affected document.
 - **File → Tail mode** follows a saved file, including appends and rotation. The document is read-only while following it. Disable tail mode to edit again.
-- **File → Compare with file** compares the current editor contents with another file. Red lines were removed and green lines were added.
+- **File → Compare files** compares the current document with another open tab or a file selected with **Browse**. Open tabs include unsaved edits and untitled documents. Red lines were removed and green lines were added.
+- **Tools → Inspect character** shows the Unicode name, code point, and encoded bytes at the caret, using the current save encoding. Names and control aliases are available offline from the bundled Unicode 17 database.
 - **View → Check spelling** uses an installed Windows spelling dictionary for plain text and Markdown.
 - Use **Tools** or the editor context menu for text transformations. A normal selection limits the operation. An empty selection uses the entire document. Encryption takes one continuous range.
 
 ## Markdown
 
-Open **View → Markdown preview** for a live preview next to the editor. **View → Dark theme** switches the editor and open previews together. **View → Markdown headings** jumps to a heading. Folding markers collapse heading sections. **Tools → Markdown** exports HTML or PDF, or copies formatted content to the clipboard for rich-text applications.
+Open **View → Markdown preview** for a live preview next to the editor. **View → Colour theme** switches the editor and open previews together. **View → Markdown headings** jumps to a heading. Folding markers collapse heading sections. **Tools → Markdown** exports HTML or PDF, or copies formatted content to the clipboard for rich-text applications.
 
 Preview and export use the installed Microsoft Edge WebView2 Runtime. The executable includes the editor libraries, rendering assets, Mermaid and WebView2 loaders. Opening a preview or exporting Markdown extracts the native loader to your temporary folder and starts the renderer with a temporary private profile.
 
@@ -66,7 +70,8 @@ Keep the password or raw key separately. An unsuccessful transform leaves the or
 | Undo, redo | Ctrl+Z, Ctrl+Y |
 | Cut, copy, paste | Ctrl+X, Ctrl+C, Ctrl+V |
 | Select all | Ctrl+A |
-| Find, replace | Ctrl+F, Ctrl+H |
+| Find, next match, previous match | Ctrl+F, F3, Shift+F3 |
+| Replace | Ctrl+H |
 | Find in folder | Ctrl+Shift+F |
 | Go to line and column | Ctrl+G |
 | Print | Ctrl+P |
@@ -78,7 +83,7 @@ New documents use UTF-8 without a byte order mark (BOM) and Windows line endings
 
 The status bar reports mixed line endings. Saving preserves individual line terminators, the BOM and the final newline. An unrepresentable character stops the save. u8Edit writes a temporary file beside the destination and replaces it after encoding succeeds and the destination has been checked.
 
-`u8Edit.config.xml` beside the executable stores the font family, font size, light or dark theme, tab width and up to 20 recent file paths. Defaults are Consolas, 11 points, Light, four columns and empty history. Delete this file to restore the defaults. **File → Recent files → Clear history** clears just the list.
+`u8Edit.config.xml` beside the executable stores the font family, font size, colour theme, tab width and up to 20 recent file paths. Defaults are Consolas, 11 points, Light, four columns and empty history. Delete this file to restore the defaults. **File → Recent files → Clear history** clears just the list.
 
 ## Build and test
 

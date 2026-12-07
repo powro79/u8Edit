@@ -24,6 +24,6 @@
     <Setter Property="Foreground" Value="#17191B"/>
   </Style>
   <Style TargetType="ComboBoxItem">
-    <Setter Property="Background" Value="{StaticResource Surface}"/><Setter Property="Foreground" Value="{StaticResource Ink}"/>
+    <Setter Property="Background" Value="{DynamicResource Surface}"/><Setter Property="Foreground" Value="{DynamicResource Ink}"/>
   </Style>
 </ResourceDictionary>

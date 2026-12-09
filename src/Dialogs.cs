@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Reflection;
 using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Controls;
@@ -176,7 +177,8 @@ namespace U8Edit
             var header = new StackPanel { Orientation = Orientation.Horizontal, Margin = new Thickness(4, 0, 0, 13) };
             header.Children.Add(new Image { Source = Icon, Width = 34, Height = 34, Margin = new Thickness(0, 0, 11, 0) });
             var name = new StackPanel();
-            name.Children.Add(new TextBlock { Text = "u8Edit", FontSize = 19, FontWeight = FontWeights.SemiBold });
+            var version = typeof(AboutWindow).Assembly.GetCustomAttribute<AssemblyInformationalVersionAttribute>().InformationalVersion;
+            name.Children.Add(new TextBlock { Text = "u8Edit " + version, FontSize = 19, FontWeight = FontWeights.SemiBold });
             var description = new TextBlock { Text = "Text editor for Windows" };
             description.SetResourceReference(TextBlock.ForegroundProperty, "MutedInk");
             name.Children.Add(description);

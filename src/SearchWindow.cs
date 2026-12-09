@@ -111,9 +111,13 @@ namespace U8Edit
             directory.Text = initial.Path == null ? "" : System.IO.Path.GetDirectoryName(initial.Path);
             browse.Click += (s, e) =>
             {
-                var path = host.PickFolder();
-                if (path != null)
-                    directory.Text = path;
+                try
+                {
+                    var path = FolderPicker.Show(this);
+                    if (path != null)
+                        directory.Text = path;
+                }
+                catch (Exception ex) { Error(ex.Message); }
             };
             Action visibility = () => row.Visibility = scope.SelectedIndex == 3 ? Visibility.Visible : Visibility.Collapsed;
             scope.SelectionChanged += (s, e) =>

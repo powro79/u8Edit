@@ -8,7 +8,7 @@ u8Edit is a text editor for Windows. Edit files in their original encoding, sear
 
 ## Getting started
 
-Run `u8Edit.exe` from a writable folder on Windows with .NET Framework 4.8. The editor opens with a new document. Press **Ctrl+O** to open a file, drag files into the window, or open several files from PowerShell.
+Run `u8Edit.exe` on Windows with .NET Framework 4.8. The editor opens with a new document. Press **Ctrl+O** to open a file, drag files into the window, or open several files from PowerShell.
 
 ```powershell
 .\u8Edit.exe "C:\Notes\meeting.md" "C:\Logs\application.log"
@@ -18,7 +18,7 @@ Opening files from File Explorer or PowerShell brings the running editor forward
 
 Use **+** on the tab strip to create a document. A dot beside a filename marks unsaved changes. The status bar shows the file state, caret position, selection length, encoding and line endings. Choose **View → Colour theme** for Light, Dark, or 24 palettes grouped under Classic, Seasons, Holidays, Places, and Elements.
 
-**File → New window** opens an independent window. **File → Open folder** focuses the path field. Type or paste a local folder or UNC share and press Enter, or choose **Browse**. The folder opens in the tree. Double-click a file in the tree to edit it.
+**File → New window** opens an independent window. **File → Open folder** opens the Windows folder picker. Browse to a folder or paste a local or UNC path in the address bar and press Enter. Choose **Select Folder** to open it in the tree. Double-click a file in the tree to edit it.
 
 **File → Explorer integration → Add or update Explorer command** adds **Edit with u8Edit** for your Windows account. In Explorer, select one or more files, right-click, and choose the command under **Show more options** on Windows 11. Use **Remove Explorer command** to remove it, or add it again after moving the executable.
 
@@ -83,7 +83,7 @@ New documents use UTF-8 without a byte order mark (BOM) and Windows line endings
 
 The status bar reports mixed line endings. Saving preserves individual line terminators, the BOM and the final newline. An unrepresentable character stops the save. u8Edit writes a temporary file beside the destination and replaces it after encoding succeeds and the destination has been checked.
 
-`u8Edit.config.xml` beside the executable stores the font family, font size, colour theme, tab width and up to 20 recent file paths. Defaults are Consolas, 11 points, Light, four columns and empty history. Delete this file to restore the defaults. **File → Recent files → Clear history** clears just the list.
+`%LOCALAPPDATA%\u8Edit\settings.xml` stores the font family, font size, colour theme, tab width and up to 20 recent file paths. On first use, u8Edit imports an existing `u8Edit.config.xml` beside the executable. Moving or updating the executable keeps the same settings for your Windows account. Close u8Edit and delete `settings.xml` to restore the defaults of Consolas, 11 points, Light, four columns and empty history. **File → Recent files → Clear history** clears just the list.
 
 ## Build and test
 

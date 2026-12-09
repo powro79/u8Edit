@@ -1,6 +1,8 @@
 using System;
+using EditorIntegration;
 using System.IO;
 using System.Linq;
+using System.Runtime.InteropServices;
 using System.Xml.Linq;
 using System.Text;
 using System.Threading;
@@ -55,7 +57,9 @@ namespace U8Edit
         {
             temp = Path.Combine(Path.GetTempPath(), "u8edit-test-" + Guid.NewGuid().ToString("N"));
             Directory.CreateDirectory(temp);
-            Preferences.FileName = Path.Combine(temp, "u8Edit.config.xml");
+            Check(Preferences.Store.FileName == Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+                "u8Edit", "settings.xml"), "Default per-user settings location");
+            Preferences.Store = new UserSettingsFile("u8Edit", () => UserSettingsFile.ReadXml(Path.Combine(temp, "u8Edit.config.xml")), temp);
             try
             {
                 foreach (string name in new[] { "ICSharpCode.AvalonEdit", "BouncyCastle.Cryptography", "Newtonsoft.Json", "DiffPlex",
@@ -302,17 +306,60 @@ namespace U8Edit
             result.Close();
             await Task.Delay(20);
 
-            var enter = w.Dispatcher.BeginInvoke(DispatcherPriority.ApplicationIdle, new Action(() =>
-            {
-                var dialog = w.OwnedWindows.OfType<FormWindow>().Single();
-                var path = Children<TextBox>(dialog).Single();
-                path.Text = temp;
-                Children<Button>(dialog).Single(btn => Equals(btn.Content, "Open")).RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
-            }));
-            command("Open _folder…");
-            await enter.Task;
+            Action openFolder = () => command("Open _folder…");
+            await UseFolderPicker(w, openFolder, temp);
             var tree = Children<TreeView>(w).Single();
-            Check(tree.IsVisible && Equals(((TreeViewItem)tree.Items[0]).Tag, temp), "Typed folder path opens in the pane");
+            var root = (TreeViewItem)tree.Items[0];
+            Check(tree.IsVisible && Equals(root.Tag, temp), "Selected folder opens in the pane");
+            await UseFolderPicker(w, openFolder, null);
+            Check(tree.IsVisible && tree.Items[0] == root, "Cancelling keeps the current folder");
+        }
+
+        [DllImport("user32.dll")]
+        static extern IntPtr GetWindow(IntPtr window, uint command);
+
+        [DllImport("user32.dll")]
+        static extern IntPtr GetDlgItem(IntPtr dialog, int id);
+
+        [DllImport("user32.dll", CharSet = CharSet.Unicode)]
+        static extern bool SetDlgItemText(IntPtr dialog, int id, string text);
+
+        [DllImport("user32.dll")]
+        static extern bool IsWindowVisible(IntPtr window);
+
+        [DllImport("user32.dll")]
+        static extern bool PostMessage(IntPtr window, uint message, IntPtr wParam, IntPtr lParam);
+
+        static async Task UseFolderPicker(Window owner, Action open, string path)
+        {
+            var ownerHandle = new System.Windows.Interop.WindowInteropHelper(owner).Handle;
+            var showing = owner.Dispatcher.InvokeAsync(open);
+            await Task.Run(async () =>
+            {
+                IntPtr popup = IntPtr.Zero;
+                await Until(() =>
+                {
+                    popup = GetWindow(ownerHandle, 6); // GW_ENABLEDPOPUP
+                    return popup != IntPtr.Zero && popup != ownerHandle;
+                }, "owned folder picker");
+                try
+                {
+                    const int folderName = 0x480; // edt1 in the Windows common dialog
+                    await Until(() => IsWindowVisible(GetDlgItem(popup, folderName)), "visible folder name field");
+                    if (path != null && !SetDlgItemText(popup, folderName, path))
+                        throw new Exception("Could not fill the folder name field");
+                    int button = path == null ? 2 : 1; // IDCANCEL / IDOK
+                    IntPtr control = GetDlgItem(popup, button);
+                    PostMessage(control, 0x00F5, IntPtr.Zero, IntPtr.Zero); // BM_CLICK
+                    await Until(() => showing.Task.IsCompleted, "folder picker to close");
+                }
+                catch
+                {
+                    PostMessage(popup, 0x0010, IntPtr.Zero, IntPtr.Zero); // WM_CLOSE
+                    throw;
+                }
+            });
+            await showing.Task;
         }
 
         static void Folders()
@@ -331,14 +378,22 @@ namespace U8Edit
 
         static void Settings()
         {
+            string legacy = Path.Combine(temp, "u8Edit.config.xml");
+            File.WriteAllText(legacy, "<u8Edit><fontFamily>Arial</fontFamily><fontSize>14</fontSize><theme>Sepia</theme>" +
+                "<tabWidth>8</tabWidth><recentFiles><file>old.txt</file></recentFiles></u8Edit>");
+            var imported = Preferences.Load();
+            Check(imported.Font == "Arial" && imported.Size == 14 && imported.ThemeName == "Sepia" && imported.Tab == 8 &&
+                imported.Recent.SequenceEqual(new[] { "old.txt" }) && File.Exists(Preferences.Store.FileName), "Import portable preferences and history");
+            File.WriteAllText(legacy, "<u8Edit><theme>Dark</theme></u8Edit>");
+            Check(Preferences.Load().ThemeName == "Sepia", "Existing profile takes precedence over portable preferences");
             for (int i = 0; i < 23; i++)
                 Preferences.Remember("example" + i);
             Preferences.Remember("example4");
             var p = Preferences.Load();
             Check(p.Recent.Count == 20 && p.Recent[0] == "example4", "MRU order and cap");
-            var root = XElement.Load(Preferences.FileName);
+            var root = XElement.Load(Preferences.Store.FileName);
             Check(root.Elements().Select(x => x.Name.LocalName).SequenceEqual(new[] { "fontFamily", "fontSize", "theme", "tabWidth", "recentFiles" }), "Five settings only");
-            File.Delete(Preferences.FileName);
+            File.Delete(Preferences.Store.FileName);
             p = Preferences.Load();
             Check(p.Font == "Consolas" && !p.Dark && p.Tab == 4 && p.Recent.Count == 0, "Reset defaults");
         }
@@ -376,6 +431,9 @@ namespace U8Edit
                         var about = w.OwnedWindows.OfType<AboutWindow>().Single();
                         try
                         {
+                            var version = System.Diagnostics.FileVersionInfo.GetVersionInfo(typeof(AboutWindow).Assembly.Location).ProductVersion;
+                            Check(!string.IsNullOrEmpty(version) && Children<TextBlock>(about.Fields).Any(b => b.Text == "u8Edit " + version),
+                                "About shows the executable's product version");
                             var links = Children<TextBlock>(about.Fields).SelectMany(b => b.Inlines.OfType<Hyperlink>());
                             Check(links.Select(l => l.NavigateUri.OriginalString).SequenceEqual(
                                 new[] { "https://www.u8edit.com", "mailto:info@u8edit.com" }), "About website and email destinations");
@@ -616,7 +674,9 @@ namespace U8Edit
             var hits = Children<ListBox>(find.Fields).First();
             await Until(() => hits.Items.Count == 2, "all-document results");
             scope.SelectedItem = "Folder";
-            boxes[2].Text = temp;
+            boxes[2].Clear();
+            await UseFolderPicker(find, () => click("Browse…"), temp);
+            Check(boxes[2].Text == temp, "Find in Folder uses the selected directory");
             click("Find all");
             await Until(() => hits.Items.Count == 2 && hits.Items[0].ToString().Contains(file), "folder results");
             find.Close();

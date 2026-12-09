@@ -21,7 +21,6 @@ using ICSharpCode.AvalonEdit;
 using ICSharpCode.AvalonEdit.Document;
 using ICSharpCode.AvalonEdit.Highlighting;
 using ICSharpCode.AvalonEdit.Highlighting.Xshd;
-using Forms = System.Windows.Forms;
 
 namespace U8Edit
 {
@@ -807,64 +806,9 @@ namespace U8Edit
                 Run(() => OpenPath(p));
         }
 
-        sealed class FormsOwner : Forms.IWin32Window
-        {
-            public IntPtr Handle { get; }
-            public FormsOwner(Window window) { Handle = new WindowInteropHelper(window).Handle; }
-        }
-
-        internal string PickFolder()
-        {
-            var dialog = new FormWindow(this, "Open folder", 530);
-            var field = new TextBox { MinWidth = 250 };
-            dialog.Field("Folder path", field);
-            var note = dialog.Note("");
-            string result = null;
-            var browse = dialog.Button("Browse…", () =>
-            {
-                using (var picker = new Forms.FolderBrowserDialog { ShowNewFolderButton = false })
-                    if (picker.ShowDialog(new FormsOwner(dialog)) == Forms.DialogResult.OK)
-                    {
-                        field.Text = picker.SelectedPath;
-                        field.Focus();
-                        field.SelectAll();
-                    }
-            });
-            Button open = null;
-            open = dialog.Button("Open", async () =>
-            {
-                string input = field.Text.Trim().Trim('"');
-                if (input.Length == 0) { note.Text = "Enter a folder path."; field.Focus(); return; }
-                open.IsEnabled = browse.IsEnabled = field.IsEnabled = false;
-                note.Text = "Opening folder…";
-                try
-                {
-                    string full = Path.GetFullPath(input);
-                    await Task.Run(() =>
-                    {
-                        if ((File.GetAttributes(full) & FileAttributes.Directory) == 0)
-                            throw new IOException("Choose a folder.");
-                    });
-                    if (dialog.IsVisible) { result = full; dialog.DialogResult = true; }
-                }
-                catch (Exception ex)
-                {
-                    if (dialog.IsVisible)
-                    {
-                        note.Text = ex.Message;
-                        open.IsEnabled = browse.IsEnabled = field.IsEnabled = true;
-                        field.Focus();
-                    }
-                }
-            }, true);
-            dialog.Button("Cancel", dialog.Close, false, true);
-            dialog.ContentRendered += (s, e) => field.Focus();
-            return dialog.ShowDialog() == true ? result : null;
-        }
-
         void Folder()
         {
-            var path = PickFolder();
+            var path = FolderPicker.Show(this);
             if (path == null)
                 return;
             tree.Items.Clear();

@@ -11,7 +11,7 @@
   <ItemGroup>
     <Reference Include="System"/><Reference Include="System.Core"/><Reference Include="System.Xml"/><Reference Include="System.Xml.Linq"/><Reference Include="System.Web"/>
     <Reference Include="WindowsBase"/><Reference Include="System.Xaml"/><Reference Include="PresentationCore"/><Reference Include="PresentationFramework"/>
-    <Reference Include="ReachFramework"/><Reference Include="System.Printing"/><Reference Include="System.Windows.Forms"/>
+    <Reference Include="ReachFramework"/><Reference Include="System.Printing"/>
     <Reference Include="lib\*.dll"><Private>false</Private></Reference>
     <Compile Include="src\*.cs"/>
     <EmbeddedResource Include="lib\*.dll">

@@ -20,7 +20,9 @@ Use **+** on the tab strip to create a document. A dot beside a filename marks u
 
 **File → New window** opens an independent window. **File → Open folder** opens the Windows folder picker. Browse to a folder or paste a local or UNC path in the address bar and press Enter. Choose **Select Folder** to open it in the tree. Double-click a file in the tree to edit it.
 
-**File → Explorer integration → Add or update Explorer command** adds **Edit with u8Edit** for your Windows account. In Explorer, select one or more files, right-click, and choose the command under **Show more options** on Windows 11. Use **Remove Explorer command** to remove it, or add it again after moving the executable.
+**Portable edition.** Choose **File → Explorer integration → Add or update Explorer command** to add **Edit with u8Edit** for your Windows account. On Windows 11, right-click one or more files and choose **Show more options** to find it. Use **Remove Explorer command** to remove it, or add it again after moving the executable.
+
+**Microsoft Store edition.** Windows registers **Edit with u8Edit** in the main Windows 11 right-click menu when you install the package. Select one or more files to open them in the Store edition. Uninstalling the package removes its command. The portable edition’s command is independent.
 
 ## Editing
 
@@ -40,7 +42,7 @@ Use **+** on the tab strip to create a document. A dot beside a filename marks u
 
 Open **View → Markdown preview** for a live preview next to the editor. **View → Colour theme** switches the editor and open previews together. **View → Markdown headings** jumps to a heading. Folding markers collapse heading sections. **Tools → Markdown** exports HTML or PDF, or copies formatted content to the clipboard for rich-text applications.
 
-Preview and export use the installed Microsoft Edge WebView2 Runtime. The executable includes the editor libraries, rendering assets, Mermaid and WebView2 loaders. Opening a preview or exporting Markdown extracts the native loader to your temporary folder and starts the renderer with a temporary private profile.
+Preview and export use the installed Microsoft Edge WebView2 Runtime with a temporary private profile. The executable includes the editor libraries, rendering assets, Mermaid and WebView2 loaders. The portable edition extracts the native loader to your temporary folder on demand. The Store edition uses the loader included in its package.
 
 Tables, task lists, fenced code and Mermaid diagrams render offline. HTML exports contain rendered SVG diagrams and embedded local images. Local PNG, JPEG, GIF and WebP files can be referenced by relative paths beneath the document folder. Images beyond the rendering budget and unavailable images show their alternative text. Raw HTML is displayed as text. External resources, diagram configuration overrides and interactive diagram actions are disabled. An invalid diagram displays its own error.
 
@@ -83,7 +85,9 @@ New documents use UTF-8 without a byte order mark (BOM) and Windows line endings
 
 The status bar reports mixed line endings. Saving preserves individual line terminators, the BOM and the final newline. An unrepresentable character stops the save. u8Edit writes a temporary file beside the destination and replaces it after encoding succeeds and the destination has been checked.
 
-`%LOCALAPPDATA%\u8Edit\settings.xml` stores the font family, font size, colour theme, tab width and up to 20 recent file paths. On first use, u8Edit imports an existing `u8Edit.config.xml` beside the executable. Moving or updating the executable keeps the same settings for your Windows account. Close u8Edit and delete `settings.xml` to restore the defaults of Consolas, 11 points, Light, four columns and empty history. **File → Recent files → Clear history** clears just the list.
+The portable edition uses `%LOCALAPPDATA%\u8Edit\settings.xml` for the font family, font size, colour theme, tab width and up to 20 recent file paths. On first use, u8Edit imports an existing `u8Edit.config.xml` beside the executable. Moving or updating the executable keeps the same settings for your Windows account. Close u8Edit and delete `settings.xml` to restore the defaults of Consolas, 11 points, Light, four columns and empty history. **File → Recent files → Clear history** clears just the list.
+
+The Store edition uses `%LOCALAPPDATA%\Packages\<package-family>\LocalState\settings.xml`. It imports existing portable settings, including recent paths, once. Changes in either edition then stay separate.
 
 ## Build and test
 
@@ -96,6 +100,8 @@ Run these commands from the project directory in PowerShell. Use Visual Studio o
 ```
 
 The portable build produces `bin\Release\u8Edit.exe`. Both MSBuild and the build script embed the same dependencies and resources. The UI checks need a Windows desktop session and WebView2. Tests use a separate executable folder and temporary documents.
+
+See the [Microsoft Store guide](store/README.md) to build the MSIX, test the Windows 11 Explorer command and prepare a submission.
 
 ## Contact
 

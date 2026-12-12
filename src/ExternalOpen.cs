@@ -23,6 +23,9 @@ namespace U8Edit
         {
             using (var identity = WindowsIdentity.GetCurrent())
                 user = identity.User;
+            // A Store command must reach its own editor even if a portable copy is open.
+            if (EditorIntegration.PackageIdentity.Family != null)
+                application = EditorIntegration.PackageIdentity.Family;
             using (var process = Process.GetCurrentProcess())
                 pipeName = application + ".OpenFiles." + process.SessionId + "." + user.Value;
 

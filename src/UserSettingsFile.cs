@@ -14,12 +14,17 @@ namespace EditorIntegration
         private readonly Func<XElement> readLegacy;
 
         internal UserSettingsFile(string app, Func<XElement> readLegacy, string localAppData = null)
+            : this(app, readLegacy, localAppData, PackageIdentity.Family) { }
+
+        internal UserSettingsFile(string app, Func<XElement> readLegacy, string localAppData, string family)
         {
-            directory = Path.Combine(localAppData ?? Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), app);
+            string local = localAppData ?? Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData);
+            directory = family == null ? Path.Combine(local, app) : Path.Combine(local, "Packages", family, "LocalState");
             FileName = Path.Combine(directory, "settings.xml");
             using (var user = WindowsIdentity.GetCurrent())
                 mutexName = @"Global\" + app + "-Profile-Settings-" + user.User.Value;
-            this.readLegacy = readLegacy;
+            // A packaged copy imports the current portable profile once. Leave older profiles alone.
+            this.readLegacy = family == null ? readLegacy : () => ReadXml(Path.Combine(local, app, "settings.xml"));
         }
 
         internal static XElement ReadXml(string path)

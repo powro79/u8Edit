@@ -99,15 +99,18 @@ namespace U8Edit
             Line(f);
             Command(f, "Print preview…", () => Print(true));
             Command(f, "_Print…", () => Print(false), "Ctrl+P");
-            var explorer = Group(f, "Explorer integration");
-            var integration = new ExplorerCommand("u8Edit");
-            var add = Item(explorer, "Add or update Explorer command", Sync(() => integration.SetEnabled(true)));
-            var remove = Item(explorer, "Remove Explorer command", Sync(() => integration.SetEnabled(false)));
-            explorer.SubmenuOpened += (s, e) =>
+            if (PackageIdentity.Family == null)
             {
-                add.IsEnabled = !integration.PointsHere;
-                remove.IsEnabled = integration.Registered;
-            };
+                var explorer = Group(f, "Explorer integration");
+                var integration = new ExplorerCommand("u8Edit");
+                var add = Item(explorer, "Add or update Explorer command", Sync(() => integration.SetEnabled(true)));
+                var remove = Item(explorer, "Remove Explorer command", Sync(() => integration.SetEnabled(false)));
+                explorer.SubmenuOpened += (s, e) =>
+                {
+                    add.IsEnabled = !integration.PointsHere;
+                    remove.IsEnabled = integration.Registered;
+                };
+            }
             Line(f);
             Command(f, "E_xit", () => Dispatcher.BeginInvoke(new Action(Close)));
             var edit = Group(menu, "_Edit");

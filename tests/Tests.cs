@@ -393,6 +393,14 @@ namespace U8Edit
             Check(p.Recent.Count == 20 && p.Recent[0] == "example4", "MRU order and cap");
             var root = XElement.Load(Preferences.Store.FileName);
             Check(root.Elements().Select(x => x.Name.LocalName).SequenceEqual(new[] { "fontFamily", "fontSize", "theme", "tabWidth", "recentFiles" }), "Five settings only");
+            var packaged = new UserSettingsFile("u8Edit", null, temp, "TestFamily");
+            Check(packaged.FileName == Path.Combine(temp, "Packages", "TestFamily", "LocalState", "settings.xml") &&
+                  XElement.DeepEquals(root, packaged.Load()), "Package imports the portable profile");
+            packaged.Update(s => { s.SetElementValue("theme", "Dark"); return s; });
+            Check(Preferences.Load().ThemeName == "Sepia" && (string)packaged.Load().Element("theme") == "Dark",
+                "Package settings stay independent");
+            File.Delete(packaged.FileName);
+            Check(packaged.Load() == null, "Resetting the packaged copy does not reimport portable settings");
             File.Delete(Preferences.Store.FileName);
             p = Preferences.Load();
             Check(p.Font == "Consolas" && !p.Dark && p.Tab == 4 && p.Recent.Count == 0, "Reset defaults");

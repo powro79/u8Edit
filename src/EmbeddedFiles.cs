@@ -60,6 +60,8 @@ namespace U8Edit
         {
             string arch = RuntimeInformation.ProcessArchitecture.ToString().ToLowerInvariant();
             const string fileName = "WebView2Loader.dll";
+            if (EditorIntegration.PackageIdentity.Family != null)
+                return File.OpenRead(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, fileName));
             using (var resource = Open("native/" + arch + "/" + fileName))
             using (var sha = SHA256.Create())
             {

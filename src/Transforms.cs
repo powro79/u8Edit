@@ -82,17 +82,21 @@ namespace U8Edit
                     using (var reader = XmlReader.Create(new StringReader(text), options))
                     {
                         var doc = XDocument.Load(reader, LoadOptions.PreserveWhitespace);
+                        bool indent = name == "Format XML";
                         // Only discard layout between element children. Preserve mixed content and xml:space.
                         foreach (var e in doc.Descendants())
                         {
-                            if (!e.Elements().Any() || e.Nodes().OfType<XText>().Any(t => t is XCData || !string.IsNullOrWhiteSpace(t.Value)))
+                            if (!e.Elements().Any())
                                 continue;
                             var space = e.AncestorsAndSelf().Select(x => (string)x.Attribute(XNamespace.Xml + "space")).FirstOrDefault(s => s != null);
-                            if (space != "preserve")
+                            if (space != "preserve" && e.Nodes().OfType<XText>().All(IsXmlLayout))
                                 e.Nodes().OfType<XText>().Remove();
+                            else if (indent && !(e.FirstNode is XText))
+                                // Signal mixed content before the writer can indent the first child.
+                                e.AddFirst(new XText(""));
                         }
 
-                        return (doc.Declaration == null ? "" : doc.Declaration + (name == "Format XML" ? Environment.NewLine : "")) + doc.ToString(name == "Format XML" ? SaveOptions.None : SaveOptions.DisableFormatting);
+                        return (doc.Declaration == null ? "" : doc.Declaration + (indent ? Environment.NewLine : "")) + doc.ToString(indent ? SaveOptions.None : SaveOptions.DisableFormatting);
                     }
 
                 case "Base64 encode":
@@ -171,6 +175,10 @@ namespace U8Edit
                 result.Length -= trailing.Length;
             return result.ToString();
         }
+
+        // Other Unicode spaces, including nonbreaking spaces, are XML character data.
+        static bool IsXmlLayout(XText text) => !(text is XCData) &&
+            text.Value.All(c => c == ' ' || c == '\t' || c == '\r' || c == '\n');
 
         static string Tabs(string text, int width, bool expand)
         {

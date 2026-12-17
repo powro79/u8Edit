@@ -203,7 +203,22 @@ namespace U8Edit
             Check(run("URL decode", run("URL encode", "/a+b &😀")) == "/a+b &😀", "URL UTF-8");
             Reject<DecoderFallbackException>(() => run("URL decode", "%FF"), "Malformed UTF-8 URL accepted");
             Reject<System.Xml.XmlException>(() => run("Format XML", "<!DOCTYPE r><r/>"), "XML DTD accepted");
-            Check(run("Minify XML", "<r><i/> <b/> mixed</r>") == "<r><i /> <b /> mixed</r>", "XML mixed content");
+            foreach (string op in new[] { "Minify XML", "Format XML" })
+            {
+                Check(run(op, "<r><i/> <b/> mixed</r>") == "<r><i /> <b /> mixed</r>", op + " preserves mixed content");
+                Check(run(op, "<p><b>A</b>&#xA0;<i>B</i></p>") == "<p><b>A</b>\u00A0<i>B</i></p>",
+                    op + " preserves a nonbreaking space between elements");
+                const string spaced = "<p>\u2003<b>A</b> <i>B</i></p>";
+                Check(run(op, spaced) == spaced, op + " preserves Unicode and ordinary spaces in mixed content");
+                const string cdata = "<p><a /><![CDATA[ ]]><b /></p>";
+                Check(run(op, cdata) == cdata, op + " preserves whitespace-only CDATA");
+                const string preserved = "<r xml:space=\"preserve\"><p><a /> <b /></p></r>";
+                Check(run(op, preserved) == preserved, op + " respects inherited xml:space");
+            }
+
+            const string layout = "<r> \t<a/> \r\n <b/> </r>";
+            Check(run("Minify XML", layout) == "<r><a /><b /></r>", "Minify XML removes indentation");
+            Check(run("Format XML", layout) == "<r>\r\n  <a />\r\n  <b />\r\n</r>", "Format XML normalizes indentation");
         }
 
         static void Encryption()

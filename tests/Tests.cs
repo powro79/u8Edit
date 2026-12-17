@@ -122,6 +122,8 @@ namespace U8Edit
             Check(File.ReadAllText(path) == "external", "External data overwritten");
             File.WriteAllBytes(path, new byte[] { 0xc3, 0x28 });
             Reject<DecoderFallbackException>(() => DiskFile.Read(path, b), "Invalid UTF-8 accepted");
+            File.WriteAllBytes(path, new byte[0]);
+            var empty = DiskFile.Read(path);
             foreach (var encoding in new[]
             {
                 Encoding.UTF8,
@@ -136,6 +138,9 @@ namespace U8Edit
                 File.WriteAllBytes(path, encoding.GetPreamble().Concat(encoding.GetBytes("a😀\n")).ToArray());
                 var d = DiskFile.Read(path);
                 Check(d.Format.Encoding.CodePage == encoding.CodePage && d.Format.Bom && d.Text == "a😀\n", "BOM detection");
+                var firstWrite = DiskFile.ReadAppend(path, empty) ?? DiskFile.Read(path);
+                Check(firstWrite.Text == d.Text && firstWrite.Format.Name == d.Format.Name,
+                    "Tail from empty file should match opening " + d.Format.Name);
             }
 
             string longText = new string ('x', 16383) + "😀" + new string ('y', 32768);
@@ -157,6 +162,9 @@ namespace U8Edit
                 Check(delta.Text == "\n€" && delta.Hash.SequenceEqual(DiskFile.HashFile(log)), "Tail append with active writer and split code point");
             }
 
+            var beforeMarker = DiskFile.Read(log);
+            File.AppendAllText(log, "\uFEFFmore", new UTF8Encoding(false));
+            Check(DiskFile.ReadAppend(log, beforeMarker).Text == "\uFEFFmore", "Tail preserves an embedded U+FEFF");
             File.WriteAllText(log, "rewritten and longer", new UTF8Encoding(false));
             Check(DiskFile.ReadAppend(log, prefix) == null, "Rewritten prefix detected");
             string shared = Path.Combine(temp,"concurrent.txt");
@@ -711,6 +719,14 @@ namespace U8Edit
             await Until(() => sheet.Doc.Text.EndsWith("followed\n"), "follow append");
             File.WriteAllText(file, "rotated\n", new UTF8Encoding(false));
             await Until(() => sheet.Doc.Text == "rotated\n", "follow rotation");
+            File.WriteAllBytes(file, new byte[0]);
+            await Until(() => sheet.Doc.TextLength == 0, "follow truncation");
+            File.WriteAllText(file, "first €\n", Encoding.Unicode);
+            await Until(() => sheet.Doc.Text == "first €\n", "read UTF-16 after truncation");
+            File.AppendAllText(file, "next\n", Encoding.Unicode);
+            await Until(() => sheet.Doc.Text == "first €\nnext\n", "follow subsequent UTF-16 append");
+            Check(sheet.Format.Encoding.CodePage == Encoding.Unicode.CodePage && sheet.Format.Bom &&
+                  !sheet.Dirty && sheet.Active.IsReadOnly, "Tail adopts the new encoding and stays read-only");
             tail.RaiseEvent(new RoutedEventArgs(MenuItem.ClickEvent));
             await Until(() => !sheet.Tail, "disable tail");
             Check(!sheet.Dirty && !sheet.Active.IsReadOnly, "Return from tail to editing");

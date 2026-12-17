@@ -126,6 +126,11 @@ namespace U8Edit
                     offset += n;
                 }
 
+                // A first write after opening or truncating an empty log can establish
+                // its encoding. Reload so the BOM is consumed and the editor adopts it.
+                if (previous.Length == 0 && DetectBom(suffix) != null)
+                    return null;
+
                 complete.TransformBlock(suffix, 0, suffix.Length, null, 0);
                 complete.TransformFinalBlock(buffer, 0, 0);
                 return new DiskFile
@@ -183,7 +188,7 @@ namespace U8Edit
         }
 
         static bool Starts(byte[] bytes, byte[] prefix) => bytes.Length >= prefix.Length && prefix.SequenceEqual(bytes.Take(prefix.Length));
-        static TextFormat Detect(byte[] bytes)
+        static Encoding DetectBom(byte[] bytes)
         {
             foreach (var e in new Encoding[]
             {
@@ -192,11 +197,17 @@ namespace U8Edit
                 Encoding.UTF8,
                 Encoding.BigEndianUnicode,
                 Encoding.Unicode
-            }
-
-            )
+            })
                 if (Starts(bytes, e.GetPreamble()))
-                    return new TextFormat(e, true);
+                    return e;
+            return null;
+        }
+
+        static TextFormat Detect(byte[] bytes)
+        {
+            var bom = DetectBom(bytes);
+            if (bom != null)
+                return new TextFormat(bom, true);
             int sample = Math.Min(4096, bytes.Length) / 2, even = 0, odd = 0;
             for (int i = 0; i < sample; i++)
             {

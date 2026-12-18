@@ -67,6 +67,7 @@ namespace U8Edit
                     Check(System.Reflection.Assembly.Load(name).Location == "", name + " loaded from the executable");
                 Check(EmbeddedFiles.LicenseNotices().Contains("MIT License"), "Embedded license notices");
                 Files();
+                EncodingChecks();
                 Tools();
                 Encryption();
                 Folders();
@@ -181,6 +182,43 @@ namespace U8Edit
                 catch (IOException) { Interlocked.Increment(ref rejected); }
             });
             Check(saved == 1 && rejected == 3, "Concurrent stale saves are rejected");
+        }
+
+        static void EncodingChecks()
+        {
+            var ascii = new TextFormat(Encoding.ASCII);
+            var western = new TextFormat(Encoding.GetEncoding(1252));
+            var japanese = new TextFormat(Encoding.GetEncoding(932));
+            var sample = new StringTextSource("é\r\n€\n日\r🚀🚀");
+            Check(EncodingReport.Scan(new StringTextSource(""), ascii).Count == 0, "Empty document is encodable");
+            Check(EncodingReport.Scan(sample, ascii).Offsets.SequenceEqual(new[] { 0, 3, 5, 7, 9 }),
+                "Each unsupported character has one offset, including repeated surrogate pairs");
+            Check(EncodingReport.Scan(sample, western).Offsets.SequenceEqual(new[] { 5, 7, 9 }),
+                "Windows-1252 can represent accents and the euro sign");
+            Check(EncodingReport.Scan(new StringTextSource("日本🚀語"), japanese).Offsets.SequenceEqual(new[] { 2 }),
+                "Shift-JIS offsets refer to characters, not bytes");
+            Reject<EncoderFallbackException>(() => ascii.Encoding.GetBytes("é"), "Check weakened strict encoding");
+
+            var boundary = new StringTextSource(new string('x', 16383) + "🚀a🚀");
+            foreach (var format in new[] { ascii, western, japanese })
+            {
+                var report = EncodingReport.Scan(boundary, format);
+                Check(report.Offsets.SequenceEqual(new[] { 16383, 16386 }),
+                    format.Name + " pair across a buffer boundary: " + string.Join(", ", report.Offsets));
+            }
+            foreach (var format in new[] { TextFormat.Utf8, new TextFormat(Encoding.Unicode, true),
+                new TextFormat(Encoding.UTF32), new TextFormat(Encoding.GetEncoding("GB18030")) })
+            {
+                Check(EncodingReport.Scan(boundary, format).Count == 0, "Valid Unicode across buffers in " + format.Name);
+                var report = EncodingReport.Scan(new StringTextSource("😀\uDC00x\uD800"), format);
+                Check(report.Offsets.SequenceEqual(new[] { 2, 4 }),
+                    format.Name + " unpaired surrogates: " + string.Join(", ", report.Offsets));
+            }
+            var many = EncodingReport.Scan(new StringTextSource(new string('é', 50000)), ascii);
+            Check(many.Count == 50000 && many.Offsets.SequenceEqual(Enumerable.Range(0, 2000)),
+                "Only the displayed results are capped");
+            Check(CharacterInfo.Describe(new TextDocument("\uD800"), 0, TextFormat.Utf8).Contains("Unpaired surrogate\nU+D800"),
+                "Report malformed text without trying to display an invalid character");
         }
 
         static void Tools()
@@ -336,6 +374,80 @@ namespace U8Edit
             Check(tree.IsVisible && Equals(root.Tag, temp), "Selected folder opens in the pane");
             await UseFolderPicker(w, openFolder, null);
             Check(tree.IsVisible && tree.Items[0] == root, "Cancelling keeps the current folder");
+            await EncodingWorkflows(w, command);
+        }
+
+        static async Task EncodingWorkflows(MainWindow w, Action<string> command)
+        {
+            string path = Path.Combine(temp, "western.txt");
+            var western = new TextFormat(Encoding.GetEncoding(1252));
+            var original = western.Encoding.GetBytes("café\r\n");
+            File.WriteAllBytes(path, original);
+            var sheet = await w.OpenPath(path, western);
+            string title = "Check save encoding — " + sheet.Name;
+
+            async Task<FormWindow> Dialog(string menu, string caption)
+            {
+                // Queue the command so we can interact with its modal dialog.
+                if (menu != null)
+                    _ = w.Dispatcher.BeginInvoke(new Action(() => command(menu)));
+                await Until(() => w.OwnedWindows.OfType<FormWindow>().Any(d => d.Title == caption), caption);
+                return w.OwnedWindows.OfType<FormWindow>().Single(d => d.Title == caption);
+            }
+
+            async Task Click(FormWindow dialog, string button)
+            {
+                Children<Button>(dialog).Single(b => Equals(b.Content, button)).RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+                await Task.Yield();
+            }
+
+            async Task Change(string encoding)
+            {
+                var picker = await Dialog("Change encoding…", "Change save encoding");
+                Children<ComboBox>(picker).Single().Text = encoding;
+                await Click(picker, "OK");
+            }
+
+            var clean = await Dialog("Check save encoding…", title);
+            bool compatible = Children<TextBlock>(clean.Fields).Any(b => b.Text.Contains("can encode every character"));
+            await Click(clean, "Close");
+            Check(compatible && !sheet.Dirty, "Checking a compatible document keeps its save point");
+
+            sheet.Doc.Insert(sheet.Doc.TextLength, "AΔ🚀\rÉ\n🚀");
+            string edited = sheet.Doc.Text;
+            sheet.Select(0, 1);
+            var check = await Dialog("Check save encoding…", title);
+            var results = Children<ListBox>(check.Fields).Single();
+            string[] labels = results.Items.Cast<string>().ToArray();
+            results.SelectedIndex = 1;
+            await Click(check, "Go to character");
+            Check(labels.Length == 3 && labels[0].StartsWith("Ln 2, Col 2") && labels[1].StartsWith("Ln 2, Col 3") &&
+                labels[1].Contains("ROCKET") && labels[1].Contains("U+1F680") && labels[2].StartsWith("Ln 4, Col 1"),
+                "Report covers the whole document with mixed line endings and Unicode names");
+            Check(sheet.Active.SelectionStart == 8 && sheet.Active.SelectedText == "🚀", "Navigate to the complete surrogate pair");
+
+            command("Dark");
+            var failed = await Dialog("_Save", title);
+            bool blocked = Children<TextBlock>(failed.Fields).Any(b => b.Text.Contains("not saved"));
+            await Click(failed, "Close");
+            command("Light");
+            Check(blocked && sheet.Dirty && !sheet.Busy && sheet.Active.SelectedText == "🚀" &&
+                sheet.Doc.Text == edited && File.ReadAllBytes(path).SequenceEqual(original), "Failed save preserves bytes, selection and edits");
+
+            await Change("20127");
+            var rejected = await Dialog(null, title);
+            int count = Children<ListBox>(rejected.Fields).Single().Items.Count;
+            await Click(rejected, "Close");
+            Check(count == 5 && sheet.Format == western && sheet.Doc.Text == edited, "Rejected encoding reports the proposed code page");
+            await Change("UTF-8 BOM");
+            await Until(() => sheet.Format.Name == "UTF-8 BOM", "compatible encoding change");
+            command("_Undo");
+            Check(sheet.Format == western && sheet.Doc.Text == edited, "Compatible change is one undo step");
+            command("_Redo");
+            command("_Save");
+            await Until(() => !sheet.Dirty, "save after changing encoding");
+            Check(File.ReadAllBytes(path).SequenceEqual(Encoding.UTF8.GetPreamble().Concat(Encoding.UTF8.GetBytes(edited))),
+                "Saving with a compatible encoding preserves all characters, line endings and the chosen BOM");
         }
 
         [DllImport("user32.dll")]

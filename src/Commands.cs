@@ -207,6 +207,7 @@ namespace U8Edit
             Line(tools);
             Command(tools, "Inspect character…", InspectCharacter);
             Item(tools, "Document statistics", Statistics);
+            Item(tools, "Check save encoding…", () => CheckEncoding(Current, Current.Format, EncodingAction.Check));
             Item(tools, "Change encoding…", () => EncodingCommand(false));
             var eol = Group(tools, "Change line endings");
             Command(eol, "Windows (CRLF)", () => ChangeNewline("\r\n"));
@@ -420,10 +421,74 @@ namespace U8Edit
                 s.Reload(data.Item2, data.Item1);
             }
             else
+                await CheckEncoding(s, format, EncodingAction.Change);
+        }
+
+        enum EncodingAction { Check, Change, FailedSave }
+
+        async Task CheckEncoding(Sheet sheet, TextFormat format, EncodingAction action)
+        {
+            int revision = sheet.Revision;
+            var source = sheet.Doc.CreateSnapshot();
+            var report = await Task.Run(() => EncodingReport.Scan(source, format));
+            if (sheet.Disposed || sheet.Revision != revision)
+                throw new IOException((action == EncodingAction.FailedSave ? "The file was not saved. " : "") +
+                    "The document changed. Check the encoding again.");
+
+            if (report.Count == 0 && action == EncodingAction.Change)
             {
-                format.Encoding.GetByteCount(s.Doc.Text);
-                s.SetFormat(format);
+                sheet.Writable();
+                sheet.SetFormat(format);
+                return;
             }
+
+            var dialog = new FormWindow(this, "Check save encoding — " + sheet.Name, 560);
+            if (action == EncodingAction.FailedSave)
+                dialog.Note("The file was not saved.");
+            else if (action == EncodingAction.Change)
+                dialog.Note("The save encoding is still " + sheet.Format.Name + ".");
+            if (report.Count == 0)
+            {
+                dialog.Note(format.Name + " can encode every character in the current document.");
+                dialog.Button("Close", dialog.Close, true, true);
+                dialog.ShowDialog();
+                return;
+            }
+
+            string summary = format.Name + " cannot encode " + report.Count.ToString("N0") +
+                (report.Count == 1 ? " character." : " characters.");
+            if (report.Count > report.Offsets.Count)
+                summary += " Showing the first " + report.Offsets.Count.ToString("N0") + ".";
+            dialog.Note(summary).FontWeight = FontWeights.SemiBold;
+            var results = new ListBox
+            {
+                MaxHeight = 230,
+                FontFamily = new FontFamily("Consolas"),
+                FontSize = 13,
+                BorderBrush = (Brush)FindResource("Outline"),
+                Background = (Brush)FindResource("Paper"),
+                Foreground = (Brush)FindResource("Ink"),
+                ItemsSource = report.Offsets.Select(offset =>
+                {
+                    var line = sheet.Doc.GetLineByOffset(offset);
+                    string position = "Ln " + line.LineNumber + ", Col " + (offset - line.Offset + 1);
+                    string character = CharacterInfo.At(sheet.Doc, offset);
+                    return $"{position,-18}  {CharacterInfo.CodePoint(character),-8}  {CharacterInfo.Name(character)}";
+                }).ToArray(),
+                SelectedIndex = 0
+            };
+            System.Windows.Automation.AutomationProperties.SetName(results, "Unsupported characters");
+            dialog.Fields.Children.Add(results);
+            dialog.Note("Edit the text or choose another encoding under Tools → Change encoding.");
+            dialog.Button("Go to character", () => dialog.DialogResult = true, true);
+            dialog.Button("Close", dialog.Close, false, true);
+            results.MouseDoubleClick += (sender, args) => dialog.DialogResult = true;
+            dialog.Loaded += (sender, args) => results.Focus();
+            if (dialog.ShowDialog() != true || results.SelectedIndex < 0) return;
+            int start = report.Offsets[results.SelectedIndex];
+            Activate(sheet);
+            sheet.Select(start, CharacterInfo.At(sheet.Doc, start).Length);
+            sheet.Active.Focus();
         }
 
         void Goto()

@@ -83,7 +83,11 @@ Keep the password or raw key separately. An unsuccessful transform leaves the or
 
 New documents use UTF-8 without a byte order mark (BOM) and Windows line endings. When opening a file, u8Edit checks its BOM, looks for UTF-16 byte patterns, tries strict UTF-8, then falls back to the Windows ANSI code page. ASCII-only files are compatible with several encodings. **File → Reopen with encoding** chooses how to read a file. **Tools → Change encoding** chooses the encoding for the next save. Both commands accept a Windows code page number or an encoding name.
 
-The status bar reports mixed line endings. Saving preserves individual line terminators, the BOM and the final newline. An unrepresentable character stops the save. u8Edit writes a temporary file beside the destination and replaces it after encoding succeeds and the destination has been checked.
+Use **Tools → Check save encoding** to find characters the current encoding cannot represent. The check covers the whole document without changing it. It counts every occurrence and lists the first 2,000 with their line, column, Unicode name and code point. Double-click a result or choose **Go to character** to select it in the editor.
+
+If a character blocks a save or an encoding change, the same report opens automatically. The file and its save encoding stay unchanged. Edit the highlighted text or choose a compatible encoding under **Tools → Change encoding**, then save again.
+
+The status bar reports mixed line endings. Saving preserves individual line terminators, the BOM and the final newline. u8Edit writes a temporary file beside the destination and replaces it after encoding succeeds and the destination has been checked.
 
 The portable edition uses `%LOCALAPPDATA%\u8Edit\settings.xml` for the font family, font size, colour theme, tab width and up to 20 recent file paths. On first use, u8Edit imports an existing `u8Edit.config.xml` beside the executable. Moving or updating the executable keeps the same settings for your Windows account. Close u8Edit and delete `settings.xml` to restore the defaults of Consolas, 11 points, Light, four columns and empty history. **File → Recent files → Clear history** clears just the list.
 

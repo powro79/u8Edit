@@ -591,7 +591,16 @@ namespace U8Edit
             s.Busy = true;
             try
             {
-                var disk = await Task.Run(() => DiskFile.Save(path, snapshot, format, expected));
+                DiskFile disk;
+                try
+                {
+                    disk = await Task.Run(() => DiskFile.Save(path, snapshot, format, expected));
+                }
+                catch (EncoderFallbackException)
+                {
+                    await CheckEncoding(s, format, EncodingAction.FailedSave);
+                    return false;
+                }
                 s.Path = path;
                 s.Disk = disk;
                 observed.Remove(s);

@@ -37,8 +37,14 @@ namespace U8Edit
             return result;
         }
 
-        static string Name(int value, string character)
+        static int Value(string character) => character.Length == 2 ? char.ConvertToUtf32(character, 0) : character[0];
+        internal static string CodePoint(string character) => "U+" + Value(character).ToString("X4");
+
+        internal static string Name(string character)
         {
+            int value = Value(character);
+            if (character.Length == 1 && char.IsSurrogate(character[0]))
+                return "Unpaired surrogate";
             var data = entries.Value;
             int low = 0, high = data.Count - 1;
             while (low <= high)
@@ -52,19 +58,23 @@ namespace U8Edit
             return "No assigned name (" + CharUnicodeInfo.GetUnicodeCategory(character, 0) + ")";
         }
 
-        internal static string Describe(TextDocument doc, int offset, TextFormat format)
+        internal static string At(TextDocument doc, int offset)
         {
-            if (offset >= doc.TextLength) return "End of document";
             char ch = doc.GetCharAt(offset);
             if (char.IsLowSurrogate(ch) && offset > 0 && char.IsHighSurrogate(doc.GetCharAt(offset - 1))) offset--;
             int length = char.IsHighSurrogate(doc.GetCharAt(offset)) && offset + 1 < doc.TextLength &&
                          char.IsLowSurrogate(doc.GetCharAt(offset + 1)) ? 2 : 1;
-            string character = doc.GetText(offset, length);
-            int value = length == 2 ? char.ConvertToUtf32(character, 0) : character[0];
+            return doc.GetText(offset, length);
+        }
+
+        internal static string Describe(TextDocument doc, int offset, TextFormat format)
+        {
+            if (offset >= doc.TextLength) return "End of document";
+            string character = At(doc, offset);
             string bytes;
             try { bytes = BitConverter.ToString(format.Encoding.GetBytes(character)).Replace('-', ' '); }
             catch (EncoderFallbackException) { bytes = "Cannot represent this character"; }
-            return Name(value, character) + "\nU+" + value.ToString("X4") +
+            return Name(character) + "\n" + CodePoint(character) +
                    "\n\nEncoded bytes (" + format.Encoding.WebName.ToUpperInvariant() + ")\n" + bytes;
         }
     }

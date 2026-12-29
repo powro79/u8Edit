@@ -5,6 +5,7 @@ using System.Linq;
 using System.Text;
 using System.Diagnostics;
 using System.Collections.Generic;
+using System.Collections.ObjectModel;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Windows;
@@ -98,6 +99,8 @@ namespace U8Edit
             Visibility = Visibility.Collapsed
         };
         readonly TabControl tabs = new TabControl();
+        readonly ObservableCollection<TabItem> tabOrder = new ObservableCollection<TabItem>();
+        internal TabDrag TabDrag { get; private set; }
         readonly TreeView tree = new TreeView();
         readonly TextBlock status = new TextBlock { TextAlignment = TextAlignment.Right, TextTrimming = TextTrimming.CharacterEllipsis };
         readonly TextBlock fileState = new TextBlock { Margin = new Thickness(7, 0, 16, 0) };
@@ -141,6 +144,7 @@ namespace U8Edit
             BuildStatus();
             tabs.SetResourceReference(Control.TemplateProperty, "DocumentTabs");
             tabs.ItemContainerStyle = (Style)FindResource("DocumentTab");
+            tabs.ItemsSource = tabOrder;
             CommandBindings.Add(new CommandBinding(ApplicationCommands.New, (s, e) => { if (!working) New(); },
                 (s, e) => e.CanExecute = !working));
             BuildFindBar();
@@ -158,7 +162,9 @@ namespace U8Edit
                     var page = Current;
                     Dispatcher.BeginInvoke(new Action(() =>
                     {
-                        if (page != null && page == Current && OwnedWindows.Count == 0)
+                        if (page == null || page != Current) return;
+                        page.Tab.BringIntoView();
+                        if (OwnedWindows.Count == 0)
                             page.Active?.Focus();
                     }));
                 }
@@ -166,6 +172,11 @@ namespace U8Edit
             PreviewKeyDown += (s, e) =>
             {
                 var key = e.Key == Key.System ? e.SystemKey : e.Key;
+                if (key == Key.Escape && TabDrag?.Cancel() == true)
+                {
+                    e.Handled = true;
+                    return;
+                }
                 if (key == Key.Escape && findBar.IsVisible)
                 {
                     CloseFind();
@@ -223,6 +234,7 @@ namespace U8Edit
             };
             Closed += (s, e) =>
             {
+                TabDrag?.Cancel();
                 monitor.Stop();
                 foreach (var page in Sheets)
                     page.Dispose();
@@ -230,11 +242,94 @@ namespace U8Edit
             monitor.Tick += async (s, e) => await CheckDisk();
             Loaded += (s, e) =>
             {
+                SetupTabScrolling();
                 New();
                 monitor.Start();
                 if (args.Length > 0)
                     Run(() => OpenPaths(args));
             };
+        }
+
+        void SetupTabScrolling()
+        {
+            var row = (Border)tabs.Template.FindName("TabRow", tabs);
+            var area = (Grid)tabs.Template.FindName("TabArea", tabs);
+            var viewport = (ScrollViewer)tabs.Template.FindName("TabViewport", tabs);
+            var headers = (StackPanel)viewport.Content;
+            var arrows = (StackPanel)tabs.Template.FindName("TabArrows", tabs);
+            var left = (Button)tabs.Template.FindName("ScrollTabsLeft", tabs);
+            var right = (Button)tabs.Template.FindName("ScrollTabsRight", tabs);
+            var more = (Button)tabs.Template.FindName("AllOpenFiles", tabs);
+            double tabWidth = 0, scrollTarget = 0;
+            int wheelRemainder = 0;
+
+            void FitTabs(object sender, SizeChangedEventArgs args)
+            {
+                if (tabs.Items.Count == 0) return;
+                tabWidth = ((TabItem)tabs.Items[0]).ActualWidth;
+                if (tabWidth <= 0) return;
+                double room = area.ActualWidth;
+                bool overflow = tabs.Items.Count * tabWidth > room;
+                wheelRemainder = 0;
+                arrows.Visibility = overflow ? Visibility.Visible : Visibility.Collapsed;
+                if (overflow) room -= left.Width + right.Width + more.Width;
+                TabDrag.DropWidth = room;
+                // Leave room for complete tabs, including their close buttons.
+                viewport.Width = Math.Max(1, Math.Floor(room / tabWidth)) * tabWidth;
+            }
+
+            void ScrollTabs(int count)
+            {
+                // Several wheel events can arrive before the next layout updates HorizontalOffset.
+                scrollTarget = Math.Max(0, Math.Min(viewport.ScrollableWidth, scrollTarget + count * tabWidth));
+                viewport.ScrollToHorizontalOffset(scrollTarget);
+            }
+
+            var marker = (Border)tabs.Template.FindName("TabInsertion", tabs);
+            TabDrag = new TabDrag(row, viewport, marker, tabOrder, ScrollTabs);
+            Deactivated += (s, e) => TabDrag.Cancel();
+            area.SizeChanged += FitTabs;
+            headers.SizeChanged += FitTabs;
+            viewport.SizeChanged += (s, e) => Current?.Tab.BringIntoView();
+            viewport.ScrollChanged += (s, e) =>
+            {
+                scrollTarget = viewport.HorizontalOffset;
+                left.IsEnabled = viewport.HorizontalOffset > 0;
+                right.IsEnabled = viewport.HorizontalOffset < viewport.ScrollableWidth;
+            };
+            left.Click += (s, e) => ScrollTabs(-1);
+            right.Click += (s, e) => ScrollTabs(1);
+            row.MouseLeave += (s, e) => wheelRemainder = 0;
+            row.PreviewMouseWheel += (s, e) =>
+            {
+                e.Handled = true;
+                if (viewport.ScrollableWidth <= 0) return;
+                if (Math.Sign(e.Delta) != Math.Sign(wheelRemainder))
+                    wheelRemainder = 0;
+                wheelRemainder += e.Delta;
+                int steps = wheelRemainder / Mouse.MouseWheelDeltaForOneLine;
+                wheelRemainder %= Mouse.MouseWheelDeltaForOneLine;
+                if (steps != 0) ScrollTabs(-steps);
+            };
+
+            var files = new ContextMenu
+            {
+                PlacementTarget = more,
+                Placement = System.Windows.Controls.Primitives.PlacementMode.Bottom
+            };
+            more.ContextMenu = files;
+            more.Click += (s, e) => files.IsOpen = true;
+            files.Opened += (s, e) =>
+            {
+                foreach (var sheet in Sheets)
+                {
+                    var item = Group(files, sheet.Name.Replace("_", "__"));
+                    item.IsChecked = sheet == Current;
+                    item.ToolTip = sheet.Path;
+                    item.Click += (sender, args) => { if (!sheet.Disposed) Activate(sheet); };
+                }
+            };
+            files.Closed += (s, e) => files.Items.Clear();
         }
 
         void BuildHeader(ImageSource mark)
@@ -421,7 +516,10 @@ namespace U8Edit
         };
         internal void Activate(Sheet s)
         {
-            tabs.SelectedItem = s.Tab;
+            if (Current == s)
+                s.Tab.BringIntoView();
+            else
+                tabs.SelectedItem = s.Tab;
             Refresh();
         }
 
@@ -432,7 +530,7 @@ namespace U8Edit
 
         void Add(Sheet s)
         {
-            tabs.Items.Add(s.Tab);
+            tabOrder.Add(s.Tab);
             Activate(s);
             s.Active.Focus();
         }
@@ -639,7 +737,7 @@ namespace U8Edit
             s.Dispose();
             observed.Remove(s);
             declined.Remove(s);
-            tabs.Items.Remove(s.Tab);
+            tabOrder.Remove(s.Tab);
         }
 
         public void CloseSheet(Sheet s)

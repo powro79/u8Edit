@@ -228,6 +228,10 @@ namespace U8Edit
             Check(run("Sort ascending", "b\r\na\n") == "a\r\nb\n", "Sort preserves terminators");
             Check(run("Remove empty lines", "\r\na\r\n\r\nb") == "a\r\nb", "Empty lines");
             Check(run("Tabs to spaces", "a\tb") == "a   b" && run("Spaces to tabs", "a   b") == "a\tb", "Tab stops");
+            Check(Transforms.Run("Tabs to spaces", "\tx\n\ty\r\tz", 3, initialColumn: 2) == " x\n   y\r   z",
+                "Only the first selected line starts partway through a tab stop");
+            Check(Transforms.Run("Spaces to tabs", "    x", 4, initialColumn: 1) == "\t x",
+                "Spaces after the next tab stop are preserved");
             Check(run("Trim trailing whitespace", "a \r\n b\t") == "a\r\n b", "Trailing whitespace");
             const string original = "{\"n\":1.000000000000000000000000001e+32,\"n\":2,\"s\":\"\\\\\\\"\",\"a\":[true,null]}";
             Check(run("Minify JSON", run("Format JSON", original)) == original, "Lossless JSON tokens");
@@ -329,6 +333,17 @@ namespace U8Edit
             };
             command("_New");
             var left = w.Current;
+            left.Doc.Text = "a\tb\tc\r\n\td";
+            left.Select(3, 5);
+            command("Tabs to spaces");
+            await Until(() => !left.Doc.Text.Contains("b\t"), "selected tab expansion");
+            Check(left.Doc.Text == "a\tb   c\r\n    d", "Tab expansion respects the preceding tab and resets after CRLF");
+            left.Select(3, 3);
+            command("Spaces to tabs");
+            await Until(() => left.Doc.Text.Contains("b\t"), "selected space compression");
+            Check(left.Doc.Text == "a\tb\tc\r\n    d", "Tab compression uses the selection's column and leaves other lines alone");
+            left.Active.Undo();
+            Check(left.Doc.Text == "a\tb   c\r\n    d", "One undo restores the converted selection");
             left.Doc.Text = "typo one typo two typo";
             left.Active.CaretOffset = 0;
             command("_Find…");
@@ -541,6 +556,184 @@ namespace U8Edit
             Check(p.Font == "Consolas" && !p.Dark && p.Tab == 4 && p.Recent.Count == 0, "Reset defaults");
         }
 
+        static async Task DragTabs(MainWindow window, TabControl tabs, ScrollViewer viewport)
+        {
+            var drag = window.TabDrag;
+            var marker = (Border)tabs.Template.FindName("TabInsertion", tabs);
+            var selected = window.Current;
+            var other = window.Sheets[1];
+            double width = selected.Tab.ActualWidth, y = selected.Tab.ActualHeight / 2;
+            Point At(double x) => new Point(x, y);
+            void Begin(Sheet sheet)
+            {
+                var header = (Panel)sheet.Tab.Header;
+                var start = sheet.Tab.TranslatePoint(At(35), viewport);
+                Check(drag.Begin(header, start), "Capture a tab by its header");
+            }
+            void Move(Sheet sheet, int gap)
+            {
+                Begin(sheet);
+                var point = At(gap * width);
+                drag.Move(point);
+                Check(marker.IsVisible, "Display the insertion marker while dragging");
+                drag.Drop(point);
+                window.UpdateLayout();
+            }
+            var close = Children<Button>((Panel)selected.Tab.Header).Single();
+            Check(!drag.Begin(close, At(130)), "Close buttons do not start a drag");
+            Begin(other);
+            drag.Drop(At(width + 36));
+            Check(window.Current == other && window.Sheets[1] == other, "Small pointer movements still select the clicked tab");
+            Begin(selected);
+            drag.Drop(At(35));
+            selected.Doc.Insert(0, "edit");
+            selected.Select(1, 2);
+            Move(selected, 3);
+            Check(window.Current == selected && window.Sheets[2] == selected && selected.Dirty &&
+                  selected.Active.SelectedText == "di", "Moving the active tab retains the document, selection and edits");
+            Move(other, 3);
+            Check(window.Current == selected && window.Sheets[1] == selected && window.Sheets[2] == other,
+                "Moving an inactive tab across the selected tab keeps the same document active");
+            Move(selected, 0);
+            Check(window.Sheets[0] == selected && window.Current == selected, "Move a tab to the start");
+            selected.Active.Undo();
+            Check(!selected.Dirty && selected.Doc.TextLength == 0, "Undo still edits the moved document");
+            var order = window.Sheets;
+            Begin(selected);
+            drag.Move(At(width * 2));
+            drag.Cancel();
+            drag.Drop(At(width * 2));
+            Begin(selected);
+            drag.Move(At(width * 2));
+            drag.Drop(new Point(width * 2, y + viewport.ActualHeight));
+            Check(window.Sheets.SequenceEqual(order) && !marker.IsVisible, "Cancelling or dropping below the tab bar preserves order");
+            Begin(selected);
+            drag.Move(At(width * 2));
+            ((Border)tabs.Template.FindName("TabRow", tabs)).ReleaseMouseCapture();
+            drag.Drop(At(width * 2));
+            Check(window.Sheets.SequenceEqual(order) && !marker.IsVisible, "Losing capture cancels the reorder");
+            Begin(selected);
+            int visible = (int)Math.Round(viewport.ActualWidth / width);
+            var edge = At(viewport.ActualWidth - 4);
+            drag.Move(edge);
+            await Until(() => viewport.HorizontalOffset > 0, "scroll right during drag");
+            drag.Drop(edge);
+            window.UpdateLayout();
+            Check(Array.IndexOf(window.Sheets, selected) >= visible && selected == window.Current,
+                "Drop at a position previously hidden to the right");
+            Begin(selected);
+            drag.Move(At(2));
+            await Until(() => viewport.HorizontalOffset == 0, "scroll left during drag");
+            drag.Drop(At(2));
+            window.UpdateLayout();
+            Check(window.Current == selected && window.Sheets.SequenceEqual(order), "Drag back across the left edge");
+        }
+
+        static async Task TabOverflow(MainWindow window, TabControl tabs)
+        {
+            double width = window.Width;
+            var first = window.Current;
+            double rowHeight = first.Tab.ActualHeight;
+            for (int i = 0; i < 12; i++)
+                System.Windows.Input.ApplicationCommands.New.Execute(null, window);
+            var last = window.Current;
+            await window.Dispatcher.InvokeAsync(() => window.UpdateLayout(), DispatcherPriority.ApplicationIdle);
+            Check(window.Sheets.All(s => s.Tab.TranslatePoint(new Point(), tabs).Y < rowHeight),
+                "Many open files keep a single row of tabs");
+
+            var left = (Button)tabs.Template.FindName("ScrollTabsLeft", tabs);
+            var right = (Button)tabs.Template.FindName("ScrollTabsRight", tabs);
+            var more = (Button)tabs.Template.FindName("AllOpenFiles", tabs);
+            var viewport = (ScrollViewer)tabs.Template.FindName("TabViewport", tabs);
+            bool Visible(Sheet s)
+            {
+                double x = s.Tab.TranslatePoint(new Point(), viewport).X;
+                return x >= -0.5 && x + s.Tab.ActualWidth <= viewport.ActualWidth + 0.5;
+            }
+            Check(left.IsVisible && left.IsEnabled && !right.IsEnabled && Visible(last), "Newest tab is fully visible at the right edge");
+            double end = viewport.HorizontalOffset;
+            left.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+            await Until(() => viewport.HorizontalOffset < end, "scroll tabs left");
+            Check(right.IsEnabled && window.Current == last && Math.Abs(end - viewport.HorizontalOffset - last.Tab.ActualWidth) < 0.5,
+                "Left arrow scrolls one tab without switching documents");
+            right.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+            await Until(() => Visible(last) && !right.IsEnabled, "scroll tabs right");
+
+            bool Wheel(UIElement target, int delta)
+            {
+                var wheel = new System.Windows.Input.MouseWheelEventArgs(System.Windows.Input.Mouse.PrimaryDevice, 0, delta)
+                {
+                    RoutedEvent = System.Windows.Input.Mouse.PreviewMouseWheelEvent
+                };
+                target.RaiseEvent(wheel);
+                return wheel.Handled;
+            }
+            Check(!Wheel(last.Active, 120), "Tab strip leaves editor wheel events alone");
+            Check(Wheel(last.Tab, 60), "Tab header handles the wheel");
+            await window.Dispatcher.InvokeAsync(() => window.UpdateLayout(), DispatcherPriority.ApplicationIdle);
+            Check(viewport.HorizontalOffset == end, "Partial wheel movement waits for a full notch");
+            Wheel(last.Tab, 60);
+            Wheel(viewport, 120);
+            Wheel(viewport, 120);
+            await Until(() => viewport.HorizontalOffset == end - 3 * last.Tab.ActualWidth, "three rapid wheel steps left");
+            Check(window.Current == last && right.IsEnabled, "Scrolling tabs keeps the active document");
+            Wheel(right, -240);
+            await Until(() => viewport.HorizontalOffset == end - last.Tab.ActualWidth, "wheel down over the arrow scrolls two tabs right");
+            Wheel(viewport, 2400);
+            await Until(() => Visible(first) && !left.IsEnabled, "wheel stops at first tab");
+            Wheel(viewport, -2400);
+            await Until(() => Visible(last) && !right.IsEnabled, "wheel stops at last tab");
+
+            async Task<MenuItem[]> OpenList()
+            {
+                more.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+                await Until(() => more.ContextMenu.IsVisible && more.ContextMenu.Items.Count == tabs.Items.Count, "open file list");
+                return more.ContextMenu.Items.Cast<MenuItem>().ToArray();
+            }
+            Check(more.IsVisible && !Visible(first), "Overflow menu is available when the first tab is hidden");
+            var items = await OpenList();
+            Check(items.Select(i => i.Header).SequenceEqual(window.Sheets.Select(s => s.Name)) &&
+                items.Single(i => i.IsChecked) == items.Last(), "List includes every tab in order and checks only the active one");
+            items.First().RaiseEvent(new RoutedEventArgs(MenuItem.ClickEvent));
+            more.ContextMenu.IsOpen = false;
+            await Until(() => window.Current == first && Visible(first) && !left.IsEnabled && right.IsEnabled, "reveal selected hidden tab");
+            await DragTabs(window, tabs, viewport);
+            items = await OpenList();
+            Check(items.Select(i => i.Header).SequenceEqual(window.Sheets.Select(s => s.Name)) && items.First().IsChecked,
+                "File list follows the new tab order and selection");
+            more.ContextMenu.IsOpen = false;
+            window.Activate(last);
+            await Until(() => Visible(last), "reveal last tab");
+            window.Width = window.MinWidth;
+            await window.Dispatcher.InvokeAsync(() => window.UpdateLayout(), DispatcherPriority.ApplicationIdle);
+            Check(Visible(last) && left.IsVisible && !right.IsEnabled, "Narrowing the window keeps the selected tab visible");
+            System.Windows.Input.ApplicationCommands.New.Execute(null, window);
+            var added = window.Current;
+            await Until(() => added.Tab.ActualWidth > 0 && Visible(added) && !right.IsEnabled, "reveal a newly opened tab");
+            window.CloseSheet(added);
+            await Until(() => Visible(last) && !right.IsEnabled, "keep the last tab in view after closing a file");
+
+            string path = Path.Combine(temp, "same_name.txt");
+            string other = Path.Combine(Directory.CreateDirectory(Path.Combine(temp, "other")).FullName, "same_name.txt");
+            File.WriteAllText(path, "one");
+            File.WriteAllText(other, "two");
+            var original = await window.OpenPath(path);
+            await window.OpenPath(other);
+            items = await OpenList();
+            var duplicates = items.Where(i => Equals(i.Header, "same__name.txt")).ToArray();
+            Check(duplicates.Length == 2 && Equals(duplicates[0].ToolTip, path) && Equals(duplicates[1].ToolTip, other) &&
+                duplicates[1].IsChecked && items.All(i => !Equals(i.Header, added.Name)), "Reopened list updates paths, check mark and closed files");
+            duplicates[0].RaiseEvent(new RoutedEventArgs(MenuItem.ClickEvent));
+            more.ContextMenu.IsOpen = false;
+            await Until(() => window.Current == original && Visible(original), "select the correct same-named file");
+            foreach (var sheet in window.Sheets.Skip(1))
+                window.CloseSheet(sheet);
+            window.Width = width;
+            await Until(() => !left.IsVisible && !right.IsVisible && !more.IsVisible && Visible(first), "hide overflow controls when all files fit");
+            Wheel(first.Tab, -120);
+            Check(window.Current == first && viewport.HorizontalOffset == 0, "Wheel leaves a single tab in place");
+        }
+
         static void Gui()
         {
             var app = new Application();
@@ -588,6 +781,7 @@ namespace U8Edit
                     System.Windows.Input.ApplicationCommands.New.Execute(null, w);
                     Check(w.Sheets.Length == 2 && w.Current != sheet, "New tab command");
                     w.CloseSheet(w.Current);
+                    await TabOverflow(w, tabs);
                     string path = Path.Combine(temp, "example.md");
                     string ticks = new string ((char)96, 3);
                     File.WriteAllBytes(Path.Combine(temp, "pixel.png"), Convert.FromBase64String("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+a0scAAAAASUVORK5CYII="));

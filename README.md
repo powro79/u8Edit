@@ -16,7 +16,13 @@ Run `u8Edit.exe` on Windows with .NET Framework 4.8. The editor opens with a new
 
 Opening files from File Explorer or PowerShell brings the running editor forward and opens each file in its own tab. If a file is already open, its tab is selected in the window that contains it.
 
-Use **+** on the tab strip to create a document. A dot beside a filename marks unsaved changes. The status bar shows the file state, caret position, selection length, encoding and line endings. Choose **View → Colour theme** for Light, Dark, or 24 palettes grouped under Classic, Seasons, Holidays, Places, and Elements.
+Use **+** on the tab strip to create a document. A dot beside a filename marks unsaved changes.
+
+Tabs stay on one row. When they don't all fit, hover over the row and scroll the mouse wheel up for earlier tabs or down for later tabs. The left and right arrows do the same. Scrolling keeps the current document active. Use the down arrow to pick from all open files. The list marks the active document with a check. Hover over a filename to see its full path.
+
+Drag a tab by its name and release at the vertical line to move it. Hold near either end of the visible tabs to scroll farther. Moving a tab keeps the same document active. Press **Esc** or release outside the row to cancel.
+
+The status bar shows the file state, caret position, selection length, encoding and line endings. Choose **View → Colour theme** for Light, Dark, or 24 palettes grouped under Classic, Seasons, Holidays, Places, and Elements.
 
 **File → New window** opens an independent window. **File → Open folder** opens the Windows folder picker. Browse to a folder or paste a local or UNC path in the address bar and press Enter. Choose **Select Folder** to open it in the tree. Double-click a file in the tree to edit it.
 

@@ -321,6 +321,20 @@ namespace U8Edit
             : sel.Segments.Cast<ISegment>().ToArray();
         }
 
+        static int TabColumn(ITextSource source, int offset, int width)
+        {
+            // A tab or line break always leaves us at a multiple of the tab width.
+            int start = offset;
+            while (start > 0)
+            {
+                char c = source.GetCharAt(start - 1);
+                if (c == '\t' || c == '\r' || c == '\n')
+                    break;
+                start--;
+            }
+            return (offset - start) % width;
+        }
+
         async Task Transform(string op)
         {
             var s = Current;
@@ -336,7 +350,12 @@ namespace U8Edit
 
             int version = s.Revision, width = Prefs.Tab;
             var source = s.Doc.CreateSnapshot();
-            string[] results = await Task.Run(() => ranges.Select(r => Transforms.Run(op, source.GetText(r.Offset, r.Length), width, arg)).ToArray());
+            bool convertTabs = op == "Tabs to spaces" || op == "Spaces to tabs";
+            string[] results = await Task.Run(() => ranges.Select(r =>
+            {
+                int column = convertTabs ? TabColumn(source, r.Offset, width) : 0;
+                return Transforms.Run(op, source.GetText(r.Offset, r.Length), width, arg, column);
+            }).ToArray());
             if (s.Disposed || s.Revision != version)
                 throw new IOException("The document changed. Run the transformation again.");
             s.Writable();

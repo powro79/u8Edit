@@ -52,7 +52,7 @@ namespace U8Edit
                 "URL decode"
             }
         };
-        public static string Run(string name, string text, int width, string arg = "")
+        public static string Run(string name, string text, int width, string arg = "", int initialColumn = 0)
         {
             switch (name)
             {
@@ -146,7 +146,7 @@ namespace U8Edit
                         break;
                     case "Tabs to spaces":
                     case "Spaces to tabs":
-                        s = Tabs(s, width, name == "Tabs to spaces");
+                        s = Tabs(s, width, name == "Tabs to spaces", i == 0 ? initialColumn : 0);
                         break;
                     case "Trim trailing whitespace":
                         s = s.TrimEnd(' ', '\t');
@@ -180,10 +180,9 @@ namespace U8Edit
         static bool IsXmlLayout(XText text) => !(text is XCData) &&
             text.Value.All(c => c == ' ' || c == '\t' || c == '\r' || c == '\n');
 
-        static string Tabs(string text, int width, bool expand)
+        static string Tabs(string text, int width, bool expand, int col)
         {
             var b = new StringBuilder();
-            int col = 0;
             for (int i = 0; i < text.Length; i++)
             {
                 int stop = width - col % width;

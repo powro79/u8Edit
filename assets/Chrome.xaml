@@ -28,6 +28,9 @@
   </ControlTemplate>
   <Geometry x:Key="CloseGlyph">M1,1 L9,9 M9,1 L1,9</Geometry>
   <Geometry x:Key="NewGlyph">M0,5 H10 M5,0 V10</Geometry>
+  <Geometry x:Key="LeftGlyph">M7,1 L2,6 L7,11</Geometry>
+  <Geometry x:Key="RightGlyph">M2,1 L7,6 L2,11</Geometry>
+  <Geometry x:Key="DownGlyph">M1,2 L6,7 L11,2</Geometry>
   <Style x:Key="TabButton" TargetType="Button">
     <Setter Property="Width" Value="24"/><Setter Property="Height" Value="22"/>
     <Setter Property="Foreground" Value="{DynamicResource MutedInk}"/>
@@ -42,6 +45,7 @@
       </Border>
       <ControlTemplate.Triggers>
         <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Hit" Property="Background" Value="{DynamicResource Outline}"/></Trigger>
+        <Trigger Property="IsEnabled" Value="False"><Setter TargetName="Hit" Property="Opacity" Value=".38"/></Trigger>
         <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="Hit" Property="BorderBrush" Value="{DynamicResource AccentInk}"/><Setter TargetName="Hit" Property="BorderThickness" Value="1"/></Trigger>
       </ControlTemplate.Triggers>
     </ControlTemplate></Setter.Value></Setter>
@@ -79,11 +83,26 @@
   </Style>
   <ControlTemplate x:Key="DocumentTabs" TargetType="TabControl">
     <DockPanel KeyboardNavigation.TabNavigation="Local">
-      <Border DockPanel.Dock="Top" Background="{DynamicResource TabStrip}" BorderBrush="{DynamicResource Outline}" BorderThickness="0,0,0,1">
+      <Border x:Name="TabRow" DockPanel.Dock="Top" Background="{DynamicResource TabStrip}" BorderBrush="{DynamicResource Outline}" BorderThickness="0,0,0,1">
         <DockPanel Margin="4,0">
           <Button DockPanel.Dock="Right" Width="28" Style="{StaticResource TabButton}" Command="ApplicationCommands.New"
                   Content="{StaticResource NewGlyph}" ToolTip="New file (Ctrl+N)" AutomationProperties.Name="New file"/>
-          <TabPanel IsItemsHost="True" KeyboardNavigation.TabIndex="1"/>
+          <Grid x:Name="TabArea">
+            <ScrollViewer x:Name="TabViewport" HorizontalAlignment="Left" Focusable="False"
+                          HorizontalScrollBarVisibility="Hidden" VerticalScrollBarVisibility="Disabled">
+              <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" IsItemsHost="True" KeyboardNavigation.TabIndex="1"/>
+            </ScrollViewer>
+            <Border x:Name="TabInsertion" Width="3" HorizontalAlignment="Left" Background="{DynamicResource AccentInk}"
+                    IsHitTestVisible="False" Visibility="Collapsed"/>
+            <StackPanel x:Name="TabArrows" Orientation="Horizontal" HorizontalAlignment="Right" Visibility="Collapsed">
+              <Button x:Name="ScrollTabsLeft" Width="28" Style="{StaticResource TabButton}" Focusable="False"
+                      Content="{StaticResource LeftGlyph}" ToolTip="Scroll tabs left" AutomationProperties.Name="Scroll tabs left"/>
+              <Button x:Name="ScrollTabsRight" Width="28" Style="{StaticResource TabButton}" Focusable="False"
+                      Content="{StaticResource RightGlyph}" ToolTip="Scroll tabs right" AutomationProperties.Name="Scroll tabs right"/>
+              <Button x:Name="AllOpenFiles" Width="28" Style="{StaticResource TabButton}" Focusable="False"
+                      Content="{StaticResource DownGlyph}" ToolTip="All open files" AutomationProperties.Name="All open files"/>
+            </StackPanel>
+          </Grid>
         </DockPanel>
       </Border>
       <Border Background="{DynamicResource Paper}" KeyboardNavigation.TabIndex="2">

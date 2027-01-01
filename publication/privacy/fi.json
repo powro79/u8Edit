@@ -1,0 +1,8 @@
+{
+  "processing": "Kumpikaan u8Editin Windows-versio ei vaadi tiliä eikä sisällä mainoksia tai analytiikkaa. Julkaisija ei saa asiakirjoja, asetuksia eikä viimeisimpiä polkuja. u8Edit lukee avaamasi asiakirjat, selaamiesi tai haussa valitsemiesi kansioiden tiedostot ja paikalliset kuvat. Vertailu, muunnokset ja salaus tehdään paikallisesti.",
+  "files": "{explorer} välittää polut paikallisesti. Valitun kohteen viereen voi syntyä tilapäistiedosto. Palvelimen tai synkronoinnin asetukset pätevät. Windows hoitaa tulostuksen. Sovellukset, historia ja synkronointi voivat käsitellä leikepöytää.",
+  "preview": "WebView2 käyttää tilapäistä yksityisprofiilia, jonka editori yrittää poistaa, kun hahmonnusohjelma sulkeutuu. Esikatselu estää ulkoiset resurssit. Vienti voi sisältää paikallisia kuvia. Salaus ei poista kopioita kumoamishistoriasta, leikepöydältä tai varmuuskopioista.",
+  "preferences": "Windowsin käyttöoikeudet suojaavat luettavaa XML-tiedostoa, jossa on kieli, fontti, teema, sarkainleveys ja enintään 20 polkua mahdollisine käyttäjänimineen. Siirrettävä versio voi tuoda vanhat asetukset ohjelman vierestä.",
+  "control": "Store-versio voi tuoda siirrettävän version asetukset ja polut kerran. Sen jälkeen kummallakin versiolla on omat asetuksensa. Tyhjennä luettelo valitsemalla {recent} → {clear}. Jos haluat nollata asetukset, sulje editori ja poista kyseisen version asetustiedosto. Asiakirjat säilyvät.",
+  "services": "Windows, Store ja WebView2 hoitavat päivitykset ja diagnostiikan Microsoftin asetusten mukaan. Kohdan {about} linkit avaavat selaimen tai sähköpostin. {contact} saa osoitteesi ja viestisi. Jätä arkaluonteiset tiedot pois."
+}

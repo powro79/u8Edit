@@ -12,7 +12,7 @@ Markdown preview and export use the installed Microsoft Edge WebView2 Runtime wi
 
 ## Preferences and recent files
 
-u8Edit saves font settings, the colour theme, tab width and up to 20 recent file paths in your Windows user profile. Paths can contain personal details such as your username. The settings file is readable XML protected by Windows account and file permissions.
+u8Edit saves your display language preference, font settings, color theme, tab width and up to 20 recent file paths in your Windows user profile. Paths can contain personal details such as your username. The settings file is readable XML protected by Windows account and file permissions.
 
 - The portable edition uses `%LOCALAPPDATA%\u8Edit\settings.xml`. It can import settings from an older configuration file beside the executable.
 - The Store edition uses `%LOCALAPPDATA%\Packages\<package-family>\LocalState\settings.xml`. It can import the portable settings and recent file list once, then maintains its own copy.

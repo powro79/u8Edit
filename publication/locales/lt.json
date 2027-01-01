@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Išlaikykite koduotę ir eilučių pabaigas. Raskite netinkamus ženklus ir rašydami matykite „Markdown“ peržiūrą.",
+  "description": [
+    "Ar įrašant išliks visi ženklai? „u8Edit“ parodo pasirinktos koduotės nepalaikomo ženklo eilutę, stulpelį, kodo tašką ir „Unicode“ pavadinimą, jei jis suteiktas.",
+    "Šalia teksto peržiūrėkite „Markdown“ ir „Mermaid“ diagramas. Lyginkite versijas, ieškokite aplanke pagal reguliariąją išraišką ar stebėkite žurnalą.",
+    "„Windows 11“ sistemoje dešiniuoju pelės mygtuku spustelėkite failus ir rinkitės „{explorer}“. Paskyra nebūtina. „Markdown“ peržiūrai ir eksportui reikia „Microsoft Edge WebView2 Runtime“."
+  ],
+  "features": {
+    "save": "Išlaikyti koduotę ir eilučių pabaigas",
+    "encoding": "Pereiti prie netinkamo ženklo",
+    "markdown": "Peržiūrėti „Markdown“ ir „Mermaid“, eksportuoti į HTML ar PDF",
+    "search": "Ieškoti ir keisti atvertuose failuose naudojant reguliariąsias išraiškas",
+    "views": "Lyginti versijas ar padalyti rodinį",
+    "inspect": "Tirti „Unicode“ ženklus ir stebėti žurnalus"
+  },
+  "keywords": [
+    "teksto rengyklė",
+    "reguliariosios išraiškos",
+    "žurnalų peržiūra",
+    "failų palyginimas",
+    "koduotė",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "„Markdown“ ir peržiūra greta",
+    "encoding": "Koduotės nepalaikomi ženklai",
+    "compare": "Pridėtos ir pašalintos eilutės",
+    "regex": "Atitikmenys prieš keičiant",
+    "split": "Dvi JSON failo dalys",
+    "dark": "Peržiūra tamsiu režimu"
+  },
+  "web": {
+    "slogan": "Svarbus kiekvienas ženklas.",
+    "free": "Nemokamai „Windows 10“ ir „11“",
+    "store": "Gauti iš „Microsoft Store“",
+    "enlarge": "Didinti",
+    "whatsNew": "Kas naujo versijoje {version}",
+    "features": "Funkcijos",
+    "privacy": "Privatumas",
+    "contact": "Kontaktai",
+    "source": "Pirminis kodas",
+    "explore": "Pažinkite rengyklę"
+  }
+}

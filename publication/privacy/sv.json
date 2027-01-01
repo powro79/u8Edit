@@ -1,0 +1,8 @@
+{
+  "processing": "Ingen av Windows-utgåvorna kräver konto eller har reklam eller inbyggd analys. Dokument, inställningar och senaste sökvägar skickas inte till utgivaren. u8Edit läser öppnade dokument, filer i mappar som du bläddrar eller söker i och lokala bilder. Jämförelse, konvertering och kryptering sker lokalt.",
+  "files": "{explorer} förmedlar sökvägar lokalt. En temporär fil kan skapas intill vald målfil. Serverns eller synktjänstens inställningar gäller. Windows hanterar utskrifter. Andra appar, urklippshistoriken och synkroniseringstjänster kan få tillgång till det du kopierar till Urklipp.",
+  "preview": "WebView2 använder en tillfällig privat profil som redigeraren försöker ta bort när renderaren stängs. Förhandsgranskningen blockerar externa resurser. Exporter kan innehålla lokala bilder. Kryptering raderar inte kopior i ångrahistorik, urklipp eller säkerhetskopior.",
+  "preferences": "Windows-behörigheter skyddar läsbar XML med språk, teckensnitt, tema, tabbredd och högst 20 sökvägar som kan innehålla användarnamn. Den portabla utgåvan kan importera äldre inställningar intill programfilen.",
+  "control": "Store-utgåvan kan importera inställningar och sökvägar från den portabla utgåvan en gång. Hantera varje kopia för sig. Välj {recent} → {clear} för att rensa listan. Om du vill återställa inställningarna stänger du redigeraren och tar bort den aktuella utgåvans inställningsfil. Dokumenten bevaras.",
+  "services": "Windows, Store och WebView2 sköter uppdateringar och diagnostik enligt Microsofts inställningar. Länkar i {about} öppnar webbläsare eller e-post. {contact} får din adress och ditt meddelande. Utelämna känsliga uppgifter."
+}

@@ -1,3 +1,4 @@
+using EditorIntegration;
 using System;
 using System.IO;
 using System.Text;
@@ -21,7 +22,7 @@ namespace U8Edit
         readonly WebView2 web = new WebView2();
         readonly TextBlock status = new TextBlock
         {
-            Text = "Loading preview…"
+            Text = Ui.Text["Preview.Load"]
         };
         readonly Sheet sheet;
         readonly string profile = Path.Combine(Path.GetTempPath(), "u8edit-preview-" + Guid.NewGuid().ToString("N"));
@@ -38,7 +39,7 @@ namespace U8Edit
             divider.SetResourceReference(Border.BackgroundProperty, "Outline");
             DockPanel.SetDock(divider, Dock.Left);
             Panel.Children.Add(divider);
-            var header = new PaneHeader(status, "Close preview", close) { BorderThickness = new Thickness(0, 0, 0, 1) };
+            var header = new PaneHeader(status, "Preview.Close", close) { BorderThickness = new Thickness(0, 0, 0, 1) };
             DockPanel.SetDock(header, Dock.Top);
             Panel.Children.Add(header);
             Panel.Children.Add(web);
@@ -148,7 +149,7 @@ namespace U8Edit
                 };
                 core.ProcessFailed += (s, e) =>
                 {
-                    var ex = new IOException("The Markdown renderer stopped. Reopen the preview.");
+                    var ex = new IOException(Ui.Text["Preview.Stopped"]);
                     ready.TrySetException(ex);
                     reply?.TrySetException(ex);
                 };
@@ -158,7 +159,7 @@ namespace U8Edit
             {
                 ready.TrySetException(ex);
                 if (!disposed)
-                    status.Text = "Preview unavailable: " + ex.Message;
+                    status.Text = Ui.Text["Preview.Unavailable"] + ": " + ex.Message;
             }
         }
 
@@ -285,10 +286,19 @@ namespace U8Edit
                 await Wait(ready.Task, 25);
                 if (disposed)
                     throw new OperationCanceledException();
-                status.Text = "Rendering…";
+                status.Text = Ui.Text["Preview.Rendering"];
                 int rev = sheet.Revision;
                 var snapshot = sheet.Doc.CreateSnapshot();
-                string message = await Task.Run(() => JsonConvert.SerializeObject(new { id = ++id, text = snapshot.Text }));
+                var messages = new
+                {
+                    language = Ui.Language.Tag,
+                    rtl = Ui.Language.RightToLeft,
+                    load = Ui.Text["Preview.MermaidLoad"],
+                    disabled = Ui.Text["Preview.Disabled"],
+                    diagram = Ui.Text["Preview.Diagram"],
+                    invalid = Ui.Text["Preview.Invalid"]
+                };
+                string message = await Task.Run(() => JsonConvert.SerializeObject(new { id = ++id, text = snapshot.Text, messages }));
                 if (disposed)
                     throw new OperationCanceledException();
                 reply = new TaskCompletionSource<JObject>(TaskCreationOptions.RunContinuationsAsynchronously);
@@ -296,11 +306,11 @@ namespace U8Edit
                 var result = await Wait(reply.Task, 90);
                 if (result["error"] != null)
                     throw new IOException((string)result["error"]);
-                status.Text = "Markdown preview";
+                status.Text = Ui.Text["Markdown.Preview"];
                 if (action == null)
                     return;
                 if (sheet.Revision != rev)
-                    throw new IOException("The text changed during rendering. Run the export again.");
+                    throw new IOException(Ui.Text["Preview.Changed"]);
                 string body = (string)result["html"];
                 string style = EmbeddedFiles.Text("assets/preview.css");
                 if (action == "Copy")
@@ -318,7 +328,7 @@ namespace U8Edit
                     if (action == "PDF")
                     {
                         if (!await web.CoreWebView2.PrintToPdfAsync(tmp))
-                            throw new IOException("PDF export failed.");
+                            throw new IOException(Ui.Text["Preview.Pdf"]);
                     }
                     else
                         File.WriteAllText(tmp, "<!doctype html><html><head><meta charset=\"utf-8\"><meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none';style-src 'unsafe-inline';img-src data:;base-uri 'none';form-action 'none'\"><title>Markdown</title><style>" + style + "</style></head><body><main>" + body + "</main></body></html>", new UTF8Encoding(false));
@@ -339,7 +349,7 @@ namespace U8Edit
         static async Task<T> Wait<T>(Task<T> task, int seconds)
         {
             if (await Task.WhenAny(task, Task.Delay(TimeSpan.FromSeconds(seconds))) != task)
-                throw new TimeoutException("The Markdown renderer timed out. Close and reopen the preview.");
+                throw new TimeoutException(Ui.Text["Preview.Timeout"]);
             return await task;
         }
 

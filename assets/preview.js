@@ -13,7 +13,7 @@ marked.use({gfm: true, renderer: {
 }});
 let imageReply;
 let mermaidReady;
-function loadMermaid() {
+function loadMermaid(messages) {
   if (!mermaidReady) mermaidReady = new Promise((resolve, reject) => {
     const script = document.createElement("script");
     script.src = "mermaid.min.js";
@@ -24,12 +24,13 @@ function loadMermaid() {
         resolve();
       } catch (error) { reject(error); }
     };
-    script.onerror = () => reject(new Error("Cannot load the bundled Mermaid library."));
+    script.onerror = () => reject(new Error(messages.load));
     document.head.append(script);
   });
   return mermaidReady;
 }
 async function render(message) {
+  const {messages} = message;
   const clean = DOMPurify.sanitize(marked.parse(message.text), {USE_PROFILES:{html:true},
     FORBID_TAGS:["style","img","audio","video","source","form","button","textarea","select","iframe"],
     FORBID_ATTR:["id","name","style","src","srcset","action","formaction","target"]});
@@ -55,8 +56,8 @@ async function render(message) {
     code.parentElement.replaceWith(figure);
     try {
       if (/^\s*---|%%\s*\{|^\s*(click|link|links)\s/im.test(source))
-        throw new Error("Diagram configuration and interactive actions are disabled.");
-      await loadMermaid();
+        throw new Error(messages.disabled);
+      await loadMermaid(messages);
       const {svg} = await mermaid.render("diagram" + (++index), source);
       figure.innerHTML = DOMPurify.sanitize(svg, {USE_PROFILES:{svg:true,svgFilters:true,html:true},
         ADD_TAGS:["foreignObject"], FORBID_TAGS:["script","iframe","image","animate","animateTransform","set","form","object","embed"]});
@@ -66,7 +67,9 @@ async function render(message) {
       });
     } catch (error) {
       figure.className = "diagram-error";
-      figure.textContent = "Mermaid diagram: " + (error.message || "Invalid diagram syntax.");
+      figure.lang = messages.language;
+      figure.dir = messages.rtl ? "rtl" : "ltr";
+      figure.textContent = messages.diagram + ": " + (error.message || messages.invalid);
     }
   }
   main.querySelectorAll("input").forEach(input => {input.disabled = true;});

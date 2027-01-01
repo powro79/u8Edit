@@ -1,0 +1,45 @@
+{
+  "shortDescription": "保留原有的編碼和行尾字元，找出無法儲存的字元。撰寫 Markdown 時可即時預覽。",
+  "description": [
+    "所選的編碼能儲存所有字元嗎？u8Edit 會找出不支援的字元。你可以在報告中查看行號、欄號、碼位和 Unicode 名稱（如有），並直接移至該字元。",
+    "在內文旁預覽 Markdown 與 Mermaid 圖表。你可以比對兩個版本、以正規表示式搜尋整個資料夾，或追蹤記錄檔的新內容。",
+    "在 Windows 11 中，以滑鼠右鍵按一下所選檔案，選取「{explorer}」。不需帳戶。預覽及匯出 Markdown 需安裝 Microsoft Edge WebView2 Runtime。"
+  ],
+  "features": {
+    "save": "保留編碼和行尾字元",
+    "encoding": "跳至不相容的字元",
+    "markdown": "預覽 Markdown 與 Mermaid，匯出為 HTML 或 PDF",
+    "search": "以正規表示式在開啟的檔案中尋找及取代",
+    "views": "比對版本或分割檢視同一份文件",
+    "inspect": "檢查 Unicode 字元與追蹤記錄檔"
+  },
+  "keywords": [
+    "文字編輯器",
+    "正規表示式",
+    "記錄檔檢視器",
+    "檔案比對",
+    "字元編碼",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "並排顯示 Markdown 與即時預覽",
+    "encoding": "目前編碼不支援的字元",
+    "compare": "新增及刪除的行",
+    "regex": "取代前確認相符項目",
+    "split": "同一份 JSON 檔案的兩個區段",
+    "dark": "深色佈景主題的預覽畫面"
+  },
+  "web": {
+    "slogan": "每個字元都值得留意。",
+    "free": "免費下載，適用於 Windows 10 和 11",
+    "store": "從 Microsoft Store 取得",
+    "enlarge": "放大",
+    "whatsNew": "{version} 版新功能",
+    "features": "功能",
+    "privacy": "隱私權",
+    "contact": "聯絡我們",
+    "source": "原始碼",
+    "explore": "認識編輯器"
+  }
+}

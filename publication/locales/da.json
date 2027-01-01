@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Bevar tegnkodning og linjeskift. Find tegn, der ikke kan gemmes, og se Markdown, mens du skriver.",
+  "description": [
+    "Kan alle tegn gemmes? For hvert tegn i rapporten, som den valgte kodning ikke understøtter, viser u8Edit linje, kolonne, kodepunkt og eventuelt Unicode-navn.",
+    "Se Markdown med Mermaid-diagrammer ved siden af teksten. Sammenlign versioner, søg i en mappe med regulære udtryk, eller følg en logfil.",
+    "Højreklik på filerne i Windows 11, og vælg »{explorer}«. Ingen konto er nødvendig. Visning og eksport af Markdown kræver Microsoft Edge WebView2 Runtime."
+  ],
+  "features": {
+    "save": "Bevar tegnkodning og linjeskift",
+    "encoding": "Gå til tegn, der ikke kan gemmes",
+    "markdown": "Vis Markdown og Mermaid, og eksportér HTML eller PDF",
+    "search": "Søg og erstat med regulære udtryk i åbne filer",
+    "views": "Sammenlign versioner eller del visningen",
+    "inspect": "Undersøg Unicode-tegn og følg logfiler"
+  },
+  "keywords": [
+    "teksteditor",
+    "regulære udtryk",
+    "logvisning",
+    "sammenlign filer",
+    "tegnkodning",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "Markdown med direkte visning",
+    "encoding": "Tegn uden for kodningen",
+    "compare": "Tilføjede og slettede linjer",
+    "regex": "Søgeresultater før erstatning",
+    "split": "To udsnit af samme JSON-fil",
+    "dark": "Visning med mørkt tema"
+  },
+  "web": {
+    "slogan": "Hvert tegn tæller.",
+    "free": "Gratis til Windows 10 og 11",
+    "store": "Hent i Microsoft Store",
+    "enlarge": "Forstør",
+    "whatsNew": "Nyt i {version}",
+    "features": "Funktioner",
+    "privacy": "Privatliv",
+    "contact": "Kontakt",
+    "source": "Kildekode",
+    "explore": "Se nærmere på editoren"
+  }
+}

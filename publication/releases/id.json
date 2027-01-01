@@ -1,0 +1,9 @@
+{
+  "1.0.0": "Tab, tampilan terbagi, ekspresi reguler, dan ekspor Markdown serta Mermaid secara luring.",
+  "1.1.0": "Tema pastel, bilah status ringkas, dan pratinjau yang mengikuti tema.",
+  "1.2.0": "Berkas dari Explorer atau baris perintah terbuka di editor yang sudah berjalan.",
+  "1.3.0": "Pencarian cepat, detail Unicode, perbandingan tab, 24 palet, dan perintah Explorer opsional.",
+  "1.4.0": "Pemilih folder Windows, nomor versi, dan pengaturan di profil pengguna.",
+  "1.5.0": "Periksa pengodean dan buka posisi karakter. Deteksi BOM pada log dan spasi XML diperbaiki.",
+  "1.6.0": "Seret tab dalam satu baris dan gulir dengan roda tetikus atau panah. Arahkan penunjuk ke nama dalam daftar untuk melihat jalur. Konversi tab dan spasi di tengah baris diperbaiki."
+}

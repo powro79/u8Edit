@@ -1,3 +1,4 @@
+using EditorIntegration;
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -40,7 +41,7 @@ namespace U8Edit
 
         public static Stream Open(string name)
         {
-            return executable.GetManifestResourceStream(name) ?? throw new FileNotFoundException("Missing embedded resource: " + name);
+            return executable.GetManifestResourceStream(name) ?? throw new FileNotFoundException(Ui.Text["Embedded.Missing"] + ": " + name);
         }
 
         public static string Text(string name)
@@ -90,7 +91,7 @@ namespace U8Edit
                         if (other != null) return other;
                         throw;
                     }
-                    return OpenVerified(path, expected) ?? throw new IOException("Could not verify the extracted WebView2 loader.");
+                    return OpenVerified(path, expected) ?? throw new IOException(Ui.Text["Embedded.Loader"]);
                 }
                 finally { if (File.Exists(temp)) File.Delete(temp); }
             }

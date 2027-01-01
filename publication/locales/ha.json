@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Ku kiyaye tsarin adana haruffa da ƙarshen layuka. Ku gano haruffan da ba za a iya adanawa ba ku ga Markdown yayin rubutu.",
+  "description": [
+    "Shin za a adana ƙ da ɗ yadda ya kamata? u8Edit yana gano haruffan da tsarin da kuka zaɓa ba zai iya wakilta ba. Rahoton ya nuna layi, ginshiƙi da sunan Unicode idan akwai.",
+    "Ku duba Markdown da zane-zanen Mermaid kusa da rubutu. Ku kwatanta sigogi, ku bincika babban fayil da regex ko ku bi sabbin bayanan rajista.",
+    "A Windows 11 ku danna fayiloli da maɓallin dama ku zaɓi “{explorer}”. Ba a buƙatar asusu. Ana buƙatar Microsoft Edge WebView2 Runtime don samfoti da fitar da Markdown."
+  ],
+  "features": {
+    "save": "Kiyaye tsarin haruffa da ƙarshen layi",
+    "encoding": "Tsallaka zuwa harafin da bai dace ba",
+    "markdown": "Ku duba Markdown da Mermaid ku fitar da HTML ko PDF",
+    "search": "Nema da sauyawa da regex a buɗaɗɗun fayiloli",
+    "views": "Kwatanta sigogi ko raba gani biyu",
+    "inspect": "Duba haruffan Unicode da bin rajista"
+  },
+  "keywords": [
+    "editan rubutu",
+    "regex",
+    "karanta rajista",
+    "kwatanta fayiloli",
+    "tsarin haruffa",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "Markdown da samfoti a gefe",
+    "encoding": "Haruffan da ba su dace ba",
+    "compare": "Layukan da aka ƙara da waɗanda aka cire",
+    "regex": "Sakamako kafin sauyawa",
+    "split": "Sassa biyu na fayil ɗin JSON",
+    "dark": "Samfoti a yanayin duhu"
+  },
+  "web": {
+    "slogan": "Kowane harafi yana da muhimmanci.",
+    "free": "Kyauta don Windows 10 da 11",
+    "store": "Samu daga Microsoft Store",
+    "enlarge": "Ƙara girman hoto",
+    "whatsNew": "Sabbin abubuwa a {version}",
+    "features": "Fasaloli",
+    "privacy": "Sirri",
+    "contact": "Tuntuɓa",
+    "source": "Lambar tushe",
+    "explore": "Ku san editan"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Edite sem perder a codificação e os finais de linha. Encontre caracteres incompatíveis e visualize o Markdown enquanto digita.",
+  "description": [
+    "Acentos e símbolos vão aparecer corretamente depois de salvar? Para cada caractere incompatível no relatório de codificação, o u8Edit mostra a linha, a coluna, o ponto de código e o nome Unicode, se houver.",
+    "Confira o Markdown e os diagramas Mermaid ao lado do texto. Compare versões, pesquise com expressões regulares em uma pasta ou acompanhe um log em tempo real.",
+    "No Windows 11, clique com o botão direito nos arquivos e escolha “{explorer}”. Não é preciso criar conta. A visualização e a exportação de Markdown exigem o Microsoft Edge WebView2 Runtime."
+  ],
+  "features": {
+    "save": "Manter a codificação e os finais de linha",
+    "encoding": "Ir direto aos caracteres incompatíveis",
+    "markdown": "Visualizar Markdown e Mermaid e exportar em HTML ou PDF",
+    "search": "Localizar e substituir com expressões regulares em arquivos abertos",
+    "views": "Comparar versões ou dividir a tela",
+    "inspect": "Inspecionar caracteres Unicode e acompanhar logs"
+  },
+  "keywords": [
+    "editor de texto",
+    "expressão regular",
+    "leitor de logs",
+    "comparar arquivos",
+    "codificação",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "Prévia do Markdown ao lado do texto",
+    "encoding": "Caracteres incompatíveis",
+    "compare": "Linhas adicionadas e removidas",
+    "regex": "Resultados antes da substituição",
+    "split": "Dois trechos de um JSON",
+    "dark": "Prévia no tema escuro"
+  },
+  "web": {
+    "slogan": "Cada caractere importa.",
+    "free": "Grátis para Windows 10 e 11",
+    "store": "Baixar na Microsoft Store",
+    "enlarge": "Ampliar",
+    "whatsNew": "Novidades da versão {version}",
+    "features": "Recursos",
+    "privacy": "Privacidade",
+    "contact": "Contato",
+    "source": "Código-fonte",
+    "explore": "Conheça o editor"
+  }
+}

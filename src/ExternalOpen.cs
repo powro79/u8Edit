@@ -1,3 +1,4 @@
+using EditorIntegration;
 using System;
 using System.Diagnostics;
 using System.IO;
@@ -68,7 +69,7 @@ namespace U8Edit
                 }
             } while (elapsed.Elapsed < TimeSpan.FromSeconds(10));
 
-            throw new IOException("The running editor did not accept the open request.");
+            throw new IOException(Ui.Text["Open.RequestRejected"]);
         }
 
         internal static void ResolvePaths(string[] paths)
@@ -107,7 +108,7 @@ namespace U8Edit
                     var reader = new BinaryReader(connection);
                     int count = reader.ReadInt32();
                     if (count < 0 || count > 32767)
-                        throw new IOException("Invalid open request.");
+                        throw new IOException(Ui.Text["Open.InvalidRequest"]);
                     var paths = new string[count];
                     for (int i = 0; i < count; i++)
                         paths[i] = reader.ReadString();

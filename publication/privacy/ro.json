@@ -1,0 +1,8 @@
+{
+  "processing": "Ambele ediții u8Edit pentru Windows funcționează fără cont, publicitate sau analiză integrată. Dezvoltatorul nu primește documente, preferințe sau căi recente. u8Edit citește fișierele deschise, conținutul folderelor explorate sau căutate și imaginile locale. Compararea, conversia și criptarea sunt locale.",
+  "files": "{explorer} transmite căile local. Un fișier temporar poate apărea lângă destinație. Se aplică setările serverului sau sincronizării. Windows gestionează imprimarea. Aplicațiile, istoricul și sincronizarea pot accesa clipboardul.",
+  "preview": "WebView2 folosește un profil privat temporar pe care aplicația încearcă să îl șteargă la închiderea motorului de redare. Previzualizarea blochează resursele externe. Exportul poate include imagini locale. Criptarea nu elimină copiile din istoricul anulărilor, clipboard sau copiile de rezervă.",
+  "preferences": "Permisiunile Windows protejează fișierul XML lizibil cu limba, fontul, tema, lățimea tabulării și cel mult 20 de căi ce pot include numele de utilizator. Ediția portabilă poate importa setări vechi de lângă executabil.",
+  "control": "Ediția Store poate importa o dată setările și căile ediției portabile. Apoi fiecare ediție își păstrează propria copie. Pentru a goli lista, alegeți {recent} → {clear}. Pentru a reseta preferințele, închideți editorul și ștergeți fișierul de setări al ediției respective. Documentele rămân intacte.",
+  "services": "Windows, Store și WebView2 gestionează actualizările și diagnosticarea conform setărilor Microsoft. Linkurile din {about} deschid browserul sau aplicația de e-mail. Destinatarul de la {contact} primește adresa și mesajul. Omiteți datele sensibile."
+}

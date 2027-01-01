@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Keep the original encoding and line endings when you edit a file. Check characters before saving and see your Markdown take shape as you type.",
+  "description": [
+    "Will your text look the same when you reopen it? u8Edit checks the chosen encoding and lets you jump to unsupported characters in the report. See the line, column, code point and Unicode name (if assigned) before you change anything.",
+    "Work on Markdown alongside a live preview with Mermaid diagrams. Compare drafts, search a folder with a regular expression or watch new entries appear in a log.",
+    "On Windows 11, right-click your files and choose ‘{explorer}’. No account needed. Markdown preview and export require Microsoft Edge WebView2 Runtime."
+  ],
+  "features": {
+    "save": "Retain encoding and line endings",
+    "encoding": "Jump to incompatible characters",
+    "markdown": "Preview Markdown and Mermaid and export to HTML or PDF",
+    "search": "Find and replace using regular expressions across open files",
+    "views": "Compare drafts or split the view",
+    "inspect": "Inspect Unicode characters and monitor log files"
+  },
+  "keywords": [
+    "text editor",
+    "regular expressions",
+    "log viewer",
+    "compare files",
+    "character encoding",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "Markdown with a live preview",
+    "encoding": "Characters outside the selected encoding",
+    "compare": "Added and deleted lines",
+    "regex": "Matches before a regex replacement",
+    "split": "Two sections of a JSON file",
+    "dark": "Markdown preview in the dark colour scheme"
+  },
+  "web": {
+    "slogan": "Make every character count.",
+    "free": "Free for Windows 10 and 11",
+    "store": "Get it from Microsoft Store",
+    "enlarge": "Enlarge",
+    "whatsNew": "What’s new in {version}",
+    "features": "Features",
+    "privacy": "Privacy",
+    "contact": "Contact",
+    "source": "Source code",
+    "explore": "Explore the editor"
+  }
+}

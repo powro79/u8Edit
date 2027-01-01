@@ -1,0 +1,943 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="About.Description" xml:space="preserve">
+    <value>Windows కోసం పాఠ్య ఎడిటర్</value>
+  </data>
+  <data name="About.Notices" xml:space="preserve">
+    <value>లైసెన్స్ ప్రకటనలు</value>
+  </data>
+  <data name="Character.Bytes" xml:space="preserve">
+    <value>ఎన్‌కోడ్ చేసిన బైట్లు</value>
+  </data>
+  <data name="Character.End" xml:space="preserve">
+    <value>పత్రం ముగింపు</value>
+  </data>
+  <data name="Character.Inspect" xml:space="preserve">
+    <value>అక్షరాన్ని పరిశీలించు</value>
+  </data>
+  <data name="Character.NoName" xml:space="preserve">
+    <value>పేరు కేటాయించలేదు</value>
+  </data>
+  <data name="Character.Surrogate" xml:space="preserve">
+    <value>జతలేని సరొగేట్</value>
+  </data>
+  <data name="Character.Unsupported" xml:space="preserve">
+    <value>ఈ అక్షరాన్ని సూచించలేరు</value>
+  </data>
+  <data name="Common.About" xml:space="preserve">
+    <value>{0} గురించి</value>
+  </data>
+  <data name="Common.Apply" xml:space="preserve">
+    <value>వర్తింపజేయి</value>
+  </data>
+  <data name="Common.Browse" xml:space="preserve">
+    <value>బ్రౌజ్ చేయి…</value>
+  </data>
+  <data name="Common.Cancel" xml:space="preserve">
+    <value>రద్దు చేయి</value>
+  </data>
+  <data name="Common.Close" xml:space="preserve">
+    <value>మూసివేయి</value>
+  </data>
+  <data name="Common.Email" xml:space="preserve">
+    <value>ఇమెయిల్</value>
+  </data>
+  <data name="Common.Folder" xml:space="preserve">
+    <value>ఫోల్డర్</value>
+  </data>
+  <data name="Common.GoTo" xml:space="preserve">
+    <value>వెళ్లు</value>
+  </data>
+  <data name="Common.License" xml:space="preserve">
+    <value>MIT లైసెన్స్ కింద విడుదలైంది.</value>
+  </data>
+  <data name="Common.Next" xml:space="preserve">
+    <value>తదుపరి</value>
+  </data>
+  <data name="Common.None" xml:space="preserve">
+    <value>ఏదీ లేదు</value>
+  </data>
+  <data name="Common.Ok" xml:space="preserve">
+    <value>సరే</value>
+  </data>
+  <data name="Common.Previous" xml:space="preserve">
+    <value>మునుపటి</value>
+  </data>
+  <data name="Common.Text" xml:space="preserve">
+    <value>పాఠ్యం</value>
+  </data>
+  <data name="Common.Website" xml:space="preserve">
+    <value>వెబ్‌సైట్</value>
+  </data>
+  <data name="Compare.Added" xml:space="preserve">
+    <value>చేర్చినవి (ఆకుపచ్చ)</value>
+  </data>
+  <data name="Compare.Choose" xml:space="preserve">
+    <value>డిస్క్‌లో ఫైల్‌ను ఎంచుకోండి</value>
+  </data>
+  <data name="Compare.Disk" xml:space="preserve">
+    <value>{0} (డిస్క్)</value>
+  </data>
+  <data name="Compare.Left" xml:space="preserve">
+    <value>ఎడమ · ప్రస్తుత ట్యాబ్</value>
+  </data>
+  <data name="Compare.Removed" xml:space="preserve">
+    <value>తీసివేసినవి (ఎరుపు)</value>
+  </data>
+  <data name="Compare.Right" xml:space="preserve">
+    <value>కుడి · తెరిచిన ట్యాబ్ లేదా డిస్క్‌లోని ఫైల్</value>
+  </data>
+  <data name="Compare.Run" xml:space="preserve">
+    <value>పోల్చు</value>
+  </data>
+  <data name="Compare.Tab" xml:space="preserve">
+    <value>{0} (తెరిచిన ట్యాబ్)</value>
+  </data>
+  <data name="Compare.Title" xml:space="preserve">
+    <value>ఫైళ్లను పోల్చు</value>
+  </data>
+  <data name="Crypto.Algorithm" xml:space="preserve">
+    <value>అల్గారిథమ్</value>
+  </data>
+  <data name="Crypto.Associated" xml:space="preserve">
+    <value>అనుబంధ డేటా (ఐచ్ఛికం, హెక్స్)</value>
+  </data>
+  <data name="Crypto.Authenticated" xml:space="preserve">
+    <value>ప్రామాణీకరణతో కూడిన ఎన్‌క్రిప్షన్. రూపొందించిన నాన్స్ పొడవు 96 బిట్లు. ఒకే కీతో ఎన్‌క్రిప్ట్ చేసే ప్రతిసారీ కొత్త నాన్స్ వాడండి.</value>
+  </data>
+  <data name="Crypto.Authentication" xml:space="preserve">
+    <value>ప్రామాణీకరణ విఫలమైంది. కీ, నాన్స్, ట్యాగ్, ఎన్‌క్రిప్ట్ చేసిన పాఠ్యాన్ని తనిఖీ చేయండి.</value>
+  </data>
+  <data name="Crypto.Cbc" xml:space="preserve">
+    <value>CBC లో ప్రామాణీకరణ లేదు. డేటాను మార్చినా, కీ తప్పయినా నమ్మదగిన రీతిలో గుర్తించలేరు.</value>
+  </data>
+  <data name="Crypto.Complete" xml:space="preserve">
+    <value>ఎన్‌క్రిప్షన్ పూర్తయింది. “వర్తింపజేయి” ఎంచుకునే ముందు పారామీటర్లను సేవ్ చేయండి. కాపీ చేసిన పారామీటర్లలో కీ లేదా పాస్‌వర్డ్ ఉండదు.</value>
+  </data>
+  <data name="Crypto.Copy" xml:space="preserve">
+    <value>పారామీటర్లను కాపీ చేయి</value>
+  </data>
+  <data name="Crypto.Decrypt" xml:space="preserve">
+    <value>డీక్రిప్ట్ చేయి</value>
+  </data>
+  <data name="Crypto.DecryptText" xml:space="preserve">
+    <value>పాఠ్యాన్ని డీక్రిప్ట్ చేయి</value>
+  </data>
+  <data name="Crypto.Encrypt" xml:space="preserve">
+    <value>ఎన్‌క్రిప్ట్ చేయి</value>
+  </data>
+  <data name="Crypto.EncryptText" xml:space="preserve">
+    <value>పాఠ్యాన్ని ఎన్‌క్రిప్ట్ చేయి</value>
+  </data>
+  <data name="Crypto.Error" xml:space="preserve">
+    <value>చర్య విఫలమైంది. కీ, ఎన్‌క్రిప్ట్ చేసిన పాఠ్యం, పారామీటర్లను తనిఖీ చేయండి.</value>
+  </data>
+  <data name="Crypto.Failure" xml:space="preserve">
+    <value>క్రిప్టోగ్రఫీ చర్య విఫలమైంది. కీ బలం, IV, పొడవు, ప్యాడింగ్ తనిఖీ చేయండి.</value>
+  </data>
+  <data name="Crypto.GcmLength" xml:space="preserve">
+    <value>GCM ట్యాగ్‌లో 12–16 బైట్లు ఉండాలి.</value>
+  </data>
+  <data name="Crypto.Generate" xml:space="preserve">
+    <value>సాల్ట్, IV/నాన్స్ ఖాళీగా ఉంటే యాదృచ్ఛిక విలువలు రూపొందుతాయి. వర్తింపజేసే ముందు ఈ పారామీటర్లను, ప్రత్యేక GCM ట్యాగ్‌ను సేవ్ చేయండి. అసలు పాఠ్యం స్థానంలో ఎన్‌క్రిప్ట్ చేసిన పాఠ్యం మాత్రమే వస్తుంది.</value>
+  </data>
+  <data name="Crypto.Hash" xml:space="preserve">
+    <value>PBKDF2 హాష్</value>
+  </data>
+  <data name="Crypto.Hex" xml:space="preserve">
+    <value>హెక్సాడెసిమల్</value>
+  </data>
+  <data name="Crypto.History" xml:space="preserve">
+    <value>అసలు పాఠ్యం రద్దు చేసిన చర్యల చరిత్రలో, గతంలో సేవ్ చేసిన ఫైళ్లలో, బ్యాకప్‌లలో లేదా క్లిప్‌బోర్డ్ చరిత్రలో మిగిలి ఉండవచ్చు.</value>
+  </data>
+  <data name="Crypto.Input" xml:space="preserve">
+    <value>పాస్‌వర్డ్ లేదా ముడి కీ</value>
+  </data>
+  <data name="Crypto.Integer" xml:space="preserve">
+    <value>పునరావృతాల సంఖ్యను పూర్ణ సంఖ్యగా ఇవ్వండి.</value>
+  </data>
+  <data name="Crypto.InvalidHex" xml:space="preserve">
+    <value>హెక్సాడెసిమల్ విలువ చెల్లదు.</value>
+  </data>
+  <data name="Crypto.Iterations" xml:space="preserve">
+    <value>పునరావృతాలు</value>
+  </data>
+  <data name="Crypto.IterationsRange" xml:space="preserve">
+    <value>పునరావృతాల సంఖ్య 1 నుంచి 10,000,000 వరకు ఉండాలి.</value>
+  </data>
+  <data name="Crypto.Iv" xml:space="preserve">
+    <value>GCM నాన్స్ / CBC IV (హెక్స్)</value>
+  </data>
+  <data name="Crypto.IvLength" xml:space="preserve">
+    <value>IV పొడవు {0} బైట్లు ఉండాలి.</value>
+  </data>
+  <data name="Crypto.KeyFormat" xml:space="preserve">
+    <value>ముడి కీ రూపం</value>
+  </data>
+  <data name="Crypto.KeyLength" xml:space="preserve">
+    <value>ఎంచుకున్న అల్గారిథమ్‌కు {0} బైట్ల కీ అవసరం.</value>
+  </data>
+  <data name="Crypto.KeySource" xml:space="preserve">
+    <value>కీ మూలం</value>
+  </data>
+  <data name="Crypto.Legacy" xml:space="preserve">
+    <value>పాత అల్గారిథమ్.</value>
+  </data>
+  <data name="Crypto.NonceLength" xml:space="preserve">
+    <value>నాన్స్ 8–128 బైట్లు ఉండాలి.</value>
+  </data>
+  <data name="Crypto.Original" xml:space="preserve">
+    <value>అసలు పారామీటర్లు ఇవ్వండి. GCM ట్యాగ్ ఎన్‌క్రిప్ట్ చేసిన పాఠ్యం నుంచి వేరుగా ఉంటుంది.</value>
+  </data>
+  <data name="Crypto.Output" xml:space="preserve">
+    <value>ఎన్‌క్రిప్ట్ చేసిన పాఠ్య రూపం</value>
+  </data>
+  <data name="Crypto.Padding" xml:space="preserve">
+    <value>CBC ప్యాడింగ్</value>
+  </data>
+  <data name="Crypto.Password" xml:space="preserve">
+    <value>పాస్‌వర్డ్ (PBKDF2)</value>
+  </data>
+  <data name="Crypto.Range" xml:space="preserve">
+    <value>ఎన్‌క్రిప్ట్ లేదా డీక్రిప్ట్ చేయడానికి వరుసగా ఉన్న పాఠ్యాన్ని ఎంచుకోండి.</value>
+  </data>
+  <data name="Crypto.RawKey" xml:space="preserve">
+    <value>ముడి కీ</value>
+  </data>
+  <data name="Crypto.Salt" xml:space="preserve">
+    <value>PBKDF2 సాల్ట్ (హెక్స్)</value>
+  </data>
+  <data name="Crypto.SaltLength" xml:space="preserve">
+    <value>సాల్ట్ 8–1024 బైట్లు ఉండాలి.</value>
+  </data>
+  <data name="Crypto.Secret" xml:space="preserve">
+    <value>కీ లేదా పాస్‌వర్డ్ ఇవ్వండి.</value>
+  </data>
+  <data name="Crypto.Tag" xml:space="preserve">
+    <value>GCM ప్రామాణీకరణ ట్యాగ్ (హెక్స్)</value>
+  </data>
+  <data name="Crypto.TagBits" xml:space="preserve">
+    <value>GCM ట్యాగ్ పొడవు (బిట్లు)</value>
+  </data>
+  <data name="Crypto.TagLength" xml:space="preserve">
+    <value>ప్రామాణీకరణ ట్యాగ్ {0} బైట్లు ఉండాలి.</value>
+  </data>
+  <data name="Crypto.TripleLength" xml:space="preserve">
+    <value>ఎంచుకున్న అల్గారిథమ్‌కు {0} బైట్ల కీ అవసరం (రెండు కీల 3DES కోసం 16 బైట్ల కీ కూడా వాడవచ్చు).</value>
+  </data>
+  <data name="Crypto.Unsupported" xml:space="preserve">
+    <value>మద్దతున్న అల్గారిథమ్ ఎంచుకోండి.</value>
+  </data>
+  <data name="Edit.Copy" xml:space="preserve">
+    <value>కాపీ చేయి</value>
+  </data>
+  <data name="Edit.Cut" xml:space="preserve">
+    <value>కత్తిరించు</value>
+  </data>
+  <data name="Edit.Indent" xml:space="preserve">
+    <value>ఎంచుకున్న పంక్తుల ఇండెంట్ పెంచు</value>
+  </data>
+  <data name="Edit.Paste" xml:space="preserve">
+    <value>అతికించు</value>
+  </data>
+  <data name="Edit.Redo" xml:space="preserve">
+    <value>మళ్లీ చేయి</value>
+  </data>
+  <data name="Edit.SelectAll" xml:space="preserve">
+    <value>అన్నీ ఎంచుకో</value>
+  </data>
+  <data name="Edit.Undo" xml:space="preserve">
+    <value>చర్యను రద్దు చేయి</value>
+  </data>
+  <data name="Edit.Unindent" xml:space="preserve">
+    <value>ఎంచుకున్న పంక్తుల ఇండెంట్ తగ్గించు</value>
+  </data>
+  <data name="Embedded.Loader" xml:space="preserve">
+    <value>వెలికితీసిన WebView2 లోడర్‌ను ధృవీకరించలేకపోయాం.</value>
+  </data>
+  <data name="Embedded.Missing" xml:space="preserve">
+    <value>పొందుపరిచిన వనరు లేదు</value>
+  </data>
+  <data name="Encoding.Change" xml:space="preserve">
+    <value>ఎన్‌కోడింగ్ మార్చు…</value>
+  </data>
+  <data name="Encoding.Changed" xml:space="preserve">
+    <value>పత్రం మారింది. ఎన్‌కోడింగ్ మళ్లీ తనిఖీ చేయండి.</value>
+  </data>
+  <data name="Encoding.Check" xml:space="preserve">
+    <value>సేవ్ చేసే ఎన్‌కోడింగ్ తనిఖీ చేయి</value>
+  </data>
+  <data name="Encoding.Choice" xml:space="preserve">
+    <value>ఎన్‌కోడింగ్ పేరు లేదా Windows కోడ్ పేజీ</value>
+  </data>
+  <data name="Encoding.Edit" xml:space="preserve">
+    <value>పాఠ్యాన్ని సవరించండి లేదా “సాధనాలు → ఎన్‌కోడింగ్ మార్చు” ద్వారా మరో ఎన్‌కోడింగ్‌ను ఎంచుకోండి.</value>
+  </data>
+  <data name="Encoding.First" xml:space="preserve">
+    <value>మొదటి {0:N0} ఫలితాలు చూపుతున్నాం.</value>
+  </data>
+  <data name="Encoding.Go" xml:space="preserve">
+    <value>అక్షరానికి వెళ్లు</value>
+  </data>
+  <data name="Encoding.NotSaved" xml:space="preserve">
+    <value>ఫైల్ సేవ్ కాలేదు.</value>
+  </data>
+  <data name="Encoding.ReloadChanged" xml:space="preserve">
+    <value>మళ్లీ లోడ్ చేసేటప్పుడు పాఠ్యం మారింది.</value>
+  </data>
+  <data name="Encoding.Reopen" xml:space="preserve">
+    <value>ఎన్‌కోడింగ్‌తో మళ్లీ తెరువు</value>
+  </data>
+  <data name="Encoding.Save" xml:space="preserve">
+    <value>సేవ్ చేసే ఎన్‌కోడింగ్ మార్చు</value>
+  </data>
+  <data name="Encoding.Still" xml:space="preserve">
+    <value>సేవ్ చేసే ఎన్‌కోడింగ్ ఇప్పటికీ {0}.</value>
+  </data>
+  <data name="Encoding.Supported" xml:space="preserve">
+    <value>{0} ద్వారా ఈ పత్రంలోని అక్షరాలన్నింటినీ ఎన్‌కోడ్ చేయవచ్చు.</value>
+  </data>
+  <data name="Encoding.Unsupported" xml:space="preserve">
+    <value>{0} మద్దతివ్వని అక్షరాలు: {1:N0}</value>
+  </data>
+  <data name="Encoding.UnsupportedLabel" xml:space="preserve">
+    <value>మద్దతు లేని అక్షరాలు</value>
+  </data>
+  <data name="Ending.Change" xml:space="preserve">
+    <value>పంక్తి ముగింపులు మార్చు</value>
+  </data>
+  <data name="Ending.Mixed" xml:space="preserve">
+    <value>మిశ్రమం</value>
+  </data>
+  <data name="Explorer.Add" xml:space="preserve">
+    <value>Explorer ఆదేశాన్ని చేర్చు లేదా నవీకరించు</value>
+  </data>
+  <data name="Explorer.EditWith" xml:space="preserve">
+    <value>{0} తో సవరించు</value>
+  </data>
+  <data name="Explorer.Remove" xml:space="preserve">
+    <value>Explorer ఆదేశం తీసివేయి</value>
+  </data>
+  <data name="Export.Action" xml:space="preserve">
+    <value>{0} ఎగుమతి చేయి…</value>
+  </data>
+  <data name="Export.Files" xml:space="preserve">
+    <value>{0} ఫైళ్లు</value>
+  </data>
+  <data name="File.All" xml:space="preserve">
+    <value>అన్ని ఫైళ్లు</value>
+  </data>
+  <data name="File.Busy" xml:space="preserve">
+    <value>పత్రం చదవడానికి మాత్రమే లేదా వాడుకలో ఉంది.</value>
+  </data>
+  <data name="File.ChangedTail" xml:space="preserve">
+    <value>పత్రం మారింది. అనుసరణ మోడ్ మళ్లీ ఆన్ చేయండి.</value>
+  </data>
+  <data name="File.ClearHistory" xml:space="preserve">
+    <value>చరిత్ర తుడిచివేయి</value>
+  </data>
+  <data name="File.Destination" xml:space="preserve">
+    <value>గమ్యం మారింది. మరో గమ్యాన్ని ఎంచుకోండి లేదా ఫైల్ మళ్లీ లోడ్ చేయండి.</value>
+  </data>
+  <data name="File.Directory" xml:space="preserve">
+    <value>ఫైల్ ఉన్న ఫోల్డర్ తెరువు</value>
+  </data>
+  <data name="File.Discard" xml:space="preserve">
+    <value>సేవ్ చేయని మార్పులు పోతాయి.</value>
+  </data>
+  <data name="File.Duplicate" xml:space="preserve">
+    <value>ఫైల్ ఇప్పటికే మరో ట్యాబ్‌లో తెరిచి ఉంది.</value>
+  </data>
+  <data name="File.Exit" xml:space="preserve">
+    <value>నిష్క్రమించు</value>
+  </data>
+  <data name="File.Explorer" xml:space="preserve">
+    <value>Explorer అనుసంధానం</value>
+  </data>
+  <data name="File.External" xml:space="preserve">
+    <value>బయటి మార్పు</value>
+  </data>
+  <data name="File.Folder" xml:space="preserve">
+    <value>ఫోల్డర్ తెరువు…</value>
+  </data>
+  <data name="File.Max" xml:space="preserve">
+    <value>పాఠ్యం పరిమాణం ఎడిటర్ నిర్వహించగల పరిమితిని మించింది.</value>
+  </data>
+  <data name="File.Monitor" xml:space="preserve">
+    <value>ఫైల్ పర్యవేక్షణ</value>
+  </data>
+  <data name="File.New" xml:space="preserve">
+    <value>కొత్తది</value>
+  </data>
+  <data name="File.NotOpen" xml:space="preserve">
+    <value>తెరిచిన పత్రాలు కాకుండా వేరే గమ్యాన్ని ఎంచుకోండి.</value>
+  </data>
+  <data name="File.Open" xml:space="preserve">
+    <value>తెరువు…</value>
+  </data>
+  <data name="File.Overwrite" xml:space="preserve">
+    <value>డిస్క్‌లో ఫైల్ మారింది. దానిపై ఎడిటర్‌లోని విషయాన్ని రాయాలా?</value>
+  </data>
+  <data name="File.Path" xml:space="preserve">
+    <value>ఫైల్ మార్గం కాపీ చేయి</value>
+  </data>
+  <data name="File.ReadOnly" xml:space="preserve">
+    <value>చదవడానికి మాత్రమే ఉన్న ఈ ఫైల్‌కు మరో గమ్యాన్ని ఎంచుకోండి.</value>
+  </data>
+  <data name="File.Recent" xml:space="preserve">
+    <value>ఇటీవలి ఫైళ్లు</value>
+  </data>
+  <data name="File.RecentError" xml:space="preserve">
+    <value>ఫైల్ తెరుచుకుంది కానీ ఇటీవలి ఫైళ్ల జాబితాను సేవ్ చేయలేకపోయాం.</value>
+  </data>
+  <data name="File.Recreate" xml:space="preserve">
+    <value>ఫైల్ తొలగించబడింది. మళ్లీ సృష్టించాలా?</value>
+  </data>
+  <data name="File.Reload" xml:space="preserve">
+    <value>డిస్క్‌లో {0} మారింది. మళ్లీ లోడ్ చేయాలా?</value>
+  </data>
+  <data name="File.Removed" xml:space="preserve">
+    <value>{0} తొలగించబడింది. అందులోని పాఠ్యం ఇంకా తెరిచి ఉంది.</value>
+  </data>
+  <data name="File.Save" xml:space="preserve">
+    <value>సేవ్ చేయి</value>
+  </data>
+  <data name="File.SaveAs" xml:space="preserve">
+    <value>వేరే పేరుతో సేవ్ చేయి…</value>
+  </data>
+  <data name="File.SaveBeforeTail" xml:space="preserve">
+    <value>అనుసరణ మోడ్ ఆన్ చేసే ముందు ఫైల్ సేవ్ చేయండి లేదా తెరవండి.</value>
+  </data>
+  <data name="File.SaveChanges" xml:space="preserve">
+    <value>{0}లో చేసిన మార్పులను సేవ్ చేయాలా?</value>
+  </data>
+  <data name="File.SaveFirst" xml:space="preserve">
+    <value>ముందు పత్రం సేవ్ చేయండి.</value>
+  </data>
+  <data name="File.Tail" xml:space="preserve">
+    <value>అనుసరణ మోడ్</value>
+  </data>
+  <data name="File.Untitled" xml:space="preserve">
+    <value>పేరు లేనిది {0}</value>
+  </data>
+  <data name="File.Window" xml:space="preserve">
+    <value>కొత్త విండో</value>
+  </data>
+  <data name="Language.Menu" xml:space="preserve">
+    <value>భాష</value>
+  </data>
+  <data name="Language.System" xml:space="preserve">
+    <value>Windows భాష వాడు</value>
+  </data>
+  <data name="Markdown.Copy" xml:space="preserve">
+    <value>ప్రదర్శించిన పాఠ్యాన్ని ఫార్మాట్‌తో కాపీ చేయి</value>
+  </data>
+  <data name="Markdown.Empty" xml:space="preserve">
+    <value>Markdown శీర్షికలు కనబడలేదు.</value>
+  </data>
+  <data name="Markdown.Heading" xml:space="preserve">
+    <value>శీర్షిక</value>
+  </data>
+  <data name="Markdown.Headings" xml:space="preserve">
+    <value>Markdown శీర్షికలు</value>
+  </data>
+  <data name="Markdown.Preview" xml:space="preserve">
+    <value>Markdown ప్రివ్యూ</value>
+  </data>
+  <data name="Markdown.Titles" xml:space="preserve">
+    <value>శీర్షికలు</value>
+  </data>
+  <data name="Menu.Edit" xml:space="preserve">
+    <value>సవరణ</value>
+  </data>
+  <data name="Menu.File" xml:space="preserve">
+    <value>ఫైల్</value>
+  </data>
+  <data name="Menu.Help" xml:space="preserve">
+    <value>సహాయం</value>
+  </data>
+  <data name="Menu.Search" xml:space="preserve">
+    <value>శోధన</value>
+  </data>
+  <data name="Menu.Tools" xml:space="preserve">
+    <value>సాధనాలు</value>
+  </data>
+  <data name="Menu.View" xml:space="preserve">
+    <value>వీక్షణ</value>
+  </data>
+  <data name="Open.InvalidRequest" xml:space="preserve">
+    <value>తెరవాలనే అభ్యర్థన చెల్లదు.</value>
+  </data>
+  <data name="Open.RequestRejected" xml:space="preserve">
+    <value>నడుస్తున్న ఎడిటర్ తెరవాలనే అభ్యర్థనను అంగీకరించలేదు.</value>
+  </data>
+  <data name="Preview.Changed" xml:space="preserve">
+    <value>రెండరింగ్ సమయంలో పాఠ్యం మారింది. మళ్లీ ఎగుమతి చేయండి.</value>
+  </data>
+  <data name="Preview.Close" xml:space="preserve">
+    <value>ప్రివ్యూ మూసివేయి</value>
+  </data>
+  <data name="Preview.Diagram" xml:space="preserve">
+    <value>Mermaid రేఖాచిత్రం</value>
+  </data>
+  <data name="Preview.Disabled" xml:space="preserve">
+    <value>రేఖాచిత్ర అమరిక, పరస్పర చర్యలు నిలిపివేశారు.</value>
+  </data>
+  <data name="Preview.Invalid" xml:space="preserve">
+    <value>రేఖాచిత్రం వాక్యనిర్మాణం చెల్లదు.</value>
+  </data>
+  <data name="Preview.Load" xml:space="preserve">
+    <value>ప్రివ్యూ లోడ్ అవుతోంది…</value>
+  </data>
+  <data name="Preview.MermaidLoad" xml:space="preserve">
+    <value>జత చేసిన Mermaid లైబ్రరీ లోడ్ కాలేదు.</value>
+  </data>
+  <data name="Preview.Pdf" xml:space="preserve">
+    <value>PDF ఎగుమతి విఫలమైంది.</value>
+  </data>
+  <data name="Preview.Rendering" xml:space="preserve">
+    <value>రెండరింగ్ జరుగుతోంది…</value>
+  </data>
+  <data name="Preview.Stopped" xml:space="preserve">
+    <value>Markdown రెండరర్ ఆగింది. ప్రివ్యూ మళ్లీ తెరవండి.</value>
+  </data>
+  <data name="Preview.Timeout" xml:space="preserve">
+    <value>Markdown రెండరర్ సమయం ముగిసింది. ప్రివ్యూ మూసి మళ్లీ తెరవండి.</value>
+  </data>
+  <data name="Preview.Unavailable" xml:space="preserve">
+    <value>ప్రివ్యూ అందుబాటులో లేదు</value>
+  </data>
+  <data name="Print.Action" xml:space="preserve">
+    <value>ముద్రించు…</value>
+  </data>
+  <data name="Print.Preview" xml:space="preserve">
+    <value>ముద్రణ ప్రివ్యూ</value>
+  </data>
+  <data name="Search.Advanced" xml:space="preserve">
+    <value>అధునాతన శోధన…</value>
+  </data>
+  <data name="Search.All" xml:space="preserve">
+    <value>అన్నీ మార్చు</value>
+  </data>
+  <data name="Search.Case" xml:space="preserve">
+    <value>పెద్ద, చిన్న అక్షరాల తేడా చూడు</value>
+  </data>
+  <data name="Search.Changed" xml:space="preserve">
+    <value>పత్రం మారింది. మళ్లీ వెతకండి.</value>
+  </data>
+  <data name="Search.Confirm" xml:space="preserve">
+    <value>అన్ని సరిపోలికలు మార్చాలా? సరిపోలికలు: {0:N0} · పత్రాలు: {1:N0}</value>
+  </data>
+  <data name="Search.Count" xml:space="preserve">
+    <value>లెక్కించు</value>
+  </data>
+  <data name="Search.Current" xml:space="preserve">
+    <value>ప్రస్తుత పత్రం</value>
+  </data>
+  <data name="Search.Empty" xml:space="preserve">
+    <value>సరిపోలికలు లేవు</value>
+  </data>
+  <data name="Search.Find" xml:space="preserve">
+    <value>వెతుకు</value>
+  </data>
+  <data name="Search.FindAll" xml:space="preserve">
+    <value>అన్నీ వెతుకు</value>
+  </data>
+  <data name="Search.Folder" xml:space="preserve">
+    <value>ఇప్పటికే ఉన్న ఫోల్డర్‌ను ఎంచుకోండి.</value>
+  </data>
+  <data name="Search.GoTo" xml:space="preserve">
+    <value>పంక్తి, నిలువు వరుసకు వెళ్లు…</value>
+  </data>
+  <data name="Search.InFolder" xml:space="preserve">
+    <value>ఫోల్డర్‌లో వెతుకు…</value>
+  </data>
+  <data name="Search.InvalidPosition" xml:space="preserve">
+    <value>ఈ పత్రంలోని పంక్తి, నిలువు వరుస ఇవ్వండి.</value>
+  </data>
+  <data name="Search.Limit" xml:space="preserve">
+    <value>మొదటి {0:N0} ఫలితాలు మాత్రమే చూపుతాం.</value>
+  </data>
+  <data name="Search.LineColumn" xml:space="preserve">
+    <value>పంక్తి, నిలువు వరుస</value>
+  </data>
+  <data name="Search.Matches.one" xml:space="preserve">
+    <value>{0:N0} సరిపోలిక</value>
+  </data>
+  <data name="Search.Matches.other" xml:space="preserve">
+    <value>{0:N0} సరిపోలికలు</value>
+  </data>
+  <data name="Search.Next" xml:space="preserve">
+    <value>తదుపరిది వెతుకు</value>
+  </data>
+  <data name="Search.Open" xml:space="preserve">
+    <value>తెరిచిన పత్రాలన్నీ</value>
+  </data>
+  <data name="Search.Previous" xml:space="preserve">
+    <value>మునుపటిది వెతుకు</value>
+  </data>
+  <data name="Search.ReadOnly" xml:space="preserve">
+    <value>ఫోల్డర్ శోధన చదవడానికి మాత్రమే. సరిపోలికలు మార్చడానికి ఫైల్ తెరవండి.</value>
+  </data>
+  <data name="Search.Regex" xml:space="preserve">
+    <value>రెగ్యులర్ ఎక్స్‌ప్రెషన్</value>
+  </data>
+  <data name="Search.Replace" xml:space="preserve">
+    <value>మార్చు</value>
+  </data>
+  <data name="Search.Replaced.one" xml:space="preserve">
+    <value>{0:N0} సరిపోలికను మార్చాం</value>
+  </data>
+  <data name="Search.Replaced.other" xml:space="preserve">
+    <value>{0:N0} సరిపోలికలను మార్చాం</value>
+  </data>
+  <data name="Search.Required" xml:space="preserve">
+    <value>వెతకాల్సిన పాఠ్యం ఇవ్వండి.</value>
+  </data>
+  <data name="Search.Result" xml:space="preserve">
+    <value>ఫలితం మారింది. మళ్లీ వెతకండి.</value>
+  </data>
+  <data name="Search.Scope" xml:space="preserve">
+    <value>వెతికే చోటు</value>
+  </data>
+  <data name="Search.Searching" xml:space="preserve">
+    <value>వెతుకుతున్నాం…</value>
+  </data>
+  <data name="Search.Select" xml:space="preserve">
+    <value>ఈ పరిధికి శోధన తెరవక ముందే పాఠ్యం ఎంచుకోండి.</value>
+  </data>
+  <data name="Search.Selected" xml:space="preserve">
+    <value>ఎంచుకున్న పాఠ్యం ఉన్న చోట్లన్నీ వెతుకు</value>
+  </data>
+  <data name="Search.Selection" xml:space="preserve">
+    <value>ఎంపిక</value>
+  </data>
+  <data name="Search.Skipped" xml:space="preserve">
+    <value>వదిలేసినవి: {0:N0}</value>
+  </data>
+  <data name="Search.Text" xml:space="preserve">
+    <value>పాఠ్యం వెతుకు</value>
+  </data>
+  <data name="Search.Title" xml:space="preserve">
+    <value>వెతికి మార్చు</value>
+  </data>
+  <data name="Search.With" xml:space="preserve">
+    <value>దీనితో మార్చు</value>
+  </data>
+  <data name="Search.Word" xml:space="preserve">
+    <value>మొత్తం పదం</value>
+  </data>
+  <data name="Search.Wrapped" xml:space="preserve">
+    <value>అవతలి చివర నుంచి కొనసాగుతోంది</value>
+  </data>
+  <data name="Settings.Busy" xml:space="preserve">
+    <value>సెట్టింగుల ఫైల్ వాడుకలో ఉంది.</value>
+  </data>
+  <data name="Settings.Font" xml:space="preserve">
+    <value>ఫాంట్ కుటుంబం</value>
+  </data>
+  <data name="Settings.Invalid" xml:space="preserve">
+    <value>ఫాంట్, 6–72 పాయింట్ల పరిమాణం, 1–16 ట్యాబ్ వెడల్పు ఎంచుకోండి.</value>
+  </data>
+  <data name="Settings.Size" xml:space="preserve">
+    <value>ఫాంట్ పరిమాణం (పాయింట్లు)</value>
+  </data>
+  <data name="Settings.Tab" xml:space="preserve">
+    <value>ట్యాబ్ వెడల్పు</value>
+  </data>
+  <data name="Settings.Theme" xml:space="preserve">
+    <value>థీమ్</value>
+  </data>
+  <data name="Settings.Title" xml:space="preserve">
+    <value>సెట్టింగులు</value>
+  </data>
+  <data name="Spell.Available" xml:space="preserve">
+    <value>సాదా పాఠ్యం, Markdown కోసం అక్షరదోష తనిఖీ అందుబాటులో ఉంది.</value>
+  </data>
+  <data name="Spell.Install" xml:space="preserve">
+    <value>మీ భాష లేదా ఇంగ్లీష్ (US) కోసం Windows అక్షరదోష నిఘంటువు ఇన్‌స్టాల్ చేయండి.</value>
+  </data>
+  <data name="Stats.Bytes" xml:space="preserve">
+    <value>బైట్లు</value>
+  </data>
+  <data name="Stats.Characters" xml:space="preserve">
+    <value>అక్షరాలు</value>
+  </data>
+  <data name="Stats.Document" xml:space="preserve">
+    <value>పత్ర గణాంకాలు</value>
+  </data>
+  <data name="Stats.Title" xml:space="preserve">
+    <value>గణాంకాలు</value>
+  </data>
+  <data name="Stats.Words" xml:space="preserve">
+    <value>పదాలు</value>
+  </data>
+  <data name="Status.Dirty" xml:space="preserve">
+    <value>{0}, సవరించారు</value>
+  </data>
+  <data name="Status.Modified" xml:space="preserve">
+    <value>సవరించారు</value>
+  </data>
+  <data name="Status.Position" xml:space="preserve">
+    <value>పంక్తి {0}, నిలువు వరుస {1}</value>
+  </data>
+  <data name="Status.ReadOnly" xml:space="preserve">
+    <value>చదవడానికి మాత్రమే</value>
+  </data>
+  <data name="Status.Saved" xml:space="preserve">
+    <value>సేవ్ అయింది</value>
+  </data>
+  <data name="Status.Selected" xml:space="preserve">
+    <value>ఎంచుకున్నవి: {0:N0}</value>
+  </data>
+  <data name="Status.Tail" xml:space="preserve">
+    <value>అనుసరణ</value>
+  </data>
+  <data name="Tabs.All" xml:space="preserve">
+    <value>తెరిచిన ఫైళ్లన్నీ</value>
+  </data>
+  <data name="Tabs.Close" xml:space="preserve">
+    <value>ట్యాబ్ మూసివేయి</value>
+  </data>
+  <data name="Tabs.CloseAll" xml:space="preserve">
+    <value>అన్ని ట్యాబ్‌లు మూసివేయి</value>
+  </data>
+  <data name="Tabs.Left" xml:space="preserve">
+    <value>ట్యాబ్‌లను ఎడమకు జరుపు</value>
+  </data>
+  <data name="Tabs.New" xml:space="preserve">
+    <value>కొత్త ఫైల్</value>
+  </data>
+  <data name="Tabs.Others" xml:space="preserve">
+    <value>ఇతర ట్యాబ్‌లు మూసివేయి</value>
+  </data>
+  <data name="Tabs.Right" xml:space="preserve">
+    <value>ట్యాబ్‌లను కుడికి జరుపు</value>
+  </data>
+  <data name="Theme.Air" xml:space="preserve">
+    <value>గాలి</value>
+  </data>
+  <data name="Theme.Autumn" xml:space="preserve">
+    <value>శరదృతువు</value>
+  </data>
+  <data name="Theme.BlackWhite" xml:space="preserve">
+    <value>నలుపు తెలుపు</value>
+  </data>
+  <data name="Theme.Christmas" xml:space="preserve">
+    <value>క్రిస్మస్</value>
+  </data>
+  <data name="Theme.City" xml:space="preserve">
+    <value>నగరం</value>
+  </data>
+  <data name="Theme.Classic" xml:space="preserve">
+    <value>సంప్రదాయం</value>
+  </data>
+  <data name="Theme.Countryside" xml:space="preserve">
+    <value>పల్లె</value>
+  </data>
+  <data name="Theme.DOSBlue" xml:space="preserve">
+    <value>DOS నీలం</value>
+  </data>
+  <data name="Theme.Dark" xml:space="preserve">
+    <value>ముదురు</value>
+  </data>
+  <data name="Theme.Desert" xml:space="preserve">
+    <value>ఎడారి</value>
+  </data>
+  <data name="Theme.Earth" xml:space="preserve">
+    <value>భూమి</value>
+  </data>
+  <data name="Theme.Easter" xml:space="preserve">
+    <value>ఈస్టర్</value>
+  </data>
+  <data name="Theme.Elements" xml:space="preserve">
+    <value>మూలకాలు</value>
+  </data>
+  <data name="Theme.Fire" xml:space="preserve">
+    <value>నిప్పు</value>
+  </data>
+  <data name="Theme.Forest" xml:space="preserve">
+    <value>అడవి</value>
+  </data>
+  <data name="Theme.GreenPhosphor" xml:space="preserve">
+    <value>ఆకుపచ్చ ఫాస్ఫర్</value>
+  </data>
+  <data name="Theme.Halloween" xml:space="preserve">
+    <value>హాలోవీన్</value>
+  </data>
+  <data name="Theme.Holidays" xml:space="preserve">
+    <value>పండుగలు</value>
+  </data>
+  <data name="Theme.Light" xml:space="preserve">
+    <value>లేత</value>
+  </data>
+  <data name="Theme.Midnight" xml:space="preserve">
+    <value>అర్ధరాత్రి</value>
+  </data>
+  <data name="Theme.Mountain" xml:space="preserve">
+    <value>పర్వతం</value>
+  </data>
+  <data name="Theme.NewYear" xml:space="preserve">
+    <value>కొత్త సంవత్సరం</value>
+  </data>
+  <data name="Theme.Places" xml:space="preserve">
+    <value>ప్రదేశాలు</value>
+  </data>
+  <data name="Theme.SaintValentine" xml:space="preserve">
+    <value>ప్రేమికుల రోజు</value>
+  </data>
+  <data name="Theme.Sea" xml:space="preserve">
+    <value>సముద్రం</value>
+  </data>
+  <data name="Theme.Seasons" xml:space="preserve">
+    <value>రుతువులు</value>
+  </data>
+  <data name="Theme.Sepia" xml:space="preserve">
+    <value>సెపియా</value>
+  </data>
+  <data name="Theme.Spring" xml:space="preserve">
+    <value>వసంతం</value>
+  </data>
+  <data name="Theme.Summer" xml:space="preserve">
+    <value>వేసవి</value>
+  </data>
+  <data name="Theme.Title" xml:space="preserve">
+    <value>రంగుల థీమ్</value>
+  </data>
+  <data name="Theme.Water" xml:space="preserve">
+    <value>నీరు</value>
+  </data>
+  <data name="Theme.Winter" xml:space="preserve">
+    <value>శీతాకాలం</value>
+  </data>
+  <data name="Transform.Addprefix" xml:space="preserve">
+    <value>ముందు చేర్చు</value>
+  </data>
+  <data name="Transform.Addsuffix" xml:space="preserve">
+    <value>చివర చేర్చు</value>
+  </data>
+  <data name="Transform.Base64decode" xml:space="preserve">
+    <value>Base64 డీకోడ్ చేయి</value>
+  </data>
+  <data name="Transform.Base64encode" xml:space="preserve">
+    <value>Base64 ఎన్‌కోడ్ చేయి</value>
+  </data>
+  <data name="Transform.Changed" xml:space="preserve">
+    <value>పత్రం మారింది. మళ్లీ రూపాంతరం చేయండి.</value>
+  </data>
+  <data name="Transform.Depth" xml:space="preserve">
+    <value>JSON నెస్టింగ్ 512 స్థాయిలను మించింది.</value>
+  </data>
+  <data name="Transform.Encode" xml:space="preserve">
+    <value>ఎన్‌కోడింగ్, డీకోడింగ్</value>
+  </data>
+  <data name="Transform.Escape" xml:space="preserve">
+    <value>శాతం ఎస్కేప్ చెల్లదు.</value>
+  </data>
+  <data name="Transform.EscapeJSONstring" xml:space="preserve">
+    <value>JSON స్ట్రింగ్‌కు ఎస్కేప్ చేర్చు</value>
+  </data>
+  <data name="Transform.FormatJSON" xml:space="preserve">
+    <value>JSON ఫార్మాట్ చేయి</value>
+  </data>
+  <data name="Transform.FormatXML" xml:space="preserve">
+    <value>XML ఫార్మాట్ చేయి</value>
+  </data>
+  <data name="Transform.Invalid" xml:space="preserve">
+    <value>{0}వ అక్షరం వద్ద JSON చెల్లదు.</value>
+  </data>
+  <data name="Transform.Lines" xml:space="preserve">
+    <value>పంక్తులు</value>
+  </data>
+  <data name="Transform.Lowercase" xml:space="preserve">
+    <value>చిన్న అక్షరాలు</value>
+  </data>
+  <data name="Transform.MinifyJSON" xml:space="preserve">
+    <value>JSON కుదించు</value>
+  </data>
+  <data name="Transform.MinifyXML" xml:space="preserve">
+    <value>XML కుదించు</value>
+  </data>
+  <data name="Transform.Quoted" xml:space="preserve">
+    <value>కొటేషన్ గుర్తుల్లోని JSON స్ట్రింగ్ ఎంచుకోండి.</value>
+  </data>
+  <data name="Transform.Removeduplicatelines" xml:space="preserve">
+    <value>నకలు పంక్తులు తీసివేయి</value>
+  </data>
+  <data name="Transform.Removeemptylines" xml:space="preserve">
+    <value>ఖాళీ పంక్తులు తీసివేయి</value>
+  </data>
+  <data name="Transform.Removeprefix" xml:space="preserve">
+    <value>ముందు భాగం తీసివేయి</value>
+  </data>
+  <data name="Transform.Removesuffix" xml:space="preserve">
+    <value>చివరి భాగం తీసివేయి</value>
+  </data>
+  <data name="Transform.Sortascending" xml:space="preserve">
+    <value>ఆరోహణ క్రమం</value>
+  </data>
+  <data name="Transform.Sortdescending" xml:space="preserve">
+    <value>అవరోహణ క్రమం</value>
+  </data>
+  <data name="Transform.Spacestotabs" xml:space="preserve">
+    <value>స్పేస్‌లను ట్యాబ్‌లుగా మార్చు</value>
+  </data>
+  <data name="Transform.Structured" xml:space="preserve">
+    <value>JSON మరియు XML</value>
+  </data>
+  <data name="Transform.Tabstospaces" xml:space="preserve">
+    <value>ట్యాబ్‌లను స్పేస్‌లుగా మార్చు</value>
+  </data>
+  <data name="Transform.Text" xml:space="preserve">
+    <value>పాఠ్యం, ఖాళీలు</value>
+  </data>
+  <data name="Transform.Trimtrailingwhitespace" xml:space="preserve">
+    <value>పంక్తి చివరి ఖాళీలు తీసివేయి</value>
+  </data>
+  <data name="Transform.URLdecode" xml:space="preserve">
+    <value>URL డీకోడ్ చేయి</value>
+  </data>
+  <data name="Transform.URLencode" xml:space="preserve">
+    <value>URL ఎన్‌కోడ్ చేయి</value>
+  </data>
+  <data name="Transform.UnescapeJSONstring" xml:space="preserve">
+    <value>JSON స్ట్రింగ్ ఎస్కేప్ తీసివేయి</value>
+  </data>
+  <data name="Transform.Uppercase" xml:space="preserve">
+    <value>పెద్ద అక్షరాలు</value>
+  </data>
+  <data name="View.Close" xml:space="preserve">
+    <value>ఫోల్డర్ మూసివేయి</value>
+  </data>
+  <data name="View.CloseFolder" xml:space="preserve">
+    <value>ఫోల్డర్ పేన్ మూసివేయి</value>
+  </data>
+  <data name="View.Highlight" xml:space="preserve">
+    <value>ఎంచుకున్న పాఠ్యం హైలైట్ చేయి</value>
+  </data>
+  <data name="View.Horizontal" xml:space="preserve">
+    <value>అడ్డంగా</value>
+  </data>
+  <data name="View.Single" xml:space="preserve">
+    <value>ఒకే పేన్</value>
+  </data>
+  <data name="View.Spell" xml:space="preserve">
+    <value>అక్షరదోషాలు తనిఖీ చేయి</value>
+  </data>
+  <data name="View.Split" xml:space="preserve">
+    <value>ఎడిటర్ విభజించు</value>
+  </data>
+  <data name="View.Vertical" xml:space="preserve">
+    <value>నిలువుగా</value>
+  </data>
+  <data name="View.White" xml:space="preserve">
+    <value>ఖాళీలు చూపు</value>
+  </data>
+  <data name="View.Wrap" xml:space="preserve">
+    <value>పదాల వద్ద పంక్తి మడత</value>
+  </data>
+</root>

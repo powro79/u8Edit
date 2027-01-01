@@ -36,7 +36,7 @@ Get-AppxPackage -Name 'LocalTest.U8Edit' | Remove-AppxPackage
 
 ## Prepare the privacy policy
 
-Review the [privacy policy](../PRIVACY.md) and publish it at a public URL. For example, after it is on the public main branch, check `https://github.com/powro79/u8Edit/blob/main/PRIVACY.md` while signed out. Enter the working URL in Partner Center. [Microsoft Store policy 10.5](https://learn.microsoft.com/en-us/windows/apps/publish/store-policies#105-personal-information) requires a policy for desktop apps.
+The [public privacy URL](https://powro79.github.io/privacy-policies/u8edit/) is already in use. Review the [English source](../PRIVACY.md) and [localized drafts](../publication/privacy/) with a qualified reviewer before changing the hosted policy. Preserve the existing URL and its language anchors. See [Microsoft Store policy 10.5](https://learn.microsoft.com/en-us/windows/apps/publish/store-policies#105-personal-information).
 
 ## Build for Partner Center
 
@@ -62,4 +62,4 @@ If the reserved name differs from **u8Edit**, also pass `-DisplayName '<reserved
 
 Upload the matching `*-Submission.msix` from `bin\Store\Submission`. Keep `LocalTest` for development only. Microsoft signs the Store package. A separate setup executable and a paid signing certificate are unnecessary for this channel.
 
-Use the [listing draft and certification notes](Listing.md). Review pricing, markets, age ratings, support and privacy disclosures, and encryption declarations in Partner Center. Run the Windows App Certification Kit against the installed build and review [Microsoft's readiness checklist](https://learn.microsoft.com/en-us/windows/apps/publish/store-readiness-checklist) before submitting.
+Consult the [localized listings and language exceptions](../publication/README.md) and [private certification notes](Listing.md). Local test packages exercise all 53 languages. Submission builds omit Windows resource qualifiers flagged for review or unsupported by the Store. All 53 editor catalogs remain embedded. Review pricing, markets, age ratings, support and privacy disclosures, and encryption declarations in Partner Center. Run the Windows App Certification Kit against the installed build and review [Microsoft's readiness checklist](https://learn.microsoft.com/en-us/windows/apps/publish/store-readiness-checklist) before submitting.

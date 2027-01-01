@@ -1,0 +1,8 @@
+{
+  "processing": "Abu sistemai „Windows“ skirti „u8Edit“ leidimai veikia be paskyros, reklamos ar integruotos analizės. Leidėjui nesiunčiami dokumentai, nuostatos ar paskiausių failų keliai. „u8Edit“ skaito atvertus dokumentus, naršomų ar ieškomų aplankų failus ir vietinius vaizdus. Lyginama, konvertuojama ir šifruojama kompiuteryje.",
+  "files": "„{explorer}“ perduoda kelius vietoje. Šalia pasirinkto failo gali atsirasti laikinas failas. Galioja serverio ar sinchronizavimo nuostatos. Spausdinimą tvarko „Windows“. Programos, retrospektyva ir sinchronizavimas gali pasiekti iškarpinę.",
+  "preview": "„WebView2“ naudoja laikiną privatų profilį, kurį rengyklė bando pašalinti uždarius vaizdavimo modulį. Peržiūra blokuoja išorinius išteklius. Eksporte gali būti vietinių vaizdų. Šifravimas nepašalina kopijų iš veiksmų istorijos, iškarpinės ar atsarginių kopijų.",
+  "preferences": "„Windows“ teisės saugo skaitomą XML failą su kalba, šriftu, tema, tabuliacijos pločiu ir iki 20 kelių, kuriuose gali būti naudotojo vardas. Nešiojamasis leidimas gali importuoti senas nuostatas šalia programos.",
+  "control": "„Store“ leidimas gali vieną kartą importuoti nešiojamojo leidimo nuostatas ir kelius. Tada kiekvienas leidimas saugo atskirą kopiją. Norėdami išvalyti sąrašą, rinkitės {recent} → {clear}. Norėdami atkurti pradines nuostatas, užverkite rengyklę ir pašalinkite atitinkamo leidimo nuostatų failą. Dokumentai išlieka.",
+  "services": "„Windows“, „Store“ ir „WebView2“ tvarko naujinimus ir diagnostiką pagal „Microsoft“ nuostatas. {about} saitai atveria naršyklę ar paštą. Rašant į {contact} gavėjas mato adresą ir laišką. Nesiųskite neskelbtinų duomenų."
+}

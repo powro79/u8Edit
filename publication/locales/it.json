@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Mantieni la codifica e i terminatori di riga originali. Trova i caratteri incompatibili e visualizza l’anteprima Markdown mentre scrivi.",
+  "description": [
+    "Che cosa succede agli accenti quando salvi? u8Edit conta i caratteri incompatibili con la codifica scelta. Per i primi 2.000 mostra la riga, la colonna, il punto di codice e il nome Unicode, se assegnato.",
+    "Affianca al testo l’anteprima Markdown con i diagrammi Mermaid. Confronta due revisioni, cerca in una cartella con le espressioni regolari o segui un log in tempo reale.",
+    "In Windows 11 fai clic con il pulsante destro sui file e scegli «{explorer}». Non serve un account. Anteprima ed esportazione Markdown richiedono Microsoft Edge WebView2 Runtime."
+  ],
+  "features": {
+    "save": "Mantieni la codifica e i terminatori di riga",
+    "encoding": "Vai ai caratteri incompatibili",
+    "markdown": "Visualizza Markdown e Mermaid ed esporta in HTML o PDF",
+    "search": "Cerca e sostituisci con espressioni regolari nei file aperti",
+    "views": "Confronta versioni o dividi la vista",
+    "inspect": "Esamina caratteri Unicode e segui i log"
+  },
+  "keywords": [
+    "editor di testo",
+    "espressioni regolari",
+    "lettore di log",
+    "confronto file",
+    "codifica",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "Anteprima Markdown accanto al testo",
+    "encoding": "Caratteri incompatibili",
+    "compare": "Righe aggiunte e rimosse",
+    "regex": "Corrispondenze prima della sostituzione",
+    "split": "Due parti dello stesso file JSON",
+    "dark": "Anteprima con tema scuro"
+  },
+  "web": {
+    "slogan": "Ogni carattere conta.",
+    "free": "Gratis per Windows 10 e 11",
+    "store": "Scarica da Microsoft Store",
+    "enlarge": "Ingrandisci",
+    "whatsNew": "Novità della versione {version}",
+    "features": "Funzionalità",
+    "privacy": "Privacy",
+    "contact": "Contatti",
+    "source": "Codice sorgente",
+    "explore": "Scopri l’editor"
+  }
+}

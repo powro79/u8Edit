@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Bewerk tekst met behoud van de codering en regeleinden. Spoor niet-ondersteunde tekens op, doorzoek bestanden en bekijk Markdown terwijl je schrijft.",
+  "description": [
+    "Blijven alle tekens behouden als je het bestand opslaat? u8Edit controleert het document op tekens die niet in de gekozen codering passen en brengt je naar de juiste plek. Bekijk het regelnummer, de kolom, het codepunt en de eventuele Unicode-naam voordat je iets wijzigt.",
+    "Schrijf Markdown met een livevoorbeeld naast de tekst, inclusief Mermaid-diagrammen. Vergelijk twee versies, doorzoek een map met een reguliere expressie of volg een logbestand terwijl er regels bijkomen. Splits de weergave om twee delen van hetzelfde bestand tegelijk te zien.",
+    "Klik in Windows 11 met de rechtermuisknop op een of meer bestanden en kies ‘{explorer}’. Je hebt geen account nodig. Voor het weergeven en exporteren van Markdown is de Microsoft Edge WebView2 Runtime vereist."
+  ],
+  "features": {
+    "save": "Behoud de oorspronkelijke codering en regeleinden bij het opslaan.",
+    "encoding": "Spoor niet-ondersteunde tekens op en ga direct naar hun positie.",
+    "markdown": "Bekijk Markdown en Mermaid-diagrammen en exporteer naar HTML of PDF.",
+    "search": "Zoek en vervang tekst met reguliere expressies in open documenten.",
+    "views": "Vergelijk versies of bekijk twee delen van hetzelfde document.",
+    "inspect": "Inspecteer Unicode-tekens en volg groeiende logbestanden."
+  },
+  "keywords": [
+    "teksteditor",
+    "Markdown",
+    "Unicode",
+    "reguliere expressies",
+    "logbestanden",
+    "bestanden vergelijken",
+    "tekencodering"
+  ],
+  "captions": {
+    "markdown": "Schrijf Markdown met het voorbeeld naast de tekst.",
+    "encoding": "Vind tekens die niet in de gekozen codering passen.",
+    "compare": "Bekijk toegevoegde en verwijderde regels in twee versies.",
+    "regex": "Controleer de resultaten van een reguliere expressie voordat je tekst vervangt.",
+    "split": "Bekijk twee delen van hetzelfde JSON-bestand tegelijk.",
+    "dark": "Lees Markdown en het livevoorbeeld in de donkere modus."
+  },
+  "web": {
+    "slogan": "Elk teken telt.",
+    "free": "Gratis voor Windows 10 en 11",
+    "store": "Download in de Microsoft Store",
+    "enlarge": "Vergroten",
+    "whatsNew": "Nieuw in {version}",
+    "features": "Functies",
+    "privacy": "Privacy",
+    "contact": "Contact",
+    "source": "Broncode",
+    "explore": "Ontdek de editor"
+  }
+}

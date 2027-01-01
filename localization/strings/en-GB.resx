@@ -1,0 +1,943 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="About.Description" xml:space="preserve">
+    <value>Text editor for Windows</value>
+  </data>
+  <data name="About.Notices" xml:space="preserve">
+    <value>License notices</value>
+  </data>
+  <data name="Character.Bytes" xml:space="preserve">
+    <value>Encoded bytes</value>
+  </data>
+  <data name="Character.End" xml:space="preserve">
+    <value>End of document</value>
+  </data>
+  <data name="Character.Inspect" xml:space="preserve">
+    <value>Inspect character</value>
+  </data>
+  <data name="Character.NoName" xml:space="preserve">
+    <value>No assigned name</value>
+  </data>
+  <data name="Character.Surrogate" xml:space="preserve">
+    <value>Unpaired surrogate</value>
+  </data>
+  <data name="Character.Unsupported" xml:space="preserve">
+    <value>Cannot represent this character</value>
+  </data>
+  <data name="Common.About" xml:space="preserve">
+    <value>About {0}</value>
+  </data>
+  <data name="Common.Apply" xml:space="preserve">
+    <value>Apply</value>
+  </data>
+  <data name="Common.Browse" xml:space="preserve">
+    <value>Browse…</value>
+  </data>
+  <data name="Common.Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Common.Close" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="Common.Email" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="Common.Folder" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="Common.GoTo" xml:space="preserve">
+    <value>Go to</value>
+  </data>
+  <data name="Common.License" xml:space="preserve">
+    <value>Released under the MIT License.</value>
+  </data>
+  <data name="Common.Next" xml:space="preserve">
+    <value>Next</value>
+  </data>
+  <data name="Common.None" xml:space="preserve">
+    <value>None</value>
+  </data>
+  <data name="Common.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Common.Previous" xml:space="preserve">
+    <value>Previous</value>
+  </data>
+  <data name="Common.Text" xml:space="preserve">
+    <value>Text</value>
+  </data>
+  <data name="Common.Website" xml:space="preserve">
+    <value>Website</value>
+  </data>
+  <data name="Compare.Added" xml:space="preserve">
+    <value>Added (green)</value>
+  </data>
+  <data name="Compare.Choose" xml:space="preserve">
+    <value>Choose a file on disk</value>
+  </data>
+  <data name="Compare.Disk" xml:space="preserve">
+    <value>{0} (disk)</value>
+  </data>
+  <data name="Compare.Left" xml:space="preserve">
+    <value>Left · current tab</value>
+  </data>
+  <data name="Compare.Removed" xml:space="preserve">
+    <value>Removed (red)</value>
+  </data>
+  <data name="Compare.Right" xml:space="preserve">
+    <value>Right · open tab or file on disk</value>
+  </data>
+  <data name="Compare.Run" xml:space="preserve">
+    <value>Compare</value>
+  </data>
+  <data name="Compare.Tab" xml:space="preserve">
+    <value>{0} (open tab)</value>
+  </data>
+  <data name="Compare.Title" xml:space="preserve">
+    <value>Compare files</value>
+  </data>
+  <data name="Crypto.Algorithm" xml:space="preserve">
+    <value>Algorithm</value>
+  </data>
+  <data name="Crypto.Associated" xml:space="preserve">
+    <value>Associated data (optional hex)</value>
+  </data>
+  <data name="Crypto.Authenticated" xml:space="preserve">
+    <value>Authenticated encryption. A generated nonce is 96 bits. Use a fresh nonce for every encryption with the same key.</value>
+  </data>
+  <data name="Crypto.Authentication" xml:space="preserve">
+    <value>Authentication failed. Check the key, nonce, tag and ciphertext.</value>
+  </data>
+  <data name="Crypto.Cbc" xml:space="preserve">
+    <value>CBC is unauthenticated. It cannot reliably detect tampering or an incorrect key.</value>
+  </data>
+  <data name="Crypto.Complete" xml:space="preserve">
+    <value>Encryption complete. Save the parameters before choosing Apply. The copy contains neither your key nor your password.</value>
+  </data>
+  <data name="Crypto.Copy" xml:space="preserve">
+    <value>Copy parameters</value>
+  </data>
+  <data name="Crypto.Decrypt" xml:space="preserve">
+    <value>Decrypt</value>
+  </data>
+  <data name="Crypto.DecryptText" xml:space="preserve">
+    <value>Decrypt text</value>
+  </data>
+  <data name="Crypto.Encrypt" xml:space="preserve">
+    <value>Encrypt</value>
+  </data>
+  <data name="Crypto.EncryptText" xml:space="preserve">
+    <value>Encrypt text</value>
+  </data>
+  <data name="Crypto.Error" xml:space="preserve">
+    <value>The operation failed. Check the key, ciphertext and parameters.</value>
+  </data>
+  <data name="Crypto.Failure" xml:space="preserve">
+    <value>Cryptographic operation failed. Check key strength, IV, length and padding.</value>
+  </data>
+  <data name="Crypto.GcmLength" xml:space="preserve">
+    <value>GCM tags must contain 12–16 bytes.</value>
+  </data>
+  <data name="Crypto.Generate" xml:space="preserve">
+    <value>Blank salt and IV/nonce fields are filled at random when needed. Save the parameters, including the separate tag for GCM. Only the ciphertext replaces your selection.</value>
+  </data>
+  <data name="Crypto.Hash" xml:space="preserve">
+    <value>PBKDF2 hash</value>
+  </data>
+  <data name="Crypto.Hex" xml:space="preserve">
+    <value>Hexadecimal</value>
+  </data>
+  <data name="Crypto.History" xml:space="preserve">
+    <value>Plaintext may remain in undo history, previously saved files, backups or clipboard history.</value>
+  </data>
+  <data name="Crypto.Input" xml:space="preserve">
+    <value>Password or raw key</value>
+  </data>
+  <data name="Crypto.Integer" xml:space="preserve">
+    <value>Enter a whole number of iterations.</value>
+  </data>
+  <data name="Crypto.InvalidHex" xml:space="preserve">
+    <value>Invalid hexadecimal value.</value>
+  </data>
+  <data name="Crypto.Iterations" xml:space="preserve">
+    <value>Iterations</value>
+  </data>
+  <data name="Crypto.IterationsRange" xml:space="preserve">
+    <value>Iterations must be between 1 and 10,000,000.</value>
+  </data>
+  <data name="Crypto.Iv" xml:space="preserve">
+    <value>Nonce for GCM / IV for CBC (hex)</value>
+  </data>
+  <data name="Crypto.IvLength" xml:space="preserve">
+    <value>The IV must be {0} bytes long.</value>
+  </data>
+  <data name="Crypto.KeyFormat" xml:space="preserve">
+    <value>Raw key representation</value>
+  </data>
+  <data name="Crypto.KeyLength" xml:space="preserve">
+    <value>The selected algorithm requires a key of {0} bytes.</value>
+  </data>
+  <data name="Crypto.KeySource" xml:space="preserve">
+    <value>Key source</value>
+  </data>
+  <data name="Crypto.Legacy" xml:space="preserve">
+    <value>Legacy algorithm.</value>
+  </data>
+  <data name="Crypto.NonceLength" xml:space="preserve">
+    <value>The nonce must be 8–128 bytes.</value>
+  </data>
+  <data name="Crypto.Original" xml:space="preserve">
+    <value>Enter the original parameters. The GCM tag is separate from the ciphertext.</value>
+  </data>
+  <data name="Crypto.Output" xml:space="preserve">
+    <value>Ciphertext representation</value>
+  </data>
+  <data name="Crypto.Padding" xml:space="preserve">
+    <value>CBC padding</value>
+  </data>
+  <data name="Crypto.Password" xml:space="preserve">
+    <value>Password (PBKDF2)</value>
+  </data>
+  <data name="Crypto.Range" xml:space="preserve">
+    <value>Select a continuous text range for encryption or decryption.</value>
+  </data>
+  <data name="Crypto.RawKey" xml:space="preserve">
+    <value>Raw key</value>
+  </data>
+  <data name="Crypto.Salt" xml:space="preserve">
+    <value>PBKDF2 salt (hex)</value>
+  </data>
+  <data name="Crypto.SaltLength" xml:space="preserve">
+    <value>The salt must be 8–1024 bytes.</value>
+  </data>
+  <data name="Crypto.Secret" xml:space="preserve">
+    <value>Enter a key or password.</value>
+  </data>
+  <data name="Crypto.Tag" xml:space="preserve">
+    <value>GCM authentication tag (hex)</value>
+  </data>
+  <data name="Crypto.TagBits" xml:space="preserve">
+    <value>GCM tag length (bits)</value>
+  </data>
+  <data name="Crypto.TagLength" xml:space="preserve">
+    <value>The authentication tag must be {0} bytes long.</value>
+  </data>
+  <data name="Crypto.TripleLength" xml:space="preserve">
+    <value>The selected algorithm requires a key of {0} bytes (or 16 for two-key 3DES).</value>
+  </data>
+  <data name="Crypto.Unsupported" xml:space="preserve">
+    <value>Choose a supported algorithm.</value>
+  </data>
+  <data name="Edit.Copy" xml:space="preserve">
+    <value>Copy</value>
+  </data>
+  <data name="Edit.Cut" xml:space="preserve">
+    <value>Cut</value>
+  </data>
+  <data name="Edit.Indent" xml:space="preserve">
+    <value>Indent selected lines</value>
+  </data>
+  <data name="Edit.Paste" xml:space="preserve">
+    <value>Paste</value>
+  </data>
+  <data name="Edit.Redo" xml:space="preserve">
+    <value>Redo</value>
+  </data>
+  <data name="Edit.SelectAll" xml:space="preserve">
+    <value>Select all</value>
+  </data>
+  <data name="Edit.Undo" xml:space="preserve">
+    <value>Undo</value>
+  </data>
+  <data name="Edit.Unindent" xml:space="preserve">
+    <value>Unindent selected lines</value>
+  </data>
+  <data name="Embedded.Loader" xml:space="preserve">
+    <value>Could not verify the extracted WebView2 loader.</value>
+  </data>
+  <data name="Embedded.Missing" xml:space="preserve">
+    <value>Missing embedded resource</value>
+  </data>
+  <data name="Encoding.Change" xml:space="preserve">
+    <value>Change encoding…</value>
+  </data>
+  <data name="Encoding.Changed" xml:space="preserve">
+    <value>The document changed. Check the encoding again.</value>
+  </data>
+  <data name="Encoding.Check" xml:space="preserve">
+    <value>Check save encoding</value>
+  </data>
+  <data name="Encoding.Choice" xml:space="preserve">
+    <value>Encoding name or Windows code page</value>
+  </data>
+  <data name="Encoding.Edit" xml:space="preserve">
+    <value>Edit the text or choose another encoding under Tools → Change encoding.</value>
+  </data>
+  <data name="Encoding.First" xml:space="preserve">
+    <value>Showing the first {0:N0} results.</value>
+  </data>
+  <data name="Encoding.Go" xml:space="preserve">
+    <value>Go to character</value>
+  </data>
+  <data name="Encoding.NotSaved" xml:space="preserve">
+    <value>The file was not saved.</value>
+  </data>
+  <data name="Encoding.ReloadChanged" xml:space="preserve">
+    <value>The text changed during reload.</value>
+  </data>
+  <data name="Encoding.Reopen" xml:space="preserve">
+    <value>Reopen with encoding</value>
+  </data>
+  <data name="Encoding.Save" xml:space="preserve">
+    <value>Change save encoding</value>
+  </data>
+  <data name="Encoding.Still" xml:space="preserve">
+    <value>The save encoding is still {0}.</value>
+  </data>
+  <data name="Encoding.Supported" xml:space="preserve">
+    <value>{0} can encode every character in the current document.</value>
+  </data>
+  <data name="Encoding.Unsupported" xml:space="preserve">
+    <value>Unsupported characters in {0}: {1:N0}</value>
+  </data>
+  <data name="Encoding.UnsupportedLabel" xml:space="preserve">
+    <value>Unsupported characters</value>
+  </data>
+  <data name="Ending.Change" xml:space="preserve">
+    <value>Change line endings</value>
+  </data>
+  <data name="Ending.Mixed" xml:space="preserve">
+    <value>Mixed</value>
+  </data>
+  <data name="Explorer.Add" xml:space="preserve">
+    <value>Add or update Explorer command</value>
+  </data>
+  <data name="Explorer.EditWith" xml:space="preserve">
+    <value>Edit with {0}</value>
+  </data>
+  <data name="Explorer.Remove" xml:space="preserve">
+    <value>Remove Explorer command</value>
+  </data>
+  <data name="Export.Action" xml:space="preserve">
+    <value>Export {0}…</value>
+  </data>
+  <data name="Export.Files" xml:space="preserve">
+    <value>{0} files</value>
+  </data>
+  <data name="File.All" xml:space="preserve">
+    <value>All files</value>
+  </data>
+  <data name="File.Busy" xml:space="preserve">
+    <value>This document is read-only or busy.</value>
+  </data>
+  <data name="File.ChangedTail" xml:space="preserve">
+    <value>The document changed. Enable tail mode again.</value>
+  </data>
+  <data name="File.ClearHistory" xml:space="preserve">
+    <value>Clear history</value>
+  </data>
+  <data name="File.Destination" xml:space="preserve">
+    <value>The destination changed. Choose a different destination or reload the file.</value>
+  </data>
+  <data name="File.Directory" xml:space="preserve">
+    <value>Open containing folder</value>
+  </data>
+  <data name="File.Discard" xml:space="preserve">
+    <value>This discards unsaved edits.</value>
+  </data>
+  <data name="File.Duplicate" xml:space="preserve">
+    <value>That file is already open in another tab.</value>
+  </data>
+  <data name="File.Exit" xml:space="preserve">
+    <value>Exit</value>
+  </data>
+  <data name="File.Explorer" xml:space="preserve">
+    <value>Explorer integration</value>
+  </data>
+  <data name="File.External" xml:space="preserve">
+    <value>External change</value>
+  </data>
+  <data name="File.Folder" xml:space="preserve">
+    <value>Open folder…</value>
+  </data>
+  <data name="File.Max" xml:space="preserve">
+    <value>This file exceeds the editor's addressable text size.</value>
+  </data>
+  <data name="File.Monitor" xml:space="preserve">
+    <value>File monitoring</value>
+  </data>
+  <data name="File.New" xml:space="preserve">
+    <value>New</value>
+  </data>
+  <data name="File.NotOpen" xml:space="preserve">
+    <value>Choose a destination other than an open document.</value>
+  </data>
+  <data name="File.Open" xml:space="preserve">
+    <value>Open…</value>
+  </data>
+  <data name="File.Overwrite" xml:space="preserve">
+    <value>The file on disk changed. Overwrite it with the editor contents?</value>
+  </data>
+  <data name="File.Path" xml:space="preserve">
+    <value>Copy file path</value>
+  </data>
+  <data name="File.ReadOnly" xml:space="preserve">
+    <value>Choose a different destination for this read-only file.</value>
+  </data>
+  <data name="File.Recent" xml:space="preserve">
+    <value>Recent files</value>
+  </data>
+  <data name="File.RecentError" xml:space="preserve">
+    <value>The file is open, but the recent-files list could not be saved.</value>
+  </data>
+  <data name="File.Recreate" xml:space="preserve">
+    <value>The file was removed. Create it again?</value>
+  </data>
+  <data name="File.Reload" xml:space="preserve">
+    <value>{0} changed on disk. Reload it?</value>
+  </data>
+  <data name="File.Removed" xml:space="preserve">
+    <value>{0} was removed. Its text is still open.</value>
+  </data>
+  <data name="File.Save" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="File.SaveAs" xml:space="preserve">
+    <value>Save as…</value>
+  </data>
+  <data name="File.SaveBeforeTail" xml:space="preserve">
+    <value>Save or open a file before enabling tail mode.</value>
+  </data>
+  <data name="File.SaveChanges" xml:space="preserve">
+    <value>Save changes to {0}?</value>
+  </data>
+  <data name="File.SaveFirst" xml:space="preserve">
+    <value>Save this document first.</value>
+  </data>
+  <data name="File.Tail" xml:space="preserve">
+    <value>Tail mode</value>
+  </data>
+  <data name="File.Untitled" xml:space="preserve">
+    <value>Untitled {0}</value>
+  </data>
+  <data name="File.Window" xml:space="preserve">
+    <value>New window</value>
+  </data>
+  <data name="Language.Menu" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="Language.System" xml:space="preserve">
+    <value>Use Windows language</value>
+  </data>
+  <data name="Markdown.Copy" xml:space="preserve">
+    <value>Copy rendered rich text</value>
+  </data>
+  <data name="Markdown.Empty" xml:space="preserve">
+    <value>No Markdown headings found.</value>
+  </data>
+  <data name="Markdown.Heading" xml:space="preserve">
+    <value>Heading</value>
+  </data>
+  <data name="Markdown.Headings" xml:space="preserve">
+    <value>Markdown headings</value>
+  </data>
+  <data name="Markdown.Preview" xml:space="preserve">
+    <value>Markdown preview</value>
+  </data>
+  <data name="Markdown.Titles" xml:space="preserve">
+    <value>Headings</value>
+  </data>
+  <data name="Menu.Edit" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="Menu.File" xml:space="preserve">
+    <value>File</value>
+  </data>
+  <data name="Menu.Help" xml:space="preserve">
+    <value>Help</value>
+  </data>
+  <data name="Menu.Search" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="Menu.Tools" xml:space="preserve">
+    <value>Tools</value>
+  </data>
+  <data name="Menu.View" xml:space="preserve">
+    <value>View</value>
+  </data>
+  <data name="Open.InvalidRequest" xml:space="preserve">
+    <value>Invalid open request.</value>
+  </data>
+  <data name="Open.RequestRejected" xml:space="preserve">
+    <value>The running editor did not accept the open request.</value>
+  </data>
+  <data name="Preview.Changed" xml:space="preserve">
+    <value>The text changed during rendering. Run the export again.</value>
+  </data>
+  <data name="Preview.Close" xml:space="preserve">
+    <value>Close preview</value>
+  </data>
+  <data name="Preview.Diagram" xml:space="preserve">
+    <value>Mermaid diagram</value>
+  </data>
+  <data name="Preview.Disabled" xml:space="preserve">
+    <value>Diagram configuration and interactive actions are disabled.</value>
+  </data>
+  <data name="Preview.Invalid" xml:space="preserve">
+    <value>Invalid diagram syntax.</value>
+  </data>
+  <data name="Preview.Load" xml:space="preserve">
+    <value>Loading preview…</value>
+  </data>
+  <data name="Preview.MermaidLoad" xml:space="preserve">
+    <value>Cannot load the bundled Mermaid library.</value>
+  </data>
+  <data name="Preview.Pdf" xml:space="preserve">
+    <value>PDF export failed.</value>
+  </data>
+  <data name="Preview.Rendering" xml:space="preserve">
+    <value>Rendering…</value>
+  </data>
+  <data name="Preview.Stopped" xml:space="preserve">
+    <value>The Markdown renderer stopped. Reopen the preview.</value>
+  </data>
+  <data name="Preview.Timeout" xml:space="preserve">
+    <value>The Markdown renderer timed out. Close and reopen the preview.</value>
+  </data>
+  <data name="Preview.Unavailable" xml:space="preserve">
+    <value>Preview unavailable</value>
+  </data>
+  <data name="Print.Action" xml:space="preserve">
+    <value>Print…</value>
+  </data>
+  <data name="Print.Preview" xml:space="preserve">
+    <value>Print preview</value>
+  </data>
+  <data name="Search.Advanced" xml:space="preserve">
+    <value>Advanced find…</value>
+  </data>
+  <data name="Search.All" xml:space="preserve">
+    <value>Replace all</value>
+  </data>
+  <data name="Search.Case" xml:space="preserve">
+    <value>Match case</value>
+  </data>
+  <data name="Search.Changed" xml:space="preserve">
+    <value>A document changed. Repeat the search.</value>
+  </data>
+  <data name="Search.Confirm" xml:space="preserve">
+    <value>Replace all matches? Matches: {0:N0} · Documents: {1:N0}</value>
+  </data>
+  <data name="Search.Count" xml:space="preserve">
+    <value>Count</value>
+  </data>
+  <data name="Search.Current" xml:space="preserve">
+    <value>Current document</value>
+  </data>
+  <data name="Search.Empty" xml:space="preserve">
+    <value>No matches</value>
+  </data>
+  <data name="Search.Find" xml:space="preserve">
+    <value>Find</value>
+  </data>
+  <data name="Search.FindAll" xml:space="preserve">
+    <value>Find all</value>
+  </data>
+  <data name="Search.Folder" xml:space="preserve">
+    <value>Choose an existing folder.</value>
+  </data>
+  <data name="Search.GoTo" xml:space="preserve">
+    <value>Go to line and column…</value>
+  </data>
+  <data name="Search.InFolder" xml:space="preserve">
+    <value>Find in folder…</value>
+  </data>
+  <data name="Search.InvalidPosition" xml:space="preserve">
+    <value>Enter a line and column within this document.</value>
+  </data>
+  <data name="Search.Limit" xml:space="preserve">
+    <value>Only the first {0:N0} results are listed.</value>
+  </data>
+  <data name="Search.LineColumn" xml:space="preserve">
+    <value>Line, column</value>
+  </data>
+  <data name="Search.Matches.one" xml:space="preserve">
+    <value>{0:N0} match</value>
+  </data>
+  <data name="Search.Matches.other" xml:space="preserve">
+    <value>{0:N0} matches</value>
+  </data>
+  <data name="Search.Next" xml:space="preserve">
+    <value>Find next</value>
+  </data>
+  <data name="Search.Open" xml:space="preserve">
+    <value>All open documents</value>
+  </data>
+  <data name="Search.Previous" xml:space="preserve">
+    <value>Find previous</value>
+  </data>
+  <data name="Search.ReadOnly" xml:space="preserve">
+    <value>Folder search is read-only. Open a file to replace matches.</value>
+  </data>
+  <data name="Search.Regex" xml:space="preserve">
+    <value>Regular expression</value>
+  </data>
+  <data name="Search.Replace" xml:space="preserve">
+    <value>Replace</value>
+  </data>
+  <data name="Search.Replaced.one" xml:space="preserve">
+    <value>{0:N0} replacement</value>
+  </data>
+  <data name="Search.Replaced.other" xml:space="preserve">
+    <value>{0:N0} replacements</value>
+  </data>
+  <data name="Search.Required" xml:space="preserve">
+    <value>Enter text to find.</value>
+  </data>
+  <data name="Search.Result" xml:space="preserve">
+    <value>This result has changed. Run the search again.</value>
+  </data>
+  <data name="Search.Scope" xml:space="preserve">
+    <value>Search in</value>
+  </data>
+  <data name="Search.Searching" xml:space="preserve">
+    <value>Searching…</value>
+  </data>
+  <data name="Search.Select" xml:space="preserve">
+    <value>Select text before opening Find to use this scope.</value>
+  </data>
+  <data name="Search.Selected" xml:space="preserve">
+    <value>Find all occurrences of selected text</value>
+  </data>
+  <data name="Search.Selection" xml:space="preserve">
+    <value>Selection</value>
+  </data>
+  <data name="Search.Skipped" xml:space="preserve">
+    <value>Skipped entries: {0:N0}</value>
+  </data>
+  <data name="Search.Text" xml:space="preserve">
+    <value>Find text</value>
+  </data>
+  <data name="Search.Title" xml:space="preserve">
+    <value>Find and replace</value>
+  </data>
+  <data name="Search.With" xml:space="preserve">
+    <value>Replace with</value>
+  </data>
+  <data name="Search.Word" xml:space="preserve">
+    <value>Whole word</value>
+  </data>
+  <data name="Search.Wrapped" xml:space="preserve">
+    <value>Search wrapped around</value>
+  </data>
+  <data name="Settings.Busy" xml:space="preserve">
+    <value>The settings file is busy.</value>
+  </data>
+  <data name="Settings.Font" xml:space="preserve">
+    <value>Font family</value>
+  </data>
+  <data name="Settings.Invalid" xml:space="preserve">
+    <value>Choose a font, a size from 6–72 points and a tab width from 1–16.</value>
+  </data>
+  <data name="Settings.Size" xml:space="preserve">
+    <value>Font size (points)</value>
+  </data>
+  <data name="Settings.Tab" xml:space="preserve">
+    <value>Tab width</value>
+  </data>
+  <data name="Settings.Theme" xml:space="preserve">
+    <value>Theme</value>
+  </data>
+  <data name="Settings.Title" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="Spell.Available" xml:space="preserve">
+    <value>Spelling is available for plain text and Markdown.</value>
+  </data>
+  <data name="Spell.Install" xml:space="preserve">
+    <value>Install a Windows spelling dictionary for your language or English (US).</value>
+  </data>
+  <data name="Stats.Bytes" xml:space="preserve">
+    <value>Bytes</value>
+  </data>
+  <data name="Stats.Characters" xml:space="preserve">
+    <value>Characters</value>
+  </data>
+  <data name="Stats.Document" xml:space="preserve">
+    <value>Document statistics</value>
+  </data>
+  <data name="Stats.Title" xml:space="preserve">
+    <value>Statistics</value>
+  </data>
+  <data name="Stats.Words" xml:space="preserve">
+    <value>Words</value>
+  </data>
+  <data name="Status.Dirty" xml:space="preserve">
+    <value>{0}, modified</value>
+  </data>
+  <data name="Status.Modified" xml:space="preserve">
+    <value>Modified</value>
+  </data>
+  <data name="Status.Position" xml:space="preserve">
+    <value>Ln {0}, Col {1}</value>
+  </data>
+  <data name="Status.ReadOnly" xml:space="preserve">
+    <value>Read-only</value>
+  </data>
+  <data name="Status.Saved" xml:space="preserve">
+    <value>Saved</value>
+  </data>
+  <data name="Status.Selected" xml:space="preserve">
+    <value>Selected: {0:N0}</value>
+  </data>
+  <data name="Status.Tail" xml:space="preserve">
+    <value>Tail</value>
+  </data>
+  <data name="Tabs.All" xml:space="preserve">
+    <value>All open files</value>
+  </data>
+  <data name="Tabs.Close" xml:space="preserve">
+    <value>Close tab</value>
+  </data>
+  <data name="Tabs.CloseAll" xml:space="preserve">
+    <value>Close all tabs</value>
+  </data>
+  <data name="Tabs.Left" xml:space="preserve">
+    <value>Scroll tabs left</value>
+  </data>
+  <data name="Tabs.New" xml:space="preserve">
+    <value>New file</value>
+  </data>
+  <data name="Tabs.Others" xml:space="preserve">
+    <value>Close other tabs</value>
+  </data>
+  <data name="Tabs.Right" xml:space="preserve">
+    <value>Scroll tabs right</value>
+  </data>
+  <data name="Theme.Air" xml:space="preserve">
+    <value>Air</value>
+  </data>
+  <data name="Theme.Autumn" xml:space="preserve">
+    <value>Autumn</value>
+  </data>
+  <data name="Theme.BlackWhite" xml:space="preserve">
+    <value>Black &amp; White</value>
+  </data>
+  <data name="Theme.Christmas" xml:space="preserve">
+    <value>Christmas</value>
+  </data>
+  <data name="Theme.City" xml:space="preserve">
+    <value>City</value>
+  </data>
+  <data name="Theme.Classic" xml:space="preserve">
+    <value>Classic</value>
+  </data>
+  <data name="Theme.Countryside" xml:space="preserve">
+    <value>Countryside</value>
+  </data>
+  <data name="Theme.DOSBlue" xml:space="preserve">
+    <value>DOS Blue</value>
+  </data>
+  <data name="Theme.Dark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="Theme.Desert" xml:space="preserve">
+    <value>Desert</value>
+  </data>
+  <data name="Theme.Earth" xml:space="preserve">
+    <value>Earth</value>
+  </data>
+  <data name="Theme.Easter" xml:space="preserve">
+    <value>Easter</value>
+  </data>
+  <data name="Theme.Elements" xml:space="preserve">
+    <value>Elements</value>
+  </data>
+  <data name="Theme.Fire" xml:space="preserve">
+    <value>Fire</value>
+  </data>
+  <data name="Theme.Forest" xml:space="preserve">
+    <value>Forest</value>
+  </data>
+  <data name="Theme.GreenPhosphor" xml:space="preserve">
+    <value>Green Phosphor</value>
+  </data>
+  <data name="Theme.Halloween" xml:space="preserve">
+    <value>Halloween</value>
+  </data>
+  <data name="Theme.Holidays" xml:space="preserve">
+    <value>Holidays</value>
+  </data>
+  <data name="Theme.Light" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="Theme.Midnight" xml:space="preserve">
+    <value>Midnight</value>
+  </data>
+  <data name="Theme.Mountain" xml:space="preserve">
+    <value>Mountain</value>
+  </data>
+  <data name="Theme.NewYear" xml:space="preserve">
+    <value>New Year</value>
+  </data>
+  <data name="Theme.Places" xml:space="preserve">
+    <value>Places</value>
+  </data>
+  <data name="Theme.SaintValentine" xml:space="preserve">
+    <value>Saint Valentine</value>
+  </data>
+  <data name="Theme.Sea" xml:space="preserve">
+    <value>Sea</value>
+  </data>
+  <data name="Theme.Seasons" xml:space="preserve">
+    <value>Seasons</value>
+  </data>
+  <data name="Theme.Sepia" xml:space="preserve">
+    <value>Sepia</value>
+  </data>
+  <data name="Theme.Spring" xml:space="preserve">
+    <value>Spring</value>
+  </data>
+  <data name="Theme.Summer" xml:space="preserve">
+    <value>Summer</value>
+  </data>
+  <data name="Theme.Title" xml:space="preserve">
+    <value>Colour theme</value>
+  </data>
+  <data name="Theme.Water" xml:space="preserve">
+    <value>Water</value>
+  </data>
+  <data name="Theme.Winter" xml:space="preserve">
+    <value>Winter</value>
+  </data>
+  <data name="Transform.Addprefix" xml:space="preserve">
+    <value>Add prefix</value>
+  </data>
+  <data name="Transform.Addsuffix" xml:space="preserve">
+    <value>Add suffix</value>
+  </data>
+  <data name="Transform.Base64decode" xml:space="preserve">
+    <value>Base64 decode</value>
+  </data>
+  <data name="Transform.Base64encode" xml:space="preserve">
+    <value>Base64 encode</value>
+  </data>
+  <data name="Transform.Changed" xml:space="preserve">
+    <value>The document changed. Run the transformation again.</value>
+  </data>
+  <data name="Transform.Depth" xml:space="preserve">
+    <value>JSON nesting exceeds 512 levels.</value>
+  </data>
+  <data name="Transform.Encode" xml:space="preserve">
+    <value>Encoding and decoding</value>
+  </data>
+  <data name="Transform.Escape" xml:space="preserve">
+    <value>Invalid percent escape.</value>
+  </data>
+  <data name="Transform.EscapeJSONstring" xml:space="preserve">
+    <value>Escape JSON string</value>
+  </data>
+  <data name="Transform.FormatJSON" xml:space="preserve">
+    <value>Format JSON</value>
+  </data>
+  <data name="Transform.FormatXML" xml:space="preserve">
+    <value>Format XML</value>
+  </data>
+  <data name="Transform.Invalid" xml:space="preserve">
+    <value>Invalid JSON at character {0}.</value>
+  </data>
+  <data name="Transform.Lines" xml:space="preserve">
+    <value>Lines</value>
+  </data>
+  <data name="Transform.Lowercase" xml:space="preserve">
+    <value>Lowercase</value>
+  </data>
+  <data name="Transform.MinifyJSON" xml:space="preserve">
+    <value>Minify JSON</value>
+  </data>
+  <data name="Transform.MinifyXML" xml:space="preserve">
+    <value>Minify XML</value>
+  </data>
+  <data name="Transform.Quoted" xml:space="preserve">
+    <value>Select a quoted JSON string.</value>
+  </data>
+  <data name="Transform.Removeduplicatelines" xml:space="preserve">
+    <value>Remove duplicate lines</value>
+  </data>
+  <data name="Transform.Removeemptylines" xml:space="preserve">
+    <value>Remove empty lines</value>
+  </data>
+  <data name="Transform.Removeprefix" xml:space="preserve">
+    <value>Remove prefix</value>
+  </data>
+  <data name="Transform.Removesuffix" xml:space="preserve">
+    <value>Remove suffix</value>
+  </data>
+  <data name="Transform.Sortascending" xml:space="preserve">
+    <value>Sort ascending</value>
+  </data>
+  <data name="Transform.Sortdescending" xml:space="preserve">
+    <value>Sort descending</value>
+  </data>
+  <data name="Transform.Spacestotabs" xml:space="preserve">
+    <value>Spaces to tabs</value>
+  </data>
+  <data name="Transform.Structured" xml:space="preserve">
+    <value>JSON and XML</value>
+  </data>
+  <data name="Transform.Tabstospaces" xml:space="preserve">
+    <value>Tabs to spaces</value>
+  </data>
+  <data name="Transform.Text" xml:space="preserve">
+    <value>Text and whitespace</value>
+  </data>
+  <data name="Transform.Trimtrailingwhitespace" xml:space="preserve">
+    <value>Trim trailing whitespace</value>
+  </data>
+  <data name="Transform.URLdecode" xml:space="preserve">
+    <value>URL decode</value>
+  </data>
+  <data name="Transform.URLencode" xml:space="preserve">
+    <value>URL encode</value>
+  </data>
+  <data name="Transform.UnescapeJSONstring" xml:space="preserve">
+    <value>Unescape JSON string</value>
+  </data>
+  <data name="Transform.Uppercase" xml:space="preserve">
+    <value>Uppercase</value>
+  </data>
+  <data name="View.Close" xml:space="preserve">
+    <value>Close folder</value>
+  </data>
+  <data name="View.CloseFolder" xml:space="preserve">
+    <value>Close folder pane</value>
+  </data>
+  <data name="View.Highlight" xml:space="preserve">
+    <value>Highlight selected text</value>
+  </data>
+  <data name="View.Horizontal" xml:space="preserve">
+    <value>Horizontal</value>
+  </data>
+  <data name="View.Single" xml:space="preserve">
+    <value>Single</value>
+  </data>
+  <data name="View.Spell" xml:space="preserve">
+    <value>Check spelling</value>
+  </data>
+  <data name="View.Split" xml:space="preserve">
+    <value>Split editor</value>
+  </data>
+  <data name="View.Vertical" xml:space="preserve">
+    <value>Vertical</value>
+  </data>
+  <data name="View.White" xml:space="preserve">
+    <value>Show whitespace</value>
+  </data>
+  <data name="View.Wrap" xml:space="preserve">
+    <value>Word wrap</value>
+  </data>
+</root>

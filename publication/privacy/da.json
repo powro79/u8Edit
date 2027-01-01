@@ -1,0 +1,8 @@
+{
+  "processing": "Begge udgaver af u8Edit til Windows fungerer uden konto, reklamer og indbygget analyse. Udgiveren får hverken dokumenter, indstillinger eller seneste stier. u8Edit læser åbne filer, filer i de mapper, du gennemser eller søger i samt lokale billeder. Sammenligning, konvertering og kryptering sker lokalt.",
+  "files": "{explorer} overfører stier lokalt. En midlertidig fil kan ligge ved den valgte destination. Serverens eller synkroniseringstjenestens indstillinger gælder. Windows udskriver. Apps, historik og synkronisering kan tilgå udklipsholderen.",
+  "preview": "WebView2 bruger en privat midlertidig profil, som editoren forsøger at slette når visningsmodulet lukker. Visningen blokerer eksterne ressourcer. Eksport kan indeholde lokale billeder. Kryptering fjerner ikke kopier i fortrydelseshistorik, udklipsholder eller sikkerhedskopier.",
+  "preferences": "Windows-rettigheder beskytter læsbar XML med sprog, skrifttype, tema, tabulatorbredde og op til 20 stier med muligt brugernavn. Den portable udgave kan importere ældre indstillinger ved programfilen.",
+  "control": "Store-udgaven kan importere disse indstillinger og stier én gang. Derefter har hver udgave sin egen kopi. Vælg {recent} → {clear} for at rydde listen. Hvis du vil nulstille indstillingerne, skal du lukke editoren og slette den relevante indstillingsfil. Dokumenter bevares.",
+  "services": "Windows, Store og WebView2 styrer opdateringer og diagnosticering efter Microsofts indstillinger. Links i {about} åbner browser eller mail. {contact} modtager adresse og besked. Undlad følsomt indhold."
+}

@@ -1,0 +1,9 @@
+{
+  "1.0.0": "Karty, podzielony widok, wyrażenia regularne i eksport Markdown oraz Mermaid offline.",
+  "1.1.0": "Pastelowe motywy, kompaktowy pasek stanu i dopasowany podgląd.",
+  "1.2.0": "Pliki z Eksploratora lub wiersza polecenia otwierają się w uruchomionym edytorze.",
+  "1.3.0": "Szybkie wyszukiwanie, dane Unicode, porównanie kart, 24 palety i opcjonalne polecenie Eksploratora.",
+  "1.4.0": "Wybór folderu w oknie Windows, numer wersji i ustawienia w profilu.",
+  "1.5.0": "Sprawdzanie kodowania z przejściem do znaku. Poprawki wykrywania BOM w dziennikach i odstępów w XML.",
+  "1.6.0": "Przeciągaj karty w jednym rzędzie i przewijaj kółkiem lub strzałkami. Wskaż nazwę na liście, by zobaczyć ścieżkę. Poprawiono zamianę tabulatorów i spacji w środku wiersza."
+}

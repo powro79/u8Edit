@@ -1,0 +1,8 @@
+{
+  "processing": "Oba izdanja za Windows rade bez računa, oglasa ili ugrađene analitike. Izdavaču se ne šalju dokumenti, postavke ni nedavne putanje. u8Edit čita otvorene dokumente, datoteke pregledanih ili pretraženih mapa i lokalne slike. Usporedba, pretvorba i šifriranje odvijaju se lokalno.",
+  "files": "{explorer} lokalno prenosi putanje. Uz odabranu datoteku može nastati privremena datoteka. Vrijede postavke poslužitelja ili sinkronizacije. Windows upravlja ispisom. Aplikacije, povijest i sinkronizacija mogu pristupiti međuspremniku.",
+  "preview": "WebView2 koristi privremeni privatni profil koji uređivač pokušava ukloniti pri zatvaranju prikazivača. Pretpregled blokira vanjske resurse. Izvoz može sadržavati lokalne slike. Šifriranje ne briše kopije iz povijesti poništavanja, međuspremnika ni sigurnosnih kopija.",
+  "preferences": "Dozvole sustava Windows štite čitljivi XML s jezikom, fontom, temom, širinom tabulatora i do 20 putanja koje mogu sadržavati korisničko ime. Prijenosno izdanje može uvesti stare postavke uz izvršnu datoteku.",
+  "control": "Izdanje iz trgovine Microsoft Store može jednom uvesti postavke i putanje prijenosnog izdanja. Nakon toga svako izdanje čuva vlastitu kopiju. Za čišćenje popisa odaberite {recent} → {clear}. Za vraćanje zadanih postavki zatvorite uređivač i izbrišite datoteku postavki odgovarajućeg izdanja. Dokumenti ostaju sačuvani.",
+  "services": "Windows, Store i WebView2 upravljaju ažuriranjima i dijagnostikom prema Microsoftovim postavkama. Veze u {about} otvaraju preglednik ili poštu. Primatelj na {contact} dobiva adresu i poruku. Izostavite osjetljive podatke."
+}

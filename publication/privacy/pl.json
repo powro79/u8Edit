@@ -1,0 +1,8 @@
+{
+  "processing": "Obie wersje dla Windows działają bez konta, reklam i wbudowanej analityki. Wydawca nie otrzymuje dokumentów, ustawień ani ostatnich ścieżek. u8Edit czyta otwarte dokumenty, pliki z przeglądanych lub przeszukiwanych folderów i lokalne obrazy. Porównuje, konwertuje i szyfruje lokalnie.",
+  "files": "{explorer} przekazuje ścieżki lokalnie. Obok wybranego pliku może powstać plik tymczasowy. Obowiązują ustawienia serwera lub synchronizacji. Windows obsługuje druk. Aplikacje, historia i synchronizacja mogą mieć dostęp do schowka.",
+  "preview": "WebView2 używa tymczasowego profilu prywatnego, który edytor próbuje usunąć przy zamykaniu modułu renderowania. Podgląd blokuje zasoby zewnętrzne. Eksport może zawierać lokalne obrazy. Szyfrowanie nie usuwa kopii z historii cofania, schowka ani kopii zapasowych.",
+  "preferences": "Uprawnienia Windows chronią czytelny plik XML z językiem, czcionką, motywem, szerokością tabulatora i maksymalnie 20 ścieżkami, które mogą zawierać nazwę użytkownika. Wersja przenośna może wczytać starą konfigurację obok programu.",
+  "control": "Wersja ze Store może raz zaimportować ustawienia i ścieżki wersji przenośnej. Każda wersja przechowuje potem własną kopię. Aby wyczyścić listę, wybierz {recent} → {clear}. Aby przywrócić ustawienia domyślne, zamknij edytor i usuń plik ustawień danej wersji. Dokumenty pozostaną na dysku.",
+  "services": "Windows, Store i WebView2 zarządzają aktualizacjami i diagnostyką według ustawień Microsoft. Łącza w {about} otwierają przeglądarkę lub pocztę. Odbiorca pod adresem {contact} otrzymuje adres i wiadomość. Pomiń dane poufne."
+}

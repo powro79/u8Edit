@@ -1,3 +1,4 @@
+using EditorIntegration;
 using System;
 using System.IO;
 using System.Linq;
@@ -21,13 +22,13 @@ namespace U8Edit
         readonly ComboBox scope;
         readonly CheckBox regex = new CheckBox
         {
-            Content = "Regular expression"
+            Content = Ui.Text["Search.Regex"]
         }, cases = new CheckBox
         {
-            Content = "Match case"
+            Content = Ui.Text["Search.Case"]
         }, whole = new CheckBox
         {
-            Content = "Whole word"
+            Content = Ui.Text["Search.Word"]
         };
         readonly ListBox results = new ListBox
         {
@@ -53,11 +54,15 @@ namespace U8Edit
             public Target Target;
             public int Offset, Length, Line, Column;
             public string Display, Value, Replacement;
-            public override string ToString() => Target.Name + " (" + Line + ", " + Column + ")    " + Display;
+            // Anchor both ends of the coordinates between a possible RTL filename and RTL snippet.
+            public override string ToString() => Target.Name + " \u200e(" + Line + ", " + Column + ")\u200e    " + Display;
         }
 
-        public SearchWindow(MainWindow window, bool replace, bool folder) : base(window, replace ? "Find and replace" : "Find", 620)
+        public SearchWindow(MainWindow window, bool replace, bool folder) : base(window, replace ? Ui.Text["Search.Title"] : Ui.Text["Search.Find"], 620)
         {
+            // Match the editor and inline Find. Keep regex delimiters, $1 and paths in logical order.
+            query.FlowDirection = replacement.FlowDirection = directory.FlowDirection =
+                results.FlowDirection = FlowDirection.LeftToRight;
             host = window;
             initial = window.Current;
             foreach (ISegment r in initial.Active.TextArea.Selection.Segments)
@@ -72,9 +77,9 @@ namespace U8Edit
 
             if (initial.Active.SelectionLength <= 8192)
                 query.Text = initial.Active.SelectedText;
-            Field("Find", query);
+            Field(Ui.Text["Search.Find"], query);
             if (replace)
-                Field("Replace with", replacement);
+                Field(Ui.Text["Search.With"], replacement);
             var flags = new WrapPanel
             {
                 Margin = new Thickness(0, 8, 0, 2)
@@ -93,11 +98,11 @@ namespace U8Edit
             }
 
             Fields.Children.Add(flags);
-            scope = Choice(new[] { "Current document", "All open documents", "Selection", "Folder" }, folder ? "Folder" : "Current document");
-            Field("Search in", scope);
+            scope = Choice(new[] { Ui.Text["Search.Current"], Ui.Text["Search.Open"], Ui.Text["Search.Selection"], Ui.Text["Common.Folder"] }, folder ? Ui.Text["Common.Folder"] : Ui.Text["Search.Current"]);
+            Field(Ui.Text["Search.Scope"], scope);
             var browse = new Button
             {
-                Content = "Browse…",
+                Content = Ui.Text["Common.Browse"],
                 Margin = new Thickness(6, 0, 0, 0)
             };
             var row = new DockPanel
@@ -140,16 +145,16 @@ namespace U8Edit
                         Error(ex.Message);
                     }
             };
-            Button("Find next", () => Go("Next"), true);
-            Button("Find all", () => Go("All"));
-            Button("Count", () => Go("Count"));
+            Button(Ui.Text["Search.Next"], () => Go("Next"), true);
+            Button(Ui.Text["Search.FindAll"], () => Go("All"));
+            Button(Ui.Text["Search.Count"], () => Go("Count"));
             if (replace)
             {
-                Button("Replace", () => Go("Replace"));
-                Button("Replace all", () => Go("ReplaceAll"));
+                Button(Ui.Text["Search.Replace"], () => Go("Replace"));
+                Button(Ui.Text["Search.All"], () => Go("ReplaceAll"));
             }
 
-            Button("Close", Close, false, true);
+            Button(Ui.Text["Common.Close"], Close, false, true);
             Closed += (s, e) => cancel.Cancel();
             Loaded += (s, e) =>
             {
@@ -174,7 +179,7 @@ namespace U8Edit
             {
                 var source = p.Doc.CreateSnapshot();
                 if (mode == 2 && (selection.Count == 0 || selection.All(a => a.Item1.Offset == a.Item2.Offset)))
-                    throw new InvalidOperationException("Select text before opening Find to use this scope.");
+                    throw new InvalidOperationException(Ui.Text["Search.Select"]);
                 var spans = mode == 2 ? selection.Select(x => Tuple.Create(x.Item1.Offset, x.Item2.Offset - x.Item1.Offset)) : new[]
                 {
                     Tuple.Create(0, source.TextLength)
@@ -191,7 +196,7 @@ namespace U8Edit
             var t = hit.Target;
             var s = t.Sheet ?? await host.OpenPath(t.Path);
             if ((t.Sheet != null && s.Revision != t.Version) || hit.Offset + hit.Length > s.Doc.TextLength || s.Doc.GetText(hit.Offset, hit.Length) != hit.Value)
-                throw new IOException("This result has changed. Run the search again.");
+                throw new IOException(Ui.Text["Search.Result"]);
             host.Activate(s);
             s.Select(hit.Offset, hit.Length);
             last = hit;
@@ -205,7 +210,7 @@ namespace U8Edit
             try
             {
                 if (query.Text == "")
-                    throw new FormatException("Enter text to find.");
+                    throw new FormatException(Ui.Text["Search.Required"]);
                 int mode = scope.SelectedIndex;
                 bool useRegex = regex.IsChecked == true;
                 string expr = useRegex ? query.Text : Regex.Escape(query.Text);
@@ -217,7 +222,7 @@ namespace U8Edit
                 var pattern = new Regex(expr, options, TimeSpan.FromSeconds(2));
                 string subst = replacement.Text, folder = directory.Text;
                 if (mode == 3 && (op == "Replace" || op == "ReplaceAll"))
-                    throw new InvalidOperationException("Folder search is read-only. Open a file to replace matches.");
+                    throw new InvalidOperationException(Ui.Text["Search.ReadOnly"]);
                 if (mode == 3 && op == "Next")
                     op = "All";
                 var targets = mode == 3 ? new List<Target>() : Targets(mode);
@@ -238,7 +243,7 @@ namespace U8Edit
                 Hit first = null, next = null, other = null;
                 int otherRank = int.MaxValue, activeIndex = Array.FindIndex(host.Sheets, s => s == active);
                 var pages = host.Sheets;
-                report.Text = "Searching…";
+                report.Text = Ui.Text["Search.Searching"];
                 results.ItemsSource = null;
                 await Task.Run(() =>
                 {
@@ -322,7 +327,7 @@ namespace U8Edit
                     else
                     {
                         if (!Directory.Exists(folder))
-                            throw new DirectoryNotFoundException("Choose an existing folder.");
+                            throw new DirectoryNotFoundException(Ui.Text["Search.Folder"]);
                         var dirs = new Stack<string>();
                         dirs.Push(folder);
                         while (dirs.Count > 0)
@@ -408,10 +413,10 @@ namespace U8Edit
                     {
                         g.Key.Writable();
                         if (g.Any(t => t.Version != g.Key.Revision))
-                            throw new IOException("A document changed. Repeat the search.");
+                            throw new IOException(Ui.Text["Search.Changed"]);
                     }
 
-                    if (affected.Length > 0 && MessageBox.Show(this, "Replace " + count + " matches in " + affected.Length + " document(s)?", "Replace all", MessageBoxButton.OKCancel) != MessageBoxResult.OK)
+                    if (affected.Length > 0 && DialogMessage.Show(this, Ui.Text.Format("Search.Confirm", count, affected.Length), Ui.Text["Search.All"], MessageBoxButton.OKCancel) != MessageBoxResult.OK)
                         return;
                     foreach (var g in affected)
                         using (g.Key.Doc.RunUpdate())
@@ -435,8 +440,9 @@ namespace U8Edit
                     }
                 }
 
-                string unit = op == "ReplaceAll" ? (count == 1 ? " replacement" : " replacements") : (count == 1 ? " match" : " matches");
-                report.Text = count.ToString("N0") + unit + (op == "All" && count > hits.Count ? " · first 2,000 listed" : "") + (skipped > 0 ? " · " + skipped + " entries skipped" : "");
+                report.Text = Ui.Text.Count(op == "ReplaceAll" ? "Search.Replaced" : "Search.Matches", count)
+                    + (op == "All" && count > hits.Count ? " · " + Ui.Text.Format("Search.Limit", hits.Count) : "")
+                    + (skipped > 0 ? " · " + Ui.Text.Format("Search.Skipped", skipped) : "");
             }
             catch (OperationCanceledException)
             {

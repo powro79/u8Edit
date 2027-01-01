@@ -1,0 +1,943 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="About.Description" xml:space="preserve">
+    <value>Windows உரைத் திருத்தி</value>
+  </data>
+  <data name="About.Notices" xml:space="preserve">
+    <value>உரிம அறிவிப்புகள்</value>
+  </data>
+  <data name="Character.Bytes" xml:space="preserve">
+    <value>குறியாக்கப்பட்ட பைட்டுகள்</value>
+  </data>
+  <data name="Character.End" xml:space="preserve">
+    <value>ஆவண முடிவு</value>
+  </data>
+  <data name="Character.Inspect" xml:space="preserve">
+    <value>எழுத்தை ஆய்வு செய்</value>
+  </data>
+  <data name="Character.NoName" xml:space="preserve">
+    <value>பெயர் ஒதுக்கப்படவில்லை</value>
+  </data>
+  <data name="Character.Surrogate" xml:space="preserve">
+    <value>ஜோடி இல்லாத UTF-16 பதிலிக் குறியீடு</value>
+  </data>
+  <data name="Character.Unsupported" xml:space="preserve">
+    <value>இந்த எழுத்தைக் குறிக்க முடியாது</value>
+  </data>
+  <data name="Common.About" xml:space="preserve">
+    <value>{0} பற்றி</value>
+  </data>
+  <data name="Common.Apply" xml:space="preserve">
+    <value>செயல்படுத்து</value>
+  </data>
+  <data name="Common.Browse" xml:space="preserve">
+    <value>உலாவு…</value>
+  </data>
+  <data name="Common.Cancel" xml:space="preserve">
+    <value>ரத்துசெய்</value>
+  </data>
+  <data name="Common.Close" xml:space="preserve">
+    <value>மூடு</value>
+  </data>
+  <data name="Common.Email" xml:space="preserve">
+    <value>மின்னஞ்சல்</value>
+  </data>
+  <data name="Common.Folder" xml:space="preserve">
+    <value>கோப்புறை</value>
+  </data>
+  <data name="Common.GoTo" xml:space="preserve">
+    <value>செல்</value>
+  </data>
+  <data name="Common.License" xml:space="preserve">
+    <value>MIT உரிமத்தின் கீழ் வெளியிடப்பட்டது.</value>
+  </data>
+  <data name="Common.Next" xml:space="preserve">
+    <value>அடுத்து</value>
+  </data>
+  <data name="Common.None" xml:space="preserve">
+    <value>ஏதுமில்லை</value>
+  </data>
+  <data name="Common.Ok" xml:space="preserve">
+    <value>சரி</value>
+  </data>
+  <data name="Common.Previous" xml:space="preserve">
+    <value>முந்தையது</value>
+  </data>
+  <data name="Common.Text" xml:space="preserve">
+    <value>உரை</value>
+  </data>
+  <data name="Common.Website" xml:space="preserve">
+    <value>இணையதளம்</value>
+  </data>
+  <data name="Compare.Added" xml:space="preserve">
+    <value>சேர்த்தவை (பச்சை)</value>
+  </data>
+  <data name="Compare.Choose" xml:space="preserve">
+    <value>வட்டில் கோப்பைத் தேர்ந்தெடுக்கவும்</value>
+  </data>
+  <data name="Compare.Disk" xml:space="preserve">
+    <value>{0} (வட்டு)</value>
+  </data>
+  <data name="Compare.Left" xml:space="preserve">
+    <value>இடது · தற்போதைய தாவல்</value>
+  </data>
+  <data name="Compare.Removed" xml:space="preserve">
+    <value>நீக்கியவை (சிவப்பு)</value>
+  </data>
+  <data name="Compare.Right" xml:space="preserve">
+    <value>வலது · திறந்த தாவல் அல்லது வட்டிலுள்ள கோப்பு</value>
+  </data>
+  <data name="Compare.Run" xml:space="preserve">
+    <value>ஒப்பிடு</value>
+  </data>
+  <data name="Compare.Tab" xml:space="preserve">
+    <value>{0} (திறந்த தாவல்)</value>
+  </data>
+  <data name="Compare.Title" xml:space="preserve">
+    <value>கோப்புகளை ஒப்பிடு</value>
+  </data>
+  <data name="Crypto.Algorithm" xml:space="preserve">
+    <value>படிமுறை</value>
+  </data>
+  <data name="Crypto.Associated" xml:space="preserve">
+    <value>தொடர்புடைய தரவு (விருப்பம், பதினறுமம்)</value>
+  </data>
+  <data name="Crypto.Authenticated" xml:space="preserve">
+    <value>உறுதிப்படுத்தலுடன் மறையாக்கம். உருவாகும் nonce 96 பிட் நீளமானது. ஒரே சாவியால் மறையாக்கும் ஒவ்வொரு முறையும் புதிய nonce பயன்படுத்தவும்.</value>
+  </data>
+  <data name="Crypto.Authentication" xml:space="preserve">
+    <value>உறுதிப்படுத்த முடியவில்லை. சாவி, nonce, குறிச்சொல், மறையாக்கிய உரை ஆகியவற்றைச் சரிபார்க்கவும்.</value>
+  </data>
+  <data name="Crypto.Cbc" xml:space="preserve">
+    <value>CBC தரவின் நம்பகத்தன்மையைச் சரிபார்ப்பதில்லை. எனவே தரவு மாற்றப்பட்டதையோ தவறான சாவி பயன்படுத்தப்பட்டதையோ நம்பகமாகக் கண்டறிய முடியாது.</value>
+  </data>
+  <data name="Crypto.Complete" xml:space="preserve">
+    <value>மறையாக்கம் முடிந்தது. “செயல்படுத்து” என்பதைத் தேர்ந்தெடுக்கும் முன் அளவுருக்களைச் சேமிக்கவும். நகலில் சாவியோ கடவுச்சொல்லோ இருக்காது.</value>
+  </data>
+  <data name="Crypto.Copy" xml:space="preserve">
+    <value>அளவுருக்களை நகலெடு</value>
+  </data>
+  <data name="Crypto.Decrypt" xml:space="preserve">
+    <value>மறைநீக்கு</value>
+  </data>
+  <data name="Crypto.DecryptText" xml:space="preserve">
+    <value>உரையை மறைநீக்கு</value>
+  </data>
+  <data name="Crypto.Encrypt" xml:space="preserve">
+    <value>மறையாக்கு</value>
+  </data>
+  <data name="Crypto.EncryptText" xml:space="preserve">
+    <value>உரையை மறையாக்கு</value>
+  </data>
+  <data name="Crypto.Error" xml:space="preserve">
+    <value>செயல் தோல்வியடைந்தது. சாவி, மறையாக்கிய உரை, அளவுருக்களைச் சரிபார்க்கவும்.</value>
+  </data>
+  <data name="Crypto.Failure" xml:space="preserve">
+    <value>மறையியல் செயல் தோல்வியடைந்தது. சாவியின் வலிமை, IV, நீளம், நிரப்பலைச் சரிபார்க்கவும்.</value>
+  </data>
+  <data name="Crypto.GcmLength" xml:space="preserve">
+    <value>GCM குறிச்சொல் 12–16 பைட்டுகளாக இருக்க வேண்டும்.</value>
+  </data>
+  <data name="Crypto.Generate" xml:space="preserve">
+    <value>சால்ட், IV/nonce புலங்களை வெறுமையாக விட்டால் சீரற்ற மதிப்புகள் உருவாகும். செயல்படுத்தும் முன் இந்த அளவுருக்களையும் தனி GCM குறிச்சொல்லையும் சேமிக்கவும். மறையாக்கிய உரை மட்டுமே மூல உரையை மாற்றும்.</value>
+  </data>
+  <data name="Crypto.Hash" xml:space="preserve">
+    <value>PBKDF2 ஹாஷ்</value>
+  </data>
+  <data name="Crypto.Hex" xml:space="preserve">
+    <value>பதினறுமம்</value>
+  </data>
+  <data name="Crypto.History" xml:space="preserve">
+    <value>மறையாக்கப்படாத உரை செயல்தவிர்ப்பு வரலாறு, முன்பு சேமித்த கோப்புகள், காப்புப் பிரதிகள் அல்லது கிளிப்போர்டு வரலாற்றில் இருக்கலாம்.</value>
+  </data>
+  <data name="Crypto.Input" xml:space="preserve">
+    <value>கடவுச்சொல் அல்லது நேரடிச் சாவி</value>
+  </data>
+  <data name="Crypto.Integer" xml:space="preserve">
+    <value>மீள்செயல் எண்ணிக்கையை முழு எண்ணாக இடவும்.</value>
+  </data>
+  <data name="Crypto.InvalidHex" xml:space="preserve">
+    <value>செல்லாத பதினறும மதிப்பு.</value>
+  </data>
+  <data name="Crypto.Iterations" xml:space="preserve">
+    <value>மீள்செயல்கள்</value>
+  </data>
+  <data name="Crypto.IterationsRange" xml:space="preserve">
+    <value>மீள்செயல்கள் 1 முதல் 10,000,000 வரை இருக்க வேண்டும்.</value>
+  </data>
+  <data name="Crypto.Iv" xml:space="preserve">
+    <value>GCM-க்கு nonce / CBC-க்கு IV (பதினறுமம்)</value>
+  </data>
+  <data name="Crypto.IvLength" xml:space="preserve">
+    <value>IV நீளம் {0} பைட்டுகளாக இருக்க வேண்டும்.</value>
+  </data>
+  <data name="Crypto.KeyFormat" xml:space="preserve">
+    <value>நேரடிச் சாவி வடிவம்</value>
+  </data>
+  <data name="Crypto.KeyLength" xml:space="preserve">
+    <value>தேர்ந்தெடுத்த படிமுறைக்கு {0} பைட் சாவி தேவை.</value>
+  </data>
+  <data name="Crypto.KeySource" xml:space="preserve">
+    <value>சாவி மூலம்</value>
+  </data>
+  <data name="Crypto.Legacy" xml:space="preserve">
+    <value>பழைய படிமுறை.</value>
+  </data>
+  <data name="Crypto.NonceLength" xml:space="preserve">
+    <value>nonce நீளம் 8–128 பைட்டுகளாக இருக்க வேண்டும்.</value>
+  </data>
+  <data name="Crypto.Original" xml:space="preserve">
+    <value>மூல அளவுருக்களை இடவும். GCM குறிச்சொல் மறையாக்கிய உரையிலிருந்து தனியாக இருக்கும்.</value>
+  </data>
+  <data name="Crypto.Output" xml:space="preserve">
+    <value>மறையாக்கிய உரை வடிவம்</value>
+  </data>
+  <data name="Crypto.Padding" xml:space="preserve">
+    <value>CBC நிரப்பல்</value>
+  </data>
+  <data name="Crypto.Password" xml:space="preserve">
+    <value>கடவுச்சொல் (PBKDF2)</value>
+  </data>
+  <data name="Crypto.Range" xml:space="preserve">
+    <value>மறையாக்கம் அல்லது மறைநீக்கத்துக்குத் தொடர்ச்சியான உரையைத் தேர்ந்தெடுக்கவும்.</value>
+  </data>
+  <data name="Crypto.RawKey" xml:space="preserve">
+    <value>நேரடிச் சாவி</value>
+  </data>
+  <data name="Crypto.Salt" xml:space="preserve">
+    <value>PBKDF2 சால்ட் (பதினறுமம்)</value>
+  </data>
+  <data name="Crypto.SaltLength" xml:space="preserve">
+    <value>சால்ட் நீளம் 8–1024 பைட்டுகளாக இருக்க வேண்டும்.</value>
+  </data>
+  <data name="Crypto.Secret" xml:space="preserve">
+    <value>சாவி அல்லது கடவுச்சொல்லை இடவும்.</value>
+  </data>
+  <data name="Crypto.Tag" xml:space="preserve">
+    <value>GCM உறுதிப்படுத்தல் குறிச்சொல் (பதினறுமம்)</value>
+  </data>
+  <data name="Crypto.TagBits" xml:space="preserve">
+    <value>GCM குறிச்சொல் நீளம் (பிட்கள்)</value>
+  </data>
+  <data name="Crypto.TagLength" xml:space="preserve">
+    <value>உறுதிப்படுத்தல் குறிச்சொல் {0} பைட்டுகளாக இருக்க வேண்டும்.</value>
+  </data>
+  <data name="Crypto.TripleLength" xml:space="preserve">
+    <value>தேர்ந்தெடுத்த படிமுறைக்கு {0} பைட் சாவி தேவை (இரண்டு சாவிகளைப் பயன்படுத்தும் 3DES-க்கு 16 பைட்டுகளும் ஏற்கப்படும்).</value>
+  </data>
+  <data name="Crypto.Unsupported" xml:space="preserve">
+    <value>ஆதரிக்கப்படும் படிமுறையைத் தேர்ந்தெடுக்கவும்.</value>
+  </data>
+  <data name="Edit.Copy" xml:space="preserve">
+    <value>நகலெடு</value>
+  </data>
+  <data name="Edit.Cut" xml:space="preserve">
+    <value>வெட்டு</value>
+  </data>
+  <data name="Edit.Indent" xml:space="preserve">
+    <value>தேர்ந்த வரிகளின் உள்தள்ளலைக் கூட்டு</value>
+  </data>
+  <data name="Edit.Paste" xml:space="preserve">
+    <value>ஒட்டு</value>
+  </data>
+  <data name="Edit.Redo" xml:space="preserve">
+    <value>மீண்டும் செய்</value>
+  </data>
+  <data name="Edit.SelectAll" xml:space="preserve">
+    <value>அனைத்தையும் தேர்ந்தெடு</value>
+  </data>
+  <data name="Edit.Undo" xml:space="preserve">
+    <value>செயல்தவிர்</value>
+  </data>
+  <data name="Edit.Unindent" xml:space="preserve">
+    <value>தேர்ந்த வரிகளின் உள்தள்ளலைக் குறை</value>
+  </data>
+  <data name="Embedded.Loader" xml:space="preserve">
+    <value>பிரித்தெடுத்த WebView2 ஏற்றியைச் சரிபார்க்க முடியவில்லை.</value>
+  </data>
+  <data name="Embedded.Missing" xml:space="preserve">
+    <value>உட்பொதிந்த வளம் இல்லை</value>
+  </data>
+  <data name="Encoding.Change" xml:space="preserve">
+    <value>எழுத்துக் குறியாக்கத்தை மாற்று…</value>
+  </data>
+  <data name="Encoding.Changed" xml:space="preserve">
+    <value>ஆவணம் மாறியது. குறியாக்கத்தை மீண்டும் சரிபார்க்கவும்.</value>
+  </data>
+  <data name="Encoding.Check" xml:space="preserve">
+    <value>சேமிப்புக் குறியாக்கத்தைச் சரிபார்</value>
+  </data>
+  <data name="Encoding.Choice" xml:space="preserve">
+    <value>குறியாக்கப் பெயர் அல்லது Windows குறியீட்டுப் பக்கம்</value>
+  </data>
+  <data name="Encoding.Edit" xml:space="preserve">
+    <value>உரையைத் திருத்தவும் அல்லது கருவிகள் → எழுத்துக் குறியாக்கத்தை மாற்று என்பதில் வேறு குறியாக்கம் தேர்ந்தெடுக்கவும்.</value>
+  </data>
+  <data name="Encoding.First" xml:space="preserve">
+    <value>முதல் {0:N0} முடிவுகள் காட்டப்படுகின்றன.</value>
+  </data>
+  <data name="Encoding.Go" xml:space="preserve">
+    <value>எழுத்துக்குச் செல்</value>
+  </data>
+  <data name="Encoding.NotSaved" xml:space="preserve">
+    <value>கோப்பு சேமிக்கப்படவில்லை.</value>
+  </data>
+  <data name="Encoding.ReloadChanged" xml:space="preserve">
+    <value>மீளேற்றும்போது உரை மாறியது.</value>
+  </data>
+  <data name="Encoding.Reopen" xml:space="preserve">
+    <value>குறியாக்கத்துடன் மீண்டும் திற</value>
+  </data>
+  <data name="Encoding.Save" xml:space="preserve">
+    <value>சேமிப்புக் குறியாக்கத்தை மாற்று</value>
+  </data>
+  <data name="Encoding.Still" xml:space="preserve">
+    <value>சேமிப்புக் குறியாக்கம் இன்னும் {0} தான்.</value>
+  </data>
+  <data name="Encoding.Supported" xml:space="preserve">
+    <value>இந்த ஆவணத்தில் உள்ள எல்லா எழுத்துகளையும் {0} மூலம் குறியாக்க முடியும்.</value>
+  </data>
+  <data name="Encoding.Unsupported" xml:space="preserve">
+    <value>{0} ஆதரிக்காத எழுத்துகள்: {1:N0}</value>
+  </data>
+  <data name="Encoding.UnsupportedLabel" xml:space="preserve">
+    <value>ஆதரிக்காத எழுத்துகள்</value>
+  </data>
+  <data name="Ending.Change" xml:space="preserve">
+    <value>வரி முடிவுகளை மாற்று</value>
+  </data>
+  <data name="Ending.Mixed" xml:space="preserve">
+    <value>கலப்பு</value>
+  </data>
+  <data name="Explorer.Add" xml:space="preserve">
+    <value>Explorer கட்டளையைச் சேர் அல்லது புதுப்பி</value>
+  </data>
+  <data name="Explorer.EditWith" xml:space="preserve">
+    <value>{0} கொண்டு திருத்து</value>
+  </data>
+  <data name="Explorer.Remove" xml:space="preserve">
+    <value>Explorer கட்டளையை நீக்கு</value>
+  </data>
+  <data name="Export.Action" xml:space="preserve">
+    <value>{0} ஏற்றுமதி செய்…</value>
+  </data>
+  <data name="Export.Files" xml:space="preserve">
+    <value>{0} கோப்புகள்</value>
+  </data>
+  <data name="File.All" xml:space="preserve">
+    <value>அனைத்துக் கோப்புகளும்</value>
+  </data>
+  <data name="File.Busy" xml:space="preserve">
+    <value>இந்த ஆவணம் படிக்க மட்டுமே அனுமதிக்கிறது அல்லது தற்போது பயன்பாட்டில் உள்ளது.</value>
+  </data>
+  <data name="File.ChangedTail" xml:space="preserve">
+    <value>ஆவணம் மாறியது. கண்காணிப்பு முறையை மீண்டும் இயக்கவும்.</value>
+  </data>
+  <data name="File.ClearHistory" xml:space="preserve">
+    <value>வரலாற்றை அழி</value>
+  </data>
+  <data name="File.Destination" xml:space="preserve">
+    <value>இலக்கு மாறியது. வேறு இலக்கைத் தேர்ந்தெடுக்கவும் அல்லது கோப்பை மீளேற்றவும்.</value>
+  </data>
+  <data name="File.Directory" xml:space="preserve">
+    <value>கோப்புள்ள கோப்புறையைத் திற</value>
+  </data>
+  <data name="File.Discard" xml:space="preserve">
+    <value>சேமிக்காத மாற்றங்கள் இழக்கப்படும்.</value>
+  </data>
+  <data name="File.Duplicate" xml:space="preserve">
+    <value>கோப்பு ஏற்கனவே வேறு தாவலில் திறந்துள்ளது.</value>
+  </data>
+  <data name="File.Exit" xml:space="preserve">
+    <value>வெளியேறு</value>
+  </data>
+  <data name="File.Explorer" xml:space="preserve">
+    <value>Explorer ஒருங்கிணைப்பு</value>
+  </data>
+  <data name="File.External" xml:space="preserve">
+    <value>வெளி மாற்றம்</value>
+  </data>
+  <data name="File.Folder" xml:space="preserve">
+    <value>கோப்புறையைத் திற…</value>
+  </data>
+  <data name="File.Max" xml:space="preserve">
+    <value>திருத்தி கையாளக்கூடிய உரை அளவைக் கோப்பு மீறுகிறது.</value>
+  </data>
+  <data name="File.Monitor" xml:space="preserve">
+    <value>கோப்புக் கண்காணிப்பு</value>
+  </data>
+  <data name="File.New" xml:space="preserve">
+    <value>புதியது</value>
+  </data>
+  <data name="File.NotOpen" xml:space="preserve">
+    <value>திறந்த ஆவணம் தவிர வேறு இலக்கைத் தேர்ந்தெடுக்கவும்.</value>
+  </data>
+  <data name="File.Open" xml:space="preserve">
+    <value>திற…</value>
+  </data>
+  <data name="File.Overwrite" xml:space="preserve">
+    <value>வட்டிலுள்ள கோப்பு மாறியது. திருத்தியின் உள்ளடக்கத்தால் மேலெழுதவா?</value>
+  </data>
+  <data name="File.Path" xml:space="preserve">
+    <value>கோப்புப் பாதையை நகலெடு</value>
+  </data>
+  <data name="File.ReadOnly" xml:space="preserve">
+    <value>படிக்க மட்டுமான கோப்புக்கு வேறு இலக்கைத் தேர்ந்தெடுக்கவும்.</value>
+  </data>
+  <data name="File.Recent" xml:space="preserve">
+    <value>அண்மைக் கோப்புகள்</value>
+  </data>
+  <data name="File.RecentError" xml:space="preserve">
+    <value>கோப்பு திறந்தது. அண்மைக் கோப்புப் பட்டியலைச் சேமிக்க முடியவில்லை.</value>
+  </data>
+  <data name="File.Recreate" xml:space="preserve">
+    <value>கோப்பு நீக்கப்பட்டது. மீண்டும் உருவாக்கவா?</value>
+  </data>
+  <data name="File.Reload" xml:space="preserve">
+    <value>வட்டில் {0} மாறியது. மீளேற்றவா?</value>
+  </data>
+  <data name="File.Removed" xml:space="preserve">
+    <value>{0} நீக்கப்பட்டது. அதன் உரை இன்னும் திறந்துள்ளது.</value>
+  </data>
+  <data name="File.Save" xml:space="preserve">
+    <value>சேமி</value>
+  </data>
+  <data name="File.SaveAs" xml:space="preserve">
+    <value>வேறு பெயரில் சேமி…</value>
+  </data>
+  <data name="File.SaveBeforeTail" xml:space="preserve">
+    <value>கண்காணிப்பை இயக்கும் முன் கோப்பைச் சேமிக்கவும் அல்லது திறக்கவும்.</value>
+  </data>
+  <data name="File.SaveChanges" xml:space="preserve">
+    <value>{0} ஆவணத்தில் செய்த மாற்றங்களைச் சேமிக்கவா?</value>
+  </data>
+  <data name="File.SaveFirst" xml:space="preserve">
+    <value>முதலில் இந்த ஆவணத்தைச் சேமிக்கவும்.</value>
+  </data>
+  <data name="File.Tail" xml:space="preserve">
+    <value>கண்காணிப்பு முறை</value>
+  </data>
+  <data name="File.Untitled" xml:space="preserve">
+    <value>பெயரில்லை {0}</value>
+  </data>
+  <data name="File.Window" xml:space="preserve">
+    <value>புதிய சாளரம்</value>
+  </data>
+  <data name="Language.Menu" xml:space="preserve">
+    <value>மொழி</value>
+  </data>
+  <data name="Language.System" xml:space="preserve">
+    <value>Windows மொழியைப் பயன்படுத்து</value>
+  </data>
+  <data name="Markdown.Copy" xml:space="preserve">
+    <value>காட்டிய உரையை வடிவத்துடன் நகலெடு</value>
+  </data>
+  <data name="Markdown.Empty" xml:space="preserve">
+    <value>Markdown தலைப்புகள் இல்லை.</value>
+  </data>
+  <data name="Markdown.Heading" xml:space="preserve">
+    <value>தலைப்பு</value>
+  </data>
+  <data name="Markdown.Headings" xml:space="preserve">
+    <value>Markdown தலைப்புகள்</value>
+  </data>
+  <data name="Markdown.Preview" xml:space="preserve">
+    <value>Markdown முன்னோட்டம்</value>
+  </data>
+  <data name="Markdown.Titles" xml:space="preserve">
+    <value>தலைப்புகள்</value>
+  </data>
+  <data name="Menu.Edit" xml:space="preserve">
+    <value>திருத்து</value>
+  </data>
+  <data name="Menu.File" xml:space="preserve">
+    <value>கோப்பு</value>
+  </data>
+  <data name="Menu.Help" xml:space="preserve">
+    <value>உதவி</value>
+  </data>
+  <data name="Menu.Search" xml:space="preserve">
+    <value>தேடு</value>
+  </data>
+  <data name="Menu.Tools" xml:space="preserve">
+    <value>கருவிகள்</value>
+  </data>
+  <data name="Menu.View" xml:space="preserve">
+    <value>காட்சி</value>
+  </data>
+  <data name="Open.InvalidRequest" xml:space="preserve">
+    <value>திறக்கும் கோரிக்கை செல்லாது.</value>
+  </data>
+  <data name="Open.RequestRejected" xml:space="preserve">
+    <value>இயங்கும் திருத்தி திறக்கும் கோரிக்கையை ஏற்கவில்லை.</value>
+  </data>
+  <data name="Preview.Changed" xml:space="preserve">
+    <value>காட்சியாக்கும்போது உரை மாறியது. மீண்டும் ஏற்றுமதி செய்யவும்.</value>
+  </data>
+  <data name="Preview.Close" xml:space="preserve">
+    <value>முன்னோட்டத்தை மூடு</value>
+  </data>
+  <data name="Preview.Diagram" xml:space="preserve">
+    <value>Mermaid வரைபடம்</value>
+  </data>
+  <data name="Preview.Disabled" xml:space="preserve">
+    <value>வரைபட அமைப்பும் ஊடாடும் செயல்களும் முடக்கப்பட்டுள்ளன.</value>
+  </data>
+  <data name="Preview.Invalid" xml:space="preserve">
+    <value>வரைபடத் தொடரியல் செல்லாது.</value>
+  </data>
+  <data name="Preview.Load" xml:space="preserve">
+    <value>முன்னோட்டம் ஏற்றப்படுகிறது…</value>
+  </data>
+  <data name="Preview.MermaidLoad" xml:space="preserve">
+    <value>இணைந்த Mermaid நூலகத்தை ஏற்ற முடியவில்லை.</value>
+  </data>
+  <data name="Preview.Pdf" xml:space="preserve">
+    <value>PDF ஏற்றுமதி தோல்வி.</value>
+  </data>
+  <data name="Preview.Rendering" xml:space="preserve">
+    <value>காட்சியாக்கப்படுகிறது…</value>
+  </data>
+  <data name="Preview.Stopped" xml:space="preserve">
+    <value>Markdown காட்சியாக்கி நின்றது. முன்னோட்டத்தை மீண்டும் திறக்கவும்.</value>
+  </data>
+  <data name="Preview.Timeout" xml:space="preserve">
+    <value>Markdown காட்சியாக்க நேரம் முடிந்தது. முன்னோட்டத்தை மூடி மீண்டும் திறக்கவும்.</value>
+  </data>
+  <data name="Preview.Unavailable" xml:space="preserve">
+    <value>முன்னோட்டம் கிடைக்கவில்லை</value>
+  </data>
+  <data name="Print.Action" xml:space="preserve">
+    <value>அச்சிடு…</value>
+  </data>
+  <data name="Print.Preview" xml:space="preserve">
+    <value>அச்சு முன்னோட்டம்</value>
+  </data>
+  <data name="Search.Advanced" xml:space="preserve">
+    <value>மேம்பட்ட தேடல்…</value>
+  </data>
+  <data name="Search.All" xml:space="preserve">
+    <value>அனைத்தையும் மாற்று</value>
+  </data>
+  <data name="Search.Case" xml:space="preserve">
+    <value>பெரிய, சிறிய எழுத்துகளை வேறுபடுத்து</value>
+  </data>
+  <data name="Search.Changed" xml:space="preserve">
+    <value>ஆவணம் மாறியது. மீண்டும் தேடவும்.</value>
+  </data>
+  <data name="Search.Confirm" xml:space="preserve">
+    <value>எல்லாப் பொருத்தங்களையும் மாற்றவா? பொருத்தங்கள்: {0:N0} · ஆவணங்கள்: {1:N0}</value>
+  </data>
+  <data name="Search.Count" xml:space="preserve">
+    <value>எண்ணு</value>
+  </data>
+  <data name="Search.Current" xml:space="preserve">
+    <value>தற்போதைய ஆவணம்</value>
+  </data>
+  <data name="Search.Empty" xml:space="preserve">
+    <value>பொருத்தமில்லை</value>
+  </data>
+  <data name="Search.Find" xml:space="preserve">
+    <value>கண்டுபிடி</value>
+  </data>
+  <data name="Search.FindAll" xml:space="preserve">
+    <value>அனைத்தையும் கண்டுபிடி</value>
+  </data>
+  <data name="Search.Folder" xml:space="preserve">
+    <value>ஏற்கனவே உள்ள கோப்புறையைத் தேர்ந்தெடுக்கவும்.</value>
+  </data>
+  <data name="Search.GoTo" xml:space="preserve">
+    <value>வரி மற்றும் நெடுவரிசைக்குச் செல்…</value>
+  </data>
+  <data name="Search.InFolder" xml:space="preserve">
+    <value>கோப்புறையில் தேடு…</value>
+  </data>
+  <data name="Search.InvalidPosition" xml:space="preserve">
+    <value>இந்த ஆவணத்திலுள்ள வரி, நெடுவரிசையை இடவும்.</value>
+  </data>
+  <data name="Search.Limit" xml:space="preserve">
+    <value>முதல் {0:N0} முடிவுகள் மட்டும் காட்டப்படுகின்றன.</value>
+  </data>
+  <data name="Search.LineColumn" xml:space="preserve">
+    <value>வரி, நெடுவரிசை</value>
+  </data>
+  <data name="Search.Matches.one" xml:space="preserve">
+    <value>{0:N0} பொருத்தம்</value>
+  </data>
+  <data name="Search.Matches.other" xml:space="preserve">
+    <value>{0:N0} பொருத்தங்கள்</value>
+  </data>
+  <data name="Search.Next" xml:space="preserve">
+    <value>அடுத்ததைத் தேடு</value>
+  </data>
+  <data name="Search.Open" xml:space="preserve">
+    <value>திறந்த ஆவணங்கள் அனைத்தும்</value>
+  </data>
+  <data name="Search.Previous" xml:space="preserve">
+    <value>முந்தையதைத் தேடு</value>
+  </data>
+  <data name="Search.ReadOnly" xml:space="preserve">
+    <value>கோப்புறைத் தேடல் படிக்க மட்டும். பொருத்தங்களை மாற்றக் கோப்பைத் திறக்கவும்.</value>
+  </data>
+  <data name="Search.Regex" xml:space="preserve">
+    <value>சீரான கோவை (regex)</value>
+  </data>
+  <data name="Search.Replace" xml:space="preserve">
+    <value>மாற்று</value>
+  </data>
+  <data name="Search.Replaced.one" xml:space="preserve">
+    <value>{0:N0} பொருத்தம் மாற்றப்பட்டது</value>
+  </data>
+  <data name="Search.Replaced.other" xml:space="preserve">
+    <value>{0:N0} பொருத்தங்கள் மாற்றப்பட்டன</value>
+  </data>
+  <data name="Search.Required" xml:space="preserve">
+    <value>தேடும் உரையை இடவும்.</value>
+  </data>
+  <data name="Search.Result" xml:space="preserve">
+    <value>முடிவு மாறியது. மீண்டும் தேடவும்.</value>
+  </data>
+  <data name="Search.Scope" xml:space="preserve">
+    <value>தேடும் இடம்</value>
+  </data>
+  <data name="Search.Searching" xml:space="preserve">
+    <value>தேடுகிறது…</value>
+  </data>
+  <data name="Search.Select" xml:space="preserve">
+    <value>இந்த வரம்பிற்குத் தேடலைத் திறக்கும் முன் உரையைத் தேர்ந்தெடுக்கவும்.</value>
+  </data>
+  <data name="Search.Selected" xml:space="preserve">
+    <value>தேர்ந்த உரை உள்ள இடங்களையெல்லாம் தேடு</value>
+  </data>
+  <data name="Search.Selection" xml:space="preserve">
+    <value>தேர்வு</value>
+  </data>
+  <data name="Search.Skipped" xml:space="preserve">
+    <value>தவிர்த்தவை: {0:N0}</value>
+  </data>
+  <data name="Search.Text" xml:space="preserve">
+    <value>உரையைத் தேடு</value>
+  </data>
+  <data name="Search.Title" xml:space="preserve">
+    <value>தேடி மாற்று</value>
+  </data>
+  <data name="Search.With" xml:space="preserve">
+    <value>மாற்று உரை</value>
+  </data>
+  <data name="Search.Word" xml:space="preserve">
+    <value>முழுச் சொல்</value>
+  </data>
+  <data name="Search.Wrapped" xml:space="preserve">
+    <value>மறுமுனையிலிருந்து தொடர்கிறது</value>
+  </data>
+  <data name="Settings.Busy" xml:space="preserve">
+    <value>அமைப்புக் கோப்பு பயன்பாட்டில் உள்ளது.</value>
+  </data>
+  <data name="Settings.Font" xml:space="preserve">
+    <value>எழுத்துருக் குடும்பம்</value>
+  </data>
+  <data name="Settings.Invalid" xml:space="preserve">
+    <value>எழுத்துரு, 6–72 புள்ளி அளவு, 1–16 தத்தல் அகலம் ஆகியவற்றைத் தேர்ந்தெடுக்கவும்.</value>
+  </data>
+  <data name="Settings.Size" xml:space="preserve">
+    <value>எழுத்துரு அளவு (புள்ளிகள்)</value>
+  </data>
+  <data name="Settings.Tab" xml:space="preserve">
+    <value>தத்தல் அகலம்</value>
+  </data>
+  <data name="Settings.Theme" xml:space="preserve">
+    <value>தீம்</value>
+  </data>
+  <data name="Settings.Title" xml:space="preserve">
+    <value>அமைப்புகள்</value>
+  </data>
+  <data name="Spell.Available" xml:space="preserve">
+    <value>எளிய உரை மற்றும் Markdown-இல் எழுத்துப்பிழை சரிபார்க்கலாம்.</value>
+  </data>
+  <data name="Spell.Install" xml:space="preserve">
+    <value>உங்கள் மொழி அல்லது ஆங்கிலத்திற்கான (அமெரிக்கா) Windows எழுத்துப்பிழை அகராதியை நிறுவவும்.</value>
+  </data>
+  <data name="Stats.Bytes" xml:space="preserve">
+    <value>பைட்டுகள்</value>
+  </data>
+  <data name="Stats.Characters" xml:space="preserve">
+    <value>எழுத்துகள்</value>
+  </data>
+  <data name="Stats.Document" xml:space="preserve">
+    <value>ஆவணப் புள்ளிவிவரம்</value>
+  </data>
+  <data name="Stats.Title" xml:space="preserve">
+    <value>புள்ளிவிவரம்</value>
+  </data>
+  <data name="Stats.Words" xml:space="preserve">
+    <value>சொற்கள்</value>
+  </data>
+  <data name="Status.Dirty" xml:space="preserve">
+    <value>{0}, மாற்றப்பட்டது</value>
+  </data>
+  <data name="Status.Modified" xml:space="preserve">
+    <value>மாற்றப்பட்டது</value>
+  </data>
+  <data name="Status.Position" xml:space="preserve">
+    <value>வரி {0}, நெடுவரிசை {1}</value>
+  </data>
+  <data name="Status.ReadOnly" xml:space="preserve">
+    <value>படிக்க மட்டும்</value>
+  </data>
+  <data name="Status.Saved" xml:space="preserve">
+    <value>சேமித்தது</value>
+  </data>
+  <data name="Status.Selected" xml:space="preserve">
+    <value>தேர்வு: {0:N0}</value>
+  </data>
+  <data name="Status.Tail" xml:space="preserve">
+    <value>கண்காணிப்பு</value>
+  </data>
+  <data name="Tabs.All" xml:space="preserve">
+    <value>திறந்த கோப்புகள் அனைத்தும்</value>
+  </data>
+  <data name="Tabs.Close" xml:space="preserve">
+    <value>தாவலை மூடு</value>
+  </data>
+  <data name="Tabs.CloseAll" xml:space="preserve">
+    <value>அனைத்துத் தாவல்களையும் மூடு</value>
+  </data>
+  <data name="Tabs.Left" xml:space="preserve">
+    <value>தாவல்களை இடப்புறம் உருட்டு</value>
+  </data>
+  <data name="Tabs.New" xml:space="preserve">
+    <value>புதிய கோப்பு</value>
+  </data>
+  <data name="Tabs.Others" xml:space="preserve">
+    <value>மற்ற தாவல்களை மூடு</value>
+  </data>
+  <data name="Tabs.Right" xml:space="preserve">
+    <value>தாவல்களை வலப்புறம் உருட்டு</value>
+  </data>
+  <data name="Theme.Air" xml:space="preserve">
+    <value>காற்று</value>
+  </data>
+  <data name="Theme.Autumn" xml:space="preserve">
+    <value>இலையுதிர் காலம்</value>
+  </data>
+  <data name="Theme.BlackWhite" xml:space="preserve">
+    <value>கருப்பு வெள்ளை</value>
+  </data>
+  <data name="Theme.Christmas" xml:space="preserve">
+    <value>கிறிஸ்துமஸ்</value>
+  </data>
+  <data name="Theme.City" xml:space="preserve">
+    <value>நகரம்</value>
+  </data>
+  <data name="Theme.Classic" xml:space="preserve">
+    <value>மரபு</value>
+  </data>
+  <data name="Theme.Countryside" xml:space="preserve">
+    <value>கிராமம்</value>
+  </data>
+  <data name="Theme.DOSBlue" xml:space="preserve">
+    <value>DOS நீலம்</value>
+  </data>
+  <data name="Theme.Dark" xml:space="preserve">
+    <value>இருள்</value>
+  </data>
+  <data name="Theme.Desert" xml:space="preserve">
+    <value>பாலைவனம்</value>
+  </data>
+  <data name="Theme.Earth" xml:space="preserve">
+    <value>நிலம்</value>
+  </data>
+  <data name="Theme.Easter" xml:space="preserve">
+    <value>ஈஸ்டர்</value>
+  </data>
+  <data name="Theme.Elements" xml:space="preserve">
+    <value>தனிமங்கள்</value>
+  </data>
+  <data name="Theme.Fire" xml:space="preserve">
+    <value>நெருப்பு</value>
+  </data>
+  <data name="Theme.Forest" xml:space="preserve">
+    <value>காடு</value>
+  </data>
+  <data name="Theme.GreenPhosphor" xml:space="preserve">
+    <value>பச்சை பாஸ்பர்</value>
+  </data>
+  <data name="Theme.Halloween" xml:space="preserve">
+    <value>ஹாலோவீன்</value>
+  </data>
+  <data name="Theme.Holidays" xml:space="preserve">
+    <value>விழாக்கள்</value>
+  </data>
+  <data name="Theme.Light" xml:space="preserve">
+    <value>ஒளி</value>
+  </data>
+  <data name="Theme.Midnight" xml:space="preserve">
+    <value>நள்ளிரவு</value>
+  </data>
+  <data name="Theme.Mountain" xml:space="preserve">
+    <value>மலை</value>
+  </data>
+  <data name="Theme.NewYear" xml:space="preserve">
+    <value>புத்தாண்டு</value>
+  </data>
+  <data name="Theme.Places" xml:space="preserve">
+    <value>இடங்கள்</value>
+  </data>
+  <data name="Theme.SaintValentine" xml:space="preserve">
+    <value>காதலர் நாள்</value>
+  </data>
+  <data name="Theme.Sea" xml:space="preserve">
+    <value>கடல்</value>
+  </data>
+  <data name="Theme.Seasons" xml:space="preserve">
+    <value>பருவங்கள்</value>
+  </data>
+  <data name="Theme.Sepia" xml:space="preserve">
+    <value>செப்பியா</value>
+  </data>
+  <data name="Theme.Spring" xml:space="preserve">
+    <value>வசந்தம்</value>
+  </data>
+  <data name="Theme.Summer" xml:space="preserve">
+    <value>கோடை</value>
+  </data>
+  <data name="Theme.Title" xml:space="preserve">
+    <value>வண்ணத் தீம்</value>
+  </data>
+  <data name="Theme.Water" xml:space="preserve">
+    <value>நீர்</value>
+  </data>
+  <data name="Theme.Winter" xml:space="preserve">
+    <value>குளிர்காலம்</value>
+  </data>
+  <data name="Transform.Addprefix" xml:space="preserve">
+    <value>முன்னொட்டு சேர்</value>
+  </data>
+  <data name="Transform.Addsuffix" xml:space="preserve">
+    <value>பின்னொட்டு சேர்</value>
+  </data>
+  <data name="Transform.Base64decode" xml:space="preserve">
+    <value>Base64 குறிவிலக்கு</value>
+  </data>
+  <data name="Transform.Base64encode" xml:space="preserve">
+    <value>Base64 குறியாக்கு</value>
+  </data>
+  <data name="Transform.Changed" xml:space="preserve">
+    <value>ஆவணம் மாறியது. மீண்டும் மாற்றவும்.</value>
+  </data>
+  <data name="Transform.Depth" xml:space="preserve">
+    <value>JSON அடுக்குகள் 512 நிலைகளை மீறுகின்றன.</value>
+  </data>
+  <data name="Transform.Encode" xml:space="preserve">
+    <value>குறியாக்கமும் குறிவிலக்கமும்</value>
+  </data>
+  <data name="Transform.Escape" xml:space="preserve">
+    <value>செல்லாத சதவீத விடுபடு குறி.</value>
+  </data>
+  <data name="Transform.EscapeJSONstring" xml:space="preserve">
+    <value>JSON சரத்தில் விடுபடு குறிகளைச் சேர்</value>
+  </data>
+  <data name="Transform.FormatJSON" xml:space="preserve">
+    <value>JSON வடிவமை</value>
+  </data>
+  <data name="Transform.FormatXML" xml:space="preserve">
+    <value>XML வடிவமை</value>
+  </data>
+  <data name="Transform.Invalid" xml:space="preserve">
+    <value>எழுத்து {0} இல் செல்லாத JSON.</value>
+  </data>
+  <data name="Transform.Lines" xml:space="preserve">
+    <value>வரிகள்</value>
+  </data>
+  <data name="Transform.Lowercase" xml:space="preserve">
+    <value>சிறிய எழுத்துகள்</value>
+  </data>
+  <data name="Transform.MinifyJSON" xml:space="preserve">
+    <value>JSON சுருக்கு</value>
+  </data>
+  <data name="Transform.MinifyXML" xml:space="preserve">
+    <value>XML சுருக்கு</value>
+  </data>
+  <data name="Transform.Quoted" xml:space="preserve">
+    <value>மேற்கோள்களுக்குள் உள்ள JSON சரத்தைத் தேர்ந்தெடுக்கவும்.</value>
+  </data>
+  <data name="Transform.Removeduplicatelines" xml:space="preserve">
+    <value>நகல் வரிகளை நீக்கு</value>
+  </data>
+  <data name="Transform.Removeemptylines" xml:space="preserve">
+    <value>வெற்று வரிகளை நீக்கு</value>
+  </data>
+  <data name="Transform.Removeprefix" xml:space="preserve">
+    <value>முன்னொட்டை நீக்கு</value>
+  </data>
+  <data name="Transform.Removesuffix" xml:space="preserve">
+    <value>பின்னொட்டை நீக்கு</value>
+  </data>
+  <data name="Transform.Sortascending" xml:space="preserve">
+    <value>ஏறுவரிசை</value>
+  </data>
+  <data name="Transform.Sortdescending" xml:space="preserve">
+    <value>இறங்குவரிசை</value>
+  </data>
+  <data name="Transform.Spacestotabs" xml:space="preserve">
+    <value>இடைவெளிகளைத் தத்தல்களாக்கு</value>
+  </data>
+  <data name="Transform.Structured" xml:space="preserve">
+    <value>JSON மற்றும் XML</value>
+  </data>
+  <data name="Transform.Tabstospaces" xml:space="preserve">
+    <value>தத்தல்களை இடைவெளிகளாக்கு</value>
+  </data>
+  <data name="Transform.Text" xml:space="preserve">
+    <value>உரையும் வெற்றிடங்களும்</value>
+  </data>
+  <data name="Transform.Trimtrailingwhitespace" xml:space="preserve">
+    <value>வரி இறுதி வெற்றிடங்களை நீக்கு</value>
+  </data>
+  <data name="Transform.URLdecode" xml:space="preserve">
+    <value>URL குறிவிலக்கு</value>
+  </data>
+  <data name="Transform.URLencode" xml:space="preserve">
+    <value>URL குறியாக்கு</value>
+  </data>
+  <data name="Transform.UnescapeJSONstring" xml:space="preserve">
+    <value>JSON சரத்தில் விடுபடு குறிகளை நீக்கு</value>
+  </data>
+  <data name="Transform.Uppercase" xml:space="preserve">
+    <value>பெரிய எழுத்துகள்</value>
+  </data>
+  <data name="View.Close" xml:space="preserve">
+    <value>கோப்புறையை மூடு</value>
+  </data>
+  <data name="View.CloseFolder" xml:space="preserve">
+    <value>கோப்புறைப் பலகையை மூடு</value>
+  </data>
+  <data name="View.Highlight" xml:space="preserve">
+    <value>தேர்ந்த உரையை முன்னிலைப்படுத்து</value>
+  </data>
+  <data name="View.Horizontal" xml:space="preserve">
+    <value>கிடைமட்டம்</value>
+  </data>
+  <data name="View.Single" xml:space="preserve">
+    <value>ஒற்றை</value>
+  </data>
+  <data name="View.Spell" xml:space="preserve">
+    <value>எழுத்துப்பிழை சரிபார்</value>
+  </data>
+  <data name="View.Split" xml:space="preserve">
+    <value>திருத்தியைப் பிரி</value>
+  </data>
+  <data name="View.Vertical" xml:space="preserve">
+    <value>செங்குத்து</value>
+  </data>
+  <data name="View.White" xml:space="preserve">
+    <value>வெற்றிடங்களைக் காட்டு</value>
+  </data>
+  <data name="View.Wrap" xml:space="preserve">
+    <value>சொற்களை மடக்கு</value>
+  </data>
+</root>

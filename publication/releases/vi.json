@@ -1,0 +1,9 @@
+{
+  "1.0.0": "Thẻ, chia đôi cửa sổ, biểu thức chính quy và xuất Markdown, Mermaid ngoại tuyến.",
+  "1.1.0": "Giao diện màu nhạt, thanh trạng thái gọn và bản xem trước cùng chủ đề.",
+  "1.2.0": "Tệp từ Explorer hoặc dòng lệnh mở trong trình soạn thảo đang chạy.",
+  "1.3.0": "Tìm nhanh, thông tin Unicode, so sánh thẻ, 24 bảng màu và lệnh Explorer tùy chọn.",
+  "1.4.0": "Hộp chọn thư mục Windows, số phiên bản và cài đặt trong hồ sơ người dùng.",
+  "1.5.0": "Kiểm tra bảng mã và chuyển đến ký tự. Sửa lỗi nhận diện BOM trong nhật ký và khoảng trắng XML.",
+  "1.6.0": "Kéo thẻ trên một hàng và cuộn bằng con lăn hoặc mũi tên. Trỏ vào tên trong danh sách để xem đường dẫn. Đã sửa lỗi chuyển đổi tab và dấu cách giữa dòng."
+}

@@ -1,0 +1,8 @@
+{
+  "processing": "u8Edit’in her iki Windows sürümü de hesap gerektirmez, reklam veya yerleşik kullanım analizi içermez. Belgeler, tercihler ve son dosyaların yolları yayıncıya gönderilmez. u8Edit açık belgeleri, göz attığınız veya arama yaptığınız klasörlerdeki dosyaları ve yerel resimleri okur. Karşılaştırma, dönüştürme ve şifreleme yereldir.",
+  "files": "{explorer} yolları yerel olarak iletir. Hedefin yanında geçici dosya oluşabilir. Sunucu veya eşitleme ayarları geçerlidir. Yazdırmayı Windows yönetir. Uygulamalar, geçmiş ve eşitleme panoya erişebilir.",
+  "preview": "WebView2 geçici özel profil kullanır. Görüntüleme motoru kapandığında düzenleyici profili silmeye çalışır. Önizleme dış kaynakları engeller. Dışa aktarıma yerel resimler girebilir. Şifreleme geri alma geçmişi, pano veya yedeklerdeki kopyaları silmez.",
+  "preferences": "Windows izinleri dil, yazı tipi, tema, sekme genişliği ve kullanıcı adı içerebilen en fazla 20 yolu tutan okunabilir XML dosyasını korur. Taşınabilir sürüm programın yanındaki eski ayarları alabilir.",
+  "control": "Microsoft Store sürümü, taşınabilir sürümün ayarlarını ve dosya yollarını bir kez içe aktarabilir. Daha sonra her sürüm kendi ayarlarını saklar. Listeyi temizlemek için {recent} → {clear} komutunu kullanın. Ayarları sıfırlamak için uygulamayı kapatıp ilgili ayarlar dosyasını silin. Belgeler diskte kalır.",
+  "services": "Windows, Store ve WebView2 güncelleme ve tanılamayı Microsoft ayarlarına göre yönetir. {about} bağlantıları tarayıcıyı veya e-postayı açar. {contact} adresine yazarsanız yayıncı e-posta adresinizi ve iletinizi alır. Hassas bilgi göndermeyin."
+}

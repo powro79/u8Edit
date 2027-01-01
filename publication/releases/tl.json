@@ -1,0 +1,9 @@
+{
+  "1.0.0": "Mga tab, hati na view, regex at offline na pag-export ng Markdown at Mermaid.",
+  "1.1.0": "Mga temang pastel, maliit na status bar at preview na tugma sa tema.",
+  "1.2.0": "Sa tumatakbong editor bubukas ang mga file mula sa Explorer o command line.",
+  "1.3.0": "Mabilis na paghahanap, detalye ng Unicode, paghahambing ng tab, 24 na palette at opsiyonal na utos sa Explorer.",
+  "1.4.0": "Pampili ng folder sa Windows, numero ng bersyon at mga setting sa profile.",
+  "1.5.0": "Suriin ang encoding at pumunta sa character. Inayos ang pagtukoy sa BOM ng mga log at mga espasyo sa XML.",
+  "1.6.0": "I-drag ang mga tab sa isang hanay at mag-scroll gamit ang gulong ng mouse o mga arrow. Itapat ang pointer sa pangalan sa listahan para makita ang path. Inayos ang pagpapalit ng tab at espasyo sa gitna ng linya."
+}

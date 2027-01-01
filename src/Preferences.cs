@@ -13,6 +13,9 @@ namespace U8Edit
         public string Font = "Consolas";
         public double Size = 11;
         public string ThemeName = "Light";
+        // Absent in older profiles and in automatic mode. Keep unknown future
+        // tags intact when rewriting the profile after a theme or MRU change.
+        internal string UiLanguage;
         public bool Dark
         {
             get { return Palette.Find(ThemeName)?.Dark ?? (ThemeName == "Dark"); }
@@ -34,6 +37,7 @@ namespace U8Edit
         {
             var p = new Preferences();
             if (root == null) return p;
+            p.UiLanguage = (string)root.Element("uiLanguage");
             p.Font = (string)root.Element("fontFamily") ?? p.Font;
             double n;
             int t;
@@ -56,9 +60,15 @@ namespace U8Edit
                 change(p);
                 return new XElement("u8Edit", new XElement("fontFamily", p.Font), new XElement("fontSize", p.Size),
                     new XElement("theme", p.ThemeName), new XElement("tabWidth", p.Tab),
+                    string.IsNullOrWhiteSpace(p.UiLanguage) ? null : new XElement("uiLanguage", p.UiLanguage),
                     new XElement("recentFiles", p.Recent.Take(20).Select(f => new XElement("file", f))));
             });
             return p;
+        }
+
+        internal static void SaveLanguage(UiLocale language)
+        {
+            Update(p => p.UiLanguage = language == null ? null : language.Tag);
         }
 
         public static Preferences Remember(string path) => Update(p =>

@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Őrizze meg a kódolást és a sorvégeket. Keresse meg a nem menthető karaktereket, és kövesse a Markdown előnézetét gépelés közben.",
+  "description": [
+    "Megmarad minden ékezet? Az u8Edit megmutatja a választott kódolással nem ábrázolható karakterek sorát, oszlopát és kódpontját. Ha van Unicode-nevük, azt is feltünteti.",
+    "A szöveg mellett a Markdown és a Mermaid-diagramok előnézete látható. Összehasonlíthat verziókat, kereshet mappában reguláris kifejezéssel, vagy követhet naplót.",
+    "Windows 11 alatt kattintson jobb gombbal a fájlokra, majd válassza ezt a parancsot: „{explorer}”. Fiók nem szükséges. A Markdown előnézetéhez és exportálásához Microsoft Edge WebView2 Runtime kell."
+  ],
+  "features": {
+    "save": "Kódolás és sorvégek megőrzése",
+    "encoding": "Ugrás a nem kódolható karakterre",
+    "markdown": "Markdown és Mermaid előnézet, HTML- és PDF-export",
+    "search": "Keresés és csere reguláris kifejezéssel a nyitott fájlokban",
+    "views": "Verziók összehasonlítása vagy osztott nézet",
+    "inspect": "Unicode-karakterek vizsgálata és naplókövetés"
+  },
+  "keywords": [
+    "szövegszerkesztő",
+    "reguláris kifejezés",
+    "naplónéző",
+    "fájlok összehasonlítása",
+    "karakterkódolás",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "Markdown élő előnézettel",
+    "encoding": "Nem kódolható karakterek",
+    "compare": "Hozzáadott és törölt sorok",
+    "regex": "Találatok csere előtt",
+    "split": "Egy JSON-fájl két részlete",
+    "dark": "Sötét témájú előnézet"
+  },
+  "web": {
+    "slogan": "Minden karakter számít.",
+    "free": "Ingyenes Windows 10 és 11 rendszeren",
+    "store": "Letöltés a Microsoft Store-ból",
+    "enlarge": "Nagyítás",
+    "whatsNew": "Újdonságok – {version}",
+    "features": "Funkciók",
+    "privacy": "Adatvédelem",
+    "contact": "Kapcsolat",
+    "source": "Forráskód",
+    "explore": "A szerkesztő bemutatása"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "processing": "Kumbki u8Editi Windowsi versioon ei nõua kontot ega sisalda reklaame või analüütikat. Väljaandjale ei saadeta dokumente, sätteid ega hiljutisi failiteid. u8Edit loeb avatud dokumente, sirvitud või otsitavate kaustade faile ja kohalikke pilte. Võrdlus, teisendus ja krüptimine toimuvad arvutis.",
+  "files": "{explorer} edastab failiteed kohapeal. Sihtfaili kõrvale võib tekkida ajutine fail. Kehtivad serveri või sünkroonimisteenuse sätted. Windows haldab printimist. Rakendused, ajalugu ja sünkroonimine võivad kasutada lõikelauda.",
+  "preview": "WebView2 kasutab ajutist privaatprofiili, mille redaktor püüab renderdaja sulgumisel kustutada. Eelvaade blokeerib välised ressursid. Eksport võib sisaldada kohalikke pilte. Krüptimine ei eemalda koopiaid tagasivõtuajaloost, lõikelaualt ega varukoopiatest.",
+  "preferences": "Windowsi õigused kaitsevad loetavat XML-faili, kus on keel, font, kujundus, tabelduslaius ja kuni 20 failiteed, mis võivad sisaldada kasutajanime. Kaasaskantav versioon võib importida vanad sätted programmifaili kõrvalt.",
+  "control": "Store’i versioon võib kaasaskantava versiooni sätted ja failiteed ühe korra importida. Seejärel hoiab kumbki versioon oma sätteid eraldi. Loendi tühjendamiseks vali {recent} → {clear}. Sätete lähtestamiseks sulge redaktor ja kustuta vastava versiooni sättefail. Dokumendid säilivad.",
+  "services": "Windows, Store ja WebView2 haldavad uuendusi ja diagnostikat Microsofti sätete järgi. Jaotise {about} lingid avavad brauseri või e-posti. {contact} saab sinu aadressi ja sõnumi. Ära lisa tundlikke andmeid."
+}

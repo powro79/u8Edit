@@ -1,0 +1,9 @@
+{
+  "1.0.0": "Kartice, podjela prikaza, regularni izrazi i izvanmrežni izvoz Markdowna i dijagrama Mermaid.",
+  "1.1.0": "Pastelne teme, sažeta traka stanja i usklađen pretpregled.",
+  "1.2.0": "Datoteke iz Eksplorera i naredbenog retka otvaraju se u aktivnom uređivaču.",
+  "1.3.0": "Brzo traženje, podaci Unicode, usporedba kartica, 24 palete i dodatna naredba Eksplorera.",
+  "1.4.0": "Odabir mape u sustavu Windows, broj inačice i postavke u profilu.",
+  "1.5.0": "Provjera kodiranja sa skokom na znak. Ispravci za BOM u dnevnicima i razmake u XML-u.",
+  "1.6.0": "Povucite kartice u jednom retku i pomičite ih kotačićem ili strelicama. Zadržite pokazivač na nazivu na popisu za prikaz putanje. Ispravljena je pretvorba tabulatora i razmaka usred retka."
+}

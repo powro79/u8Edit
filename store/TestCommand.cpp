@@ -6,7 +6,7 @@
 #include <filesystem>
 #include <fstream>
 #include <iostream>
-#include "CommandIdentity.h"
+#include "CommandLanguage.h"
 
 using Microsoft::WRL::ComPtr;
 using std::filesystem::path;
@@ -58,7 +58,16 @@ int wmain(int argc, wchar_t** argv)
         ComPtr<IExplorerCommand> command;
         Check(factory->CreateInstance(nullptr, IID_PPV_ARGS(&command)) == S_OK, "create IExplorerCommand");
         PWSTR title = nullptr, icon = nullptr;
-        Check(command->GetTitle(nullptr, &title) == S_OK && wcscmp(title, CommandTitle) == 0, "title");
+        auto resolves = [](const wchar_t* requested, const wchar_t* expected) {
+            auto actual = ResolveLabel(requested);
+            auto target = FindLabel(expected);
+            return actual && target && wcscmp(actual, target) == 0;
+        };
+        Check(resolves(L"fr-FR", L"fr") && resolves(L"es-Latn-MX", L"es-419") &&
+              resolves(L"pa-PK", L"pa-Arab") && resolves(L"pa-IN", L"pa-Guru") &&
+              resolves(L"zh-Hans-HK", L"zh-Hans") && resolves(L"uz_Cyrl_UZ", L"uz-Cyrl") &&
+              !ResolveLabel(L"zh-JP") && !ResolveLabel(L"fr-Cyrl"), "localized shell labels");
+        Check(command->GetTitle(nullptr, &title) == S_OK && wcscmp(title, CommandTitle()) == 0, "title");
         Check(command->GetIcon(nullptr, &icon) == S_OK && editor.wstring() + L",0" == icon, "editor icon");
         CoTaskMemFree(title);
         CoTaskMemFree(icon);

@@ -50,7 +50,7 @@ namespace EditorIntegration
             {
                 try
                 {
-                    if (!mutex.WaitOne(3000)) throw new IOException("The settings file is busy.");
+                    if (!mutex.WaitOne(3000)) throw new IOException(Ui.Text["Settings.Busy"]);
                 }
                 catch (AbandonedMutexException) { }
 

@@ -1,3 +1,4 @@
+using EditorIntegration;
 using System;
 using System.Threading.Tasks;
 using System.Windows;
@@ -10,8 +11,8 @@ namespace U8Edit
     internal sealed partial class MainWindow
     {
         readonly WrapPanel findBar = new WrapPanel { Visibility = Visibility.Collapsed };
-        readonly TextBox findField = new TextBox { Width = 205, VerticalContentAlignment = VerticalAlignment.Center };
-        readonly CheckBox findCase = new CheckBox { Content = "Match case", VerticalAlignment = VerticalAlignment.Center };
+        readonly TextBox findField = new TextBox { FlowDirection = FlowDirection.LeftToRight, Width = 205, VerticalContentAlignment = VerticalAlignment.Center };
+        readonly CheckBox findCase = new CheckBox { Content = Ui.Text["Search.Case"], VerticalAlignment = VerticalAlignment.Center };
         readonly TextBlock findStatus = new TextBlock { VerticalAlignment = VerticalAlignment.Center };
 
         int findRequest;
@@ -19,15 +20,19 @@ namespace U8Edit
         void BuildFindBar()
         {
             findBar.SetResourceReference(System.Windows.Controls.Panel.BackgroundProperty, "Surface");
-            findBar.Children.Add(new Label { Content = "_Find", Target = findField });
-            AutomationProperties.SetName(findField, "Find text");
+            findBar.Children.Clear();
+            findCase.Content = Ui.Text["Search.Case"];
+            findStatus.Text = "";
+            findBar.Children.Add(new Label { Content = Ui.Access(Ui.Text["Search.Find"], 'F', '_'), Target = findField });
+            AutomationProperties.SetName(findField, Ui.Text["Search.Text"]);
             findBar.Children.Add(findField);
-            AddFindButton("Previous", () => FindNext(true));
-            AddFindButton("Next", () => FindNext(false));
+            AddFindButton(Ui.Text["Common.Previous"], () => FindNext(true));
+            AddFindButton(Ui.Text["Common.Next"], () => FindNext(false));
             findBar.Children.Add(findCase);
-            AddFindButton("Close", CloseFind);
+            AddFindButton(Ui.Text["Common.Close"], CloseFind);
             findBar.Children.Add(findStatus);
             foreach (FrameworkElement child in findBar.Children) child.Margin = new Thickness(3);
+            if (findBar.Parent != null) return;
             findCase.Checked += (s, e) => findRequest++;
             findCase.Unchecked += (s, e) => findRequest++;
             findField.TextChanged += (s, e) => { findRequest++; findStatus.Text = ""; };
@@ -99,21 +104,21 @@ namespace U8Edit
             if (found < 0)
             {
                 findBar.Visibility = Visibility.Visible;
-                findStatus.Text = "No matches";
+                findStatus.Text = Ui.Text["Search.Empty"];
                 return;
             }
             sheet.Select(found, term.Length);
             ed.Focus();
-            findStatus.Text = wrapped ? "Wrapped" : "";
+            findStatus.Text = wrapped ? Ui.Text["Search.Wrapped"] : "";
         }
 
         void InspectCharacter()
         {
             var sheet = Current;
             if (sheet == null) return;
-            var dialog = new FormWindow(this, "Inspect character");
+            var dialog = new FormWindow(this, Ui.Text["Character.Inspect"]);
             dialog.Note(CharacterInfo.Describe(sheet.Doc, sheet.Active.CaretOffset, sheet.Format));
-            dialog.Button("Close", dialog.Close, true, true);
+            dialog.Button(Ui.Text["Common.Close"], dialog.Close, true, true);
             dialog.ShowDialog();
         }
     }

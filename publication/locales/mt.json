@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Żomm il-kodifikazzjoni u t-truf tal-linji. Sib karattri mhux kompatibbli u ara l-previżjoni ta’ Markdown waqt li tikteb.",
+  "description": [
+    "L-ittri Maltin se jinżammu kollha? Għal kull karattru mhux appoġġjat fir-rapport, u8Edit jurik il-linja, il-kolonna, il-punt tal-kodiċi u l-isem Unicode jekk ikollu wieħed.",
+    "Ara Markdown u d-dijagrammi Mermaid maġenb it-test. Qabbel żewġ verżjonijiet, fittex f’fowlder b’espressjoni regolari jew segwi fajl tar-reġistru.",
+    "F’Windows 11 ikklikkja bil-lemin fuq il-fajls u agħżel “{explorer}”. M’għandekx bżonn kont. Il-previżjoni u l-esportazzjoni ta’ Markdown jeħtieġu Microsoft Edge WebView2 Runtime."
+  ],
+  "features": {
+    "save": "Żomm il-kodifikazzjoni u t-truf tal-linji",
+    "encoding": "Mur sal-karattru mhux kompatibbli",
+    "markdown": "Ara Markdown u Mermaid u esporta bħala HTML jew PDF",
+    "search": "Fittex u ibdel b’espressjonijiet regolari fil-fajls miftuħa",
+    "views": "Qabbel verżjonijiet jew aqsam il-veduta",
+    "inspect": "Eżamina karattri Unicode u segwi r-reġistri"
+  },
+  "keywords": [
+    "editur tat-test",
+    "espressjonijiet regolari",
+    "qarrej tar-reġistri",
+    "tqabbil tal-fajls",
+    "kodifikazzjoni",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "Markdown bi previżjoni diretta",
+    "encoding": "Karattri mhux appoġġjati",
+    "compare": "Linji miżjuda u mħassra",
+    "regex": "Riżultati qabel is-sostituzzjoni",
+    "split": "Żewġ partijiet tal-istess fajl JSON",
+    "dark": "Previżjoni bit-tema skura"
+  },
+  "web": {
+    "slogan": "Kull karattru jgħodd.",
+    "free": "Bla ħlas għal Windows 10 u 11",
+    "store": "Ikseb mill-Microsoft Store",
+    "enlarge": "Kabbar",
+    "whatsNew": "Ġdid fil-verżjoni {version}",
+    "features": "Funzjonijiet",
+    "privacy": "Privatezza",
+    "contact": "Kuntatt",
+    "source": "Kodiċi tas-sors",
+    "explore": "Skopri l-editur"
+  }
+}

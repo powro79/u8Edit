@@ -1,0 +1,9 @@
+{
+  "1.0.0": "Välilehdet, jaettu näkymä, säännölliset lausekkeet sekä Markdown- ja Mermaid-vienti ilman verkkoyhteyttä.",
+  "1.1.0": "Pastelliteemat, tiivis tilarivi ja teemaa seuraava esikatselu.",
+  "1.2.0": "Resurssienhallinnasta ja komentoriviltä avatut tiedostot tulevat käynnissä olevaan editoriin.",
+  "1.3.0": "Pikahaku, Unicode-tiedot, välilehtien vertailu, 24 palettia ja valinnainen Resurssienhallinnan komento.",
+  "1.4.0": "Windowsin kansionvalitsin, versiotieto ja asetukset käyttäjäprofiilissa.",
+  "1.5.0": "Tarkista koodaus ja siirry merkkiin. Lokien BOM-tunnistus ja XML-välilyönnit korjattiin.",
+  "1.6.0": "Vedä välilehtiä yhdellä rivillä ja vieritä rullalla tai nuolilla. Näet polun osoittamalla nimeä luettelossa. Sarkainten ja välilyöntien muunnos kesken rivin korjattiin."
+}

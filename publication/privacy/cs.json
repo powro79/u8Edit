@@ -1,0 +1,8 @@
+{
+  "processing": "Obě edice pro Windows fungují bez účtu, reklam a vestavěné analytiky. Vydavateli se neposílají dokumenty, nastavení ani cesty k nedávným souborům. u8Edit čte otevřené dokumenty, soubory v procházených či prohledávaných složkách a místní obrázky. Porovnání, převody a šifrování probíhají v počítači.",
+  "files": "{explorer} předá cesty místně. Vedle cíle může vzniknout dočasný soubor. Platí nastavení serveru či synchronizace. Tisk zajišťuje Windows. Ke schránce mohou mít přístup aplikace, historie a synchronizace.",
+  "preview": "WebView2 používá soukromý dočasný profil, který se editor při ukončení vykreslovacího modulu pokusí smazat. Náhled blokuje externí zdroje. Export může zahrnout místní obrázky. Šifrování nemaže kopie v historii změn, schránce ani zálohách.",
+  "preferences": "Oprávnění Windows chrání čitelný XML soubor s jazykem, písmem, motivem, šířkou tabulátoru a nejvýše 20 cestami, které mohou obsahovat uživatelské jméno. Přenosná edice může převzít starší nastavení vedle programu.",
+  "control": "Edice Store může jednou převzít nastavení a cesty přenosné edice. Každá verze pak uchovává vlastní kopii. Seznam vymažete příkazem {recent} → {clear}. Chcete-li obnovit výchozí nastavení, zavřete editor a odstraňte soubor nastavení příslušné verze. Dokumenty zůstanou zachovány.",
+  "services": "Windows, Store a WebView2 spravují aktualizace a diagnostiku podle nastavení Microsoftu. Odkazy v {about} otevřou prohlížeč či poštu. Příjemce na {contact} získá adresu a zprávu. Vynechte citlivé údaje."
+}

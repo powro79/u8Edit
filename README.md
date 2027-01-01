@@ -113,6 +113,14 @@ The portable build produces `bin\Release\u8Edit.exe`. Both MSBuild and the build
 
 See the [Microsoft Store guide](store/README.md) to build the MSIX, test the Windows 11 Explorer command and prepare a submission.
 
+Choose **View → Language** to switch languages while editing. Select **Use Windows language** to follow your Windows display preferences again. Open **Help → User guide** for offline instructions or browse the [guides by language](docs/user-guides.md).
+
+See the [localization guide](docs/localization.md) for the registry, resource format, terminology and tests. The test profiles require Python 3.10 or later for [offline validation (French)](docs/validation.md). Run `.\scripts\validate.ps1` to check translations and publication sources without building the editor.
+
+The [publication guide](publication/README.md) describes the localized Store drafts, website previews, privacy drafts, desktop screenshots and release notes. The public download and the multilingual development build have different language coverage.
+
+The [maintenance guide](docs/maintenance-localisation.md) explains how to compare translations with a reviewed local Git commit and record a second review of changed wording. The [coverage report](docs/phase-9-bilan.md) lists the checks and remaining publication decisions for each locale. Both documents are in French.
+
 ## Contact
 
 You can also find these links in **Help → About u8Edit**.

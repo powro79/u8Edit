@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Application languages and integer plural rules. Space-separated aliases
+     describe Windows language preferences. Store exceptions are for editorial review only. -->
+<locales reference="en-US" cldr="49">
+  <locale tag="ar" plural="arabic" script="Arab" dir="rtl" name="العربية" />
+  <locale tag="bg" plural="one" script="Cyrl" name="Български" />
+  <locale tag="bn" plural="zeroOne" script="Beng" name="বাংলা" />
+  <locale tag="cs" plural="czech" script="Latn" name="Čeština" />
+  <locale tag="da" plural="one" script="Latn" name="Dansk" />
+  <locale tag="de" plural="one" listing="de-DE" script="Latn" name="Deutsch" />
+  <locale tag="el" plural="one" script="Grek" name="Ελληνικά" />
+  <locale tag="en-GB" plural="one" script="Latn" name="English (United Kingdom)" aliases="en-IE en-AU en-NZ en-ZA" />
+  <locale tag="en-US" plural="one" script="Latn" name="English (United States)" aliases="en" />
+  <locale tag="es-419" plural="oneMillion" script="Latn" name="Español (Latinoamérica)"
+          aliases="es-AR es-BO es-BR es-BZ es-CL es-CO es-CR es-CU es-DO es-EC es-GT es-HN es-MX es-NI es-PA es-PE es-PR es-PY es-SV es-US es-UY es-VE" />
+  <locale tag="es-ES" plural="oneMillion" script="Latn" name="Español (España)" aliases="es" />
+  <locale tag="et" plural="one" script="Latn" name="Eesti" />
+  <locale tag="fa" plural="zeroOne" script="Arab" dir="rtl" name="فارسی" />
+  <locale tag="fi" plural="one" script="Latn" name="Suomi" />
+  <locale tag="fr" plural="zeroOneMillion" listing="fr-FR" script="Latn" name="Français" />
+  <locale tag="ga" plural="irish" script="Latn" name="Gaeilge" />
+  <locale tag="ha" plural="one" script="Latn" name="Hausa" />
+  <locale tag="hi" plural="zeroOne" script="Deva" name="हिन्दी" />
+  <locale tag="hr" plural="croatian" script="Latn" name="Hrvatski" />
+  <locale tag="hu" plural="one" script="Latn" name="Magyar" />
+  <locale tag="id" plural="other" script="Latn" name="Bahasa Indonesia" />
+  <locale tag="it" plural="oneMillion" script="Latn" name="Italiano" />
+  <locale tag="ja" plural="other" script="Jpan" name="日本語" />
+  <locale tag="ko" plural="other" script="Kore" name="한국어" />
+  <locale tag="lt" plural="lithuanian" script="Latn" name="Lietuvių" />
+  <locale tag="lv" plural="latvian" script="Latn" name="Latviešu" />
+  <locale tag="mr" plural="one" script="Deva" name="मराठी" />
+  <locale tag="mt" plural="maltese" script="Latn" name="Malti" />
+  <locale tag="my" plural="other" script="Mymr" name="မြန်မာဘာသာ" store="unlisted" />
+  <locale tag="nl" plural="one" listing="nl-NL" script="Latn" name="Nederlands" />
+  <locale tag="pa-Arab" plural="zeroOne" script="Arab" dir="rtl" name="پنجابی (شاہ مکھی)" aliases="pa-PK" />
+  <locale tag="pa-Guru" plural="zeroOne" script="Guru" name="ਪੰਜਾਬੀ (ਗੁਰਮੁਖੀ)" aliases="pa pa-IN" store="review" candidate="pa-IN" />
+  <locale tag="pl" plural="polish" script="Latn" name="Polski" />
+  <locale tag="pt-BR" plural="zeroOneMillion" script="Latn" name="Português (Brasil)" />
+  <locale tag="pt-PT" plural="oneMillion" script="Latn" name="Português (Portugal)" aliases="pt" />
+  <locale tag="ro" plural="romanian" script="Latn" name="Română" />
+  <locale tag="ru" plural="eastSlavic" script="Cyrl" name="Русский" />
+  <locale tag="sk" plural="czech" script="Latn" name="Slovenčina" />
+  <locale tag="sl" plural="slovenian" script="Latn" name="Slovenščina" />
+  <locale tag="sv" plural="one" script="Latn" name="Svenska" />
+  <locale tag="sw" plural="one" script="Latn" name="Kiswahili" />
+  <locale tag="ta" plural="one" script="Taml" name="தமிழ்" />
+  <locale tag="te" plural="one" script="Telu" name="తెలుగు" />
+  <locale tag="th" plural="other" script="Thai" name="ไทย" />
+  <locale tag="tl" plural="tagalog" script="Latn" name="Tagalog" store="review" candidate="fil-PH" />
+  <locale tag="tr" plural="one" script="Latn" name="Türkçe" />
+  <locale tag="uk" plural="eastSlavic" script="Cyrl" name="Українська" />
+  <locale tag="ur" plural="one" script="Arab" dir="rtl" name="اردو" />
+  <locale tag="uz-Cyrl" plural="one" script="Cyrl" name="Ўзбекча (кирилл)" />
+  <locale tag="uz-Latn" plural="one" script="Latn" name="Oʻzbekcha (lotin)" aliases="uz uz-UZ" />
+  <locale tag="vi" plural="zeroOne" script="Latn" name="Tiếng Việt" />
+  <locale tag="zh-Hans" plural="other" script="Hans" name="中文（简体）" aliases="zh zh-CN zh-SG zh-MY zh-CHS" />
+  <locale tag="zh-Hant" plural="other" script="Hant" name="中文（繁體）" aliases="zh-TW zh-HK zh-MO zh-CHT" />
+</locales>

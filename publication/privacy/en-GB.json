@@ -1,0 +1,8 @@
+{
+  "processing": "Neither Windows edition requires an account or includes adverts or analytics. No documents, preferences or recent paths go to the publisher. u8Edit reads opened files, browsed or searched folders and local preview images. Comparison, conversion and encryption run locally.",
+  "files": "{explorer} passes selected paths locally. A temporary file may be created beside your chosen destination. Network servers and sync providers handle files according to their settings. Windows sends print jobs to the printer you choose. Other apps, clipboard history and sync may access copied data.",
+  "preview": "WebView2 uses a temporary private profile. Previews block external resources. u8Edit tries to remove the profile when the renderer exits. Exports may include local images. Encryption leaves earlier copies in undo history, backups and the clipboard.",
+  "preferences": "Windows permissions protect readable XML with language, font, colour scheme, tab width and up to 20 recent paths, potentially including your username. The portable edition can import an older configuration beside the executable.",
+  "control": "The Store edition may import portable settings and recent paths once. Manage each copy separately. Choose {clear} under {recent} to empty the list. Close the editor and delete the relevant settings file to reset preferences. Documents remain intact.",
+  "services": "Windows, Microsoft Store and WebView2 manage their own updates and diagnostics in line with Microsoft’s settings and privacy statement. {about} links open your browser or mail app. Support at {contact} receives your address and message. Omit sensitive content."
+}

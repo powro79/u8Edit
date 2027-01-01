@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Păstrați codificarea și sfârșiturile de linie. Găsiți caracterele incompatibile și previzualizați Markdown în timp ce scrieți.",
+  "description": [
+    "Se vor salva corect diacriticele? Pentru fiecare caracter incompatibil din raportul de codificare, u8Edit afișează linia, coloana, punctul de cod și numele Unicode, dacă acesta a fost atribuit.",
+    "Vedeți Markdown și diagrame Mermaid lângă text. Comparați versiuni, căutați în foldere cu expresii regulate sau urmăriți un jurnal.",
+    "În Windows 11, faceți clic dreapta pe fișiere și alegeți „{explorer}”. Nu aveți nevoie de cont. Previzualizarea și exportul Markdown necesită Microsoft Edge WebView2 Runtime."
+  ],
+  "features": {
+    "save": "Păstrați codificarea și sfârșiturile de linie",
+    "encoding": "Treceți la caracterul incompatibil",
+    "markdown": "Previzualizați Markdown și Mermaid și exportați în HTML sau PDF",
+    "search": "Căutați și înlocuiți cu expresii regulate în fișierele deschise",
+    "views": "Comparați versiuni sau divizați vizualizarea",
+    "inspect": "Examinați caractere Unicode și urmăriți jurnale"
+  },
+  "keywords": [
+    "editor de text",
+    "expresii regulate",
+    "vizualizare jurnale",
+    "comparare fișiere",
+    "codificare",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "Markdown și previzualizare în paralel",
+    "encoding": "Caractere incompatibile",
+    "compare": "Linii adăugate și eliminate",
+    "regex": "Rezultate înainte de înlocuire",
+    "split": "Două secțiuni din același JSON",
+    "dark": "Previzualizare în modul întunecat"
+  },
+  "web": {
+    "slogan": "Fiecare caracter contează.",
+    "free": "Gratuit pentru Windows 10 și 11",
+    "store": "Obțineți din Microsoft Store",
+    "enlarge": "Măriți",
+    "whatsNew": "Noutăți în versiunea {version}",
+    "features": "Funcții",
+    "privacy": "Confidențialitate",
+    "contact": "Contact",
+    "source": "Cod sursă",
+    "explore": "Descoperiți editorul"
+  }
+}

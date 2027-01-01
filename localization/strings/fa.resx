@@ -1,0 +1,943 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="About.Description" xml:space="preserve">
+    <value>ویرایشگر متن برای Windows</value>
+  </data>
+  <data name="About.Notices" xml:space="preserve">
+    <value>اطلاعیه‌های مجوز</value>
+  </data>
+  <data name="Character.Bytes" xml:space="preserve">
+    <value>بایت‌های کدگذاری‌شده</value>
+  </data>
+  <data name="Character.End" xml:space="preserve">
+    <value>پایان سند</value>
+  </data>
+  <data name="Character.Inspect" xml:space="preserve">
+    <value>بررسی نویسه</value>
+  </data>
+  <data name="Character.NoName" xml:space="preserve">
+    <value>نامی اختصاص نیافته</value>
+  </data>
+  <data name="Character.Surrogate" xml:space="preserve">
+    <value>جانشین بدون جفت</value>
+  </data>
+  <data name="Character.Unsupported" xml:space="preserve">
+    <value>این نویسه با کدگذاری انتخابی قابل نمایش نیست</value>
+  </data>
+  <data name="Common.About" xml:space="preserve">
+    <value>دربارهٔ {0}</value>
+  </data>
+  <data name="Common.Apply" xml:space="preserve">
+    <value>اعمال</value>
+  </data>
+  <data name="Common.Browse" xml:space="preserve">
+    <value>مرور…</value>
+  </data>
+  <data name="Common.Cancel" xml:space="preserve">
+    <value>لغو</value>
+  </data>
+  <data name="Common.Close" xml:space="preserve">
+    <value>بستن</value>
+  </data>
+  <data name="Common.Email" xml:space="preserve">
+    <value>رایانامه</value>
+  </data>
+  <data name="Common.Folder" xml:space="preserve">
+    <value>پوشه</value>
+  </data>
+  <data name="Common.GoTo" xml:space="preserve">
+    <value>رفتن به</value>
+  </data>
+  <data name="Common.License" xml:space="preserve">
+    <value>منتشرشده با مجوز MIT.</value>
+  </data>
+  <data name="Common.Next" xml:space="preserve">
+    <value>بعدی</value>
+  </data>
+  <data name="Common.None" xml:space="preserve">
+    <value>هیچ‌کدام</value>
+  </data>
+  <data name="Common.Ok" xml:space="preserve">
+    <value>تأیید</value>
+  </data>
+  <data name="Common.Previous" xml:space="preserve">
+    <value>قبلی</value>
+  </data>
+  <data name="Common.Text" xml:space="preserve">
+    <value>متن</value>
+  </data>
+  <data name="Common.Website" xml:space="preserve">
+    <value>وب‌سایت</value>
+  </data>
+  <data name="Compare.Added" xml:space="preserve">
+    <value>افزوده‌شده (سبز)</value>
+  </data>
+  <data name="Compare.Choose" xml:space="preserve">
+    <value>انتخاب پرونده از دیسک</value>
+  </data>
+  <data name="Compare.Disk" xml:space="preserve">
+    <value>{0} (دیسک)</value>
+  </data>
+  <data name="Compare.Left" xml:space="preserve">
+    <value>چپ · زبانهٔ کنونی</value>
+  </data>
+  <data name="Compare.Removed" xml:space="preserve">
+    <value>حذف‌شده (قرمز)</value>
+  </data>
+  <data name="Compare.Right" xml:space="preserve">
+    <value>راست · زبانهٔ باز یا پروندهٔ روی دیسک</value>
+  </data>
+  <data name="Compare.Run" xml:space="preserve">
+    <value>مقایسه</value>
+  </data>
+  <data name="Compare.Tab" xml:space="preserve">
+    <value>{0} (زبانهٔ باز)</value>
+  </data>
+  <data name="Compare.Title" xml:space="preserve">
+    <value>مقایسهٔ پرونده‌ها</value>
+  </data>
+  <data name="Crypto.Algorithm" xml:space="preserve">
+    <value>الگوریتم</value>
+  </data>
+  <data name="Crypto.Associated" xml:space="preserve">
+    <value>دادهٔ مرتبط (هگز اختیاری)</value>
+  </data>
+  <data name="Crypto.Authenticated" xml:space="preserve">
+    <value>رمزگذاری همراه با احراز اصالت. نانس تولیدی 96 بیت است. برای هر بار رمزگذاری با یک کلید یکسان، نانس تازه‌ای به کار ببرید.</value>
+  </data>
+  <data name="Crypto.Authentication" xml:space="preserve">
+    <value>احراز اصالت ناموفق بود. کلید، نانس، برچسب و متن رمزشده را بررسی کنید.</value>
+  </data>
+  <data name="Crypto.Cbc" xml:space="preserve">
+    <value>CBC احراز اصالت ندارد. دست‌کاری داده یا اشتباه بودن کلید را به‌طور قابل اعتماد تشخیص نمی‌دهد.</value>
+  </data>
+  <data name="Crypto.Complete" xml:space="preserve">
+    <value>رمزگذاری پایان یافت. پیش از انتخاب «اعمال»، پارامترها را ذخیره کنید. کلید یا گذرواژه در رونوشت پارامترها نیست.</value>
+  </data>
+  <data name="Crypto.Copy" xml:space="preserve">
+    <value>رونوشت پارامترها</value>
+  </data>
+  <data name="Crypto.Decrypt" xml:space="preserve">
+    <value>رمزگشایی</value>
+  </data>
+  <data name="Crypto.DecryptText" xml:space="preserve">
+    <value>رمزگشایی متن</value>
+  </data>
+  <data name="Crypto.Encrypt" xml:space="preserve">
+    <value>رمزگذاری</value>
+  </data>
+  <data name="Crypto.EncryptText" xml:space="preserve">
+    <value>رمزگذاری متن</value>
+  </data>
+  <data name="Crypto.Error" xml:space="preserve">
+    <value>عملیات ناموفق بود. کلید، متن رمزشده و پارامترها را بررسی کنید.</value>
+  </data>
+  <data name="Crypto.Failure" xml:space="preserve">
+    <value>عملیات رمزنگاری ناموفق بود. قدرت کلید، IV، طول و دادهٔ پرکننده را بررسی کنید.</value>
+  </data>
+  <data name="Crypto.GcmLength" xml:space="preserve">
+    <value>برچسب‌های GCM باید 12 تا 16 بایت باشند.</value>
+  </data>
+  <data name="Crypto.Generate" xml:space="preserve">
+    <value>اگر فیلدهای نمک و IV/نانس خالی باشند، مقادیر تصادفی تولید می‌شوند. پیش از اعمال، پارامترها و برچسب جداگانهٔ GCM را ذخیره کنید. فقط متن رمزشده جایگزین متن می‌شود.</value>
+  </data>
+  <data name="Crypto.Hash" xml:space="preserve">
+    <value>هش PBKDF2</value>
+  </data>
+  <data name="Crypto.Hex" xml:space="preserve">
+    <value>مبنای شانزده (هگز)</value>
+  </data>
+  <data name="Crypto.History" xml:space="preserve">
+    <value>متن آشکار ممکن است در تاریخچهٔ واگرد، پرونده‌های ذخیره‌شدهٔ قبلی، نسخه‌های پشتیبان یا تاریخچهٔ کلیپ‌بورد باقی بماند.</value>
+  </data>
+  <data name="Crypto.Input" xml:space="preserve">
+    <value>گذرواژه یا کلید خام</value>
+  </data>
+  <data name="Crypto.Integer" xml:space="preserve">
+    <value>برای تعداد تکرارها عدد صحیح وارد کنید.</value>
+  </data>
+  <data name="Crypto.InvalidHex" xml:space="preserve">
+    <value>مقدار هگز نامعتبر است.</value>
+  </data>
+  <data name="Crypto.Iterations" xml:space="preserve">
+    <value>تکرارها</value>
+  </data>
+  <data name="Crypto.IterationsRange" xml:space="preserve">
+    <value>تعداد تکرارها باید بین 1 و 10,000,000 باشد.</value>
+  </data>
+  <data name="Crypto.Iv" xml:space="preserve">
+    <value>نانس برای GCM یا IV برای CBC (هگز)</value>
+  </data>
+  <data name="Crypto.IvLength" xml:space="preserve">
+    <value>طول IV باید {0} بایت باشد.</value>
+  </data>
+  <data name="Crypto.KeyFormat" xml:space="preserve">
+    <value>قالب کلید خام</value>
+  </data>
+  <data name="Crypto.KeyLength" xml:space="preserve">
+    <value>الگوریتم انتخابی به کلیدی با طول {0} بایت نیاز دارد.</value>
+  </data>
+  <data name="Crypto.KeySource" xml:space="preserve">
+    <value>منبع کلید</value>
+  </data>
+  <data name="Crypto.Legacy" xml:space="preserve">
+    <value>الگوریتم قدیمی.</value>
+  </data>
+  <data name="Crypto.NonceLength" xml:space="preserve">
+    <value>طول نانس باید بین 8 و 128 بایت باشد.</value>
+  </data>
+  <data name="Crypto.Original" xml:space="preserve">
+    <value>پارامترهای اصلی را وارد کنید. برچسب GCM از متن رمزشده جداست.</value>
+  </data>
+  <data name="Crypto.Output" xml:space="preserve">
+    <value>قالب متن رمزشده</value>
+  </data>
+  <data name="Crypto.Padding" xml:space="preserve">
+    <value>پرکنندهٔ CBC</value>
+  </data>
+  <data name="Crypto.Password" xml:space="preserve">
+    <value>گذرواژه (PBKDF2)</value>
+  </data>
+  <data name="Crypto.Range" xml:space="preserve">
+    <value>بخشی پیوسته از متن را برای رمزگذاری یا رمزگشایی انتخاب کنید.</value>
+  </data>
+  <data name="Crypto.RawKey" xml:space="preserve">
+    <value>کلید خام</value>
+  </data>
+  <data name="Crypto.Salt" xml:space="preserve">
+    <value>نمک PBKDF2 (هگز)</value>
+  </data>
+  <data name="Crypto.SaltLength" xml:space="preserve">
+    <value>طول نمک باید بین 8 و 1024 بایت باشد.</value>
+  </data>
+  <data name="Crypto.Secret" xml:space="preserve">
+    <value>کلید یا گذرواژه را وارد کنید.</value>
+  </data>
+  <data name="Crypto.Tag" xml:space="preserve">
+    <value>برچسب احراز اصالت GCM (هگز)</value>
+  </data>
+  <data name="Crypto.TagBits" xml:space="preserve">
+    <value>طول برچسب GCM (بیت)</value>
+  </data>
+  <data name="Crypto.TagLength" xml:space="preserve">
+    <value>طول برچسب احراز اصالت باید {0} بایت باشد.</value>
+  </data>
+  <data name="Crypto.TripleLength" xml:space="preserve">
+    <value>الگوریتم انتخابی به کلید {0} بایتی نیاز دارد (یا 16 بایت برای 3DES دوکلیدی).</value>
+  </data>
+  <data name="Crypto.Unsupported" xml:space="preserve">
+    <value>الگوریتم پشتیبانی‌شده‌ای انتخاب کنید.</value>
+  </data>
+  <data name="Edit.Copy" xml:space="preserve">
+    <value>رونوشت</value>
+  </data>
+  <data name="Edit.Cut" xml:space="preserve">
+    <value>برش</value>
+  </data>
+  <data name="Edit.Indent" xml:space="preserve">
+    <value>افزایش تورفتگی سطرهای انتخابی</value>
+  </data>
+  <data name="Edit.Paste" xml:space="preserve">
+    <value>چسباندن</value>
+  </data>
+  <data name="Edit.Redo" xml:space="preserve">
+    <value>انجام دوباره</value>
+  </data>
+  <data name="Edit.SelectAll" xml:space="preserve">
+    <value>انتخاب همه</value>
+  </data>
+  <data name="Edit.Undo" xml:space="preserve">
+    <value>واگرد</value>
+  </data>
+  <data name="Edit.Unindent" xml:space="preserve">
+    <value>کاهش تورفتگی سطرهای انتخابی</value>
+  </data>
+  <data name="Embedded.Loader" xml:space="preserve">
+    <value>اعتبار بارگذار استخراج‌شدهٔ WebView2 تأیید نشد.</value>
+  </data>
+  <data name="Embedded.Missing" xml:space="preserve">
+    <value>منبع تعبیه‌شده یافت نشد</value>
+  </data>
+  <data name="Encoding.Change" xml:space="preserve">
+    <value>تغییر کدگذاری…</value>
+  </data>
+  <data name="Encoding.Changed" xml:space="preserve">
+    <value>سند تغییر کرده است. کدگذاری را دوباره بررسی کنید.</value>
+  </data>
+  <data name="Encoding.Check" xml:space="preserve">
+    <value>بررسی کدگذاری ذخیره</value>
+  </data>
+  <data name="Encoding.Choice" xml:space="preserve">
+    <value>نام کدگذاری یا صفحه‌کد Windows</value>
+  </data>
+  <data name="Encoding.Edit" xml:space="preserve">
+    <value>متن را ویرایش کنید یا از ابزارها ← تغییر کدگذاری گزینهٔ دیگری برگزینید.</value>
+  </data>
+  <data name="Encoding.First" xml:space="preserve">
+    <value>{0:N0} نتیجهٔ نخست نمایش داده می‌شود.</value>
+  </data>
+  <data name="Encoding.Go" xml:space="preserve">
+    <value>رفتن به نویسه</value>
+  </data>
+  <data name="Encoding.NotSaved" xml:space="preserve">
+    <value>پرونده ذخیره نشد.</value>
+  </data>
+  <data name="Encoding.ReloadChanged" xml:space="preserve">
+    <value>متن هنگام بارگیری مجدد تغییر کرد.</value>
+  </data>
+  <data name="Encoding.Reopen" xml:space="preserve">
+    <value>باز کردن دوباره با کدگذاری</value>
+  </data>
+  <data name="Encoding.Save" xml:space="preserve">
+    <value>تغییر کدگذاری ذخیره</value>
+  </data>
+  <data name="Encoding.Still" xml:space="preserve">
+    <value>کدگذاری ذخیره همچنان {0} است.</value>
+  </data>
+  <data name="Encoding.Supported" xml:space="preserve">
+    <value>همهٔ نویسه‌های سند کنونی با {0} قابل کدگذاری هستند.</value>
+  </data>
+  <data name="Encoding.Unsupported" xml:space="preserve">
+    <value>نویسه‌های پشتیبانی‌نشده در {0}: {1:N0}</value>
+  </data>
+  <data name="Encoding.UnsupportedLabel" xml:space="preserve">
+    <value>نویسه‌های پشتیبانی‌نشده</value>
+  </data>
+  <data name="Ending.Change" xml:space="preserve">
+    <value>تغییر پایان سطرها</value>
+  </data>
+  <data name="Ending.Mixed" xml:space="preserve">
+    <value>ترکیبی</value>
+  </data>
+  <data name="Explorer.Add" xml:space="preserve">
+    <value>افزودن یا به‌روزرسانی فرمان کاوشگر</value>
+  </data>
+  <data name="Explorer.EditWith" xml:space="preserve">
+    <value>ویرایش با {0}</value>
+  </data>
+  <data name="Explorer.Remove" xml:space="preserve">
+    <value>حذف فرمان کاوشگر</value>
+  </data>
+  <data name="Export.Action" xml:space="preserve">
+    <value>خروجی {0}…</value>
+  </data>
+  <data name="Export.Files" xml:space="preserve">
+    <value>پرونده‌های {0}</value>
+  </data>
+  <data name="File.All" xml:space="preserve">
+    <value>همهٔ پرونده‌ها</value>
+  </data>
+  <data name="File.Busy" xml:space="preserve">
+    <value>سند فقط خواندنی یا در حال استفاده است.</value>
+  </data>
+  <data name="File.ChangedTail" xml:space="preserve">
+    <value>سند تغییر کرده است. حالت پیگیری را دوباره فعال کنید.</value>
+  </data>
+  <data name="File.ClearHistory" xml:space="preserve">
+    <value>پاک کردن تاریخچه</value>
+  </data>
+  <data name="File.Destination" xml:space="preserve">
+    <value>مقصد تغییر کرده است. مقصد دیگری برگزینید یا پرونده را دوباره بارگیری کنید.</value>
+  </data>
+  <data name="File.Directory" xml:space="preserve">
+    <value>باز کردن پوشهٔ پرونده</value>
+  </data>
+  <data name="File.Discard" xml:space="preserve">
+    <value>ویرایش‌های ذخیره‌نشده از دست می‌روند.</value>
+  </data>
+  <data name="File.Duplicate" xml:space="preserve">
+    <value>پرونده از قبل در زبانهٔ دیگری باز است.</value>
+  </data>
+  <data name="File.Exit" xml:space="preserve">
+    <value>خروج</value>
+  </data>
+  <data name="File.Explorer" xml:space="preserve">
+    <value>یکپارچگی با کاوشگر پرونده</value>
+  </data>
+  <data name="File.External" xml:space="preserve">
+    <value>تغییر بیرونی</value>
+  </data>
+  <data name="File.Folder" xml:space="preserve">
+    <value>باز کردن پوشه…</value>
+  </data>
+  <data name="File.Max" xml:space="preserve">
+    <value>حجم متن پرونده بیش از توان پردازش ویرایشگر است.</value>
+  </data>
+  <data name="File.Monitor" xml:space="preserve">
+    <value>پایش پرونده</value>
+  </data>
+  <data name="File.New" xml:space="preserve">
+    <value>جدید</value>
+  </data>
+  <data name="File.NotOpen" xml:space="preserve">
+    <value>مقصدی غیر از سندهای باز انتخاب کنید.</value>
+  </data>
+  <data name="File.Open" xml:space="preserve">
+    <value>باز کردن…</value>
+  </data>
+  <data name="File.Overwrite" xml:space="preserve">
+    <value>پروندهٔ دیسک تغییر کرده است. محتوای ویرایشگر روی آن نوشته شود؟</value>
+  </data>
+  <data name="File.Path" xml:space="preserve">
+    <value>رونوشت مسیر پرونده</value>
+  </data>
+  <data name="File.ReadOnly" xml:space="preserve">
+    <value>برای این پروندهٔ فقط خواندنی مقصد دیگری انتخاب کنید.</value>
+  </data>
+  <data name="File.Recent" xml:space="preserve">
+    <value>پرونده‌های اخیر</value>
+  </data>
+  <data name="File.RecentError" xml:space="preserve">
+    <value>پرونده باز شد ولی ذخیرهٔ فهرست پرونده‌های اخیر ممکن نیست.</value>
+  </data>
+  <data name="File.Recreate" xml:space="preserve">
+    <value>پرونده حذف شده است. دوباره ساخته شود؟</value>
+  </data>
+  <data name="File.Reload" xml:space="preserve">
+    <value>{0} روی دیسک تغییر کرده است. دوباره بارگیری شود؟</value>
+  </data>
+  <data name="File.Removed" xml:space="preserve">
+    <value>{0} حذف شد. متن آن همچنان باز است.</value>
+  </data>
+  <data name="File.Save" xml:space="preserve">
+    <value>ذخیره</value>
+  </data>
+  <data name="File.SaveAs" xml:space="preserve">
+    <value>ذخیره با نام…</value>
+  </data>
+  <data name="File.SaveBeforeTail" xml:space="preserve">
+    <value>پیش از فعال‌سازی پیگیری، پرونده‌ای ذخیره یا باز کنید.</value>
+  </data>
+  <data name="File.SaveChanges" xml:space="preserve">
+    <value>تغییرات {0} ذخیره شود؟</value>
+  </data>
+  <data name="File.SaveFirst" xml:space="preserve">
+    <value>ابتدا سند را ذخیره کنید.</value>
+  </data>
+  <data name="File.Tail" xml:space="preserve">
+    <value>حالت پیگیری پرونده</value>
+  </data>
+  <data name="File.Untitled" xml:space="preserve">
+    <value>بدون عنوان {0}</value>
+  </data>
+  <data name="File.Window" xml:space="preserve">
+    <value>پنجرهٔ جدید</value>
+  </data>
+  <data name="Language.Menu" xml:space="preserve">
+    <value>زبان</value>
+  </data>
+  <data name="Language.System" xml:space="preserve">
+    <value>استفاده از زبان Windows</value>
+  </data>
+  <data name="Markdown.Copy" xml:space="preserve">
+    <value>رونوشت متن قالب‌بندی‌شده</value>
+  </data>
+  <data name="Markdown.Empty" xml:space="preserve">
+    <value>عنوان Markdown یافت نشد.</value>
+  </data>
+  <data name="Markdown.Heading" xml:space="preserve">
+    <value>عنوان</value>
+  </data>
+  <data name="Markdown.Headings" xml:space="preserve">
+    <value>عنوان‌های Markdown</value>
+  </data>
+  <data name="Markdown.Preview" xml:space="preserve">
+    <value>پیش‌نمایش Markdown</value>
+  </data>
+  <data name="Markdown.Titles" xml:space="preserve">
+    <value>عنوان‌ها</value>
+  </data>
+  <data name="Menu.Edit" xml:space="preserve">
+    <value>ویرایش</value>
+  </data>
+  <data name="Menu.File" xml:space="preserve">
+    <value>پرونده</value>
+  </data>
+  <data name="Menu.Help" xml:space="preserve">
+    <value>راهنما</value>
+  </data>
+  <data name="Menu.Search" xml:space="preserve">
+    <value>جست‌وجو</value>
+  </data>
+  <data name="Menu.Tools" xml:space="preserve">
+    <value>ابزارها</value>
+  </data>
+  <data name="Menu.View" xml:space="preserve">
+    <value>نما</value>
+  </data>
+  <data name="Open.InvalidRequest" xml:space="preserve">
+    <value>درخواست باز کردن نامعتبر است.</value>
+  </data>
+  <data name="Open.RequestRejected" xml:space="preserve">
+    <value>ویرایشگر در حال اجرا درخواست باز کردن را نپذیرفت.</value>
+  </data>
+  <data name="Preview.Changed" xml:space="preserve">
+    <value>متن هنگام آماده‌سازی تغییر کرد. دوباره خروجی بگیرید.</value>
+  </data>
+  <data name="Preview.Close" xml:space="preserve">
+    <value>بستن پیش‌نمایش</value>
+  </data>
+  <data name="Preview.Diagram" xml:space="preserve">
+    <value>نمودار Mermaid</value>
+  </data>
+  <data name="Preview.Disabled" xml:space="preserve">
+    <value>پیکربندی نمودار و کنش‌های تعاملی غیرفعال هستند.</value>
+  </data>
+  <data name="Preview.Invalid" xml:space="preserve">
+    <value>نحو نمودار نامعتبر است.</value>
+  </data>
+  <data name="Preview.Load" xml:space="preserve">
+    <value>در حال بارگیری پیش‌نمایش…</value>
+  </data>
+  <data name="Preview.MermaidLoad" xml:space="preserve">
+    <value>بارگیری کتابخانهٔ همراه Mermaid ممکن نیست.</value>
+  </data>
+  <data name="Preview.Pdf" xml:space="preserve">
+    <value>خروجی PDF ناموفق بود.</value>
+  </data>
+  <data name="Preview.Rendering" xml:space="preserve">
+    <value>در حال آماده‌سازی نمایش…</value>
+  </data>
+  <data name="Preview.Stopped" xml:space="preserve">
+    <value>نمایشگر Markdown متوقف شد. پیش‌نمایش را دوباره باز کنید.</value>
+  </data>
+  <data name="Preview.Timeout" xml:space="preserve">
+    <value>مهلت نمایش Markdown پایان یافت. پیش‌نمایش را ببندید و دوباره باز کنید.</value>
+  </data>
+  <data name="Preview.Unavailable" xml:space="preserve">
+    <value>پیش‌نمایش در دسترس نیست</value>
+  </data>
+  <data name="Print.Action" xml:space="preserve">
+    <value>چاپ…</value>
+  </data>
+  <data name="Print.Preview" xml:space="preserve">
+    <value>پیش‌نمایش چاپ</value>
+  </data>
+  <data name="Search.Advanced" xml:space="preserve">
+    <value>جست‌وجوی پیشرفته…</value>
+  </data>
+  <data name="Search.All" xml:space="preserve">
+    <value>جایگزینی همه</value>
+  </data>
+  <data name="Search.Case" xml:space="preserve">
+    <value>حساس به بزرگی و کوچکی حروف</value>
+  </data>
+  <data name="Search.Changed" xml:space="preserve">
+    <value>سندی تغییر کرده است. دوباره جست‌وجو کنید.</value>
+  </data>
+  <data name="Search.Confirm" xml:space="preserve">
+    <value>همهٔ موارد جایگزین شوند؟ موارد: {0:N0} · سندها: {1:N0}</value>
+  </data>
+  <data name="Search.Count" xml:space="preserve">
+    <value>شمارش</value>
+  </data>
+  <data name="Search.Current" xml:space="preserve">
+    <value>سند کنونی</value>
+  </data>
+  <data name="Search.Empty" xml:space="preserve">
+    <value>نتیجه‌ای نیست</value>
+  </data>
+  <data name="Search.Find" xml:space="preserve">
+    <value>یافتن</value>
+  </data>
+  <data name="Search.FindAll" xml:space="preserve">
+    <value>یافتن همه</value>
+  </data>
+  <data name="Search.Folder" xml:space="preserve">
+    <value>پوشه‌ای موجود را انتخاب کنید.</value>
+  </data>
+  <data name="Search.GoTo" xml:space="preserve">
+    <value>رفتن به سطر و ستون…</value>
+  </data>
+  <data name="Search.InFolder" xml:space="preserve">
+    <value>جست‌وجو در پوشه…</value>
+  </data>
+  <data name="Search.InvalidPosition" xml:space="preserve">
+    <value>سطر و ستونی از این سند را وارد کنید.</value>
+  </data>
+  <data name="Search.Limit" xml:space="preserve">
+    <value>تنها {0:N0} نتیجهٔ نخست فهرست شده است.</value>
+  </data>
+  <data name="Search.LineColumn" xml:space="preserve">
+    <value>سطر، ستون</value>
+  </data>
+  <data name="Search.Matches.one" xml:space="preserve">
+    <value>{0:N0} نتیجه</value>
+  </data>
+  <data name="Search.Matches.other" xml:space="preserve">
+    <value>{0:N0} نتیجه</value>
+  </data>
+  <data name="Search.Next" xml:space="preserve">
+    <value>یافتن بعدی</value>
+  </data>
+  <data name="Search.Open" xml:space="preserve">
+    <value>همهٔ سندهای باز</value>
+  </data>
+  <data name="Search.Previous" xml:space="preserve">
+    <value>یافتن قبلی</value>
+  </data>
+  <data name="Search.ReadOnly" xml:space="preserve">
+    <value>جست‌وجو در پوشه فقط خواندنی است. برای جایگزینی، پرونده‌ای باز کنید.</value>
+  </data>
+  <data name="Search.Regex" xml:space="preserve">
+    <value>عبارت منظم</value>
+  </data>
+  <data name="Search.Replace" xml:space="preserve">
+    <value>جایگزینی</value>
+  </data>
+  <data name="Search.Replaced.one" xml:space="preserve">
+    <value>{0:N0} جایگزینی</value>
+  </data>
+  <data name="Search.Replaced.other" xml:space="preserve">
+    <value>{0:N0} جایگزینی</value>
+  </data>
+  <data name="Search.Required" xml:space="preserve">
+    <value>متن مورد جست‌وجو را وارد کنید.</value>
+  </data>
+  <data name="Search.Result" xml:space="preserve">
+    <value>این نتیجه تغییر کرده است. جست‌وجو را تکرار کنید.</value>
+  </data>
+  <data name="Search.Scope" xml:space="preserve">
+    <value>جست‌وجو در</value>
+  </data>
+  <data name="Search.Searching" xml:space="preserve">
+    <value>در حال جست‌وجو…</value>
+  </data>
+  <data name="Search.Select" xml:space="preserve">
+    <value>برای جست‌وجو در انتخاب، پیش از باز کردن جست‌وجو متن را انتخاب کنید.</value>
+  </data>
+  <data name="Search.Selected" xml:space="preserve">
+    <value>یافتن همهٔ موارد متن انتخابی</value>
+  </data>
+  <data name="Search.Selection" xml:space="preserve">
+    <value>انتخاب</value>
+  </data>
+  <data name="Search.Skipped" xml:space="preserve">
+    <value>موارد ردشده: {0:N0}</value>
+  </data>
+  <data name="Search.Text" xml:space="preserve">
+    <value>متن جست‌وجو</value>
+  </data>
+  <data name="Search.Title" xml:space="preserve">
+    <value>یافتن و جایگزینی</value>
+  </data>
+  <data name="Search.With" xml:space="preserve">
+    <value>جایگزینی با</value>
+  </data>
+  <data name="Search.Word" xml:space="preserve">
+    <value>واژهٔ کامل</value>
+  </data>
+  <data name="Search.Wrapped" xml:space="preserve">
+    <value>جست‌وجو از انتهای دیگر ادامه یافت</value>
+  </data>
+  <data name="Settings.Busy" xml:space="preserve">
+    <value>پروندهٔ تنظیمات در حال استفاده است.</value>
+  </data>
+  <data name="Settings.Font" xml:space="preserve">
+    <value>خانوادهٔ قلم</value>
+  </data>
+  <data name="Settings.Invalid" xml:space="preserve">
+    <value>قلم، اندازهٔ 6 تا 72 پوینت و پهنای تب 1 تا 16 را انتخاب کنید.</value>
+  </data>
+  <data name="Settings.Size" xml:space="preserve">
+    <value>اندازهٔ قلم (پوینت)</value>
+  </data>
+  <data name="Settings.Tab" xml:space="preserve">
+    <value>پهنای تب</value>
+  </data>
+  <data name="Settings.Theme" xml:space="preserve">
+    <value>پوسته</value>
+  </data>
+  <data name="Settings.Title" xml:space="preserve">
+    <value>تنظیمات</value>
+  </data>
+  <data name="Spell.Available" xml:space="preserve">
+    <value>بررسی املا برای متن ساده و Markdown در دسترس است.</value>
+  </data>
+  <data name="Spell.Install" xml:space="preserve">
+    <value>فرهنگ املای Windows را برای زبان خود یا انگلیسی (آمریکا) نصب کنید.</value>
+  </data>
+  <data name="Stats.Bytes" xml:space="preserve">
+    <value>بایت‌ها</value>
+  </data>
+  <data name="Stats.Characters" xml:space="preserve">
+    <value>نویسه‌ها</value>
+  </data>
+  <data name="Stats.Document" xml:space="preserve">
+    <value>آمار سند</value>
+  </data>
+  <data name="Stats.Title" xml:space="preserve">
+    <value>آمار</value>
+  </data>
+  <data name="Stats.Words" xml:space="preserve">
+    <value>واژه‌ها</value>
+  </data>
+  <data name="Status.Dirty" xml:space="preserve">
+    <value>{0}، تغییریافته</value>
+  </data>
+  <data name="Status.Modified" xml:space="preserve">
+    <value>تغییریافته</value>
+  </data>
+  <data name="Status.Position" xml:space="preserve">
+    <value>سطر {0}، ستون {1}</value>
+  </data>
+  <data name="Status.ReadOnly" xml:space="preserve">
+    <value>فقط خواندنی</value>
+  </data>
+  <data name="Status.Saved" xml:space="preserve">
+    <value>ذخیره‌شده</value>
+  </data>
+  <data name="Status.Selected" xml:space="preserve">
+    <value>انتخاب‌شده: {0:N0}</value>
+  </data>
+  <data name="Status.Tail" xml:space="preserve">
+    <value>پیگیری</value>
+  </data>
+  <data name="Tabs.All" xml:space="preserve">
+    <value>همهٔ پرونده‌های باز</value>
+  </data>
+  <data name="Tabs.Close" xml:space="preserve">
+    <value>بستن زبانه</value>
+  </data>
+  <data name="Tabs.CloseAll" xml:space="preserve">
+    <value>بستن همهٔ زبانه‌ها</value>
+  </data>
+  <data name="Tabs.Left" xml:space="preserve">
+    <value>پیمایش زبانه‌ها به چپ</value>
+  </data>
+  <data name="Tabs.New" xml:space="preserve">
+    <value>پروندهٔ جدید</value>
+  </data>
+  <data name="Tabs.Others" xml:space="preserve">
+    <value>بستن زبانه‌های دیگر</value>
+  </data>
+  <data name="Tabs.Right" xml:space="preserve">
+    <value>پیمایش زبانه‌ها به راست</value>
+  </data>
+  <data name="Theme.Air" xml:space="preserve">
+    <value>هوا</value>
+  </data>
+  <data name="Theme.Autumn" xml:space="preserve">
+    <value>پاییز</value>
+  </data>
+  <data name="Theme.BlackWhite" xml:space="preserve">
+    <value>سیاه و سفید</value>
+  </data>
+  <data name="Theme.Christmas" xml:space="preserve">
+    <value>کریسمس</value>
+  </data>
+  <data name="Theme.City" xml:space="preserve">
+    <value>شهر</value>
+  </data>
+  <data name="Theme.Classic" xml:space="preserve">
+    <value>کلاسیک</value>
+  </data>
+  <data name="Theme.Countryside" xml:space="preserve">
+    <value>روستا</value>
+  </data>
+  <data name="Theme.DOSBlue" xml:space="preserve">
+    <value>آبی DOS</value>
+  </data>
+  <data name="Theme.Dark" xml:space="preserve">
+    <value>تیره</value>
+  </data>
+  <data name="Theme.Desert" xml:space="preserve">
+    <value>بیابان</value>
+  </data>
+  <data name="Theme.Earth" xml:space="preserve">
+    <value>خاک</value>
+  </data>
+  <data name="Theme.Easter" xml:space="preserve">
+    <value>عید پاک</value>
+  </data>
+  <data name="Theme.Elements" xml:space="preserve">
+    <value>عناصر</value>
+  </data>
+  <data name="Theme.Fire" xml:space="preserve">
+    <value>آتش</value>
+  </data>
+  <data name="Theme.Forest" xml:space="preserve">
+    <value>جنگل</value>
+  </data>
+  <data name="Theme.GreenPhosphor" xml:space="preserve">
+    <value>سبز فسفری</value>
+  </data>
+  <data name="Theme.Halloween" xml:space="preserve">
+    <value>هالووین</value>
+  </data>
+  <data name="Theme.Holidays" xml:space="preserve">
+    <value>جشن‌ها</value>
+  </data>
+  <data name="Theme.Light" xml:space="preserve">
+    <value>روشن</value>
+  </data>
+  <data name="Theme.Midnight" xml:space="preserve">
+    <value>نیمه‌شب</value>
+  </data>
+  <data name="Theme.Mountain" xml:space="preserve">
+    <value>کوه</value>
+  </data>
+  <data name="Theme.NewYear" xml:space="preserve">
+    <value>سال نو</value>
+  </data>
+  <data name="Theme.Places" xml:space="preserve">
+    <value>مکان‌ها</value>
+  </data>
+  <data name="Theme.SaintValentine" xml:space="preserve">
+    <value>روز ولنتاین</value>
+  </data>
+  <data name="Theme.Sea" xml:space="preserve">
+    <value>دریا</value>
+  </data>
+  <data name="Theme.Seasons" xml:space="preserve">
+    <value>فصل‌ها</value>
+  </data>
+  <data name="Theme.Sepia" xml:space="preserve">
+    <value>قهوه‌ای قدیمی</value>
+  </data>
+  <data name="Theme.Spring" xml:space="preserve">
+    <value>بهار</value>
+  </data>
+  <data name="Theme.Summer" xml:space="preserve">
+    <value>تابستان</value>
+  </data>
+  <data name="Theme.Title" xml:space="preserve">
+    <value>پوستهٔ رنگی</value>
+  </data>
+  <data name="Theme.Water" xml:space="preserve">
+    <value>آب</value>
+  </data>
+  <data name="Theme.Winter" xml:space="preserve">
+    <value>زمستان</value>
+  </data>
+  <data name="Transform.Addprefix" xml:space="preserve">
+    <value>افزودن پیشوند</value>
+  </data>
+  <data name="Transform.Addsuffix" xml:space="preserve">
+    <value>افزودن پسوند</value>
+  </data>
+  <data name="Transform.Base64decode" xml:space="preserve">
+    <value>کدگشایی Base64</value>
+  </data>
+  <data name="Transform.Base64encode" xml:space="preserve">
+    <value>کدگذاری Base64</value>
+  </data>
+  <data name="Transform.Changed" xml:space="preserve">
+    <value>سند تغییر کرده است. تبدیل را دوباره اجرا کنید.</value>
+  </data>
+  <data name="Transform.Depth" xml:space="preserve">
+    <value>تودرتویی JSON از 512 سطح بیشتر است.</value>
+  </data>
+  <data name="Transform.Encode" xml:space="preserve">
+    <value>کدگذاری و کدگشایی</value>
+  </data>
+  <data name="Transform.Escape" xml:space="preserve">
+    <value>گریز درصدی نامعتبر است.</value>
+  </data>
+  <data name="Transform.EscapeJSONstring" xml:space="preserve">
+    <value>گریزگذاری رشتهٔ JSON</value>
+  </data>
+  <data name="Transform.FormatJSON" xml:space="preserve">
+    <value>قالب‌بندی JSON</value>
+  </data>
+  <data name="Transform.FormatXML" xml:space="preserve">
+    <value>قالب‌بندی XML</value>
+  </data>
+  <data name="Transform.Invalid" xml:space="preserve">
+    <value>JSON در نویسهٔ {0} نامعتبر است.</value>
+  </data>
+  <data name="Transform.Lines" xml:space="preserve">
+    <value>سطرها</value>
+  </data>
+  <data name="Transform.Lowercase" xml:space="preserve">
+    <value>حروف کوچک</value>
+  </data>
+  <data name="Transform.MinifyJSON" xml:space="preserve">
+    <value>فشرده‌سازی JSON</value>
+  </data>
+  <data name="Transform.MinifyXML" xml:space="preserve">
+    <value>فشرده‌سازی XML</value>
+  </data>
+  <data name="Transform.Quoted" xml:space="preserve">
+    <value>رشته‌ای از JSON با علامت نقل‌قول انتخاب کنید.</value>
+  </data>
+  <data name="Transform.Removeduplicatelines" xml:space="preserve">
+    <value>حذف سطرهای تکراری</value>
+  </data>
+  <data name="Transform.Removeemptylines" xml:space="preserve">
+    <value>حذف سطرهای خالی</value>
+  </data>
+  <data name="Transform.Removeprefix" xml:space="preserve">
+    <value>حذف پیشوند</value>
+  </data>
+  <data name="Transform.Removesuffix" xml:space="preserve">
+    <value>حذف پسوند</value>
+  </data>
+  <data name="Transform.Sortascending" xml:space="preserve">
+    <value>مرتب‌سازی صعودی</value>
+  </data>
+  <data name="Transform.Sortdescending" xml:space="preserve">
+    <value>مرتب‌سازی نزولی</value>
+  </data>
+  <data name="Transform.Spacestotabs" xml:space="preserve">
+    <value>تبدیل فاصله به تب</value>
+  </data>
+  <data name="Transform.Structured" xml:space="preserve">
+    <value>JSON و XML</value>
+  </data>
+  <data name="Transform.Tabstospaces" xml:space="preserve">
+    <value>تبدیل تب به فاصله</value>
+  </data>
+  <data name="Transform.Text" xml:space="preserve">
+    <value>متن و فاصله‌ها</value>
+  </data>
+  <data name="Transform.Trimtrailingwhitespace" xml:space="preserve">
+    <value>حذف فاصله‌های پایان سطر</value>
+  </data>
+  <data name="Transform.URLdecode" xml:space="preserve">
+    <value>کدگشایی URL</value>
+  </data>
+  <data name="Transform.URLencode" xml:space="preserve">
+    <value>کدگذاری URL</value>
+  </data>
+  <data name="Transform.UnescapeJSONstring" xml:space="preserve">
+    <value>حذف گریزگذاری رشتهٔ JSON</value>
+  </data>
+  <data name="Transform.Uppercase" xml:space="preserve">
+    <value>حروف بزرگ</value>
+  </data>
+  <data name="View.Close" xml:space="preserve">
+    <value>بستن پوشه</value>
+  </data>
+  <data name="View.CloseFolder" xml:space="preserve">
+    <value>بستن بخش پوشه</value>
+  </data>
+  <data name="View.Highlight" xml:space="preserve">
+    <value>برجسته کردن متن انتخابی</value>
+  </data>
+  <data name="View.Horizontal" xml:space="preserve">
+    <value>افقی</value>
+  </data>
+  <data name="View.Single" xml:space="preserve">
+    <value>تک‌بخشی</value>
+  </data>
+  <data name="View.Spell" xml:space="preserve">
+    <value>بررسی املا</value>
+  </data>
+  <data name="View.Split" xml:space="preserve">
+    <value>تقسیم ویرایشگر</value>
+  </data>
+  <data name="View.Vertical" xml:space="preserve">
+    <value>عمودی</value>
+  </data>
+  <data name="View.White" xml:space="preserve">
+    <value>نمایش نویسه‌های فاصله</value>
+  </data>
+  <data name="View.Wrap" xml:space="preserve">
+    <value>شکستن خودکار سطرها</value>
+  </data>
+</root>

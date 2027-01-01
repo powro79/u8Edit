@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Giữ nguyên bảng mã và ký tự xuống dòng. Tìm ký tự không tương thích và xem trước Markdown ngay khi gõ.",
+  "description": [
+    "Lưu xong có mất dấu tiếng Việt không? u8Edit phát hiện các ký tự mà bảng mã đã chọn không biểu diễn được. Báo cáo cho biết dòng, cột, điểm mã và tên Unicode (nếu có).",
+    "Xem Markdown và sơ đồ Mermaid bên cạnh văn bản. So sánh hai phiên bản, tìm trong thư mục bằng biểu thức chính quy hoặc theo dõi nhật ký.",
+    "Trên Windows 11, bấm chuột phải vào các tệp và chọn “{explorer}”. Không cần tài khoản. Xem trước và xuất Markdown cần Microsoft Edge WebView2 Runtime."
+  ],
+  "features": {
+    "save": "Giữ nguyên bảng mã và ký tự xuống dòng",
+    "encoding": "Chuyển đến ký tự không tương thích",
+    "markdown": "Xem trước Markdown và Mermaid, xuất HTML hoặc PDF",
+    "search": "Tìm và thay thế bằng biểu thức chính quy trong các tệp đang mở",
+    "views": "So sánh phiên bản hoặc chia đôi cửa sổ",
+    "inspect": "Xem thông tin Unicode và theo dõi nhật ký"
+  },
+  "keywords": [
+    "soạn thảo văn bản",
+    "biểu thức chính quy",
+    "đọc nhật ký",
+    "so sánh tệp",
+    "bảng mã",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "Markdown và bản xem trước song song",
+    "encoding": "Ký tự không tương thích",
+    "compare": "Dòng thêm và dòng xóa",
+    "regex": "Kết quả trước khi thay thế",
+    "split": "Hai phần của cùng tệp JSON",
+    "dark": "Xem trước ở chế độ tối"
+  },
+  "web": {
+    "slogan": "Từng ký tự đều quan trọng.",
+    "free": "Miễn phí cho Windows 10 và 11",
+    "store": "Tải từ Microsoft Store",
+    "enlarge": "Phóng to",
+    "whatsNew": "Điểm mới trong bản {version}",
+    "features": "Tính năng",
+    "privacy": "Quyền riêng tư",
+    "contact": "Liên hệ",
+    "source": "Mã nguồn",
+    "explore": "Khám phá trình soạn thảo"
+  }
+}

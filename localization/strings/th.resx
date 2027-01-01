@@ -1,0 +1,937 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="About.Description" xml:space="preserve">
+    <value>โปรแกรมแก้ไขข้อความสำหรับ Windows</value>
+  </data>
+  <data name="About.Notices" xml:space="preserve">
+    <value>ประกาศสิทธิ์การใช้งาน</value>
+  </data>
+  <data name="Character.Bytes" xml:space="preserve">
+    <value>ไบต์ที่เข้ารหัสอักขระแล้ว</value>
+  </data>
+  <data name="Character.End" xml:space="preserve">
+    <value>ท้ายเอกสาร</value>
+  </data>
+  <data name="Character.Inspect" xml:space="preserve">
+    <value>ตรวจสอบอักขระ</value>
+  </data>
+  <data name="Character.NoName" xml:space="preserve">
+    <value>ยังไม่ได้กำหนดชื่อ</value>
+  </data>
+  <data name="Character.Surrogate" xml:space="preserve">
+    <value>รหัสเซอร์โรเกตที่ไม่มีคู่</value>
+  </data>
+  <data name="Character.Unsupported" xml:space="preserve">
+    <value>ไม่สามารถแทนอักขระนี้ได้</value>
+  </data>
+  <data name="Common.About" xml:space="preserve">
+    <value>เกี่ยวกับ {0}</value>
+  </data>
+  <data name="Common.Apply" xml:space="preserve">
+    <value>นำไปใช้</value>
+  </data>
+  <data name="Common.Browse" xml:space="preserve">
+    <value>เรียกดู…</value>
+  </data>
+  <data name="Common.Cancel" xml:space="preserve">
+    <value>ยกเลิก</value>
+  </data>
+  <data name="Common.Close" xml:space="preserve">
+    <value>ปิด</value>
+  </data>
+  <data name="Common.Email" xml:space="preserve">
+    <value>อีเมล</value>
+  </data>
+  <data name="Common.Folder" xml:space="preserve">
+    <value>โฟลเดอร์</value>
+  </data>
+  <data name="Common.GoTo" xml:space="preserve">
+    <value>ไปที่</value>
+  </data>
+  <data name="Common.License" xml:space="preserve">
+    <value>เผยแพร่ภายใต้สัญญาอนุญาต MIT</value>
+  </data>
+  <data name="Common.Next" xml:space="preserve">
+    <value>ถัดไป</value>
+  </data>
+  <data name="Common.None" xml:space="preserve">
+    <value>ไม่มี</value>
+  </data>
+  <data name="Common.Ok" xml:space="preserve">
+    <value>ตกลง</value>
+  </data>
+  <data name="Common.Previous" xml:space="preserve">
+    <value>ก่อนหน้า</value>
+  </data>
+  <data name="Common.Text" xml:space="preserve">
+    <value>ข้อความ</value>
+  </data>
+  <data name="Common.Website" xml:space="preserve">
+    <value>เว็บไซต์</value>
+  </data>
+  <data name="Compare.Added" xml:space="preserve">
+    <value>เพิ่มแล้ว (เขียว)</value>
+  </data>
+  <data name="Compare.Choose" xml:space="preserve">
+    <value>เลือกไฟล์ในดิสก์</value>
+  </data>
+  <data name="Compare.Disk" xml:space="preserve">
+    <value>{0} (ดิสก์)</value>
+  </data>
+  <data name="Compare.Left" xml:space="preserve">
+    <value>ซ้าย · แท็บปัจจุบัน</value>
+  </data>
+  <data name="Compare.Removed" xml:space="preserve">
+    <value>ลบแล้ว (แดง)</value>
+  </data>
+  <data name="Compare.Right" xml:space="preserve">
+    <value>ขวา · แท็บที่เปิดอยู่หรือไฟล์ในดิสก์</value>
+  </data>
+  <data name="Compare.Run" xml:space="preserve">
+    <value>เปรียบเทียบ</value>
+  </data>
+  <data name="Compare.Tab" xml:space="preserve">
+    <value>{0} (แท็บที่เปิดอยู่)</value>
+  </data>
+  <data name="Compare.Title" xml:space="preserve">
+    <value>เปรียบเทียบไฟล์</value>
+  </data>
+  <data name="Crypto.Algorithm" xml:space="preserve">
+    <value>อัลกอริทึม</value>
+  </data>
+  <data name="Crypto.Associated" xml:space="preserve">
+    <value>ข้อมูลที่เกี่ยวข้อง (ฐานสิบหก ไม่บังคับ)</value>
+  </data>
+  <data name="Crypto.Authenticated" xml:space="preserve">
+    <value>การเข้ารหัสลับพร้อมการตรวจสอบความถูกต้อง ค่า nonce ที่สร้างมีขนาด 96 บิต ใช้ nonce ใหม่ทุกครั้งที่เข้ารหัสลับด้วยกุญแจเดิม</value>
+  </data>
+  <data name="Crypto.Authentication" xml:space="preserve">
+    <value>ตรวจสอบความถูกต้องไม่ผ่าน โปรดตรวจสอบกุญแจ nonce แท็ก และข้อความเข้ารหัสลับ</value>
+  </data>
+  <data name="Crypto.Cbc" xml:space="preserve">
+    <value>CBC ไม่มีการตรวจสอบความถูกต้อง จึงไม่สามารถตรวจจับการดัดแปลงข้อมูลหรือการใช้กุญแจผิดได้อย่างน่าเชื่อถือ</value>
+  </data>
+  <data name="Crypto.Complete" xml:space="preserve">
+    <value>เข้ารหัสลับเสร็จแล้ว โปรดบันทึกพารามิเตอร์ก่อนเลือก “นำไปใช้” พารามิเตอร์ที่คัดลอกจะไม่รวมกุญแจหรือรหัสผ่าน</value>
+  </data>
+  <data name="Crypto.Copy" xml:space="preserve">
+    <value>คัดลอกพารามิเตอร์</value>
+  </data>
+  <data name="Crypto.Decrypt" xml:space="preserve">
+    <value>ถอดรหัสลับ</value>
+  </data>
+  <data name="Crypto.DecryptText" xml:space="preserve">
+    <value>ถอดรหัสลับข้อความ</value>
+  </data>
+  <data name="Crypto.Encrypt" xml:space="preserve">
+    <value>เข้ารหัสลับ</value>
+  </data>
+  <data name="Crypto.EncryptText" xml:space="preserve">
+    <value>เข้ารหัสลับข้อความ</value>
+  </data>
+  <data name="Crypto.Error" xml:space="preserve">
+    <value>ดำเนินการไม่สำเร็จ ตรวจสอบกุญแจ ข้อความเข้ารหัสลับ และพารามิเตอร์</value>
+  </data>
+  <data name="Crypto.Failure" xml:space="preserve">
+    <value>การดำเนินการด้านการเข้ารหัสลับล้มเหลว ตรวจสอบความแข็งแรงของกุญแจ IV ความยาว และการเติมข้อมูล</value>
+  </data>
+  <data name="Crypto.GcmLength" xml:space="preserve">
+    <value>แท็ก GCM ต้องมี 12–16 ไบต์</value>
+  </data>
+  <data name="Crypto.Generate" xml:space="preserve">
+    <value>เมื่อเว้นช่อง salt และ IV/nonce ว่าง ระบบจะสุ่มค่าให้ บันทึกพารามิเตอร์เหล่านี้และแท็ก GCM ที่แยกไว้ก่อนนำไปใช้ เฉพาะข้อความเข้ารหัสลับจะแทนที่ข้อความเดิม</value>
+  </data>
+  <data name="Crypto.Hash" xml:space="preserve">
+    <value>แฮช PBKDF2</value>
+  </data>
+  <data name="Crypto.Hex" xml:space="preserve">
+    <value>ฐานสิบหก</value>
+  </data>
+  <data name="Crypto.History" xml:space="preserve">
+    <value>ข้อความที่ไม่เข้ารหัสลับอาจค้างอยู่ในประวัติการเลิกทำ ไฟล์ที่บันทึกไว้ก่อนหน้า ข้อมูลสำรอง หรือประวัติคลิปบอร์ด</value>
+  </data>
+  <data name="Crypto.Input" xml:space="preserve">
+    <value>รหัสผ่านหรือกุญแจดิบ</value>
+  </data>
+  <data name="Crypto.Integer" xml:space="preserve">
+    <value>ป้อนจำนวนรอบเป็นจำนวนเต็ม</value>
+  </data>
+  <data name="Crypto.InvalidHex" xml:space="preserve">
+    <value>ค่าฐานสิบหกไม่ถูกต้อง</value>
+  </data>
+  <data name="Crypto.Iterations" xml:space="preserve">
+    <value>จำนวนรอบ</value>
+  </data>
+  <data name="Crypto.IterationsRange" xml:space="preserve">
+    <value>จำนวนรอบต้องอยู่ระหว่าง 1 ถึง 10,000,000</value>
+  </data>
+  <data name="Crypto.Iv" xml:space="preserve">
+    <value>Nonce สำหรับ GCM / IV สำหรับ CBC (ฐานสิบหก)</value>
+  </data>
+  <data name="Crypto.IvLength" xml:space="preserve">
+    <value>IV ต้องยาว {0} ไบต์</value>
+  </data>
+  <data name="Crypto.KeyFormat" xml:space="preserve">
+    <value>รูปแบบกุญแจดิบ</value>
+  </data>
+  <data name="Crypto.KeyLength" xml:space="preserve">
+    <value>อัลกอริทึมที่เลือกต้องใช้กุญแจขนาด {0} ไบต์</value>
+  </data>
+  <data name="Crypto.KeySource" xml:space="preserve">
+    <value>ที่มาของกุญแจ</value>
+  </data>
+  <data name="Crypto.Legacy" xml:space="preserve">
+    <value>อัลกอริทึมรุ่นเก่า</value>
+  </data>
+  <data name="Crypto.NonceLength" xml:space="preserve">
+    <value>Nonce ต้องมี 8–128 ไบต์</value>
+  </data>
+  <data name="Crypto.Original" xml:space="preserve">
+    <value>ป้อนพารามิเตอร์เดิม แท็ก GCM แยกจากข้อความเข้ารหัสลับ</value>
+  </data>
+  <data name="Crypto.Output" xml:space="preserve">
+    <value>รูปแบบข้อความเข้ารหัสลับ</value>
+  </data>
+  <data name="Crypto.Padding" xml:space="preserve">
+    <value>การเติมข้อมูล CBC</value>
+  </data>
+  <data name="Crypto.Password" xml:space="preserve">
+    <value>รหัสผ่าน (PBKDF2)</value>
+  </data>
+  <data name="Crypto.Range" xml:space="preserve">
+    <value>เลือกข้อความที่ต่อเนื่องกันเพื่อเข้ารหัสลับหรือถอดรหัสลับ</value>
+  </data>
+  <data name="Crypto.RawKey" xml:space="preserve">
+    <value>กุญแจดิบ</value>
+  </data>
+  <data name="Crypto.Salt" xml:space="preserve">
+    <value>Salt ของ PBKDF2 (ฐานสิบหก)</value>
+  </data>
+  <data name="Crypto.SaltLength" xml:space="preserve">
+    <value>Salt ต้องมี 8–1024 ไบต์</value>
+  </data>
+  <data name="Crypto.Secret" xml:space="preserve">
+    <value>ป้อนกุญแจหรือรหัสผ่าน</value>
+  </data>
+  <data name="Crypto.Tag" xml:space="preserve">
+    <value>แท็กตรวจสอบความถูกต้อง GCM (ฐานสิบหก)</value>
+  </data>
+  <data name="Crypto.TagBits" xml:space="preserve">
+    <value>ความยาวแท็ก GCM (บิต)</value>
+  </data>
+  <data name="Crypto.TagLength" xml:space="preserve">
+    <value>แท็กตรวจสอบความถูกต้องต้องยาว {0} ไบต์</value>
+  </data>
+  <data name="Crypto.TripleLength" xml:space="preserve">
+    <value>อัลกอริทึมที่เลือกต้องใช้กุญแจขนาด {0} ไบต์ (หรือ 16 สำหรับ 3DES แบบสองกุญแจ)</value>
+  </data>
+  <data name="Crypto.Unsupported" xml:space="preserve">
+    <value>เลือกอัลกอริทึมที่รองรับ</value>
+  </data>
+  <data name="Edit.Copy" xml:space="preserve">
+    <value>คัดลอก</value>
+  </data>
+  <data name="Edit.Cut" xml:space="preserve">
+    <value>ตัด</value>
+  </data>
+  <data name="Edit.Indent" xml:space="preserve">
+    <value>เพิ่มการเยื้องบรรทัดที่เลือก</value>
+  </data>
+  <data name="Edit.Paste" xml:space="preserve">
+    <value>วาง</value>
+  </data>
+  <data name="Edit.Redo" xml:space="preserve">
+    <value>ทำซ้ำ</value>
+  </data>
+  <data name="Edit.SelectAll" xml:space="preserve">
+    <value>เลือกทั้งหมด</value>
+  </data>
+  <data name="Edit.Undo" xml:space="preserve">
+    <value>เลิกทำ</value>
+  </data>
+  <data name="Edit.Unindent" xml:space="preserve">
+    <value>ลดการเยื้องบรรทัดที่เลือก</value>
+  </data>
+  <data name="Embedded.Loader" xml:space="preserve">
+    <value>ยืนยันตัวโหลด WebView2 ที่แยกออกมาไม่ได้</value>
+  </data>
+  <data name="Embedded.Missing" xml:space="preserve">
+    <value>ไม่พบทรัพยากรที่ฝังไว้</value>
+  </data>
+  <data name="Encoding.Change" xml:space="preserve">
+    <value>เปลี่ยนการเข้ารหัสอักขระ…</value>
+  </data>
+  <data name="Encoding.Changed" xml:space="preserve">
+    <value>เอกสารเปลี่ยนไป ตรวจสอบการเข้ารหัสอักขระอีกครั้ง</value>
+  </data>
+  <data name="Encoding.Check" xml:space="preserve">
+    <value>ตรวจสอบการเข้ารหัสอักขระเมื่อบันทึก</value>
+  </data>
+  <data name="Encoding.Choice" xml:space="preserve">
+    <value>ชื่อการเข้ารหัสอักขระหรือโค้ดเพจ Windows</value>
+  </data>
+  <data name="Encoding.Edit" xml:space="preserve">
+    <value>แก้ไขข้อความหรือเลือกการเข้ารหัสอักขระแบบอื่นที่ เครื่องมือ → เปลี่ยนการเข้ารหัสอักขระ</value>
+  </data>
+  <data name="Encoding.First" xml:space="preserve">
+    <value>แสดงผลลัพธ์ {0:N0} รายการแรก</value>
+  </data>
+  <data name="Encoding.Go" xml:space="preserve">
+    <value>ไปที่อักขระ</value>
+  </data>
+  <data name="Encoding.NotSaved" xml:space="preserve">
+    <value>ไม่ได้บันทึกไฟล์</value>
+  </data>
+  <data name="Encoding.ReloadChanged" xml:space="preserve">
+    <value>ข้อความเปลี่ยนไประหว่างโหลดใหม่</value>
+  </data>
+  <data name="Encoding.Reopen" xml:space="preserve">
+    <value>เปิดใหม่ด้วยการเข้ารหัสอักขระ</value>
+  </data>
+  <data name="Encoding.Save" xml:space="preserve">
+    <value>เปลี่ยนการเข้ารหัสอักขระเมื่อบันทึก</value>
+  </data>
+  <data name="Encoding.Still" xml:space="preserve">
+    <value>การเข้ารหัสอักขระเมื่อบันทึกยังเป็น {0}</value>
+  </data>
+  <data name="Encoding.Supported" xml:space="preserve">
+    <value>{0} เข้ารหัสอักขระทุกตัวในเอกสารนี้ได้</value>
+  </data>
+  <data name="Encoding.Unsupported" xml:space="preserve">
+    <value>อักขระที่ {0} ไม่รองรับ: {1:N0}</value>
+  </data>
+  <data name="Encoding.UnsupportedLabel" xml:space="preserve">
+    <value>อักขระที่ไม่รองรับ</value>
+  </data>
+  <data name="Ending.Change" xml:space="preserve">
+    <value>เปลี่ยนตัวจบบรรทัด</value>
+  </data>
+  <data name="Ending.Mixed" xml:space="preserve">
+    <value>ผสม</value>
+  </data>
+  <data name="Explorer.Add" xml:space="preserve">
+    <value>เพิ่มหรืออัปเดตคำสั่งใน Explorer</value>
+  </data>
+  <data name="Explorer.EditWith" xml:space="preserve">
+    <value>แก้ไขด้วย {0}</value>
+  </data>
+  <data name="Explorer.Remove" xml:space="preserve">
+    <value>เอาคำสั่งออกจาก Explorer</value>
+  </data>
+  <data name="Export.Action" xml:space="preserve">
+    <value>ส่งออก {0}…</value>
+  </data>
+  <data name="Export.Files" xml:space="preserve">
+    <value>ไฟล์ {0}</value>
+  </data>
+  <data name="File.All" xml:space="preserve">
+    <value>ไฟล์ทั้งหมด</value>
+  </data>
+  <data name="File.Busy" xml:space="preserve">
+    <value>เอกสารนี้เป็นแบบอ่านอย่างเดียวหรือกำลังใช้งานอยู่</value>
+  </data>
+  <data name="File.ChangedTail" xml:space="preserve">
+    <value>เอกสารเปลี่ยนไป เปิดโหมดติดตามอีกครั้ง</value>
+  </data>
+  <data name="File.ClearHistory" xml:space="preserve">
+    <value>ล้างประวัติ</value>
+  </data>
+  <data name="File.Destination" xml:space="preserve">
+    <value>ปลายทางเปลี่ยนไป เลือกปลายทางอื่นหรือโหลดไฟล์ใหม่</value>
+  </data>
+  <data name="File.Directory" xml:space="preserve">
+    <value>เปิดโฟลเดอร์ที่เก็บไฟล์</value>
+  </data>
+  <data name="File.Discard" xml:space="preserve">
+    <value>การแก้ไขที่ยังไม่ได้บันทึกจะหายไป</value>
+  </data>
+  <data name="File.Duplicate" xml:space="preserve">
+    <value>ไฟล์นี้เปิดอยู่ในแท็บอื่นแล้ว</value>
+  </data>
+  <data name="File.Exit" xml:space="preserve">
+    <value>ออก</value>
+  </data>
+  <data name="File.Explorer" xml:space="preserve">
+    <value>การผสานกับ Explorer</value>
+  </data>
+  <data name="File.External" xml:space="preserve">
+    <value>การเปลี่ยนแปลงจากภายนอก</value>
+  </data>
+  <data name="File.Folder" xml:space="preserve">
+    <value>เปิดโฟลเดอร์…</value>
+  </data>
+  <data name="File.Max" xml:space="preserve">
+    <value>ขนาดข้อความในไฟล์เกินขีดจำกัดที่โปรแกรมจัดการได้</value>
+  </data>
+  <data name="File.Monitor" xml:space="preserve">
+    <value>การตรวจสอบไฟล์</value>
+  </data>
+  <data name="File.New" xml:space="preserve">
+    <value>ใหม่</value>
+  </data>
+  <data name="File.NotOpen" xml:space="preserve">
+    <value>เลือกปลายทางที่ไม่ใช่เอกสารที่เปิดอยู่</value>
+  </data>
+  <data name="File.Open" xml:space="preserve">
+    <value>เปิด…</value>
+  </data>
+  <data name="File.Overwrite" xml:space="preserve">
+    <value>ไฟล์ในดิสก์เปลี่ยนไป เขียนทับด้วยเนื้อหาในตัวแก้ไขหรือไม่</value>
+  </data>
+  <data name="File.Path" xml:space="preserve">
+    <value>คัดลอกเส้นทางไฟล์</value>
+  </data>
+  <data name="File.ReadOnly" xml:space="preserve">
+    <value>เลือกปลายทางอื่นสำหรับไฟล์แบบอ่านอย่างเดียวนี้</value>
+  </data>
+  <data name="File.Recent" xml:space="preserve">
+    <value>ไฟล์ล่าสุด</value>
+  </data>
+  <data name="File.RecentError" xml:space="preserve">
+    <value>เปิดไฟล์แล้ว แต่บันทึกรายการไฟล์ล่าสุดไม่ได้</value>
+  </data>
+  <data name="File.Recreate" xml:space="preserve">
+    <value>ไฟล์ถูกลบ สร้างใหม่หรือไม่</value>
+  </data>
+  <data name="File.Reload" xml:space="preserve">
+    <value>{0} ในดิสก์เปลี่ยนไป โหลดใหม่หรือไม่</value>
+  </data>
+  <data name="File.Removed" xml:space="preserve">
+    <value>{0} ถูกลบแล้ว ข้อความยังเปิดอยู่</value>
+  </data>
+  <data name="File.Save" xml:space="preserve">
+    <value>บันทึก</value>
+  </data>
+  <data name="File.SaveAs" xml:space="preserve">
+    <value>บันทึกเป็น…</value>
+  </data>
+  <data name="File.SaveBeforeTail" xml:space="preserve">
+    <value>บันทึกหรือเปิดไฟล์ก่อนเปิดโหมดติดตาม</value>
+  </data>
+  <data name="File.SaveChanges" xml:space="preserve">
+    <value>บันทึกการเปลี่ยนแปลงใน {0} หรือไม่</value>
+  </data>
+  <data name="File.SaveFirst" xml:space="preserve">
+    <value>บันทึกเอกสารนี้ก่อน</value>
+  </data>
+  <data name="File.Tail" xml:space="preserve">
+    <value>โหมดติดตาม</value>
+  </data>
+  <data name="File.Untitled" xml:space="preserve">
+    <value>ไม่มีชื่อ {0}</value>
+  </data>
+  <data name="File.Window" xml:space="preserve">
+    <value>หน้าต่างใหม่</value>
+  </data>
+  <data name="Language.Menu" xml:space="preserve">
+    <value>ภาษา</value>
+  </data>
+  <data name="Language.System" xml:space="preserve">
+    <value>ใช้ภาษาของ Windows</value>
+  </data>
+  <data name="Markdown.Copy" xml:space="preserve">
+    <value>คัดลอกข้อความที่แสดงพร้อมรูปแบบ</value>
+  </data>
+  <data name="Markdown.Empty" xml:space="preserve">
+    <value>ไม่พบหัวเรื่อง Markdown</value>
+  </data>
+  <data name="Markdown.Heading" xml:space="preserve">
+    <value>หัวเรื่อง</value>
+  </data>
+  <data name="Markdown.Headings" xml:space="preserve">
+    <value>หัวเรื่อง Markdown</value>
+  </data>
+  <data name="Markdown.Preview" xml:space="preserve">
+    <value>ตัวอย่าง Markdown</value>
+  </data>
+  <data name="Markdown.Titles" xml:space="preserve">
+    <value>หัวเรื่อง</value>
+  </data>
+  <data name="Menu.Edit" xml:space="preserve">
+    <value>แก้ไข</value>
+  </data>
+  <data name="Menu.File" xml:space="preserve">
+    <value>ไฟล์</value>
+  </data>
+  <data name="Menu.Help" xml:space="preserve">
+    <value>วิธีใช้</value>
+  </data>
+  <data name="Menu.Search" xml:space="preserve">
+    <value>ค้นหา</value>
+  </data>
+  <data name="Menu.Tools" xml:space="preserve">
+    <value>เครื่องมือ</value>
+  </data>
+  <data name="Menu.View" xml:space="preserve">
+    <value>มุมมอง</value>
+  </data>
+  <data name="Open.InvalidRequest" xml:space="preserve">
+    <value>คำขอเปิดไม่ถูกต้อง</value>
+  </data>
+  <data name="Open.RequestRejected" xml:space="preserve">
+    <value>ตัวแก้ไขที่ทำงานอยู่ไม่ยอมรับคำขอเปิด</value>
+  </data>
+  <data name="Preview.Changed" xml:space="preserve">
+    <value>ข้อความเปลี่ยนไประหว่างแสดงผล ส่งออกอีกครั้ง</value>
+  </data>
+  <data name="Preview.Close" xml:space="preserve">
+    <value>ปิดตัวอย่าง</value>
+  </data>
+  <data name="Preview.Diagram" xml:space="preserve">
+    <value>แผนภาพ Mermaid</value>
+  </data>
+  <data name="Preview.Disabled" xml:space="preserve">
+    <value>ปิดใช้งานการกำหนดค่าแผนภาพและการโต้ตอบแล้ว</value>
+  </data>
+  <data name="Preview.Invalid" xml:space="preserve">
+    <value>ไวยากรณ์แผนภาพไม่ถูกต้อง</value>
+  </data>
+  <data name="Preview.Load" xml:space="preserve">
+    <value>กำลังโหลดตัวอย่าง…</value>
+  </data>
+  <data name="Preview.MermaidLoad" xml:space="preserve">
+    <value>โหลดไลบรารี Mermaid ที่มาพร้อมโปรแกรมไม่ได้</value>
+  </data>
+  <data name="Preview.Pdf" xml:space="preserve">
+    <value>ส่งออก PDF ไม่สำเร็จ</value>
+  </data>
+  <data name="Preview.Rendering" xml:space="preserve">
+    <value>กำลังแสดงผล…</value>
+  </data>
+  <data name="Preview.Stopped" xml:space="preserve">
+    <value>ตัวแสดงผล Markdown หยุดทำงาน เปิดตัวอย่างใหม่</value>
+  </data>
+  <data name="Preview.Timeout" xml:space="preserve">
+    <value>ตัวแสดงผล Markdown หมดเวลา ปิดแล้วเปิดตัวอย่างใหม่</value>
+  </data>
+  <data name="Preview.Unavailable" xml:space="preserve">
+    <value>ไม่สามารถดูตัวอย่างได้</value>
+  </data>
+  <data name="Print.Action" xml:space="preserve">
+    <value>พิมพ์…</value>
+  </data>
+  <data name="Print.Preview" xml:space="preserve">
+    <value>ตัวอย่างก่อนพิมพ์</value>
+  </data>
+  <data name="Search.Advanced" xml:space="preserve">
+    <value>ค้นหาขั้นสูง…</value>
+  </data>
+  <data name="Search.All" xml:space="preserve">
+    <value>แทนที่ทั้งหมด</value>
+  </data>
+  <data name="Search.Case" xml:space="preserve">
+    <value>ตรงตามตัวพิมพ์เล็กและใหญ่</value>
+  </data>
+  <data name="Search.Changed" xml:space="preserve">
+    <value>เอกสารเปลี่ยนไป ค้นหาอีกครั้ง</value>
+  </data>
+  <data name="Search.Confirm" xml:space="preserve">
+    <value>แทนที่ทุกรายการที่พบหรือไม่ พบ {0:N0} รายการ · เอกสาร {1:N0} ฉบับ</value>
+  </data>
+  <data name="Search.Count" xml:space="preserve">
+    <value>นับ</value>
+  </data>
+  <data name="Search.Current" xml:space="preserve">
+    <value>เอกสารปัจจุบัน</value>
+  </data>
+  <data name="Search.Empty" xml:space="preserve">
+    <value>ไม่พบรายการที่ตรงกัน</value>
+  </data>
+  <data name="Search.Find" xml:space="preserve">
+    <value>ค้นหา</value>
+  </data>
+  <data name="Search.FindAll" xml:space="preserve">
+    <value>ค้นหาทั้งหมด</value>
+  </data>
+  <data name="Search.Folder" xml:space="preserve">
+    <value>เลือกโฟลเดอร์ที่มีอยู่</value>
+  </data>
+  <data name="Search.GoTo" xml:space="preserve">
+    <value>ไปที่บรรทัดและคอลัมน์…</value>
+  </data>
+  <data name="Search.InFolder" xml:space="preserve">
+    <value>ค้นหาในโฟลเดอร์…</value>
+  </data>
+  <data name="Search.InvalidPosition" xml:space="preserve">
+    <value>ระบุบรรทัดและคอลัมน์ภายในเอกสารนี้</value>
+  </data>
+  <data name="Search.Limit" xml:space="preserve">
+    <value>แสดงเฉพาะผลลัพธ์ {0:N0} รายการแรก</value>
+  </data>
+  <data name="Search.LineColumn" xml:space="preserve">
+    <value>บรรทัด, คอลัมน์</value>
+  </data>
+  <data name="Search.Matches.other" xml:space="preserve">
+    <value>พบ {0:N0} รายการ</value>
+  </data>
+  <data name="Search.Next" xml:space="preserve">
+    <value>ค้นหาถัดไป</value>
+  </data>
+  <data name="Search.Open" xml:space="preserve">
+    <value>เอกสารที่เปิดอยู่ทั้งหมด</value>
+  </data>
+  <data name="Search.Previous" xml:space="preserve">
+    <value>ค้นหาก่อนหน้า</value>
+  </data>
+  <data name="Search.ReadOnly" xml:space="preserve">
+    <value>การค้นหาในโฟลเดอร์จะอ่านไฟล์เท่านั้น หากต้องการแทนที่ข้อความที่พบ ให้เปิดไฟล์ก่อน</value>
+  </data>
+  <data name="Search.Regex" xml:space="preserve">
+    <value>นิพจน์ทั่วไป</value>
+  </data>
+  <data name="Search.Replace" xml:space="preserve">
+    <value>แทนที่</value>
+  </data>
+  <data name="Search.Replaced.other" xml:space="preserve">
+    <value>แทนที่แล้ว {0:N0} รายการ</value>
+  </data>
+  <data name="Search.Required" xml:space="preserve">
+    <value>ป้อนข้อความที่จะค้นหา</value>
+  </data>
+  <data name="Search.Result" xml:space="preserve">
+    <value>ผลลัพธ์เปลี่ยนไป ค้นหาใหม่</value>
+  </data>
+  <data name="Search.Scope" xml:space="preserve">
+    <value>ค้นหาใน</value>
+  </data>
+  <data name="Search.Searching" xml:space="preserve">
+    <value>กำลังค้นหา…</value>
+  </data>
+  <data name="Search.Select" xml:space="preserve">
+    <value>เลือกข้อความก่อนเปิดการค้นหาเพื่อใช้ขอบเขตนี้</value>
+  </data>
+  <data name="Search.Selected" xml:space="preserve">
+    <value>ค้นหาข้อความที่เลือกทุกตำแหน่ง</value>
+  </data>
+  <data name="Search.Selection" xml:space="preserve">
+    <value>ส่วนที่เลือก</value>
+  </data>
+  <data name="Search.Skipped" xml:space="preserve">
+    <value>ข้ามไป {0:N0} รายการ</value>
+  </data>
+  <data name="Search.Text" xml:space="preserve">
+    <value>ค้นหาข้อความ</value>
+  </data>
+  <data name="Search.Title" xml:space="preserve">
+    <value>ค้นหาและแทนที่</value>
+  </data>
+  <data name="Search.With" xml:space="preserve">
+    <value>แทนที่ด้วย</value>
+  </data>
+  <data name="Search.Word" xml:space="preserve">
+    <value>ทั้งคำ</value>
+  </data>
+  <data name="Search.Wrapped" xml:space="preserve">
+    <value>วนกลับแล้ว</value>
+  </data>
+  <data name="Settings.Busy" xml:space="preserve">
+    <value>ไฟล์การตั้งค่ากำลังใช้งานอยู่</value>
+  </data>
+  <data name="Settings.Font" xml:space="preserve">
+    <value>ตระกูลแบบอักษร</value>
+  </data>
+  <data name="Settings.Invalid" xml:space="preserve">
+    <value>เลือกแบบอักษร ขนาด 6–72 พอยต์ และความกว้างแท็บ 1–16</value>
+  </data>
+  <data name="Settings.Size" xml:space="preserve">
+    <value>ขนาดแบบอักษร (พอยต์)</value>
+  </data>
+  <data name="Settings.Tab" xml:space="preserve">
+    <value>ความกว้างแท็บ</value>
+  </data>
+  <data name="Settings.Theme" xml:space="preserve">
+    <value>ธีม</value>
+  </data>
+  <data name="Settings.Title" xml:space="preserve">
+    <value>การตั้งค่า</value>
+  </data>
+  <data name="Spell.Available" xml:space="preserve">
+    <value>ตรวจการสะกดได้ในข้อความธรรมดาและ Markdown</value>
+  </data>
+  <data name="Spell.Install" xml:space="preserve">
+    <value>ติดตั้งพจนานุกรมตรวจการสะกดของ Windows สำหรับภาษาของคุณหรือภาษาอังกฤษ (สหรัฐฯ)</value>
+  </data>
+  <data name="Stats.Bytes" xml:space="preserve">
+    <value>ไบต์</value>
+  </data>
+  <data name="Stats.Characters" xml:space="preserve">
+    <value>อักขระ</value>
+  </data>
+  <data name="Stats.Document" xml:space="preserve">
+    <value>สถิติเอกสาร</value>
+  </data>
+  <data name="Stats.Title" xml:space="preserve">
+    <value>สถิติ</value>
+  </data>
+  <data name="Stats.Words" xml:space="preserve">
+    <value>คำ</value>
+  </data>
+  <data name="Status.Dirty" xml:space="preserve">
+    <value>{0} แก้ไขแล้ว</value>
+  </data>
+  <data name="Status.Modified" xml:space="preserve">
+    <value>แก้ไขแล้ว</value>
+  </data>
+  <data name="Status.Position" xml:space="preserve">
+    <value>บรรทัด {0} คอลัมน์ {1}</value>
+  </data>
+  <data name="Status.ReadOnly" xml:space="preserve">
+    <value>อ่านอย่างเดียว</value>
+  </data>
+  <data name="Status.Saved" xml:space="preserve">
+    <value>บันทึกแล้ว</value>
+  </data>
+  <data name="Status.Selected" xml:space="preserve">
+    <value>เลือก: {0:N0}</value>
+  </data>
+  <data name="Status.Tail" xml:space="preserve">
+    <value>ติดตาม</value>
+  </data>
+  <data name="Tabs.All" xml:space="preserve">
+    <value>ไฟล์ที่เปิดอยู่ทั้งหมด</value>
+  </data>
+  <data name="Tabs.Close" xml:space="preserve">
+    <value>ปิดแท็บ</value>
+  </data>
+  <data name="Tabs.CloseAll" xml:space="preserve">
+    <value>ปิดทุกแท็บ</value>
+  </data>
+  <data name="Tabs.Left" xml:space="preserve">
+    <value>เลื่อนแท็บไปทางซ้าย</value>
+  </data>
+  <data name="Tabs.New" xml:space="preserve">
+    <value>ไฟล์ใหม่</value>
+  </data>
+  <data name="Tabs.Others" xml:space="preserve">
+    <value>ปิดแท็บอื่น</value>
+  </data>
+  <data name="Tabs.Right" xml:space="preserve">
+    <value>เลื่อนแท็บไปทางขวา</value>
+  </data>
+  <data name="Theme.Air" xml:space="preserve">
+    <value>อากาศ</value>
+  </data>
+  <data name="Theme.Autumn" xml:space="preserve">
+    <value>ฤดูใบไม้ร่วง</value>
+  </data>
+  <data name="Theme.BlackWhite" xml:space="preserve">
+    <value>ขาวดำ</value>
+  </data>
+  <data name="Theme.Christmas" xml:space="preserve">
+    <value>คริสต์มาส</value>
+  </data>
+  <data name="Theme.City" xml:space="preserve">
+    <value>เมือง</value>
+  </data>
+  <data name="Theme.Classic" xml:space="preserve">
+    <value>คลาสสิก</value>
+  </data>
+  <data name="Theme.Countryside" xml:space="preserve">
+    <value>ชนบท</value>
+  </data>
+  <data name="Theme.DOSBlue" xml:space="preserve">
+    <value>น้ำเงิน DOS</value>
+  </data>
+  <data name="Theme.Dark" xml:space="preserve">
+    <value>มืด</value>
+  </data>
+  <data name="Theme.Desert" xml:space="preserve">
+    <value>ทะเลทราย</value>
+  </data>
+  <data name="Theme.Earth" xml:space="preserve">
+    <value>ดิน</value>
+  </data>
+  <data name="Theme.Easter" xml:space="preserve">
+    <value>อีสเตอร์</value>
+  </data>
+  <data name="Theme.Elements" xml:space="preserve">
+    <value>ธาตุ</value>
+  </data>
+  <data name="Theme.Fire" xml:space="preserve">
+    <value>ไฟ</value>
+  </data>
+  <data name="Theme.Forest" xml:space="preserve">
+    <value>ป่า</value>
+  </data>
+  <data name="Theme.GreenPhosphor" xml:space="preserve">
+    <value>ฟอสเฟอร์เขียว</value>
+  </data>
+  <data name="Theme.Halloween" xml:space="preserve">
+    <value>ฮาโลวีน</value>
+  </data>
+  <data name="Theme.Holidays" xml:space="preserve">
+    <value>เทศกาล</value>
+  </data>
+  <data name="Theme.Light" xml:space="preserve">
+    <value>สว่าง</value>
+  </data>
+  <data name="Theme.Midnight" xml:space="preserve">
+    <value>เที่ยงคืน</value>
+  </data>
+  <data name="Theme.Mountain" xml:space="preserve">
+    <value>ภูเขา</value>
+  </data>
+  <data name="Theme.NewYear" xml:space="preserve">
+    <value>ปีใหม่</value>
+  </data>
+  <data name="Theme.Places" xml:space="preserve">
+    <value>สถานที่</value>
+  </data>
+  <data name="Theme.SaintValentine" xml:space="preserve">
+    <value>วาเลนไทน์</value>
+  </data>
+  <data name="Theme.Sea" xml:space="preserve">
+    <value>ทะเล</value>
+  </data>
+  <data name="Theme.Seasons" xml:space="preserve">
+    <value>ฤดูกาล</value>
+  </data>
+  <data name="Theme.Sepia" xml:space="preserve">
+    <value>ซีเปีย</value>
+  </data>
+  <data name="Theme.Spring" xml:space="preserve">
+    <value>ฤดูใบไม้ผลิ</value>
+  </data>
+  <data name="Theme.Summer" xml:space="preserve">
+    <value>ฤดูร้อน</value>
+  </data>
+  <data name="Theme.Title" xml:space="preserve">
+    <value>ธีมสี</value>
+  </data>
+  <data name="Theme.Water" xml:space="preserve">
+    <value>น้ำ</value>
+  </data>
+  <data name="Theme.Winter" xml:space="preserve">
+    <value>ฤดูหนาว</value>
+  </data>
+  <data name="Transform.Addprefix" xml:space="preserve">
+    <value>เพิ่มคำนำหน้า</value>
+  </data>
+  <data name="Transform.Addsuffix" xml:space="preserve">
+    <value>เพิ่มคำต่อท้าย</value>
+  </data>
+  <data name="Transform.Base64decode" xml:space="preserve">
+    <value>ถอดรหัส Base64</value>
+  </data>
+  <data name="Transform.Base64encode" xml:space="preserve">
+    <value>เข้ารหัส Base64</value>
+  </data>
+  <data name="Transform.Changed" xml:space="preserve">
+    <value>เอกสารเปลี่ยนไป แปลงอีกครั้ง</value>
+  </data>
+  <data name="Transform.Depth" xml:space="preserve">
+    <value>JSON ซ้อนกันเกิน 512 ระดับ</value>
+  </data>
+  <data name="Transform.Encode" xml:space="preserve">
+    <value>การเข้ารหัสและถอดรหัส</value>
+  </data>
+  <data name="Transform.Escape" xml:space="preserve">
+    <value>ลำดับหลีกด้วยเปอร์เซ็นต์ไม่ถูกต้อง</value>
+  </data>
+  <data name="Transform.EscapeJSONstring" xml:space="preserve">
+    <value>เพิ่มอักขระหลีกในสตริง JSON</value>
+  </data>
+  <data name="Transform.FormatJSON" xml:space="preserve">
+    <value>จัดรูปแบบ JSON</value>
+  </data>
+  <data name="Transform.FormatXML" xml:space="preserve">
+    <value>จัดรูปแบบ XML</value>
+  </data>
+  <data name="Transform.Invalid" xml:space="preserve">
+    <value>JSON ไม่ถูกต้องที่อักขระ {0}</value>
+  </data>
+  <data name="Transform.Lines" xml:space="preserve">
+    <value>บรรทัด</value>
+  </data>
+  <data name="Transform.Lowercase" xml:space="preserve">
+    <value>ตัวพิมพ์เล็ก</value>
+  </data>
+  <data name="Transform.MinifyJSON" xml:space="preserve">
+    <value>ย่อ JSON</value>
+  </data>
+  <data name="Transform.MinifyXML" xml:space="preserve">
+    <value>ย่อ XML</value>
+  </data>
+  <data name="Transform.Quoted" xml:space="preserve">
+    <value>เลือกสตริง JSON พร้อมเครื่องหมายคำพูด</value>
+  </data>
+  <data name="Transform.Removeduplicatelines" xml:space="preserve">
+    <value>ลบบรรทัดซ้ำ</value>
+  </data>
+  <data name="Transform.Removeemptylines" xml:space="preserve">
+    <value>ลบบรรทัดว่าง</value>
+  </data>
+  <data name="Transform.Removeprefix" xml:space="preserve">
+    <value>เอาคำนำหน้าออก</value>
+  </data>
+  <data name="Transform.Removesuffix" xml:space="preserve">
+    <value>เอาคำต่อท้ายออก</value>
+  </data>
+  <data name="Transform.Sortascending" xml:space="preserve">
+    <value>เรียงจากน้อยไปมาก</value>
+  </data>
+  <data name="Transform.Sortdescending" xml:space="preserve">
+    <value>เรียงจากมากไปน้อย</value>
+  </data>
+  <data name="Transform.Spacestotabs" xml:space="preserve">
+    <value>แปลงช่องว่างเป็นแท็บ</value>
+  </data>
+  <data name="Transform.Structured" xml:space="preserve">
+    <value>JSON และ XML</value>
+  </data>
+  <data name="Transform.Tabstospaces" xml:space="preserve">
+    <value>แปลงแท็บเป็นช่องว่าง</value>
+  </data>
+  <data name="Transform.Text" xml:space="preserve">
+    <value>ข้อความและช่องว่าง</value>
+  </data>
+  <data name="Transform.Trimtrailingwhitespace" xml:space="preserve">
+    <value>ตัดช่องว่างท้ายบรรทัด</value>
+  </data>
+  <data name="Transform.URLdecode" xml:space="preserve">
+    <value>ถอดรหัส URL</value>
+  </data>
+  <data name="Transform.URLencode" xml:space="preserve">
+    <value>เข้ารหัส URL</value>
+  </data>
+  <data name="Transform.UnescapeJSONstring" xml:space="preserve">
+    <value>เอาอักขระหลีกออกจากสตริง JSON</value>
+  </data>
+  <data name="Transform.Uppercase" xml:space="preserve">
+    <value>ตัวพิมพ์ใหญ่</value>
+  </data>
+  <data name="View.Close" xml:space="preserve">
+    <value>ปิดโฟลเดอร์</value>
+  </data>
+  <data name="View.CloseFolder" xml:space="preserve">
+    <value>ปิดบานหน้าต่างโฟลเดอร์</value>
+  </data>
+  <data name="View.Highlight" xml:space="preserve">
+    <value>เน้นข้อความที่เลือก</value>
+  </data>
+  <data name="View.Horizontal" xml:space="preserve">
+    <value>แนวนอน</value>
+  </data>
+  <data name="View.Single" xml:space="preserve">
+    <value>บานเดียว</value>
+  </data>
+  <data name="View.Spell" xml:space="preserve">
+    <value>ตรวจการสะกด</value>
+  </data>
+  <data name="View.Split" xml:space="preserve">
+    <value>แบ่งตัวแก้ไข</value>
+  </data>
+  <data name="View.Vertical" xml:space="preserve">
+    <value>แนวตั้ง</value>
+  </data>
+  <data name="View.White" xml:space="preserve">
+    <value>แสดงช่องว่าง</value>
+  </data>
+  <data name="View.Wrap" xml:space="preserve">
+    <value>ตัดคำขึ้นบรรทัดใหม่</value>
+  </data>
+</root>

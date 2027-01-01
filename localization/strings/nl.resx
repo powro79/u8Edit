@@ -1,0 +1,943 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="About.Description" xml:space="preserve">
+    <value>Teksteditor voor Windows</value>
+  </data>
+  <data name="About.Notices" xml:space="preserve">
+    <value>Licentievermeldingen</value>
+  </data>
+  <data name="Character.Bytes" xml:space="preserve">
+    <value>Gecodeerde bytes</value>
+  </data>
+  <data name="Character.End" xml:space="preserve">
+    <value>Einde van document</value>
+  </data>
+  <data name="Character.Inspect" xml:space="preserve">
+    <value>Teken inspecteren</value>
+  </data>
+  <data name="Character.NoName" xml:space="preserve">
+    <value>Geen naam toegewezen</value>
+  </data>
+  <data name="Character.Surrogate" xml:space="preserve">
+    <value>Losse surrogaatcode</value>
+  </data>
+  <data name="Character.Unsupported" xml:space="preserve">
+    <value>Dit teken kan niet worden weergegeven</value>
+  </data>
+  <data name="Common.About" xml:space="preserve">
+    <value>Over {0}</value>
+  </data>
+  <data name="Common.Apply" xml:space="preserve">
+    <value>Toepassen</value>
+  </data>
+  <data name="Common.Browse" xml:space="preserve">
+    <value>Bladeren…</value>
+  </data>
+  <data name="Common.Cancel" xml:space="preserve">
+    <value>Annuleren</value>
+  </data>
+  <data name="Common.Close" xml:space="preserve">
+    <value>Sluiten</value>
+  </data>
+  <data name="Common.Email" xml:space="preserve">
+    <value>E-mail</value>
+  </data>
+  <data name="Common.Folder" xml:space="preserve">
+    <value>Map</value>
+  </data>
+  <data name="Common.GoTo" xml:space="preserve">
+    <value>Ga naar</value>
+  </data>
+  <data name="Common.License" xml:space="preserve">
+    <value>Uitgebracht onder de MIT-licentie.</value>
+  </data>
+  <data name="Common.Next" xml:space="preserve">
+    <value>Volgende</value>
+  </data>
+  <data name="Common.None" xml:space="preserve">
+    <value>Geen</value>
+  </data>
+  <data name="Common.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Common.Previous" xml:space="preserve">
+    <value>Vorige</value>
+  </data>
+  <data name="Common.Text" xml:space="preserve">
+    <value>Tekst</value>
+  </data>
+  <data name="Common.Website" xml:space="preserve">
+    <value>Website</value>
+  </data>
+  <data name="Compare.Added" xml:space="preserve">
+    <value>Toegevoegd (groen)</value>
+  </data>
+  <data name="Compare.Choose" xml:space="preserve">
+    <value>Bestand op schijf kiezen</value>
+  </data>
+  <data name="Compare.Disk" xml:space="preserve">
+    <value>{0} (schijf)</value>
+  </data>
+  <data name="Compare.Left" xml:space="preserve">
+    <value>Links · huidig tabblad</value>
+  </data>
+  <data name="Compare.Removed" xml:space="preserve">
+    <value>Verwijderd (rood)</value>
+  </data>
+  <data name="Compare.Right" xml:space="preserve">
+    <value>Rechts · geopend tabblad of bestand op schijf</value>
+  </data>
+  <data name="Compare.Run" xml:space="preserve">
+    <value>Vergelijken</value>
+  </data>
+  <data name="Compare.Tab" xml:space="preserve">
+    <value>{0} (geopend tabblad)</value>
+  </data>
+  <data name="Compare.Title" xml:space="preserve">
+    <value>Bestanden vergelijken</value>
+  </data>
+  <data name="Crypto.Algorithm" xml:space="preserve">
+    <value>Algoritme</value>
+  </data>
+  <data name="Crypto.Associated" xml:space="preserve">
+    <value>Gekoppelde gegevens (optioneel, hex)</value>
+  </data>
+  <data name="Crypto.Authenticated" xml:space="preserve">
+    <value>Geauthenticeerde versleuteling. De gegenereerde nonce is 96 bits lang. Gebruik voor elke versleuteling met dezelfde sleutel een nieuwe nonce.</value>
+  </data>
+  <data name="Crypto.Authentication" xml:space="preserve">
+    <value>Authenticatie mislukt. Controleer de sleutel, nonce, tag en versleutelde tekst.</value>
+  </data>
+  <data name="Crypto.Cbc" xml:space="preserve">
+    <value>CBC biedt geen authenticatie. Manipulatie of een verkeerde sleutel kan niet betrouwbaar worden gedetecteerd.</value>
+  </data>
+  <data name="Crypto.Complete" xml:space="preserve">
+    <value>Versleuteling voltooid. Bewaar de parameters voordat je op ‘Toepassen’ klikt. De kopie bevat geen sleutel of wachtwoord.</value>
+  </data>
+  <data name="Crypto.Copy" xml:space="preserve">
+    <value>Parameters kopiëren</value>
+  </data>
+  <data name="Crypto.Decrypt" xml:space="preserve">
+    <value>Ontsleutelen</value>
+  </data>
+  <data name="Crypto.DecryptText" xml:space="preserve">
+    <value>Tekst ontsleutelen</value>
+  </data>
+  <data name="Crypto.Encrypt" xml:space="preserve">
+    <value>Versleutelen</value>
+  </data>
+  <data name="Crypto.EncryptText" xml:space="preserve">
+    <value>Tekst versleutelen</value>
+  </data>
+  <data name="Crypto.Error" xml:space="preserve">
+    <value>Bewerking mislukt. Controleer de sleutel, versleutelde tekst en parameters.</value>
+  </data>
+  <data name="Crypto.Failure" xml:space="preserve">
+    <value>Cryptografische bewerking mislukt. Controleer sleutelsterkte, IV, lengte en opvulling.</value>
+  </data>
+  <data name="Crypto.GcmLength" xml:space="preserve">
+    <value>GCM-tags moeten 12–16 bytes bevatten.</value>
+  </data>
+  <data name="Crypto.Generate" xml:space="preserve">
+    <value>Voor lege salt- en IV/nonce-velden worden willekeurige waarden gegenereerd. Bewaar deze parameters en de afzonderlijke GCM-tag voordat je het resultaat toepast. Alleen de versleutelde tekst vervangt de oorspronkelijke tekst.</value>
+  </data>
+  <data name="Crypto.Hash" xml:space="preserve">
+    <value>PBKDF2-hash</value>
+  </data>
+  <data name="Crypto.Hex" xml:space="preserve">
+    <value>Hexadecimaal</value>
+  </data>
+  <data name="Crypto.History" xml:space="preserve">
+    <value>Onversleutelde tekst kan achterblijven in de bewerkingsgeschiedenis, eerder opgeslagen bestanden, back-ups of de klembordgeschiedenis.</value>
+  </data>
+  <data name="Crypto.Input" xml:space="preserve">
+    <value>Wachtwoord of ruwe sleutel</value>
+  </data>
+  <data name="Crypto.Integer" xml:space="preserve">
+    <value>Voer een geheel aantal iteraties in.</value>
+  </data>
+  <data name="Crypto.InvalidHex" xml:space="preserve">
+    <value>Ongeldige hexadecimale waarde.</value>
+  </data>
+  <data name="Crypto.Iterations" xml:space="preserve">
+    <value>Iteraties</value>
+  </data>
+  <data name="Crypto.IterationsRange" xml:space="preserve">
+    <value>Het aantal iteraties moet tussen 1 en 10.000.000 liggen.</value>
+  </data>
+  <data name="Crypto.Iv" xml:space="preserve">
+    <value>Nonce voor GCM / IV voor CBC (hex)</value>
+  </data>
+  <data name="Crypto.IvLength" xml:space="preserve">
+    <value>De IV moet {0} bytes lang zijn.</value>
+  </data>
+  <data name="Crypto.KeyFormat" xml:space="preserve">
+    <value>Notatie van ruwe sleutel</value>
+  </data>
+  <data name="Crypto.KeyLength" xml:space="preserve">
+    <value>Het gekozen algoritme vereist een sleutel van {0} bytes.</value>
+  </data>
+  <data name="Crypto.KeySource" xml:space="preserve">
+    <value>Sleutelbron</value>
+  </data>
+  <data name="Crypto.Legacy" xml:space="preserve">
+    <value>Verouderd algoritme.</value>
+  </data>
+  <data name="Crypto.NonceLength" xml:space="preserve">
+    <value>De nonce moet 8–128 bytes lang zijn.</value>
+  </data>
+  <data name="Crypto.Original" xml:space="preserve">
+    <value>Voer de oorspronkelijke parameters in. De GCM-tag staat los van de versleutelde tekst.</value>
+  </data>
+  <data name="Crypto.Output" xml:space="preserve">
+    <value>Notatie van versleutelde tekst</value>
+  </data>
+  <data name="Crypto.Padding" xml:space="preserve">
+    <value>CBC-opvulling</value>
+  </data>
+  <data name="Crypto.Password" xml:space="preserve">
+    <value>Wachtwoord (PBKDF2)</value>
+  </data>
+  <data name="Crypto.Range" xml:space="preserve">
+    <value>Selecteer een aaneengesloten tekstbereik om te versleutelen of te ontsleutelen.</value>
+  </data>
+  <data name="Crypto.RawKey" xml:space="preserve">
+    <value>Ruwe sleutel</value>
+  </data>
+  <data name="Crypto.Salt" xml:space="preserve">
+    <value>PBKDF2-salt (hex)</value>
+  </data>
+  <data name="Crypto.SaltLength" xml:space="preserve">
+    <value>De salt moet 8–1024 bytes lang zijn.</value>
+  </data>
+  <data name="Crypto.Secret" xml:space="preserve">
+    <value>Voer een sleutel of wachtwoord in.</value>
+  </data>
+  <data name="Crypto.Tag" xml:space="preserve">
+    <value>GCM-authenticatietag (hex)</value>
+  </data>
+  <data name="Crypto.TagBits" xml:space="preserve">
+    <value>GCM-taglengte (bits)</value>
+  </data>
+  <data name="Crypto.TagLength" xml:space="preserve">
+    <value>De authenticatietag moet {0} bytes lang zijn.</value>
+  </data>
+  <data name="Crypto.TripleLength" xml:space="preserve">
+    <value>Het gekozen algoritme vereist een sleutel van {0} bytes (of 16 voor 3DES met twee sleutels).</value>
+  </data>
+  <data name="Crypto.Unsupported" xml:space="preserve">
+    <value>Kies een ondersteund algoritme.</value>
+  </data>
+  <data name="Edit.Copy" xml:space="preserve">
+    <value>Kopiëren</value>
+  </data>
+  <data name="Edit.Cut" xml:space="preserve">
+    <value>Knippen</value>
+  </data>
+  <data name="Edit.Indent" xml:space="preserve">
+    <value>Geselecteerde regels inspringen</value>
+  </data>
+  <data name="Edit.Paste" xml:space="preserve">
+    <value>Plakken</value>
+  </data>
+  <data name="Edit.Redo" xml:space="preserve">
+    <value>Opnieuw</value>
+  </data>
+  <data name="Edit.SelectAll" xml:space="preserve">
+    <value>Alles selecteren</value>
+  </data>
+  <data name="Edit.Undo" xml:space="preserve">
+    <value>Ongedaan maken</value>
+  </data>
+  <data name="Edit.Unindent" xml:space="preserve">
+    <value>Inspringing van geselecteerde regels verkleinen</value>
+  </data>
+  <data name="Embedded.Loader" xml:space="preserve">
+    <value>Het uitgepakte WebView2-laadprogramma kon niet worden geverifieerd.</value>
+  </data>
+  <data name="Embedded.Missing" xml:space="preserve">
+    <value>Ingesloten bron ontbreekt</value>
+  </data>
+  <data name="Encoding.Change" xml:space="preserve">
+    <value>Codering wijzigen…</value>
+  </data>
+  <data name="Encoding.Changed" xml:space="preserve">
+    <value>Het document is gewijzigd. Controleer de codering opnieuw.</value>
+  </data>
+  <data name="Encoding.Check" xml:space="preserve">
+    <value>Opslagcodering controleren</value>
+  </data>
+  <data name="Encoding.Choice" xml:space="preserve">
+    <value>Coderingsnaam of Windows-codepagina</value>
+  </data>
+  <data name="Encoding.Edit" xml:space="preserve">
+    <value>Wijzig de tekst of kies een andere codering via Extra → Codering wijzigen.</value>
+  </data>
+  <data name="Encoding.First" xml:space="preserve">
+    <value>De eerste {0:N0} resultaten worden getoond.</value>
+  </data>
+  <data name="Encoding.Go" xml:space="preserve">
+    <value>Ga naar teken</value>
+  </data>
+  <data name="Encoding.NotSaved" xml:space="preserve">
+    <value>Het bestand is niet opgeslagen.</value>
+  </data>
+  <data name="Encoding.ReloadChanged" xml:space="preserve">
+    <value>De tekst is gewijzigd tijdens het opnieuw laden.</value>
+  </data>
+  <data name="Encoding.Reopen" xml:space="preserve">
+    <value>Opnieuw openen met codering</value>
+  </data>
+  <data name="Encoding.Save" xml:space="preserve">
+    <value>Opslagcodering wijzigen</value>
+  </data>
+  <data name="Encoding.Still" xml:space="preserve">
+    <value>De opslagcodering is nog steeds {0}.</value>
+  </data>
+  <data name="Encoding.Supported" xml:space="preserve">
+    <value>{0} kan alle tekens in het huidige document coderen.</value>
+  </data>
+  <data name="Encoding.Unsupported" xml:space="preserve">
+    <value>Niet-ondersteunde tekens in {0}: {1:N0}</value>
+  </data>
+  <data name="Encoding.UnsupportedLabel" xml:space="preserve">
+    <value>Niet-ondersteunde tekens</value>
+  </data>
+  <data name="Ending.Change" xml:space="preserve">
+    <value>Regeleinden wijzigen</value>
+  </data>
+  <data name="Ending.Mixed" xml:space="preserve">
+    <value>Gemengd</value>
+  </data>
+  <data name="Explorer.Add" xml:space="preserve">
+    <value>Verkenner-opdracht toevoegen of bijwerken</value>
+  </data>
+  <data name="Explorer.EditWith" xml:space="preserve">
+    <value>Bewerken met {0}</value>
+  </data>
+  <data name="Explorer.Remove" xml:space="preserve">
+    <value>Verkenner-opdracht verwijderen</value>
+  </data>
+  <data name="Export.Action" xml:space="preserve">
+    <value>Exporteren als {0}…</value>
+  </data>
+  <data name="Export.Files" xml:space="preserve">
+    <value>{0}-bestanden</value>
+  </data>
+  <data name="File.All" xml:space="preserve">
+    <value>Alle bestanden</value>
+  </data>
+  <data name="File.Busy" xml:space="preserve">
+    <value>Dit document is alleen-lezen of in gebruik.</value>
+  </data>
+  <data name="File.ChangedTail" xml:space="preserve">
+    <value>Het document is gewijzigd. Schakel de volgmodus opnieuw in.</value>
+  </data>
+  <data name="File.ClearHistory" xml:space="preserve">
+    <value>Geschiedenis wissen</value>
+  </data>
+  <data name="File.Destination" xml:space="preserve">
+    <value>Het doel is gewijzigd. Kies een ander doel of laad het bestand opnieuw.</value>
+  </data>
+  <data name="File.Directory" xml:space="preserve">
+    <value>Bestandslocatie openen</value>
+  </data>
+  <data name="File.Discard" xml:space="preserve">
+    <value>Niet-opgeslagen wijzigingen gaan verloren.</value>
+  </data>
+  <data name="File.Duplicate" xml:space="preserve">
+    <value>Dit bestand is al geopend op een ander tabblad.</value>
+  </data>
+  <data name="File.Exit" xml:space="preserve">
+    <value>Afsluiten</value>
+  </data>
+  <data name="File.Explorer" xml:space="preserve">
+    <value>Integratie met Verkenner</value>
+  </data>
+  <data name="File.External" xml:space="preserve">
+    <value>Externe wijziging</value>
+  </data>
+  <data name="File.Folder" xml:space="preserve">
+    <value>Map openen…</value>
+  </data>
+  <data name="File.Max" xml:space="preserve">
+    <value>Dit bestand overschrijdt de maximale tekstgrootte van de editor.</value>
+  </data>
+  <data name="File.Monitor" xml:space="preserve">
+    <value>Bestandsbewaking</value>
+  </data>
+  <data name="File.New" xml:space="preserve">
+    <value>Nieuw</value>
+  </data>
+  <data name="File.NotOpen" xml:space="preserve">
+    <value>Kies een ander doel dan een geopend document.</value>
+  </data>
+  <data name="File.Open" xml:space="preserve">
+    <value>Openen…</value>
+  </data>
+  <data name="File.Overwrite" xml:space="preserve">
+    <value>Het bestand op schijf is gewijzigd. Overschrijven met de inhoud van de editor?</value>
+  </data>
+  <data name="File.Path" xml:space="preserve">
+    <value>Bestandspad kopiëren</value>
+  </data>
+  <data name="File.ReadOnly" xml:space="preserve">
+    <value>Dit bestand is alleen-lezen. Kies een andere opslaglocatie.</value>
+  </data>
+  <data name="File.Recent" xml:space="preserve">
+    <value>Recente bestanden</value>
+  </data>
+  <data name="File.RecentError" xml:space="preserve">
+    <value>Het bestand is geopend, maar de lijst met recente bestanden kon niet worden opgeslagen.</value>
+  </data>
+  <data name="File.Recreate" xml:space="preserve">
+    <value>Het bestand is verwijderd. Opnieuw maken?</value>
+  </data>
+  <data name="File.Reload" xml:space="preserve">
+    <value>{0} is op schijf gewijzigd. Opnieuw laden?</value>
+  </data>
+  <data name="File.Removed" xml:space="preserve">
+    <value>{0} is verwijderd. De tekst staat nog open.</value>
+  </data>
+  <data name="File.Save" xml:space="preserve">
+    <value>Opslaan</value>
+  </data>
+  <data name="File.SaveAs" xml:space="preserve">
+    <value>Opslaan als…</value>
+  </data>
+  <data name="File.SaveBeforeTail" xml:space="preserve">
+    <value>Sla een bestand op of open er een voordat je de volgmodus inschakelt.</value>
+  </data>
+  <data name="File.SaveChanges" xml:space="preserve">
+    <value>Wijzigingen in {0} opslaan?</value>
+  </data>
+  <data name="File.SaveFirst" xml:space="preserve">
+    <value>Sla dit document eerst op.</value>
+  </data>
+  <data name="File.Tail" xml:space="preserve">
+    <value>Volgmodus</value>
+  </data>
+  <data name="File.Untitled" xml:space="preserve">
+    <value>Naamloos {0}</value>
+  </data>
+  <data name="File.Window" xml:space="preserve">
+    <value>Nieuw venster</value>
+  </data>
+  <data name="Language.Menu" xml:space="preserve">
+    <value>Taal</value>
+  </data>
+  <data name="Language.System" xml:space="preserve">
+    <value>Windows-taal gebruiken</value>
+  </data>
+  <data name="Markdown.Copy" xml:space="preserve">
+    <value>Opgemaakte tekst kopiëren</value>
+  </data>
+  <data name="Markdown.Empty" xml:space="preserve">
+    <value>Geen Markdown-koppen gevonden.</value>
+  </data>
+  <data name="Markdown.Heading" xml:space="preserve">
+    <value>Kop</value>
+  </data>
+  <data name="Markdown.Headings" xml:space="preserve">
+    <value>Markdown-koppen</value>
+  </data>
+  <data name="Markdown.Preview" xml:space="preserve">
+    <value>Markdown-voorbeeld</value>
+  </data>
+  <data name="Markdown.Titles" xml:space="preserve">
+    <value>Koppen</value>
+  </data>
+  <data name="Menu.Edit" xml:space="preserve">
+    <value>Bewerken</value>
+  </data>
+  <data name="Menu.File" xml:space="preserve">
+    <value>Bestand</value>
+  </data>
+  <data name="Menu.Help" xml:space="preserve">
+    <value>Help</value>
+  </data>
+  <data name="Menu.Search" xml:space="preserve">
+    <value>Zoeken</value>
+  </data>
+  <data name="Menu.Tools" xml:space="preserve">
+    <value>Extra</value>
+  </data>
+  <data name="Menu.View" xml:space="preserve">
+    <value>Beeld</value>
+  </data>
+  <data name="Open.InvalidRequest" xml:space="preserve">
+    <value>Ongeldig verzoek om een bestand te openen.</value>
+  </data>
+  <data name="Open.RequestRejected" xml:space="preserve">
+    <value>De actieve editor heeft het verzoek om een bestand te openen niet geaccepteerd.</value>
+  </data>
+  <data name="Preview.Changed" xml:space="preserve">
+    <value>De tekst is gewijzigd tijdens de weergave. Exporteer opnieuw.</value>
+  </data>
+  <data name="Preview.Close" xml:space="preserve">
+    <value>Voorbeeld sluiten</value>
+  </data>
+  <data name="Preview.Diagram" xml:space="preserve">
+    <value>Mermaid-diagram</value>
+  </data>
+  <data name="Preview.Disabled" xml:space="preserve">
+    <value>Diagraminstellingen en interactieve acties zijn uitgeschakeld.</value>
+  </data>
+  <data name="Preview.Invalid" xml:space="preserve">
+    <value>Ongeldige diagramsyntaxis.</value>
+  </data>
+  <data name="Preview.Load" xml:space="preserve">
+    <value>Voorbeeld laden…</value>
+  </data>
+  <data name="Preview.MermaidLoad" xml:space="preserve">
+    <value>De meegeleverde Mermaid-bibliotheek kan niet worden geladen.</value>
+  </data>
+  <data name="Preview.Pdf" xml:space="preserve">
+    <value>Exporteren naar PDF mislukt.</value>
+  </data>
+  <data name="Preview.Rendering" xml:space="preserve">
+    <value>Weergave opbouwen…</value>
+  </data>
+  <data name="Preview.Stopped" xml:space="preserve">
+    <value>De Markdown-renderer is gestopt. Open het voorbeeld opnieuw.</value>
+  </data>
+  <data name="Preview.Timeout" xml:space="preserve">
+    <value>De Markdown-renderer reageerde niet op tijd. Sluit het voorbeeld en open het opnieuw.</value>
+  </data>
+  <data name="Preview.Unavailable" xml:space="preserve">
+    <value>Voorbeeld niet beschikbaar</value>
+  </data>
+  <data name="Print.Action" xml:space="preserve">
+    <value>Afdrukken…</value>
+  </data>
+  <data name="Print.Preview" xml:space="preserve">
+    <value>Afdrukvoorbeeld</value>
+  </data>
+  <data name="Search.Advanced" xml:space="preserve">
+    <value>Geavanceerd zoeken…</value>
+  </data>
+  <data name="Search.All" xml:space="preserve">
+    <value>Alles vervangen</value>
+  </data>
+  <data name="Search.Case" xml:space="preserve">
+    <value>Hoofdlettergevoelig</value>
+  </data>
+  <data name="Search.Changed" xml:space="preserve">
+    <value>Een document is gewijzigd. Herhaal de zoekopdracht.</value>
+  </data>
+  <data name="Search.Confirm" xml:space="preserve">
+    <value>Alle overeenkomsten vervangen? Overeenkomsten: {0:N0} · Documenten: {1:N0}</value>
+  </data>
+  <data name="Search.Count" xml:space="preserve">
+    <value>Tellen</value>
+  </data>
+  <data name="Search.Current" xml:space="preserve">
+    <value>Huidig document</value>
+  </data>
+  <data name="Search.Empty" xml:space="preserve">
+    <value>Geen overeenkomsten</value>
+  </data>
+  <data name="Search.Find" xml:space="preserve">
+    <value>Zoeken</value>
+  </data>
+  <data name="Search.FindAll" xml:space="preserve">
+    <value>Alles zoeken</value>
+  </data>
+  <data name="Search.Folder" xml:space="preserve">
+    <value>Kies een bestaande map.</value>
+  </data>
+  <data name="Search.GoTo" xml:space="preserve">
+    <value>Ga naar regel en kolom…</value>
+  </data>
+  <data name="Search.InFolder" xml:space="preserve">
+    <value>Zoeken in map…</value>
+  </data>
+  <data name="Search.InvalidPosition" xml:space="preserve">
+    <value>Voer een regel en kolom binnen dit document in.</value>
+  </data>
+  <data name="Search.Limit" xml:space="preserve">
+    <value>Alleen de eerste {0:N0} resultaten worden vermeld.</value>
+  </data>
+  <data name="Search.LineColumn" xml:space="preserve">
+    <value>Regel, kolom</value>
+  </data>
+  <data name="Search.Matches.one" xml:space="preserve">
+    <value>{0:N0} overeenkomst</value>
+  </data>
+  <data name="Search.Matches.other" xml:space="preserve">
+    <value>{0:N0} overeenkomsten</value>
+  </data>
+  <data name="Search.Next" xml:space="preserve">
+    <value>Volgende zoeken</value>
+  </data>
+  <data name="Search.Open" xml:space="preserve">
+    <value>Alle geopende documenten</value>
+  </data>
+  <data name="Search.Previous" xml:space="preserve">
+    <value>Vorige zoeken</value>
+  </data>
+  <data name="Search.ReadOnly" xml:space="preserve">
+    <value>Bij zoeken in een map kun je alleen lezen. Open een bestand om overeenkomsten te vervangen.</value>
+  </data>
+  <data name="Search.Regex" xml:space="preserve">
+    <value>Reguliere expressie</value>
+  </data>
+  <data name="Search.Replace" xml:space="preserve">
+    <value>Vervangen</value>
+  </data>
+  <data name="Search.Replaced.one" xml:space="preserve">
+    <value>{0:N0} vervanging</value>
+  </data>
+  <data name="Search.Replaced.other" xml:space="preserve">
+    <value>{0:N0} vervangingen</value>
+  </data>
+  <data name="Search.Required" xml:space="preserve">
+    <value>Voer de zoektekst in.</value>
+  </data>
+  <data name="Search.Result" xml:space="preserve">
+    <value>Dit resultaat is gewijzigd. Zoek opnieuw.</value>
+  </data>
+  <data name="Search.Scope" xml:space="preserve">
+    <value>Zoeken in</value>
+  </data>
+  <data name="Search.Searching" xml:space="preserve">
+    <value>Zoeken…</value>
+  </data>
+  <data name="Search.Select" xml:space="preserve">
+    <value>Selecteer tekst voordat je Zoeken opent om binnen de selectie te zoeken.</value>
+  </data>
+  <data name="Search.Selected" xml:space="preserve">
+    <value>Alle vindplaatsen van de geselecteerde tekst zoeken</value>
+  </data>
+  <data name="Search.Selection" xml:space="preserve">
+    <value>Selectie</value>
+  </data>
+  <data name="Search.Skipped" xml:space="preserve">
+    <value>Overgeslagen items: {0:N0}</value>
+  </data>
+  <data name="Search.Text" xml:space="preserve">
+    <value>Zoektekst</value>
+  </data>
+  <data name="Search.Title" xml:space="preserve">
+    <value>Zoeken en vervangen</value>
+  </data>
+  <data name="Search.With" xml:space="preserve">
+    <value>Vervangen door</value>
+  </data>
+  <data name="Search.Word" xml:space="preserve">
+    <value>Heel woord</value>
+  </data>
+  <data name="Search.Wrapped" xml:space="preserve">
+    <value>Verder gezocht vanaf de andere kant</value>
+  </data>
+  <data name="Settings.Busy" xml:space="preserve">
+    <value>Het instellingenbestand is in gebruik.</value>
+  </data>
+  <data name="Settings.Font" xml:space="preserve">
+    <value>Lettertype</value>
+  </data>
+  <data name="Settings.Invalid" xml:space="preserve">
+    <value>Kies een lettertype, een grootte van 6–72 punten en een tabbreedte van 1–16.</value>
+  </data>
+  <data name="Settings.Size" xml:space="preserve">
+    <value>Tekengrootte (punten)</value>
+  </data>
+  <data name="Settings.Tab" xml:space="preserve">
+    <value>Tabbreedte</value>
+  </data>
+  <data name="Settings.Theme" xml:space="preserve">
+    <value>Thema</value>
+  </data>
+  <data name="Settings.Title" xml:space="preserve">
+    <value>Instellingen</value>
+  </data>
+  <data name="Spell.Available" xml:space="preserve">
+    <value>Spellingcontrole is beschikbaar voor platte tekst en Markdown.</value>
+  </data>
+  <data name="Spell.Install" xml:space="preserve">
+    <value>Installeer een Windows-woordenlijst voor spellingcontrole in je taal of in het Engels (VS).</value>
+  </data>
+  <data name="Stats.Bytes" xml:space="preserve">
+    <value>Bytes</value>
+  </data>
+  <data name="Stats.Characters" xml:space="preserve">
+    <value>Tekens</value>
+  </data>
+  <data name="Stats.Document" xml:space="preserve">
+    <value>Documentstatistieken</value>
+  </data>
+  <data name="Stats.Title" xml:space="preserve">
+    <value>Statistieken</value>
+  </data>
+  <data name="Stats.Words" xml:space="preserve">
+    <value>Woorden</value>
+  </data>
+  <data name="Status.Dirty" xml:space="preserve">
+    <value>{0}, gewijzigd</value>
+  </data>
+  <data name="Status.Modified" xml:space="preserve">
+    <value>Gewijzigd</value>
+  </data>
+  <data name="Status.Position" xml:space="preserve">
+    <value>Regel {0}, kolom {1}</value>
+  </data>
+  <data name="Status.ReadOnly" xml:space="preserve">
+    <value>Alleen-lezen</value>
+  </data>
+  <data name="Status.Saved" xml:space="preserve">
+    <value>Opgeslagen</value>
+  </data>
+  <data name="Status.Selected" xml:space="preserve">
+    <value>Geselecteerd: {0:N0}</value>
+  </data>
+  <data name="Status.Tail" xml:space="preserve">
+    <value>Volgen</value>
+  </data>
+  <data name="Tabs.All" xml:space="preserve">
+    <value>Alle geopende bestanden</value>
+  </data>
+  <data name="Tabs.Close" xml:space="preserve">
+    <value>Tabblad sluiten</value>
+  </data>
+  <data name="Tabs.CloseAll" xml:space="preserve">
+    <value>Alle tabbladen sluiten</value>
+  </data>
+  <data name="Tabs.Left" xml:space="preserve">
+    <value>Tabbladen naar links schuiven</value>
+  </data>
+  <data name="Tabs.New" xml:space="preserve">
+    <value>Nieuw bestand</value>
+  </data>
+  <data name="Tabs.Others" xml:space="preserve">
+    <value>Andere tabbladen sluiten</value>
+  </data>
+  <data name="Tabs.Right" xml:space="preserve">
+    <value>Tabbladen naar rechts schuiven</value>
+  </data>
+  <data name="Theme.Air" xml:space="preserve">
+    <value>Lucht</value>
+  </data>
+  <data name="Theme.Autumn" xml:space="preserve">
+    <value>Herfst</value>
+  </data>
+  <data name="Theme.BlackWhite" xml:space="preserve">
+    <value>Zwart-wit</value>
+  </data>
+  <data name="Theme.Christmas" xml:space="preserve">
+    <value>Kerstmis</value>
+  </data>
+  <data name="Theme.City" xml:space="preserve">
+    <value>Stad</value>
+  </data>
+  <data name="Theme.Classic" xml:space="preserve">
+    <value>Klassiek</value>
+  </data>
+  <data name="Theme.Countryside" xml:space="preserve">
+    <value>Platteland</value>
+  </data>
+  <data name="Theme.DOSBlue" xml:space="preserve">
+    <value>DOS-blauw</value>
+  </data>
+  <data name="Theme.Dark" xml:space="preserve">
+    <value>Donker</value>
+  </data>
+  <data name="Theme.Desert" xml:space="preserve">
+    <value>Woestijn</value>
+  </data>
+  <data name="Theme.Earth" xml:space="preserve">
+    <value>Aarde</value>
+  </data>
+  <data name="Theme.Easter" xml:space="preserve">
+    <value>Pasen</value>
+  </data>
+  <data name="Theme.Elements" xml:space="preserve">
+    <value>Elementen</value>
+  </data>
+  <data name="Theme.Fire" xml:space="preserve">
+    <value>Vuur</value>
+  </data>
+  <data name="Theme.Forest" xml:space="preserve">
+    <value>Bos</value>
+  </data>
+  <data name="Theme.GreenPhosphor" xml:space="preserve">
+    <value>Groene fosfor</value>
+  </data>
+  <data name="Theme.Halloween" xml:space="preserve">
+    <value>Halloween</value>
+  </data>
+  <data name="Theme.Holidays" xml:space="preserve">
+    <value>Feestdagen</value>
+  </data>
+  <data name="Theme.Light" xml:space="preserve">
+    <value>Licht</value>
+  </data>
+  <data name="Theme.Midnight" xml:space="preserve">
+    <value>Middernacht</value>
+  </data>
+  <data name="Theme.Mountain" xml:space="preserve">
+    <value>Berg</value>
+  </data>
+  <data name="Theme.NewYear" xml:space="preserve">
+    <value>Nieuwjaar</value>
+  </data>
+  <data name="Theme.Places" xml:space="preserve">
+    <value>Plaatsen</value>
+  </data>
+  <data name="Theme.SaintValentine" xml:space="preserve">
+    <value>Valentijnsdag</value>
+  </data>
+  <data name="Theme.Sea" xml:space="preserve">
+    <value>Zee</value>
+  </data>
+  <data name="Theme.Seasons" xml:space="preserve">
+    <value>Seizoenen</value>
+  </data>
+  <data name="Theme.Sepia" xml:space="preserve">
+    <value>Sepia</value>
+  </data>
+  <data name="Theme.Spring" xml:space="preserve">
+    <value>Lente</value>
+  </data>
+  <data name="Theme.Summer" xml:space="preserve">
+    <value>Zomer</value>
+  </data>
+  <data name="Theme.Title" xml:space="preserve">
+    <value>Kleurthema</value>
+  </data>
+  <data name="Theme.Water" xml:space="preserve">
+    <value>Water</value>
+  </data>
+  <data name="Theme.Winter" xml:space="preserve">
+    <value>Winter</value>
+  </data>
+  <data name="Transform.Addprefix" xml:space="preserve">
+    <value>Voorvoegsel toevoegen</value>
+  </data>
+  <data name="Transform.Addsuffix" xml:space="preserve">
+    <value>Achtervoegsel toevoegen</value>
+  </data>
+  <data name="Transform.Base64decode" xml:space="preserve">
+    <value>Base64 decoderen</value>
+  </data>
+  <data name="Transform.Base64encode" xml:space="preserve">
+    <value>Base64 coderen</value>
+  </data>
+  <data name="Transform.Changed" xml:space="preserve">
+    <value>Het document is gewijzigd. Voer de omzetting opnieuw uit.</value>
+  </data>
+  <data name="Transform.Depth" xml:space="preserve">
+    <value>JSON is meer dan 512 niveaus diep genest.</value>
+  </data>
+  <data name="Transform.Encode" xml:space="preserve">
+    <value>Coderen en decoderen</value>
+  </data>
+  <data name="Transform.Escape" xml:space="preserve">
+    <value>Ongeldige procentcodering.</value>
+  </data>
+  <data name="Transform.EscapeJSONstring" xml:space="preserve">
+    <value>JSON-tekenreeks escapen</value>
+  </data>
+  <data name="Transform.FormatJSON" xml:space="preserve">
+    <value>JSON opmaken</value>
+  </data>
+  <data name="Transform.FormatXML" xml:space="preserve">
+    <value>XML opmaken</value>
+  </data>
+  <data name="Transform.Invalid" xml:space="preserve">
+    <value>Ongeldige JSON bij teken {0}.</value>
+  </data>
+  <data name="Transform.Lines" xml:space="preserve">
+    <value>Regels</value>
+  </data>
+  <data name="Transform.Lowercase" xml:space="preserve">
+    <value>Kleine letters</value>
+  </data>
+  <data name="Transform.MinifyJSON" xml:space="preserve">
+    <value>JSON minimaliseren</value>
+  </data>
+  <data name="Transform.MinifyXML" xml:space="preserve">
+    <value>XML minimaliseren</value>
+  </data>
+  <data name="Transform.Quoted" xml:space="preserve">
+    <value>Selecteer een JSON-tekenreeks tussen aanhalingstekens.</value>
+  </data>
+  <data name="Transform.Removeduplicatelines" xml:space="preserve">
+    <value>Dubbele regels verwijderen</value>
+  </data>
+  <data name="Transform.Removeemptylines" xml:space="preserve">
+    <value>Lege regels verwijderen</value>
+  </data>
+  <data name="Transform.Removeprefix" xml:space="preserve">
+    <value>Voorvoegsel verwijderen</value>
+  </data>
+  <data name="Transform.Removesuffix" xml:space="preserve">
+    <value>Achtervoegsel verwijderen</value>
+  </data>
+  <data name="Transform.Sortascending" xml:space="preserve">
+    <value>Oplopend sorteren</value>
+  </data>
+  <data name="Transform.Sortdescending" xml:space="preserve">
+    <value>Aflopend sorteren</value>
+  </data>
+  <data name="Transform.Spacestotabs" xml:space="preserve">
+    <value>Spaties omzetten in tabs</value>
+  </data>
+  <data name="Transform.Structured" xml:space="preserve">
+    <value>JSON en XML</value>
+  </data>
+  <data name="Transform.Tabstospaces" xml:space="preserve">
+    <value>Tabs omzetten in spaties</value>
+  </data>
+  <data name="Transform.Text" xml:space="preserve">
+    <value>Tekst en witruimte</value>
+  </data>
+  <data name="Transform.Trimtrailingwhitespace" xml:space="preserve">
+    <value>Witruimte aan het regeleinde verwijderen</value>
+  </data>
+  <data name="Transform.URLdecode" xml:space="preserve">
+    <value>URL decoderen</value>
+  </data>
+  <data name="Transform.URLencode" xml:space="preserve">
+    <value>URL coderen</value>
+  </data>
+  <data name="Transform.UnescapeJSONstring" xml:space="preserve">
+    <value>Escapes in JSON-tekenreeks verwijderen</value>
+  </data>
+  <data name="Transform.Uppercase" xml:space="preserve">
+    <value>Hoofdletters</value>
+  </data>
+  <data name="View.Close" xml:space="preserve">
+    <value>Map sluiten</value>
+  </data>
+  <data name="View.CloseFolder" xml:space="preserve">
+    <value>Mappenvenster sluiten</value>
+  </data>
+  <data name="View.Highlight" xml:space="preserve">
+    <value>Geselecteerde tekst markeren</value>
+  </data>
+  <data name="View.Horizontal" xml:space="preserve">
+    <value>Horizontaal</value>
+  </data>
+  <data name="View.Single" xml:space="preserve">
+    <value>Eén deelvenster</value>
+  </data>
+  <data name="View.Spell" xml:space="preserve">
+    <value>Spelling controleren</value>
+  </data>
+  <data name="View.Split" xml:space="preserve">
+    <value>Editor splitsen</value>
+  </data>
+  <data name="View.Vertical" xml:space="preserve">
+    <value>Verticaal</value>
+  </data>
+  <data name="View.White" xml:space="preserve">
+    <value>Witruimte tonen</value>
+  </data>
+  <data name="View.Wrap" xml:space="preserve">
+    <value>Automatische terugloop</value>
+  </data>
+</root>

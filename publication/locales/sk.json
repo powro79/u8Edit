@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Zachovajte kódovanie a konce riadkov. Vyhľadajte nepodporované znaky a sledujte náhľad Markdownu počas písania.",
+  "description": [
+    "Uložia sa všetky znaky správne? Pri každom nepodporovanom znaku v prehľade u8Edit zobrazí riadok, stĺpec, kódový bod a názov podľa štandardu Unicode, ak bol znaku pridelený.",
+    "Vedľa textu vidíte Markdown aj diagramy Mermaid. Porovnajte verzie, prehľadajte priečinok regulárnym výrazom alebo sledujte nové záznamy v denníku.",
+    "V systéme Windows 11 kliknite pravým tlačidlom na súbory a vyberte „{explorer}“. Konto netreba. Náhľad a export Markdownu vyžadujú Microsoft Edge WebView2 Runtime."
+  ],
+  "features": {
+    "save": "Zachovať kódovanie a konce riadkov",
+    "encoding": "Prejsť na nepodporovaný znak",
+    "markdown": "Zobraziť Markdown a Mermaid a exportovať do HTML alebo PDF",
+    "search": "Hľadať a nahrádzať regulárnymi výrazmi v otvorených súboroch",
+    "views": "Porovnať verzie alebo rozdeliť zobrazenie",
+    "inspect": "Preskúmať znaky Unicode a sledovať denníky"
+  },
+  "keywords": [
+    "textový editor",
+    "regulárne výrazy",
+    "prehliadač denníkov",
+    "porovnanie súborov",
+    "kódovanie",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "Markdown so živým náhľadom",
+    "encoding": "Nepodporované znaky",
+    "compare": "Pridané a odstránené riadky",
+    "regex": "Výskyty pred nahradením",
+    "split": "Dve časti súboru JSON",
+    "dark": "Náhľad v tmavom režime"
+  },
+  "web": {
+    "slogan": "Na každom znaku záleží.",
+    "free": "Zadarmo pre Windows 10 a 11",
+    "store": "Získať z obchodu Microsoft Store",
+    "enlarge": "Zväčšiť",
+    "whatsNew": "Novinky vo verzii {version}",
+    "features": "Funkcie",
+    "privacy": "Ochrana súkromia",
+    "contact": "Kontakt",
+    "source": "Zdrojový kód",
+    "explore": "Spoznajte editor"
+  }
+}

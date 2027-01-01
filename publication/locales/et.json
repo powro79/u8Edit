@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Säilita failide kodeering ja realõpud. Leia sobimatud märgid ja vaata kirjutades Markdowni eelvaadet.",
+  "description": [
+    "Kas kõik märgid jäävad alles? u8Edit näitab valitud kodeeringuga sobimatu märgi rida, veergu, koodipunkti ja olemasolu korral ka Unicode’i nime.",
+    "Vaata teksti kõrval Markdowni ja Mermaidi diagramme. Võrdle versioone, otsi kaustast regulaaravaldisega või jälgi logi.",
+    "Tee Windows 11-s failidel paremklõps ja vali „{explorer}“. Kontot pole vaja. Markdowni eelvaateks ja ekspordiks on vaja Microsoft Edge WebView2 Runtime’i."
+  ],
+  "features": {
+    "save": "Säilita kodeering ja realõpud",
+    "encoding": "Liigu sobimatu märgini",
+    "markdown": "Vaata Markdowni ja Mermaidi ning ekspordi HTML- või PDF-vormingusse",
+    "search": "Otsi ja asenda avatud failides regulaaravaldistega",
+    "views": "Võrdle versioone või jaga vaade kaheks",
+    "inspect": "Uuri Unicode’i märke ja jälgi logisid"
+  },
+  "keywords": [
+    "tekstiredaktor",
+    "regulaaravaldis",
+    "logivaatur",
+    "failide võrdlus",
+    "kodeering",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "Markdown koos eelvaatega",
+    "encoding": "Kodeeringuga sobimatud märgid",
+    "compare": "Lisatud ja kustutatud read",
+    "regex": "Vasted enne asendamist",
+    "split": "JSON-faili kaks osa",
+    "dark": "Eelvaade tumeda kujundusega"
+  },
+  "web": {
+    "slogan": "Iga märk loeb.",
+    "free": "Tasuta Windows 10 ja 11 jaoks",
+    "store": "Hangi Microsoft Store’ist",
+    "enlarge": "Suurenda",
+    "whatsNew": "Versiooni {version} uuendused",
+    "features": "Võimalused",
+    "privacy": "Privaatsus",
+    "contact": "Kontakt",
+    "source": "Lähtekood",
+    "explore": "Tutvu redaktoriga"
+  }
+}

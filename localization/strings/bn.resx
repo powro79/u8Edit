@@ -1,0 +1,943 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="About.Description" xml:space="preserve">
+    <value>Windows-এর জন্য টেক্সট সম্পাদক</value>
+  </data>
+  <data name="About.Notices" xml:space="preserve">
+    <value>লাইসেন্সের বিজ্ঞপ্তি</value>
+  </data>
+  <data name="Character.Bytes" xml:space="preserve">
+    <value>এনকোড করা বাইট</value>
+  </data>
+  <data name="Character.End" xml:space="preserve">
+    <value>নথির শেষ</value>
+  </data>
+  <data name="Character.Inspect" xml:space="preserve">
+    <value>অক্ষর পরীক্ষা করুন</value>
+  </data>
+  <data name="Character.NoName" xml:space="preserve">
+    <value>নাম দেওয়া হয়নি</value>
+  </data>
+  <data name="Character.Surrogate" xml:space="preserve">
+    <value>জোড়াহীন সারোগেট</value>
+  </data>
+  <data name="Character.Unsupported" xml:space="preserve">
+    <value>এই এনকোডিংয়ে অক্ষরটি লেখা যায় না</value>
+  </data>
+  <data name="Common.About" xml:space="preserve">
+    <value>{0} সম্পর্কে</value>
+  </data>
+  <data name="Common.Apply" xml:space="preserve">
+    <value>প্রয়োগ</value>
+  </data>
+  <data name="Common.Browse" xml:space="preserve">
+    <value>ব্রাউজ করুন…</value>
+  </data>
+  <data name="Common.Cancel" xml:space="preserve">
+    <value>বাতিল</value>
+  </data>
+  <data name="Common.Close" xml:space="preserve">
+    <value>বন্ধ করুন</value>
+  </data>
+  <data name="Common.Email" xml:space="preserve">
+    <value>ইমেল</value>
+  </data>
+  <data name="Common.Folder" xml:space="preserve">
+    <value>ফোল্ডার</value>
+  </data>
+  <data name="Common.GoTo" xml:space="preserve">
+    <value>যান</value>
+  </data>
+  <data name="Common.License" xml:space="preserve">
+    <value>MIT লাইসেন্সের অধীনে প্রকাশিত।</value>
+  </data>
+  <data name="Common.Next" xml:space="preserve">
+    <value>পরবর্তী</value>
+  </data>
+  <data name="Common.None" xml:space="preserve">
+    <value>কিছুই নয়</value>
+  </data>
+  <data name="Common.Ok" xml:space="preserve">
+    <value>ঠিক আছে</value>
+  </data>
+  <data name="Common.Previous" xml:space="preserve">
+    <value>আগের</value>
+  </data>
+  <data name="Common.Text" xml:space="preserve">
+    <value>লেখা</value>
+  </data>
+  <data name="Common.Website" xml:space="preserve">
+    <value>ওয়েবসাইট</value>
+  </data>
+  <data name="Compare.Added" xml:space="preserve">
+    <value>যোগ করা (সবুজ)</value>
+  </data>
+  <data name="Compare.Choose" xml:space="preserve">
+    <value>ডিস্কের ফাইল বাছুন</value>
+  </data>
+  <data name="Compare.Disk" xml:space="preserve">
+    <value>{0} (ডিস্ক)</value>
+  </data>
+  <data name="Compare.Left" xml:space="preserve">
+    <value>বাঁ · বর্তমান ট্যাব</value>
+  </data>
+  <data name="Compare.Removed" xml:space="preserve">
+    <value>সরানো (লাল)</value>
+  </data>
+  <data name="Compare.Right" xml:space="preserve">
+    <value>ডান · খোলা ট্যাব বা ডিস্কের ফাইল</value>
+  </data>
+  <data name="Compare.Run" xml:space="preserve">
+    <value>তুলনা</value>
+  </data>
+  <data name="Compare.Tab" xml:space="preserve">
+    <value>{0} (খোলা ট্যাব)</value>
+  </data>
+  <data name="Compare.Title" xml:space="preserve">
+    <value>ফাইল তুলনা করুন</value>
+  </data>
+  <data name="Crypto.Algorithm" xml:space="preserve">
+    <value>অ্যালগরিদম</value>
+  </data>
+  <data name="Crypto.Associated" xml:space="preserve">
+    <value>সংশ্লিষ্ট ডেটা (ঐচ্ছিক হেক্স)</value>
+  </data>
+  <data name="Crypto.Authenticated" xml:space="preserve">
+    <value>প্রমাণীকৃত এনক্রিপশন। তৈরি করা নন্স 96 বিটের। একই কী দিয়ে প্রতিবার এনক্রিপ্ট করার সময় নতুন নন্স ব্যবহার করুন।</value>
+  </data>
+  <data name="Crypto.Authentication" xml:space="preserve">
+    <value>প্রমাণীকরণ ব্যর্থ। কী, নন্স, ট্যাগ ও সাইফারটেক্সট পরীক্ষা করুন।</value>
+  </data>
+  <data name="Crypto.Cbc" xml:space="preserve">
+    <value>CBC-তে প্রমাণীকরণ নেই। এতে ডেটা বিকৃতি বা ভুল কী নির্ভরযোগ্যভাবে শনাক্ত করা যায় না।</value>
+  </data>
+  <data name="Crypto.Complete" xml:space="preserve">
+    <value>এনক্রিপশন সম্পন্ন হয়েছে। “প্রয়োগ” বেছে নেওয়ার আগে প্যারামিটারগুলি সংরক্ষণ করুন। কপি করা প্যারামিটারগুলিতে কী বা পাসওয়ার্ড থাকে না।</value>
+  </data>
+  <data name="Crypto.Copy" xml:space="preserve">
+    <value>প্যারামিটার কপি করুন</value>
+  </data>
+  <data name="Crypto.Decrypt" xml:space="preserve">
+    <value>ডিক্রিপ্ট</value>
+  </data>
+  <data name="Crypto.DecryptText" xml:space="preserve">
+    <value>লেখা ডিক্রিপ্ট করুন</value>
+  </data>
+  <data name="Crypto.Encrypt" xml:space="preserve">
+    <value>এনক্রিপ্ট</value>
+  </data>
+  <data name="Crypto.EncryptText" xml:space="preserve">
+    <value>লেখা এনক্রিপ্ট করুন</value>
+  </data>
+  <data name="Crypto.Error" xml:space="preserve">
+    <value>কাজটি ব্যর্থ। কী, সাইফারটেক্সট ও প্যারামিটার পরীক্ষা করুন।</value>
+  </data>
+  <data name="Crypto.Failure" xml:space="preserve">
+    <value>ক্রিপ্টোগ্রাফিক কাজটি ব্যর্থ। কী-এর শক্তি, IV, দৈর্ঘ্য ও প্যাডিং পরীক্ষা করুন।</value>
+  </data>
+  <data name="Crypto.GcmLength" xml:space="preserve">
+    <value>GCM ট্যাগ 12–16 বাইট হতে হবে।</value>
+  </data>
+  <data name="Crypto.Generate" xml:space="preserve">
+    <value>সল্ট ও IV/নন্সের ঘর ফাঁকা রাখলে এলোমেলো মান তৈরি হবে। প্রয়োগের আগে প্যারামিটার ও পৃথক GCM ট্যাগ সংরক্ষণ করুন। শুধু সাইফারটেক্সট মূল লেখার জায়গা নেবে।</value>
+  </data>
+  <data name="Crypto.Hash" xml:space="preserve">
+    <value>PBKDF2 হ্যাশ</value>
+  </data>
+  <data name="Crypto.Hex" xml:space="preserve">
+    <value>হেক্সাডেসিমাল</value>
+  </data>
+  <data name="Crypto.History" xml:space="preserve">
+    <value>মূল লেখা পূর্বাবস্থায় ফেরানোর ইতিহাস, আগে সংরক্ষিত ফাইল, ব্যাকআপ বা ক্লিপবোর্ডের ইতিহাসে থেকে যেতে পারে।</value>
+  </data>
+  <data name="Crypto.Input" xml:space="preserve">
+    <value>পাসওয়ার্ড বা কাঁচা কী</value>
+  </data>
+  <data name="Crypto.Integer" xml:space="preserve">
+    <value>পুনরাবৃত্তির সংখ্যা পূর্ণসংখ্যায় লিখুন।</value>
+  </data>
+  <data name="Crypto.InvalidHex" xml:space="preserve">
+    <value>হেক্সাডেসিমাল মান অবৈধ।</value>
+  </data>
+  <data name="Crypto.Iterations" xml:space="preserve">
+    <value>পুনরাবৃত্তি</value>
+  </data>
+  <data name="Crypto.IterationsRange" xml:space="preserve">
+    <value>পুনরাবৃত্তির সংখ্যা 1 থেকে 10,000,000 হতে হবে।</value>
+  </data>
+  <data name="Crypto.Iv" xml:space="preserve">
+    <value>GCM-এর নন্স / CBC-এর IV (হেক্স)</value>
+  </data>
+  <data name="Crypto.IvLength" xml:space="preserve">
+    <value>IV-এর দৈর্ঘ্য {0} বাইট হতে হবে।</value>
+  </data>
+  <data name="Crypto.KeyFormat" xml:space="preserve">
+    <value>কাঁচা কী-এর ফরম্যাট</value>
+  </data>
+  <data name="Crypto.KeyLength" xml:space="preserve">
+    <value>নির্বাচিত অ্যালগরিদমে {0} বাইটের কী প্রয়োজন।</value>
+  </data>
+  <data name="Crypto.KeySource" xml:space="preserve">
+    <value>কী-এর উৎস</value>
+  </data>
+  <data name="Crypto.Legacy" xml:space="preserve">
+    <value>পুরোনো অ্যালগরিদম।</value>
+  </data>
+  <data name="Crypto.NonceLength" xml:space="preserve">
+    <value>নন্স 8–128 বাইট হতে হবে।</value>
+  </data>
+  <data name="Crypto.Original" xml:space="preserve">
+    <value>মূল প্যারামিটারগুলি লিখুন। GCM ট্যাগ সাইফারটেক্সট থেকে আলাদা।</value>
+  </data>
+  <data name="Crypto.Output" xml:space="preserve">
+    <value>সাইফারটেক্সটের ফরম্যাট</value>
+  </data>
+  <data name="Crypto.Padding" xml:space="preserve">
+    <value>CBC প্যাডিং</value>
+  </data>
+  <data name="Crypto.Password" xml:space="preserve">
+    <value>পাসওয়ার্ড (PBKDF2)</value>
+  </data>
+  <data name="Crypto.Range" xml:space="preserve">
+    <value>এনক্রিপ্ট বা ডিক্রিপ্ট করতে লেখার একটি অবিচ্ছিন্ন অংশ বাছুন।</value>
+  </data>
+  <data name="Crypto.RawKey" xml:space="preserve">
+    <value>কাঁচা কী</value>
+  </data>
+  <data name="Crypto.Salt" xml:space="preserve">
+    <value>PBKDF2 সল্ট (হেক্স)</value>
+  </data>
+  <data name="Crypto.SaltLength" xml:space="preserve">
+    <value>সল্ট 8–1024 বাইট হতে হবে।</value>
+  </data>
+  <data name="Crypto.Secret" xml:space="preserve">
+    <value>কী বা পাসওয়ার্ড লিখুন।</value>
+  </data>
+  <data name="Crypto.Tag" xml:space="preserve">
+    <value>GCM প্রমাণীকরণ ট্যাগ (হেক্স)</value>
+  </data>
+  <data name="Crypto.TagBits" xml:space="preserve">
+    <value>GCM ট্যাগের দৈর্ঘ্য (বিট)</value>
+  </data>
+  <data name="Crypto.TagLength" xml:space="preserve">
+    <value>প্রমাণীকরণ ট্যাগ {0} বাইট হতে হবে।</value>
+  </data>
+  <data name="Crypto.TripleLength" xml:space="preserve">
+    <value>নির্বাচিত অ্যালগরিদমে {0} বাইটের কী প্রয়োজন (দুই-কী 3DES-এর জন্য 16 বাইটও চলবে)।</value>
+  </data>
+  <data name="Crypto.Unsupported" xml:space="preserve">
+    <value>সমর্থিত অ্যালগরিদম বাছুন।</value>
+  </data>
+  <data name="Edit.Copy" xml:space="preserve">
+    <value>কপি করুন</value>
+  </data>
+  <data name="Edit.Cut" xml:space="preserve">
+    <value>কাটুন</value>
+  </data>
+  <data name="Edit.Indent" xml:space="preserve">
+    <value>নির্বাচিত লাইনের ইন্ডেন্ট বাড়ান</value>
+  </data>
+  <data name="Edit.Paste" xml:space="preserve">
+    <value>পেস্ট করুন</value>
+  </data>
+  <data name="Edit.Redo" xml:space="preserve">
+    <value>আবার করুন</value>
+  </data>
+  <data name="Edit.SelectAll" xml:space="preserve">
+    <value>সব নির্বাচন করুন</value>
+  </data>
+  <data name="Edit.Undo" xml:space="preserve">
+    <value>পূর্বাবস্থায় ফেরান</value>
+  </data>
+  <data name="Edit.Unindent" xml:space="preserve">
+    <value>নির্বাচিত লাইনের ইন্ডেন্ট কমান</value>
+  </data>
+  <data name="Embedded.Loader" xml:space="preserve">
+    <value>নিষ্কাশিত WebView2 লোডার যাচাই করা যায়নি।</value>
+  </data>
+  <data name="Embedded.Missing" xml:space="preserve">
+    <value>অন্তর্ভুক্ত রিসোর্স অনুপস্থিত</value>
+  </data>
+  <data name="Encoding.Change" xml:space="preserve">
+    <value>এনকোডিং বদলান…</value>
+  </data>
+  <data name="Encoding.Changed" xml:space="preserve">
+    <value>নথি পরিবর্তিত হয়েছে। এনকোডিং আবার পরীক্ষা করুন।</value>
+  </data>
+  <data name="Encoding.Check" xml:space="preserve">
+    <value>সংরক্ষণের এনকোডিং পরীক্ষা করুন</value>
+  </data>
+  <data name="Encoding.Choice" xml:space="preserve">
+    <value>এনকোডিংয়ের নাম বা Windows কোড পেজ</value>
+  </data>
+  <data name="Encoding.Edit" xml:space="preserve">
+    <value>লেখা সম্পাদনা করুন বা সরঞ্জাম → এনকোডিং বদলান থেকে অন্য এনকোডিং বাছুন।</value>
+  </data>
+  <data name="Encoding.First" xml:space="preserve">
+    <value>প্রথম {0:N0}টি ফলাফল দেখানো হচ্ছে।</value>
+  </data>
+  <data name="Encoding.Go" xml:space="preserve">
+    <value>অক্ষরে যান</value>
+  </data>
+  <data name="Encoding.NotSaved" xml:space="preserve">
+    <value>ফাইলটি সংরক্ষিত হয়নি।</value>
+  </data>
+  <data name="Encoding.ReloadChanged" xml:space="preserve">
+    <value>আবার লোড করার সময় লেখা পরিবর্তিত হয়েছে।</value>
+  </data>
+  <data name="Encoding.Reopen" xml:space="preserve">
+    <value>এনকোডিং দিয়ে আবার খুলুন</value>
+  </data>
+  <data name="Encoding.Save" xml:space="preserve">
+    <value>সংরক্ষণের এনকোডিং বদলান</value>
+  </data>
+  <data name="Encoding.Still" xml:space="preserve">
+    <value>সংরক্ষণের এনকোডিং এখনও {0}।</value>
+  </data>
+  <data name="Encoding.Supported" xml:space="preserve">
+    <value>{0} দিয়ে বর্তমান নথির সব অক্ষর এনকোড করা যায়।</value>
+  </data>
+  <data name="Encoding.Unsupported" xml:space="preserve">
+    <value>{0}-এ অসমর্থিত অক্ষর: {1:N0}</value>
+  </data>
+  <data name="Encoding.UnsupportedLabel" xml:space="preserve">
+    <value>অসমর্থিত অক্ষর</value>
+  </data>
+  <data name="Ending.Change" xml:space="preserve">
+    <value>লাইনের শেষের চিহ্ন বদলান</value>
+  </data>
+  <data name="Ending.Mixed" xml:space="preserve">
+    <value>মিশ্র</value>
+  </data>
+  <data name="Explorer.Add" xml:space="preserve">
+    <value>এক্সপ্লোরারের কমান্ড যোগ বা আপডেট করুন</value>
+  </data>
+  <data name="Explorer.EditWith" xml:space="preserve">
+    <value>{0} দিয়ে সম্পাদনা করুন</value>
+  </data>
+  <data name="Explorer.Remove" xml:space="preserve">
+    <value>এক্সপ্লোরারের কমান্ড সরান</value>
+  </data>
+  <data name="Export.Action" xml:space="preserve">
+    <value>{0} হিসেবে রপ্তানি করুন…</value>
+  </data>
+  <data name="Export.Files" xml:space="preserve">
+    <value>{0} ফাইল</value>
+  </data>
+  <data name="File.All" xml:space="preserve">
+    <value>সব ফাইল</value>
+  </data>
+  <data name="File.Busy" xml:space="preserve">
+    <value>নথিটি শুধু পড়ার জন্য বা ব্যবহৃত হচ্ছে।</value>
+  </data>
+  <data name="File.ChangedTail" xml:space="preserve">
+    <value>নথি বদলেছে। ফাইল অনুসরণ মোড আবার চালু করুন।</value>
+  </data>
+  <data name="File.ClearHistory" xml:space="preserve">
+    <value>ইতিহাস মুছুন</value>
+  </data>
+  <data name="File.Destination" xml:space="preserve">
+    <value>গন্তব্য বদলেছে। অন্য গন্তব্য বাছুন বা ফাইলটি আবার লোড করুন।</value>
+  </data>
+  <data name="File.Directory" xml:space="preserve">
+    <value>ফাইলের ফোল্ডার খুলুন</value>
+  </data>
+  <data name="File.Discard" xml:space="preserve">
+    <value>অসংরক্ষিত পরিবর্তনগুলি হারিয়ে যাবে।</value>
+  </data>
+  <data name="File.Duplicate" xml:space="preserve">
+    <value>ফাইলটি অন্য ট্যাবে ইতিমধ্যেই খোলা।</value>
+  </data>
+  <data name="File.Exit" xml:space="preserve">
+    <value>প্রস্থান</value>
+  </data>
+  <data name="File.Explorer" xml:space="preserve">
+    <value>ফাইল এক্সপ্লোরারের সঙ্গে সংযোগ</value>
+  </data>
+  <data name="File.External" xml:space="preserve">
+    <value>বাইরের পরিবর্তন</value>
+  </data>
+  <data name="File.Folder" xml:space="preserve">
+    <value>ফোল্ডার খুলুন…</value>
+  </data>
+  <data name="File.Max" xml:space="preserve">
+    <value>ফাইলটি সম্পাদকের ধারণক্ষমতার চেয়ে বড়।</value>
+  </data>
+  <data name="File.Monitor" xml:space="preserve">
+    <value>ফাইল পর্যবেক্ষণ</value>
+  </data>
+  <data name="File.New" xml:space="preserve">
+    <value>নতুন</value>
+  </data>
+  <data name="File.NotOpen" xml:space="preserve">
+    <value>খোলা নথি ছাড়া অন্য গন্তব্য বাছুন।</value>
+  </data>
+  <data name="File.Open" xml:space="preserve">
+    <value>খুলুন…</value>
+  </data>
+  <data name="File.Overwrite" xml:space="preserve">
+    <value>ডিস্কের ফাইল বদলেছে। সম্পাদকের বিষয়বস্তু দিয়ে ওভাররাইট করবেন?</value>
+  </data>
+  <data name="File.Path" xml:space="preserve">
+    <value>ফাইলের পথ কপি করুন</value>
+  </data>
+  <data name="File.ReadOnly" xml:space="preserve">
+    <value>শুধু পড়ার এই ফাইলটির জন্য অন্য গন্তব্য বাছুন।</value>
+  </data>
+  <data name="File.Recent" xml:space="preserve">
+    <value>সাম্প্রতিক ফাইল</value>
+  </data>
+  <data name="File.RecentError" xml:space="preserve">
+    <value>ফাইল খোলা হয়েছে, কিন্তু সাম্প্রতিক ফাইলের তালিকা সংরক্ষণ করা যায়নি।</value>
+  </data>
+  <data name="File.Recreate" xml:space="preserve">
+    <value>ফাইলটি সরানো হয়েছে। আবার তৈরি করবেন?</value>
+  </data>
+  <data name="File.Reload" xml:space="preserve">
+    <value>ডিস্কে {0} পরিবর্তিত হয়েছে। আবার লোড করবেন?</value>
+  </data>
+  <data name="File.Removed" xml:space="preserve">
+    <value>{0} সরানো হয়েছে। লেখাটি এখনও খোলা আছে।</value>
+  </data>
+  <data name="File.Save" xml:space="preserve">
+    <value>সংরক্ষণ করুন</value>
+  </data>
+  <data name="File.SaveAs" xml:space="preserve">
+    <value>অন্য নামে সংরক্ষণ করুন…</value>
+  </data>
+  <data name="File.SaveBeforeTail" xml:space="preserve">
+    <value>ফাইল অনুসরণ মোড চালুর আগে একটি ফাইল সংরক্ষণ করুন বা খুলুন।</value>
+  </data>
+  <data name="File.SaveChanges" xml:space="preserve">
+    <value>{0}-এর পরিবর্তনগুলি সংরক্ষণ করবেন?</value>
+  </data>
+  <data name="File.SaveFirst" xml:space="preserve">
+    <value>আগে নথিটি সংরক্ষণ করুন।</value>
+  </data>
+  <data name="File.Tail" xml:space="preserve">
+    <value>ফাইল অনুসরণ মোড</value>
+  </data>
+  <data name="File.Untitled" xml:space="preserve">
+    <value>শিরোনামহীন {0}</value>
+  </data>
+  <data name="File.Window" xml:space="preserve">
+    <value>নতুন উইন্ডো</value>
+  </data>
+  <data name="Language.Menu" xml:space="preserve">
+    <value>ভাষা</value>
+  </data>
+  <data name="Language.System" xml:space="preserve">
+    <value>Windows-এর ভাষা ব্যবহার করুন</value>
+  </data>
+  <data name="Markdown.Copy" xml:space="preserve">
+    <value>ফরম্যাট করা লেখা কপি করুন</value>
+  </data>
+  <data name="Markdown.Empty" xml:space="preserve">
+    <value>Markdown শিরোনাম পাওয়া যায়নি।</value>
+  </data>
+  <data name="Markdown.Heading" xml:space="preserve">
+    <value>শিরোনাম</value>
+  </data>
+  <data name="Markdown.Headings" xml:space="preserve">
+    <value>Markdown শিরোনাম</value>
+  </data>
+  <data name="Markdown.Preview" xml:space="preserve">
+    <value>Markdown পূর্বরূপ</value>
+  </data>
+  <data name="Markdown.Titles" xml:space="preserve">
+    <value>শিরোনামগুলি</value>
+  </data>
+  <data name="Menu.Edit" xml:space="preserve">
+    <value>সম্পাদনা</value>
+  </data>
+  <data name="Menu.File" xml:space="preserve">
+    <value>ফাইল</value>
+  </data>
+  <data name="Menu.Help" xml:space="preserve">
+    <value>সহায়তা</value>
+  </data>
+  <data name="Menu.Search" xml:space="preserve">
+    <value>অনুসন্ধান</value>
+  </data>
+  <data name="Menu.Tools" xml:space="preserve">
+    <value>সরঞ্জাম</value>
+  </data>
+  <data name="Menu.View" xml:space="preserve">
+    <value>দৃশ্য</value>
+  </data>
+  <data name="Open.InvalidRequest" xml:space="preserve">
+    <value>ফাইল খোলার অনুরোধটি অবৈধ।</value>
+  </data>
+  <data name="Open.RequestRejected" xml:space="preserve">
+    <value>চালু থাকা সম্পাদকটি ফাইল খোলার অনুরোধ গ্রহণ করেনি।</value>
+  </data>
+  <data name="Preview.Changed" xml:space="preserve">
+    <value>রেন্ডার হওয়ার সময় লেখা বদলেছে। আবার রপ্তানি করুন।</value>
+  </data>
+  <data name="Preview.Close" xml:space="preserve">
+    <value>পূর্বরূপ বন্ধ করুন</value>
+  </data>
+  <data name="Preview.Diagram" xml:space="preserve">
+    <value>Mermaid চিত্র</value>
+  </data>
+  <data name="Preview.Disabled" xml:space="preserve">
+    <value>চিত্রের কনফিগারেশন ও ইন্টারঅ্যাকটিভ কাজ নিষ্ক্রিয়।</value>
+  </data>
+  <data name="Preview.Invalid" xml:space="preserve">
+    <value>চিত্রের সিনট্যাক্স অবৈধ।</value>
+  </data>
+  <data name="Preview.Load" xml:space="preserve">
+    <value>পূর্বরূপ লোড হচ্ছে…</value>
+  </data>
+  <data name="Preview.MermaidLoad" xml:space="preserve">
+    <value>সঙ্গে দেওয়া Mermaid লাইব্রেরি লোড করা যায়নি।</value>
+  </data>
+  <data name="Preview.Pdf" xml:space="preserve">
+    <value>PDF রপ্তানি ব্যর্থ।</value>
+  </data>
+  <data name="Preview.Rendering" xml:space="preserve">
+    <value>রেন্ডার হচ্ছে…</value>
+  </data>
+  <data name="Preview.Stopped" xml:space="preserve">
+    <value>Markdown রেন্ডারার বন্ধ হয়েছে। পূর্বরূপ আবার খুলুন।</value>
+  </data>
+  <data name="Preview.Timeout" xml:space="preserve">
+    <value>Markdown রেন্ডারারের সময়সীমা পেরিয়েছে। পূর্বরূপ বন্ধ করে আবার খুলুন।</value>
+  </data>
+  <data name="Preview.Unavailable" xml:space="preserve">
+    <value>পূর্বরূপ পাওয়া যাচ্ছে না</value>
+  </data>
+  <data name="Print.Action" xml:space="preserve">
+    <value>মুদ্রণ…</value>
+  </data>
+  <data name="Print.Preview" xml:space="preserve">
+    <value>মুদ্রণ পূর্বরূপ</value>
+  </data>
+  <data name="Search.Advanced" xml:space="preserve">
+    <value>উন্নত অনুসন্ধান…</value>
+  </data>
+  <data name="Search.All" xml:space="preserve">
+    <value>সব প্রতিস্থাপন</value>
+  </data>
+  <data name="Search.Case" xml:space="preserve">
+    <value>বড় ও ছোট হাতের অক্ষর মেলান</value>
+  </data>
+  <data name="Search.Changed" xml:space="preserve">
+    <value>একটি নথি বদলেছে। আবার খুঁজুন।</value>
+  </data>
+  <data name="Search.Confirm" xml:space="preserve">
+    <value>সব মিল প্রতিস্থাপন করবেন? মিল: {0:N0} · নথি: {1:N0}</value>
+  </data>
+  <data name="Search.Count" xml:space="preserve">
+    <value>গণনা</value>
+  </data>
+  <data name="Search.Current" xml:space="preserve">
+    <value>বর্তমান নথি</value>
+  </data>
+  <data name="Search.Empty" xml:space="preserve">
+    <value>কোনো মিল নেই</value>
+  </data>
+  <data name="Search.Find" xml:space="preserve">
+    <value>খুঁজুন</value>
+  </data>
+  <data name="Search.FindAll" xml:space="preserve">
+    <value>সব খুঁজুন</value>
+  </data>
+  <data name="Search.Folder" xml:space="preserve">
+    <value>বিদ্যমান ফোল্ডার বাছুন।</value>
+  </data>
+  <data name="Search.GoTo" xml:space="preserve">
+    <value>লাইন ও কলামে যান…</value>
+  </data>
+  <data name="Search.InFolder" xml:space="preserve">
+    <value>ফোল্ডারে খুঁজুন…</value>
+  </data>
+  <data name="Search.InvalidPosition" xml:space="preserve">
+    <value>এই নথির মধ্যেকার লাইন ও কলাম লিখুন।</value>
+  </data>
+  <data name="Search.Limit" xml:space="preserve">
+    <value>শুধু প্রথম {0:N0}টি ফলাফল তালিকাভুক্ত।</value>
+  </data>
+  <data name="Search.LineColumn" xml:space="preserve">
+    <value>লাইন, কলাম</value>
+  </data>
+  <data name="Search.Matches.one" xml:space="preserve">
+    <value>{0:N0}টি মিল</value>
+  </data>
+  <data name="Search.Matches.other" xml:space="preserve">
+    <value>{0:N0}টি মিল</value>
+  </data>
+  <data name="Search.Next" xml:space="preserve">
+    <value>পরবর্তী মিল খুঁজুন</value>
+  </data>
+  <data name="Search.Open" xml:space="preserve">
+    <value>সব খোলা নথি</value>
+  </data>
+  <data name="Search.Previous" xml:space="preserve">
+    <value>আগের মিল খুঁজুন</value>
+  </data>
+  <data name="Search.ReadOnly" xml:space="preserve">
+    <value>ফোল্ডারে অনুসন্ধান শুধু পড়ার জন্য। মিল প্রতিস্থাপন করতে ফাইল খুলুন।</value>
+  </data>
+  <data name="Search.Regex" xml:space="preserve">
+    <value>রেগুলার এক্সপ্রেশন</value>
+  </data>
+  <data name="Search.Replace" xml:space="preserve">
+    <value>প্রতিস্থাপন</value>
+  </data>
+  <data name="Search.Replaced.one" xml:space="preserve">
+    <value>{0:N0}টি প্রতিস্থাপন</value>
+  </data>
+  <data name="Search.Replaced.other" xml:space="preserve">
+    <value>{0:N0}টি প্রতিস্থাপন</value>
+  </data>
+  <data name="Search.Required" xml:space="preserve">
+    <value>যে লেখা খুঁজবেন তা লিখুন।</value>
+  </data>
+  <data name="Search.Result" xml:space="preserve">
+    <value>ফলাফলটি বদলেছে। আবার খুঁজুন।</value>
+  </data>
+  <data name="Search.Scope" xml:space="preserve">
+    <value>অনুসন্ধানের স্থান</value>
+  </data>
+  <data name="Search.Searching" xml:space="preserve">
+    <value>খোঁজা হচ্ছে…</value>
+  </data>
+  <data name="Search.Select" xml:space="preserve">
+    <value>এই পরিসরে খুঁজতে অনুসন্ধান খোলার আগে লেখা বাছুন।</value>
+  </data>
+  <data name="Search.Selected" xml:space="preserve">
+    <value>নির্বাচিত লেখার সব মিল খুঁজুন</value>
+  </data>
+  <data name="Search.Selection" xml:space="preserve">
+    <value>নির্বাচন</value>
+  </data>
+  <data name="Search.Skipped" xml:space="preserve">
+    <value>বাদ দেওয়া এন্ট্রি: {0:N0}</value>
+  </data>
+  <data name="Search.Text" xml:space="preserve">
+    <value>অনুসন্ধানের লেখা</value>
+  </data>
+  <data name="Search.Title" xml:space="preserve">
+    <value>খুঁজুন ও প্রতিস্থাপন করুন</value>
+  </data>
+  <data name="Search.With" xml:space="preserve">
+    <value>এর পরিবর্তে</value>
+  </data>
+  <data name="Search.Word" xml:space="preserve">
+    <value>সম্পূর্ণ শব্দ</value>
+  </data>
+  <data name="Search.Wrapped" xml:space="preserve">
+    <value>অন্য প্রান্ত থেকে অনুসন্ধান চলছে</value>
+  </data>
+  <data name="Settings.Busy" xml:space="preserve">
+    <value>সেটিংস ফাইলটি ব্যবহৃত হচ্ছে।</value>
+  </data>
+  <data name="Settings.Font" xml:space="preserve">
+    <value>ফন্ট পরিবার</value>
+  </data>
+  <data name="Settings.Invalid" xml:space="preserve">
+    <value>ফন্ট, 6–72 পয়েন্টের আকার এবং 1–16-এর ট্যাব প্রস্থ বাছুন।</value>
+  </data>
+  <data name="Settings.Size" xml:space="preserve">
+    <value>ফন্টের আকার (পয়েন্ট)</value>
+  </data>
+  <data name="Settings.Tab" xml:space="preserve">
+    <value>ট্যাবের প্রস্থ</value>
+  </data>
+  <data name="Settings.Theme" xml:space="preserve">
+    <value>থিম</value>
+  </data>
+  <data name="Settings.Title" xml:space="preserve">
+    <value>সেটিংস</value>
+  </data>
+  <data name="Spell.Available" xml:space="preserve">
+    <value>সাধারণ লেখা ও Markdown-এ বানান পরীক্ষা করা যায়।</value>
+  </data>
+  <data name="Spell.Install" xml:space="preserve">
+    <value>আপনার ভাষা বা ইংরেজির (মার্কিন) জন্য Windows বানান অভিধান ইনস্টল করুন।</value>
+  </data>
+  <data name="Stats.Bytes" xml:space="preserve">
+    <value>বাইট</value>
+  </data>
+  <data name="Stats.Characters" xml:space="preserve">
+    <value>অক্ষর</value>
+  </data>
+  <data name="Stats.Document" xml:space="preserve">
+    <value>নথির পরিসংখ্যান</value>
+  </data>
+  <data name="Stats.Title" xml:space="preserve">
+    <value>পরিসংখ্যান</value>
+  </data>
+  <data name="Stats.Words" xml:space="preserve">
+    <value>শব্দ</value>
+  </data>
+  <data name="Status.Dirty" xml:space="preserve">
+    <value>{0}, পরিবর্তিত</value>
+  </data>
+  <data name="Status.Modified" xml:space="preserve">
+    <value>পরিবর্তিত</value>
+  </data>
+  <data name="Status.Position" xml:space="preserve">
+    <value>লাইন {0}, কলাম {1}</value>
+  </data>
+  <data name="Status.ReadOnly" xml:space="preserve">
+    <value>শুধু পড়া</value>
+  </data>
+  <data name="Status.Saved" xml:space="preserve">
+    <value>সংরক্ষিত</value>
+  </data>
+  <data name="Status.Selected" xml:space="preserve">
+    <value>নির্বাচিত: {0:N0}</value>
+  </data>
+  <data name="Status.Tail" xml:space="preserve">
+    <value>অনুসরণ</value>
+  </data>
+  <data name="Tabs.All" xml:space="preserve">
+    <value>সব খোলা ফাইল</value>
+  </data>
+  <data name="Tabs.Close" xml:space="preserve">
+    <value>ট্যাব বন্ধ করুন</value>
+  </data>
+  <data name="Tabs.CloseAll" xml:space="preserve">
+    <value>সব ট্যাব বন্ধ করুন</value>
+  </data>
+  <data name="Tabs.Left" xml:space="preserve">
+    <value>ট্যাবগুলি বাঁয়ে স্ক্রল করুন</value>
+  </data>
+  <data name="Tabs.New" xml:space="preserve">
+    <value>নতুন ফাইল</value>
+  </data>
+  <data name="Tabs.Others" xml:space="preserve">
+    <value>অন্য ট্যাবগুলি বন্ধ করুন</value>
+  </data>
+  <data name="Tabs.Right" xml:space="preserve">
+    <value>ট্যাবগুলি ডানে স্ক্রল করুন</value>
+  </data>
+  <data name="Theme.Air" xml:space="preserve">
+    <value>বায়ু</value>
+  </data>
+  <data name="Theme.Autumn" xml:space="preserve">
+    <value>শরৎ</value>
+  </data>
+  <data name="Theme.BlackWhite" xml:space="preserve">
+    <value>সাদা কালো</value>
+  </data>
+  <data name="Theme.Christmas" xml:space="preserve">
+    <value>বড়দিন</value>
+  </data>
+  <data name="Theme.City" xml:space="preserve">
+    <value>শহর</value>
+  </data>
+  <data name="Theme.Classic" xml:space="preserve">
+    <value>ধ্রুপদি</value>
+  </data>
+  <data name="Theme.Countryside" xml:space="preserve">
+    <value>গ্রাম</value>
+  </data>
+  <data name="Theme.DOSBlue" xml:space="preserve">
+    <value>DOS নীল</value>
+  </data>
+  <data name="Theme.Dark" xml:space="preserve">
+    <value>গাঢ়</value>
+  </data>
+  <data name="Theme.Desert" xml:space="preserve">
+    <value>মরুভূমি</value>
+  </data>
+  <data name="Theme.Earth" xml:space="preserve">
+    <value>মাটি</value>
+  </data>
+  <data name="Theme.Easter" xml:space="preserve">
+    <value>ইস্টার</value>
+  </data>
+  <data name="Theme.Elements" xml:space="preserve">
+    <value>মৌলিক উপাদান</value>
+  </data>
+  <data name="Theme.Fire" xml:space="preserve">
+    <value>আগুন</value>
+  </data>
+  <data name="Theme.Forest" xml:space="preserve">
+    <value>বন</value>
+  </data>
+  <data name="Theme.GreenPhosphor" xml:space="preserve">
+    <value>সবুজ ফসফর</value>
+  </data>
+  <data name="Theme.Halloween" xml:space="preserve">
+    <value>হ্যালোইন</value>
+  </data>
+  <data name="Theme.Holidays" xml:space="preserve">
+    <value>উৎসব</value>
+  </data>
+  <data name="Theme.Light" xml:space="preserve">
+    <value>হালকা</value>
+  </data>
+  <data name="Theme.Midnight" xml:space="preserve">
+    <value>মধ্যরাত</value>
+  </data>
+  <data name="Theme.Mountain" xml:space="preserve">
+    <value>পাহাড়</value>
+  </data>
+  <data name="Theme.NewYear" xml:space="preserve">
+    <value>নববর্ষ</value>
+  </data>
+  <data name="Theme.Places" xml:space="preserve">
+    <value>স্থান</value>
+  </data>
+  <data name="Theme.SaintValentine" xml:space="preserve">
+    <value>ভালোবাসা দিবস</value>
+  </data>
+  <data name="Theme.Sea" xml:space="preserve">
+    <value>সমুদ্র</value>
+  </data>
+  <data name="Theme.Seasons" xml:space="preserve">
+    <value>ঋতু</value>
+  </data>
+  <data name="Theme.Sepia" xml:space="preserve">
+    <value>সেপিয়া</value>
+  </data>
+  <data name="Theme.Spring" xml:space="preserve">
+    <value>বসন্ত</value>
+  </data>
+  <data name="Theme.Summer" xml:space="preserve">
+    <value>গ্রীষ্ম</value>
+  </data>
+  <data name="Theme.Title" xml:space="preserve">
+    <value>রঙের থিম</value>
+  </data>
+  <data name="Theme.Water" xml:space="preserve">
+    <value>জল</value>
+  </data>
+  <data name="Theme.Winter" xml:space="preserve">
+    <value>শীত</value>
+  </data>
+  <data name="Transform.Addprefix" xml:space="preserve">
+    <value>উপসর্গ যোগ করুন</value>
+  </data>
+  <data name="Transform.Addsuffix" xml:space="preserve">
+    <value>প্রত্যয় যোগ করুন</value>
+  </data>
+  <data name="Transform.Base64decode" xml:space="preserve">
+    <value>Base64 ডিকোড</value>
+  </data>
+  <data name="Transform.Base64encode" xml:space="preserve">
+    <value>Base64 এনকোড</value>
+  </data>
+  <data name="Transform.Changed" xml:space="preserve">
+    <value>নথি পরিবর্তিত হয়েছে। রূপান্তরটি আবার চালান।</value>
+  </data>
+  <data name="Transform.Depth" xml:space="preserve">
+    <value>JSON-এ নেস্টিং 512 স্তর ছাড়িয়ে গেছে।</value>
+  </data>
+  <data name="Transform.Encode" xml:space="preserve">
+    <value>এনকোড ও ডিকোড</value>
+  </data>
+  <data name="Transform.Escape" xml:space="preserve">
+    <value>শতাংশ এস্কেপ অবৈধ।</value>
+  </data>
+  <data name="Transform.EscapeJSONstring" xml:space="preserve">
+    <value>JSON স্ট্রিং এস্কেপ করুন</value>
+  </data>
+  <data name="Transform.FormatJSON" xml:space="preserve">
+    <value>JSON ফরম্যাট করুন</value>
+  </data>
+  <data name="Transform.FormatXML" xml:space="preserve">
+    <value>XML ফরম্যাট করুন</value>
+  </data>
+  <data name="Transform.Invalid" xml:space="preserve">
+    <value>{0} নম্বর অক্ষরে JSON অবৈধ।</value>
+  </data>
+  <data name="Transform.Lines" xml:space="preserve">
+    <value>লাইন</value>
+  </data>
+  <data name="Transform.Lowercase" xml:space="preserve">
+    <value>ছোট হাতের অক্ষর</value>
+  </data>
+  <data name="Transform.MinifyJSON" xml:space="preserve">
+    <value>JSON ছোট করুন</value>
+  </data>
+  <data name="Transform.MinifyXML" xml:space="preserve">
+    <value>XML ছোট করুন</value>
+  </data>
+  <data name="Transform.Quoted" xml:space="preserve">
+    <value>উদ্ধৃতি চিহ্নসহ JSON স্ট্রিং বাছুন।</value>
+  </data>
+  <data name="Transform.Removeduplicatelines" xml:space="preserve">
+    <value>একই লাইনের পুনরাবৃত্তি সরান</value>
+  </data>
+  <data name="Transform.Removeemptylines" xml:space="preserve">
+    <value>ফাঁকা লাইন সরান</value>
+  </data>
+  <data name="Transform.Removeprefix" xml:space="preserve">
+    <value>উপসর্গ সরান</value>
+  </data>
+  <data name="Transform.Removesuffix" xml:space="preserve">
+    <value>প্রত্যয় সরান</value>
+  </data>
+  <data name="Transform.Sortascending" xml:space="preserve">
+    <value>ঊর্ধ্বক্রমে সাজান</value>
+  </data>
+  <data name="Transform.Sortdescending" xml:space="preserve">
+    <value>অধঃক্রমে সাজান</value>
+  </data>
+  <data name="Transform.Spacestotabs" xml:space="preserve">
+    <value>স্পেস থেকে ট্যাব</value>
+  </data>
+  <data name="Transform.Structured" xml:space="preserve">
+    <value>JSON ও XML</value>
+  </data>
+  <data name="Transform.Tabstospaces" xml:space="preserve">
+    <value>ট্যাব থেকে স্পেস</value>
+  </data>
+  <data name="Transform.Text" xml:space="preserve">
+    <value>লেখা ও ফাঁকা স্থান</value>
+  </data>
+  <data name="Transform.Trimtrailingwhitespace" xml:space="preserve">
+    <value>লাইনের শেষের ফাঁকা স্থান সরান</value>
+  </data>
+  <data name="Transform.URLdecode" xml:space="preserve">
+    <value>URL ডিকোড</value>
+  </data>
+  <data name="Transform.URLencode" xml:space="preserve">
+    <value>URL এনকোড</value>
+  </data>
+  <data name="Transform.UnescapeJSONstring" xml:space="preserve">
+    <value>JSON স্ট্রিং আনএস্কেপ করুন</value>
+  </data>
+  <data name="Transform.Uppercase" xml:space="preserve">
+    <value>বড় হাতের অক্ষর</value>
+  </data>
+  <data name="View.Close" xml:space="preserve">
+    <value>ফোল্ডার বন্ধ করুন</value>
+  </data>
+  <data name="View.CloseFolder" xml:space="preserve">
+    <value>ফোল্ডার ফলক বন্ধ করুন</value>
+  </data>
+  <data name="View.Highlight" xml:space="preserve">
+    <value>নির্বাচিত লেখা হাইলাইট করুন</value>
+  </data>
+  <data name="View.Horizontal" xml:space="preserve">
+    <value>অনুভূমিক</value>
+  </data>
+  <data name="View.Single" xml:space="preserve">
+    <value>একক</value>
+  </data>
+  <data name="View.Spell" xml:space="preserve">
+    <value>বানান পরীক্ষা</value>
+  </data>
+  <data name="View.Split" xml:space="preserve">
+    <value>সম্পাদক ভাগ করুন</value>
+  </data>
+  <data name="View.Vertical" xml:space="preserve">
+    <value>উল্লম্ব</value>
+  </data>
+  <data name="View.White" xml:space="preserve">
+    <value>ফাঁকা স্থান দেখান</value>
+  </data>
+  <data name="View.Wrap" xml:space="preserve">
+    <value>লাইন মোড়ানো</value>
+  </data>
+</root>

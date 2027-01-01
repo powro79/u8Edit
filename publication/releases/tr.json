@@ -1,0 +1,9 @@
+{
+  "1.0.0": "Sekmeler, bölünmüş görünüm, düzenli ifadeler ve çevrimdışı Markdown ve Mermaid dışa aktarımı.",
+  "1.1.0": "Pastel temalar, dar durum çubuğu ve temaya uyumlu önizleme.",
+  "1.2.0": "Dosya Gezgini veya komut satırı üzerinden açtığınız dosyalar, çalışmakta olan düzenleyicide açılır.",
+  "1.3.0": "Hızlı arama, Unicode bilgileri, sekme karşılaştırma, 24 palet ve isteğe bağlı Gezgin komutu.",
+  "1.4.0": "Windows klasör seçicisi, sürüm bilgisi ve kullanıcı profilinde ayarlar.",
+  "1.5.0": "Kodlama raporundan karaktere gidin. Günlüklerde BOM algılama ve XML dosyalarında boşluk işleme hataları düzeltildi.",
+  "1.6.0": "Tek sıradaki sekmeleri sürükleyin, tekerlek veya oklarla kaydırın. Yolu görmek için listedeki adın üzerine gelin. Satır ortasında sekme ve boşluk dönüşümü düzeltildi."
+}

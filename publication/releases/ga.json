@@ -1,0 +1,9 @@
+{
+  "1.0.0": "Cluaisíní, radharc scoilte, regex agus easpórtáil Markdown agus Mermaid as líne.",
+  "1.1.0": "Téamaí pastail, barra stádais dlúth agus réamhamharc sa téama céanna.",
+  "1.2.0": "Osclaítear comhaid ó Explorer nó ón líne orduithe san eagarthóir atá ar siúl.",
+  "1.3.0": "Cuardach tapa, sonraí Unicode, comparáid cluaisíní, 24 pailéad agus ordú roghnach in Explorer.",
+  "1.4.0": "Roghnóir fillteán Windows, uimhir an leagain agus socruithe sa phróifíl.",
+  "1.5.0": "Seiceáil an t-ionchódú agus léim chuig an gcarachtar. Ceartúcháin ar BOM sna logaí agus ar spásanna XML.",
+  "1.6.0": "Tarraing na cluaisíní i ró amháin agus scrollaigh leis an roth nó na saigheada. Cuir an pointeoir ar ainm sa liosta chun an chonair a fheiceáil. Ceartaíodh malartú táib agus spásanna i lár líne."
+}

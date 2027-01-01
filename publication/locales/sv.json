@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Behåll filens teckenkodning och radslut. Hitta tecken som inte går att spara och förhandsgranska Markdown medan du skriver.",
+  "description": [
+    "Följer alla tecken med när du sparar? För varje tecken i rapporten som kodningen saknar stöd för visar u8Edit rad, kolumn, kodpunkt och eventuellt Unicode-namn.",
+    "Se Markdown och Mermaid-diagram bredvid texten. Jämför versioner, sök i en mapp med reguljära uttryck eller följ en växande logg.",
+    "Högerklicka på filerna i Windows 11 och välj ”{explorer}”. Inget konto behövs. Förhandsgranskning och export av Markdown kräver Microsoft Edge WebView2 Runtime."
+  ],
+  "features": {
+    "save": "Behåll teckenkodning och radslut",
+    "encoding": "Hoppa till tecken som inte stöds",
+    "markdown": "Förhandsgranska Markdown och Mermaid och exportera till HTML eller PDF",
+    "search": "Sök och ersätt med reguljära uttryck i öppna filer",
+    "views": "Jämför versioner eller dela vyn",
+    "inspect": "Granska Unicode-tecken och följ loggar"
+  },
+  "keywords": [
+    "textredigerare",
+    "reguljära uttryck",
+    "loggvisare",
+    "jämför filer",
+    "teckenkodning",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "Markdown med direkt förhandsgranskning",
+    "encoding": "Tecken som inte stöds",
+    "compare": "Tillagda och borttagna rader",
+    "regex": "Träffar före ersättning",
+    "split": "Två delar av samma JSON-fil",
+    "dark": "Förhandsgranskning med mörkt tema"
+  },
+  "web": {
+    "slogan": "Varje tecken räknas.",
+    "free": "Gratis för Windows 10 och 11",
+    "store": "Hämta från Microsoft Store",
+    "enlarge": "Förstora",
+    "whatsNew": "Nytt i {version}",
+    "features": "Funktioner",
+    "privacy": "Integritet",
+    "contact": "Kontakt",
+    "source": "Källkod",
+    "explore": "Utforska redigeraren"
+  }
+}

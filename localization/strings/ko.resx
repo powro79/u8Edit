@@ -1,0 +1,937 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="About.Description" xml:space="preserve">
+    <value>Windows용 텍스트 편집기</value>
+  </data>
+  <data name="About.Notices" xml:space="preserve">
+    <value>라이선스 고지</value>
+  </data>
+  <data name="Character.Bytes" xml:space="preserve">
+    <value>인코딩된 바이트</value>
+  </data>
+  <data name="Character.End" xml:space="preserve">
+    <value>문서 끝</value>
+  </data>
+  <data name="Character.Inspect" xml:space="preserve">
+    <value>문자 검사</value>
+  </data>
+  <data name="Character.NoName" xml:space="preserve">
+    <value>지정된 이름 없음</value>
+  </data>
+  <data name="Character.Surrogate" xml:space="preserve">
+    <value>쌍이 없는 서로게이트</value>
+  </data>
+  <data name="Character.Unsupported" xml:space="preserve">
+    <value>이 문자를 표현할 수 없습니다</value>
+  </data>
+  <data name="Common.About" xml:space="preserve">
+    <value>{0} 정보</value>
+  </data>
+  <data name="Common.Apply" xml:space="preserve">
+    <value>적용</value>
+  </data>
+  <data name="Common.Browse" xml:space="preserve">
+    <value>찾아보기…</value>
+  </data>
+  <data name="Common.Cancel" xml:space="preserve">
+    <value>취소</value>
+  </data>
+  <data name="Common.Close" xml:space="preserve">
+    <value>닫기</value>
+  </data>
+  <data name="Common.Email" xml:space="preserve">
+    <value>이메일</value>
+  </data>
+  <data name="Common.Folder" xml:space="preserve">
+    <value>폴더</value>
+  </data>
+  <data name="Common.GoTo" xml:space="preserve">
+    <value>이동</value>
+  </data>
+  <data name="Common.License" xml:space="preserve">
+    <value>MIT 라이선스에 따라 배포됩니다.</value>
+  </data>
+  <data name="Common.Next" xml:space="preserve">
+    <value>다음</value>
+  </data>
+  <data name="Common.None" xml:space="preserve">
+    <value>없음</value>
+  </data>
+  <data name="Common.Ok" xml:space="preserve">
+    <value>확인</value>
+  </data>
+  <data name="Common.Previous" xml:space="preserve">
+    <value>이전</value>
+  </data>
+  <data name="Common.Text" xml:space="preserve">
+    <value>텍스트</value>
+  </data>
+  <data name="Common.Website" xml:space="preserve">
+    <value>웹사이트</value>
+  </data>
+  <data name="Compare.Added" xml:space="preserve">
+    <value>추가됨(녹색)</value>
+  </data>
+  <data name="Compare.Choose" xml:space="preserve">
+    <value>디스크에서 파일 선택</value>
+  </data>
+  <data name="Compare.Disk" xml:space="preserve">
+    <value>{0}(디스크)</value>
+  </data>
+  <data name="Compare.Left" xml:space="preserve">
+    <value>왼쪽 · 현재 탭</value>
+  </data>
+  <data name="Compare.Removed" xml:space="preserve">
+    <value>삭제됨(빨간색)</value>
+  </data>
+  <data name="Compare.Right" xml:space="preserve">
+    <value>오른쪽 · 열린 탭 또는 디스크의 파일</value>
+  </data>
+  <data name="Compare.Run" xml:space="preserve">
+    <value>비교</value>
+  </data>
+  <data name="Compare.Tab" xml:space="preserve">
+    <value>{0}(열린 탭)</value>
+  </data>
+  <data name="Compare.Title" xml:space="preserve">
+    <value>파일 비교</value>
+  </data>
+  <data name="Crypto.Algorithm" xml:space="preserve">
+    <value>알고리즘</value>
+  </data>
+  <data name="Crypto.Associated" xml:space="preserve">
+    <value>연관 데이터(선택 사항, 16진수)</value>
+  </data>
+  <data name="Crypto.Authenticated" xml:space="preserve">
+    <value>인증된 암호화입니다. 생성된 논스는 96비트입니다. 같은 키로 암호화할 때마다 새 논스를 사용하세요.</value>
+  </data>
+  <data name="Crypto.Authentication" xml:space="preserve">
+    <value>인증에 실패했습니다. 키, 논스, 태그 및 암호문을 확인하세요.</value>
+  </data>
+  <data name="Crypto.Cbc" xml:space="preserve">
+    <value>CBC는 인증 기능이 없습니다. 변조나 잘못된 키를 신뢰성 있게 감지할 수 없습니다.</value>
+  </data>
+  <data name="Crypto.Complete" xml:space="preserve">
+    <value>암호화가 완료되었습니다. [적용]을 선택하기 전에 매개 변수를 저장하세요. 복사한 매개 변수에는 키나 암호가 포함되지 않습니다.</value>
+  </data>
+  <data name="Crypto.Copy" xml:space="preserve">
+    <value>매개 변수 복사</value>
+  </data>
+  <data name="Crypto.Decrypt" xml:space="preserve">
+    <value>복호화</value>
+  </data>
+  <data name="Crypto.DecryptText" xml:space="preserve">
+    <value>텍스트 복호화</value>
+  </data>
+  <data name="Crypto.Encrypt" xml:space="preserve">
+    <value>암호화</value>
+  </data>
+  <data name="Crypto.EncryptText" xml:space="preserve">
+    <value>텍스트 암호화</value>
+  </data>
+  <data name="Crypto.Error" xml:space="preserve">
+    <value>작업에 실패했습니다. 키, 암호문 및 매개 변수를 확인하세요.</value>
+  </data>
+  <data name="Crypto.Failure" xml:space="preserve">
+    <value>암호화 또는 복호화 작업에 실패했습니다. 키 강도, IV, 길이 및 패딩을 확인하세요.</value>
+  </data>
+  <data name="Crypto.GcmLength" xml:space="preserve">
+    <value>GCM 태그는 12–16바이트여야 합니다.</value>
+  </data>
+  <data name="Crypto.Generate" xml:space="preserve">
+    <value>솔트 및 IV/논스 필드를 비워 두면 임의의 값이 생성됩니다. 적용하기 전에 이 매개 변수와 별도의 GCM 태그를 저장하세요. 텍스트는 암호문으로만 대체됩니다.</value>
+  </data>
+  <data name="Crypto.Hash" xml:space="preserve">
+    <value>PBKDF2 해시</value>
+  </data>
+  <data name="Crypto.Hex" xml:space="preserve">
+    <value>16진수</value>
+  </data>
+  <data name="Crypto.History" xml:space="preserve">
+    <value>평문은 실행 취소 기록, 이전에 저장한 파일, 백업 또는 클립보드 기록에 남을 수 있습니다.</value>
+  </data>
+  <data name="Crypto.Input" xml:space="preserve">
+    <value>암호 또는 원시 키</value>
+  </data>
+  <data name="Crypto.Integer" xml:space="preserve">
+    <value>반복 횟수를 정수로 입력하세요.</value>
+  </data>
+  <data name="Crypto.InvalidHex" xml:space="preserve">
+    <value>16진수 값이 잘못되었습니다.</value>
+  </data>
+  <data name="Crypto.Iterations" xml:space="preserve">
+    <value>반복 횟수</value>
+  </data>
+  <data name="Crypto.IterationsRange" xml:space="preserve">
+    <value>반복 횟수는 1에서 10,000,000 사이여야 합니다.</value>
+  </data>
+  <data name="Crypto.Iv" xml:space="preserve">
+    <value>GCM 논스 / CBC IV(16진수)</value>
+  </data>
+  <data name="Crypto.IvLength" xml:space="preserve">
+    <value>IV는 {0}바이트여야 합니다.</value>
+  </data>
+  <data name="Crypto.KeyFormat" xml:space="preserve">
+    <value>원시 키 표현 형식</value>
+  </data>
+  <data name="Crypto.KeyLength" xml:space="preserve">
+    <value>선택한 알고리즘에는 {0}바이트 키가 필요합니다.</value>
+  </data>
+  <data name="Crypto.KeySource" xml:space="preserve">
+    <value>키 출처</value>
+  </data>
+  <data name="Crypto.Legacy" xml:space="preserve">
+    <value>레거시 알고리즘입니다.</value>
+  </data>
+  <data name="Crypto.NonceLength" xml:space="preserve">
+    <value>논스는 8–128바이트여야 합니다.</value>
+  </data>
+  <data name="Crypto.Original" xml:space="preserve">
+    <value>원래 매개 변수를 입력하세요. GCM 태그는 암호문과 별개입니다.</value>
+  </data>
+  <data name="Crypto.Output" xml:space="preserve">
+    <value>암호문 표현 형식</value>
+  </data>
+  <data name="Crypto.Padding" xml:space="preserve">
+    <value>CBC 패딩</value>
+  </data>
+  <data name="Crypto.Password" xml:space="preserve">
+    <value>암호(PBKDF2)</value>
+  </data>
+  <data name="Crypto.Range" xml:space="preserve">
+    <value>암호화하거나 복호화할 텍스트를 연속된 하나의 영역으로 선택하세요.</value>
+  </data>
+  <data name="Crypto.RawKey" xml:space="preserve">
+    <value>원시 키</value>
+  </data>
+  <data name="Crypto.Salt" xml:space="preserve">
+    <value>PBKDF2 솔트(16진수)</value>
+  </data>
+  <data name="Crypto.SaltLength" xml:space="preserve">
+    <value>솔트는 8–1024바이트여야 합니다.</value>
+  </data>
+  <data name="Crypto.Secret" xml:space="preserve">
+    <value>키 또는 암호를 입력하세요.</value>
+  </data>
+  <data name="Crypto.Tag" xml:space="preserve">
+    <value>GCM 인증 태그(16진수)</value>
+  </data>
+  <data name="Crypto.TagBits" xml:space="preserve">
+    <value>GCM 태그 길이(비트)</value>
+  </data>
+  <data name="Crypto.TagLength" xml:space="preserve">
+    <value>인증 태그는 {0}바이트여야 합니다.</value>
+  </data>
+  <data name="Crypto.TripleLength" xml:space="preserve">
+    <value>선택한 알고리즘에는 {0}바이트 키가 필요합니다(키 두 개를 쓰는 3DES는 16바이트도 가능).</value>
+  </data>
+  <data name="Crypto.Unsupported" xml:space="preserve">
+    <value>지원되는 알고리즘을 선택하세요.</value>
+  </data>
+  <data name="Edit.Copy" xml:space="preserve">
+    <value>복사</value>
+  </data>
+  <data name="Edit.Cut" xml:space="preserve">
+    <value>잘라내기</value>
+  </data>
+  <data name="Edit.Indent" xml:space="preserve">
+    <value>선택한 줄 들여쓰기</value>
+  </data>
+  <data name="Edit.Paste" xml:space="preserve">
+    <value>붙여넣기</value>
+  </data>
+  <data name="Edit.Redo" xml:space="preserve">
+    <value>다시 실행</value>
+  </data>
+  <data name="Edit.SelectAll" xml:space="preserve">
+    <value>모두 선택</value>
+  </data>
+  <data name="Edit.Undo" xml:space="preserve">
+    <value>실행 취소</value>
+  </data>
+  <data name="Edit.Unindent" xml:space="preserve">
+    <value>선택한 줄 내어쓰기</value>
+  </data>
+  <data name="Embedded.Loader" xml:space="preserve">
+    <value>추출한 WebView2 로더를 확인할 수 없습니다.</value>
+  </data>
+  <data name="Embedded.Missing" xml:space="preserve">
+    <value>포함된 리소스가 없습니다</value>
+  </data>
+  <data name="Encoding.Change" xml:space="preserve">
+    <value>인코딩 변경…</value>
+  </data>
+  <data name="Encoding.Changed" xml:space="preserve">
+    <value>문서가 변경되었습니다. 인코딩을 다시 확인하세요.</value>
+  </data>
+  <data name="Encoding.Check" xml:space="preserve">
+    <value>저장 인코딩 확인</value>
+  </data>
+  <data name="Encoding.Choice" xml:space="preserve">
+    <value>인코딩 이름 또는 Windows 코드 페이지</value>
+  </data>
+  <data name="Encoding.Edit" xml:space="preserve">
+    <value>텍스트를 수정하거나 도구 → 인코딩 변경에서 다른 인코딩을 선택하세요.</value>
+  </data>
+  <data name="Encoding.First" xml:space="preserve">
+    <value>처음 {0:N0}개 결과를 표시합니다.</value>
+  </data>
+  <data name="Encoding.Go" xml:space="preserve">
+    <value>문자로 이동</value>
+  </data>
+  <data name="Encoding.NotSaved" xml:space="preserve">
+    <value>파일이 저장되지 않았습니다.</value>
+  </data>
+  <data name="Encoding.ReloadChanged" xml:space="preserve">
+    <value>다시 불러오는 동안 텍스트가 변경되었습니다.</value>
+  </data>
+  <data name="Encoding.Reopen" xml:space="preserve">
+    <value>인코딩을 지정하여 다시 열기</value>
+  </data>
+  <data name="Encoding.Save" xml:space="preserve">
+    <value>저장 인코딩 변경</value>
+  </data>
+  <data name="Encoding.Still" xml:space="preserve">
+    <value>저장 인코딩은 여전히 {0}입니다.</value>
+  </data>
+  <data name="Encoding.Supported" xml:space="preserve">
+    <value>{0} 인코딩은 현재 문서의 모든 문자를 지원합니다.</value>
+  </data>
+  <data name="Encoding.Unsupported" xml:space="preserve">
+    <value>{0}에서 지원하지 않는 문자: {1:N0}개</value>
+  </data>
+  <data name="Encoding.UnsupportedLabel" xml:space="preserve">
+    <value>지원하지 않는 문자</value>
+  </data>
+  <data name="Ending.Change" xml:space="preserve">
+    <value>줄 끝 문자 변경</value>
+  </data>
+  <data name="Ending.Mixed" xml:space="preserve">
+    <value>혼합</value>
+  </data>
+  <data name="Explorer.Add" xml:space="preserve">
+    <value>탐색기 명령 추가 또는 업데이트</value>
+  </data>
+  <data name="Explorer.EditWith" xml:space="preserve">
+    <value>{0}에서 편집</value>
+  </data>
+  <data name="Explorer.Remove" xml:space="preserve">
+    <value>탐색기 명령 제거</value>
+  </data>
+  <data name="Export.Action" xml:space="preserve">
+    <value>{0} 내보내기…</value>
+  </data>
+  <data name="Export.Files" xml:space="preserve">
+    <value>{0} 파일</value>
+  </data>
+  <data name="File.All" xml:space="preserve">
+    <value>모든 파일</value>
+  </data>
+  <data name="File.Busy" xml:space="preserve">
+    <value>이 문서는 읽기 전용이거나 사용 중입니다.</value>
+  </data>
+  <data name="File.ChangedTail" xml:space="preserve">
+    <value>문서가 변경되었습니다. 파일 끝 추적 모드를 다시 켜세요.</value>
+  </data>
+  <data name="File.ClearHistory" xml:space="preserve">
+    <value>기록 지우기</value>
+  </data>
+  <data name="File.Destination" xml:space="preserve">
+    <value>대상이 변경되었습니다. 다른 대상을 선택하거나 파일을 다시 불러오세요.</value>
+  </data>
+  <data name="File.Directory" xml:space="preserve">
+    <value>파일이 있는 폴더 열기</value>
+  </data>
+  <data name="File.Discard" xml:space="preserve">
+    <value>저장하지 않은 변경 내용은 사라집니다.</value>
+  </data>
+  <data name="File.Duplicate" xml:space="preserve">
+    <value>다른 탭에서 이미 열려 있는 파일입니다.</value>
+  </data>
+  <data name="File.Exit" xml:space="preserve">
+    <value>끝내기</value>
+  </data>
+  <data name="File.Explorer" xml:space="preserve">
+    <value>파일 탐색기 통합</value>
+  </data>
+  <data name="File.External" xml:space="preserve">
+    <value>외부 변경</value>
+  </data>
+  <data name="File.Folder" xml:space="preserve">
+    <value>폴더 열기…</value>
+  </data>
+  <data name="File.Max" xml:space="preserve">
+    <value>파일의 텍스트 크기가 편집기에서 처리할 수 있는 범위를 초과합니다.</value>
+  </data>
+  <data name="File.Monitor" xml:space="preserve">
+    <value>파일 모니터링</value>
+  </data>
+  <data name="File.New" xml:space="preserve">
+    <value>새로 만들기</value>
+  </data>
+  <data name="File.NotOpen" xml:space="preserve">
+    <value>열려 있는 문서가 아닌 다른 저장 위치를 선택하세요.</value>
+  </data>
+  <data name="File.Open" xml:space="preserve">
+    <value>열기…</value>
+  </data>
+  <data name="File.Overwrite" xml:space="preserve">
+    <value>디스크의 파일이 변경되었습니다. 편집기의 내용으로 덮어쓰시겠습니까?</value>
+  </data>
+  <data name="File.Path" xml:space="preserve">
+    <value>파일 경로 복사</value>
+  </data>
+  <data name="File.ReadOnly" xml:space="preserve">
+    <value>이 읽기 전용 파일의 다른 저장 위치를 선택하세요.</value>
+  </data>
+  <data name="File.Recent" xml:space="preserve">
+    <value>최근 파일</value>
+  </data>
+  <data name="File.RecentError" xml:space="preserve">
+    <value>파일은 열렸지만 최근 파일 목록을 저장할 수 없습니다.</value>
+  </data>
+  <data name="File.Recreate" xml:space="preserve">
+    <value>파일이 삭제되었습니다. 다시 만드시겠습니까?</value>
+  </data>
+  <data name="File.Reload" xml:space="preserve">
+    <value>디스크에서 {0} 파일이 변경되었습니다. 다시 불러오시겠습니까?</value>
+  </data>
+  <data name="File.Removed" xml:space="preserve">
+    <value>{0} 파일이 삭제되었습니다. 텍스트는 계속 열려 있습니다.</value>
+  </data>
+  <data name="File.Save" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="File.SaveAs" xml:space="preserve">
+    <value>다른 이름으로 저장…</value>
+  </data>
+  <data name="File.SaveBeforeTail" xml:space="preserve">
+    <value>파일 끝 추적 모드를 켜기 전에 파일을 저장하거나 여세요.</value>
+  </data>
+  <data name="File.SaveChanges" xml:space="preserve">
+    <value>{0}의 변경 내용을 저장하시겠습니까?</value>
+  </data>
+  <data name="File.SaveFirst" xml:space="preserve">
+    <value>먼저 이 문서를 저장하세요.</value>
+  </data>
+  <data name="File.Tail" xml:space="preserve">
+    <value>파일 끝 추적 모드</value>
+  </data>
+  <data name="File.Untitled" xml:space="preserve">
+    <value>제목 없음 {0}</value>
+  </data>
+  <data name="File.Window" xml:space="preserve">
+    <value>새 창</value>
+  </data>
+  <data name="Language.Menu" xml:space="preserve">
+    <value>언어</value>
+  </data>
+  <data name="Language.System" xml:space="preserve">
+    <value>Windows 언어 사용</value>
+  </data>
+  <data name="Markdown.Copy" xml:space="preserve">
+    <value>렌더링된 서식 있는 텍스트 복사</value>
+  </data>
+  <data name="Markdown.Empty" xml:space="preserve">
+    <value>Markdown 제목이 없습니다.</value>
+  </data>
+  <data name="Markdown.Heading" xml:space="preserve">
+    <value>제목</value>
+  </data>
+  <data name="Markdown.Headings" xml:space="preserve">
+    <value>Markdown 제목</value>
+  </data>
+  <data name="Markdown.Preview" xml:space="preserve">
+    <value>Markdown 미리 보기</value>
+  </data>
+  <data name="Markdown.Titles" xml:space="preserve">
+    <value>제목 목록</value>
+  </data>
+  <data name="Menu.Edit" xml:space="preserve">
+    <value>편집</value>
+  </data>
+  <data name="Menu.File" xml:space="preserve">
+    <value>파일</value>
+  </data>
+  <data name="Menu.Help" xml:space="preserve">
+    <value>도움말</value>
+  </data>
+  <data name="Menu.Search" xml:space="preserve">
+    <value>검색</value>
+  </data>
+  <data name="Menu.Tools" xml:space="preserve">
+    <value>도구</value>
+  </data>
+  <data name="Menu.View" xml:space="preserve">
+    <value>보기</value>
+  </data>
+  <data name="Open.InvalidRequest" xml:space="preserve">
+    <value>잘못된 열기 요청입니다.</value>
+  </data>
+  <data name="Open.RequestRejected" xml:space="preserve">
+    <value>실행 중인 편집기가 열기 요청을 수락하지 않았습니다.</value>
+  </data>
+  <data name="Preview.Changed" xml:space="preserve">
+    <value>렌더링 중에 텍스트가 변경되었습니다. 다시 내보내세요.</value>
+  </data>
+  <data name="Preview.Close" xml:space="preserve">
+    <value>미리 보기 닫기</value>
+  </data>
+  <data name="Preview.Diagram" xml:space="preserve">
+    <value>Mermaid 다이어그램</value>
+  </data>
+  <data name="Preview.Disabled" xml:space="preserve">
+    <value>다이어그램 설정 및 대화형 동작은 비활성화되어 있습니다.</value>
+  </data>
+  <data name="Preview.Invalid" xml:space="preserve">
+    <value>다이어그램 구문이 잘못되었습니다.</value>
+  </data>
+  <data name="Preview.Load" xml:space="preserve">
+    <value>미리 보기 불러오는 중…</value>
+  </data>
+  <data name="Preview.MermaidLoad" xml:space="preserve">
+    <value>내장 Mermaid 라이브러리를 불러올 수 없습니다.</value>
+  </data>
+  <data name="Preview.Pdf" xml:space="preserve">
+    <value>PDF 내보내기에 실패했습니다.</value>
+  </data>
+  <data name="Preview.Rendering" xml:space="preserve">
+    <value>렌더링 중…</value>
+  </data>
+  <data name="Preview.Stopped" xml:space="preserve">
+    <value>Markdown 렌더러가 중지되었습니다. 미리 보기를 다시 여세요.</value>
+  </data>
+  <data name="Preview.Timeout" xml:space="preserve">
+    <value>Markdown 렌더러의 제한 시간이 초과되었습니다. 미리 보기를 닫았다가 다시 여세요.</value>
+  </data>
+  <data name="Preview.Unavailable" xml:space="preserve">
+    <value>미리 보기를 사용할 수 없습니다</value>
+  </data>
+  <data name="Print.Action" xml:space="preserve">
+    <value>인쇄…</value>
+  </data>
+  <data name="Print.Preview" xml:space="preserve">
+    <value>인쇄 미리 보기</value>
+  </data>
+  <data name="Search.Advanced" xml:space="preserve">
+    <value>고급 찾기…</value>
+  </data>
+  <data name="Search.All" xml:space="preserve">
+    <value>모두 바꾸기</value>
+  </data>
+  <data name="Search.Case" xml:space="preserve">
+    <value>대소문자 구분</value>
+  </data>
+  <data name="Search.Changed" xml:space="preserve">
+    <value>문서가 변경되었습니다. 다시 검색하세요.</value>
+  </data>
+  <data name="Search.Confirm" xml:space="preserve">
+    <value>일치하는 항목을 모두 바꾸시겠습니까? 일치 항목: {0:N0}개 · 문서: {1:N0}개</value>
+  </data>
+  <data name="Search.Count" xml:space="preserve">
+    <value>개수 세기</value>
+  </data>
+  <data name="Search.Current" xml:space="preserve">
+    <value>현재 문서</value>
+  </data>
+  <data name="Search.Empty" xml:space="preserve">
+    <value>일치 항목 없음</value>
+  </data>
+  <data name="Search.Find" xml:space="preserve">
+    <value>찾기</value>
+  </data>
+  <data name="Search.FindAll" xml:space="preserve">
+    <value>모두 찾기</value>
+  </data>
+  <data name="Search.Folder" xml:space="preserve">
+    <value>기존 폴더를 선택하세요.</value>
+  </data>
+  <data name="Search.GoTo" xml:space="preserve">
+    <value>행과 열로 이동…</value>
+  </data>
+  <data name="Search.InFolder" xml:space="preserve">
+    <value>폴더에서 찾기…</value>
+  </data>
+  <data name="Search.InvalidPosition" xml:space="preserve">
+    <value>이 문서에 있는 행과 열을 입력하세요.</value>
+  </data>
+  <data name="Search.Limit" xml:space="preserve">
+    <value>처음 {0:N0}개 결과만 나열됩니다.</value>
+  </data>
+  <data name="Search.LineColumn" xml:space="preserve">
+    <value>행, 열</value>
+  </data>
+  <data name="Search.Matches.other" xml:space="preserve">
+    <value>일치 항목 {0:N0}개</value>
+  </data>
+  <data name="Search.Next" xml:space="preserve">
+    <value>다음 찾기</value>
+  </data>
+  <data name="Search.Open" xml:space="preserve">
+    <value>열린 모든 문서</value>
+  </data>
+  <data name="Search.Previous" xml:space="preserve">
+    <value>이전 찾기</value>
+  </data>
+  <data name="Search.ReadOnly" xml:space="preserve">
+    <value>폴더 검색은 읽기 전용입니다. 일치 항목을 바꾸려면 파일을 여세요.</value>
+  </data>
+  <data name="Search.Regex" xml:space="preserve">
+    <value>정규식</value>
+  </data>
+  <data name="Search.Replace" xml:space="preserve">
+    <value>바꾸기</value>
+  </data>
+  <data name="Search.Replaced.other" xml:space="preserve">
+    <value>{0:N0}개 바꿈</value>
+  </data>
+  <data name="Search.Required" xml:space="preserve">
+    <value>찾을 텍스트를 입력하세요.</value>
+  </data>
+  <data name="Search.Result" xml:space="preserve">
+    <value>이 결과가 변경되었습니다. 다시 검색하세요.</value>
+  </data>
+  <data name="Search.Scope" xml:space="preserve">
+    <value>검색 위치</value>
+  </data>
+  <data name="Search.Searching" xml:space="preserve">
+    <value>검색 중…</value>
+  </data>
+  <data name="Search.Select" xml:space="preserve">
+    <value>이 범위를 사용하려면 찾기를 열기 전에 텍스트를 선택하세요.</value>
+  </data>
+  <data name="Search.Selected" xml:space="preserve">
+    <value>선택한 텍스트와 일치하는 항목 모두 찾기</value>
+  </data>
+  <data name="Search.Selection" xml:space="preserve">
+    <value>선택 영역</value>
+  </data>
+  <data name="Search.Skipped" xml:space="preserve">
+    <value>건너뛴 항목: {0:N0}개</value>
+  </data>
+  <data name="Search.Text" xml:space="preserve">
+    <value>텍스트 찾기</value>
+  </data>
+  <data name="Search.Title" xml:space="preserve">
+    <value>찾기 및 바꾸기</value>
+  </data>
+  <data name="Search.With" xml:space="preserve">
+    <value>바꿀 내용</value>
+  </data>
+  <data name="Search.Word" xml:space="preserve">
+    <value>단어 단위로</value>
+  </data>
+  <data name="Search.Wrapped" xml:space="preserve">
+    <value>반대쪽 끝에서 계속</value>
+  </data>
+  <data name="Settings.Busy" xml:space="preserve">
+    <value>설정 파일이 사용 중입니다.</value>
+  </data>
+  <data name="Settings.Font" xml:space="preserve">
+    <value>글꼴 모음</value>
+  </data>
+  <data name="Settings.Invalid" xml:space="preserve">
+    <value>글꼴, 6–72포인트 크기 및 1–16 범위의 탭 너비를 선택하세요.</value>
+  </data>
+  <data name="Settings.Size" xml:space="preserve">
+    <value>글꼴 크기(포인트)</value>
+  </data>
+  <data name="Settings.Tab" xml:space="preserve">
+    <value>탭 너비</value>
+  </data>
+  <data name="Settings.Theme" xml:space="preserve">
+    <value>테마</value>
+  </data>
+  <data name="Settings.Title" xml:space="preserve">
+    <value>설정</value>
+  </data>
+  <data name="Spell.Available" xml:space="preserve">
+    <value>일반 텍스트와 Markdown에서 맞춤법 검사를 사용할 수 있습니다.</value>
+  </data>
+  <data name="Spell.Install" xml:space="preserve">
+    <value>사용 언어 또는 영어(미국)용 Windows 맞춤법 사전을 설치하세요.</value>
+  </data>
+  <data name="Stats.Bytes" xml:space="preserve">
+    <value>바이트</value>
+  </data>
+  <data name="Stats.Characters" xml:space="preserve">
+    <value>문자</value>
+  </data>
+  <data name="Stats.Document" xml:space="preserve">
+    <value>문서 통계</value>
+  </data>
+  <data name="Stats.Title" xml:space="preserve">
+    <value>통계</value>
+  </data>
+  <data name="Stats.Words" xml:space="preserve">
+    <value>단어</value>
+  </data>
+  <data name="Status.Dirty" xml:space="preserve">
+    <value>{0}, 수정됨</value>
+  </data>
+  <data name="Status.Modified" xml:space="preserve">
+    <value>수정됨</value>
+  </data>
+  <data name="Status.Position" xml:space="preserve">
+    <value>{0}행, {1}열</value>
+  </data>
+  <data name="Status.ReadOnly" xml:space="preserve">
+    <value>읽기 전용</value>
+  </data>
+  <data name="Status.Saved" xml:space="preserve">
+    <value>저장됨</value>
+  </data>
+  <data name="Status.Selected" xml:space="preserve">
+    <value>선택: {0:N0}</value>
+  </data>
+  <data name="Status.Tail" xml:space="preserve">
+    <value>파일 끝 추적</value>
+  </data>
+  <data name="Tabs.All" xml:space="preserve">
+    <value>열린 모든 파일</value>
+  </data>
+  <data name="Tabs.Close" xml:space="preserve">
+    <value>탭 닫기</value>
+  </data>
+  <data name="Tabs.CloseAll" xml:space="preserve">
+    <value>모든 탭 닫기</value>
+  </data>
+  <data name="Tabs.Left" xml:space="preserve">
+    <value>탭을 왼쪽으로 스크롤</value>
+  </data>
+  <data name="Tabs.New" xml:space="preserve">
+    <value>새 파일</value>
+  </data>
+  <data name="Tabs.Others" xml:space="preserve">
+    <value>다른 탭 닫기</value>
+  </data>
+  <data name="Tabs.Right" xml:space="preserve">
+    <value>탭을 오른쪽으로 스크롤</value>
+  </data>
+  <data name="Theme.Air" xml:space="preserve">
+    <value>공기</value>
+  </data>
+  <data name="Theme.Autumn" xml:space="preserve">
+    <value>가을</value>
+  </data>
+  <data name="Theme.BlackWhite" xml:space="preserve">
+    <value>흑백</value>
+  </data>
+  <data name="Theme.Christmas" xml:space="preserve">
+    <value>크리스마스</value>
+  </data>
+  <data name="Theme.City" xml:space="preserve">
+    <value>도시</value>
+  </data>
+  <data name="Theme.Classic" xml:space="preserve">
+    <value>클래식</value>
+  </data>
+  <data name="Theme.Countryside" xml:space="preserve">
+    <value>시골</value>
+  </data>
+  <data name="Theme.DOSBlue" xml:space="preserve">
+    <value>DOS 파랑</value>
+  </data>
+  <data name="Theme.Dark" xml:space="preserve">
+    <value>어둡게</value>
+  </data>
+  <data name="Theme.Desert" xml:space="preserve">
+    <value>사막</value>
+  </data>
+  <data name="Theme.Earth" xml:space="preserve">
+    <value>흙</value>
+  </data>
+  <data name="Theme.Easter" xml:space="preserve">
+    <value>부활절</value>
+  </data>
+  <data name="Theme.Elements" xml:space="preserve">
+    <value>원소</value>
+  </data>
+  <data name="Theme.Fire" xml:space="preserve">
+    <value>불</value>
+  </data>
+  <data name="Theme.Forest" xml:space="preserve">
+    <value>숲</value>
+  </data>
+  <data name="Theme.GreenPhosphor" xml:space="preserve">
+    <value>녹색 형광체</value>
+  </data>
+  <data name="Theme.Halloween" xml:space="preserve">
+    <value>핼러윈</value>
+  </data>
+  <data name="Theme.Holidays" xml:space="preserve">
+    <value>기념일</value>
+  </data>
+  <data name="Theme.Light" xml:space="preserve">
+    <value>밝게</value>
+  </data>
+  <data name="Theme.Midnight" xml:space="preserve">
+    <value>자정</value>
+  </data>
+  <data name="Theme.Mountain" xml:space="preserve">
+    <value>산</value>
+  </data>
+  <data name="Theme.NewYear" xml:space="preserve">
+    <value>새해</value>
+  </data>
+  <data name="Theme.Places" xml:space="preserve">
+    <value>장소</value>
+  </data>
+  <data name="Theme.SaintValentine" xml:space="preserve">
+    <value>밸런타인데이</value>
+  </data>
+  <data name="Theme.Sea" xml:space="preserve">
+    <value>바다</value>
+  </data>
+  <data name="Theme.Seasons" xml:space="preserve">
+    <value>계절</value>
+  </data>
+  <data name="Theme.Sepia" xml:space="preserve">
+    <value>세피아</value>
+  </data>
+  <data name="Theme.Spring" xml:space="preserve">
+    <value>봄</value>
+  </data>
+  <data name="Theme.Summer" xml:space="preserve">
+    <value>여름</value>
+  </data>
+  <data name="Theme.Title" xml:space="preserve">
+    <value>색 테마</value>
+  </data>
+  <data name="Theme.Water" xml:space="preserve">
+    <value>물</value>
+  </data>
+  <data name="Theme.Winter" xml:space="preserve">
+    <value>겨울</value>
+  </data>
+  <data name="Transform.Addprefix" xml:space="preserve">
+    <value>접두사 추가</value>
+  </data>
+  <data name="Transform.Addsuffix" xml:space="preserve">
+    <value>접미사 추가</value>
+  </data>
+  <data name="Transform.Base64decode" xml:space="preserve">
+    <value>Base64 디코딩</value>
+  </data>
+  <data name="Transform.Base64encode" xml:space="preserve">
+    <value>Base64 인코딩</value>
+  </data>
+  <data name="Transform.Changed" xml:space="preserve">
+    <value>문서가 변경되었습니다. 변환을 다시 실행하세요.</value>
+  </data>
+  <data name="Transform.Depth" xml:space="preserve">
+    <value>JSON 중첩이 512단계를 초과합니다.</value>
+  </data>
+  <data name="Transform.Encode" xml:space="preserve">
+    <value>인코딩 및 디코딩</value>
+  </data>
+  <data name="Transform.Escape" xml:space="preserve">
+    <value>잘못된 퍼센트 이스케이프입니다.</value>
+  </data>
+  <data name="Transform.EscapeJSONstring" xml:space="preserve">
+    <value>JSON 문자열 이스케이프</value>
+  </data>
+  <data name="Transform.FormatJSON" xml:space="preserve">
+    <value>JSON 서식 지정</value>
+  </data>
+  <data name="Transform.FormatXML" xml:space="preserve">
+    <value>XML 서식 지정</value>
+  </data>
+  <data name="Transform.Invalid" xml:space="preserve">
+    <value>{0}번째 문자의 JSON이 잘못되었습니다.</value>
+  </data>
+  <data name="Transform.Lines" xml:space="preserve">
+    <value>줄</value>
+  </data>
+  <data name="Transform.Lowercase" xml:space="preserve">
+    <value>소문자</value>
+  </data>
+  <data name="Transform.MinifyJSON" xml:space="preserve">
+    <value>JSON 압축</value>
+  </data>
+  <data name="Transform.MinifyXML" xml:space="preserve">
+    <value>XML 압축</value>
+  </data>
+  <data name="Transform.Quoted" xml:space="preserve">
+    <value>따옴표로 묶인 JSON 문자열을 선택하세요.</value>
+  </data>
+  <data name="Transform.Removeduplicatelines" xml:space="preserve">
+    <value>중복 줄 제거</value>
+  </data>
+  <data name="Transform.Removeemptylines" xml:space="preserve">
+    <value>빈 줄 제거</value>
+  </data>
+  <data name="Transform.Removeprefix" xml:space="preserve">
+    <value>접두사 제거</value>
+  </data>
+  <data name="Transform.Removesuffix" xml:space="preserve">
+    <value>접미사 제거</value>
+  </data>
+  <data name="Transform.Sortascending" xml:space="preserve">
+    <value>오름차순 정렬</value>
+  </data>
+  <data name="Transform.Sortdescending" xml:space="preserve">
+    <value>내림차순 정렬</value>
+  </data>
+  <data name="Transform.Spacestotabs" xml:space="preserve">
+    <value>공백을 탭으로</value>
+  </data>
+  <data name="Transform.Structured" xml:space="preserve">
+    <value>JSON 및 XML</value>
+  </data>
+  <data name="Transform.Tabstospaces" xml:space="preserve">
+    <value>탭을 공백으로</value>
+  </data>
+  <data name="Transform.Text" xml:space="preserve">
+    <value>텍스트 및 공백 문자</value>
+  </data>
+  <data name="Transform.Trimtrailingwhitespace" xml:space="preserve">
+    <value>줄 끝 공백 제거</value>
+  </data>
+  <data name="Transform.URLdecode" xml:space="preserve">
+    <value>URL 디코딩</value>
+  </data>
+  <data name="Transform.URLencode" xml:space="preserve">
+    <value>URL 인코딩</value>
+  </data>
+  <data name="Transform.UnescapeJSONstring" xml:space="preserve">
+    <value>JSON 문자열 이스케이프 해제</value>
+  </data>
+  <data name="Transform.Uppercase" xml:space="preserve">
+    <value>대문자</value>
+  </data>
+  <data name="View.Close" xml:space="preserve">
+    <value>폴더 닫기</value>
+  </data>
+  <data name="View.CloseFolder" xml:space="preserve">
+    <value>폴더 창 닫기</value>
+  </data>
+  <data name="View.Highlight" xml:space="preserve">
+    <value>선택한 텍스트 강조 표시</value>
+  </data>
+  <data name="View.Horizontal" xml:space="preserve">
+    <value>가로</value>
+  </data>
+  <data name="View.Single" xml:space="preserve">
+    <value>단일 창</value>
+  </data>
+  <data name="View.Spell" xml:space="preserve">
+    <value>맞춤법 검사</value>
+  </data>
+  <data name="View.Split" xml:space="preserve">
+    <value>편집기 분할</value>
+  </data>
+  <data name="View.Vertical" xml:space="preserve">
+    <value>세로</value>
+  </data>
+  <data name="View.White" xml:space="preserve">
+    <value>공백 문자 표시</value>
+  </data>
+  <data name="View.Wrap" xml:space="preserve">
+    <value>자동 줄 바꿈</value>
+  </data>
+</root>

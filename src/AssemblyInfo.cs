@@ -6,6 +6,6 @@ using System.Runtime.CompilerServices;
 [assembly: AssemblyDescription("Portable, offline text editor for Windows")]
 [assembly: AssemblyCopyright("Copyright © 2026 u8Edit contributors")]
 [assembly: AssemblyVersion("1.0.0.0")]
-[assembly: AssemblyFileVersion("1.6.0.0")]
-[assembly: AssemblyInformationalVersion("1.6.0")]
+[assembly: AssemblyFileVersion("1.7.0.0")]
+[assembly: AssemblyInformationalVersion("1.7.0")]
 [assembly: InternalsVisibleTo("Tests")]

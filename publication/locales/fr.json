@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Modifiez vos textes en conservant leur encodage et leurs fins de ligne. Repérez les caractères incompatibles et prévisualisez le Markdown en direct.",
+  "description": [
+    "Tous vos caractères seront-ils conservés à l’enregistrement ? u8Edit compte ceux que l’encodage choisi ne peut pas représenter et liste les 2 000 premières occurrences. Consultez la ligne, la colonne, le point de code et le nom Unicode s’il existe, puis double-cliquez sur un résultat pour accéder au caractère.",
+    "Rédigez en Markdown tout en voyant le résultat à côté du texte, y compris les diagrammes Mermaid. Comparez deux versions, recherchez une expression régulière dans un dossier ou suivez un journal au fil des nouvelles lignes. Scindez la vue pour garder deux passages du même fichier sous les yeux.",
+    "Sous Windows 11, faites un clic droit sur un ou plusieurs fichiers et choisissez « {explorer} ». Aucun compte n’est nécessaire. L’aperçu et l’exportation de documents Markdown nécessitent le composant Microsoft Edge WebView2 Runtime."
+  ],
+  "features": {
+    "save": "Conservez l’encodage et les fins de ligne d’origine à l’enregistrement.",
+    "encoding": "Repérez les caractères incompatibles et accédez à leur emplacement.",
+    "markdown": "Prévisualisez le Markdown et les diagrammes Mermaid, puis exportez en HTML ou en PDF.",
+    "search": "Recherchez et remplacez du texte par expression régulière dans les documents ouverts.",
+    "views": "Comparez deux versions ou affichez deux passages d’un même fichier.",
+    "inspect": "Inspectez les caractères Unicode et suivez les journaux en temps réel."
+  },
+  "keywords": [
+    "éditeur de texte",
+    "Markdown",
+    "Unicode",
+    "expressions régulières",
+    "lecteur de journaux",
+    "comparaison de fichiers",
+    "encodage"
+  ],
+  "captions": {
+    "markdown": "Rédigez en Markdown avec l’aperçu à côté du texte.",
+    "encoding": "Repérez les caractères incompatibles avec l’encodage choisi.",
+    "compare": "Visualisez les lignes ajoutées et supprimées entre deux versions.",
+    "regex": "Vérifiez les résultats d’une expression régulière avant le remplacement.",
+    "split": "Affichez deux passages du même fichier JSON.",
+    "dark": "Consultez le Markdown et son aperçu en mode sombre."
+  },
+  "web": {
+    "slogan": "Chaque caractère compte.",
+    "free": "Gratuit pour Windows 10 et 11",
+    "store": "Obtenir sur le Microsoft Store",
+    "enlarge": "Agrandir",
+    "whatsNew": "Nouveautés de la version {version}",
+    "features": "Fonctionnalités",
+    "privacy": "Confidentialité",
+    "contact": "Contact",
+    "source": "Code source",
+    "explore": "Découvrir l’éditeur"
+  }
+}

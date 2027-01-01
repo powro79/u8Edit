@@ -1,0 +1,36 @@
+{
+  "title": "u8Edit",
+  "publisher": "Andre Powroznik",
+  "site": "https://www.u8edit.com",
+  "support": "info@u8edit.com",
+  "privacy": "https://powro79.github.io/privacy-policies/u8edit/",
+  "repository": "https://github.com/powro79/u8Edit",
+  "latestPublished": "1.6.0",
+  "store": {
+    "id": "9NLVNH1NRFT0",
+    "category": "Developer tools",
+    "architecture": "x64",
+    "gallery": [
+      "markdown",
+      "encoding",
+      "compare",
+      "regex",
+      "split",
+      "dark"
+    ],
+    "order": {
+      "en-US": [
+        "markdown",
+        "encoding",
+        "dark",
+        "regex",
+        "split",
+        "compare"
+      ]
+    }
+  },
+  "preferences": {
+    "portable": "%LOCALAPPDATA%\\u8Edit\\settings.xml",
+    "store": "%LOCALAPPDATA%\\Packages\\<package-family>\\LocalState\\settings.xml"
+  }
+}

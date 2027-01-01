@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Pertahankan pengodean dan akhir baris. Temukan karakter yang tidak didukung dan lihat pratinjau Markdown sambil mengetik.",
+  "description": [
+    "Apakah semua karakter bisa disimpan? u8Edit memeriksa karakter yang tidak didukung oleh pengodean pilihan Anda. Lihat baris, kolom, titik kode, dan nama Unicode jika tersedia dalam laporan.",
+    "Lihat Markdown dan diagram Mermaid di samping teks. Bandingkan versi, telusuri folder dengan ekspresi reguler, atau pantau log.",
+    "Di Windows 11, klik kanan berkas dan pilih “{explorer}”. Tidak perlu akun. Pratinjau dan ekspor Markdown memerlukan Microsoft Edge WebView2 Runtime."
+  ],
+  "features": {
+    "save": "Pertahankan pengodean dan akhir baris",
+    "encoding": "Langsung ke karakter yang tidak didukung",
+    "markdown": "Pratinjau Markdown dan Mermaid, ekspor ke HTML atau PDF",
+    "search": "Cari dan ganti dengan ekspresi reguler di berkas terbuka",
+    "views": "Bandingkan versi atau bagi tampilan",
+    "inspect": "Periksa karakter Unicode dan pantau log"
+  },
+  "keywords": [
+    "editor teks",
+    "ekspresi reguler",
+    "pembaca log",
+    "perbandingan berkas",
+    "pengodean",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "Markdown dengan pratinjau langsung",
+    "encoding": "Karakter yang tidak didukung",
+    "compare": "Baris yang ditambah dan dihapus",
+    "regex": "Hasil pencarian sebelum penggantian",
+    "split": "Dua bagian satu berkas JSON",
+    "dark": "Pratinjau dalam mode gelap"
+  },
+  "web": {
+    "slogan": "Setiap karakter berarti.",
+    "free": "Gratis untuk Windows 10 dan 11",
+    "store": "Dapatkan di Microsoft Store",
+    "enlarge": "Perbesar",
+    "whatsNew": "Yang baru di {version}",
+    "features": "Fitur",
+    "privacy": "Privasi",
+    "contact": "Kontak",
+    "source": "Kode sumber",
+    "explore": "Jelajahi editor"
+  }
+}

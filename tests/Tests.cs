@@ -49,6 +49,10 @@ namespace U8Edit
         static int Main(string[] args)
         {
             EmbeddedFiles.RegisterAssemblies();
+            if (args.FirstOrDefault() == "--visual")
+                return VisualTests.Run(args.Skip(1).ToArray());
+            if (args.FirstOrDefault() == "--gallery")
+                return VisualTests.Gallery();
             return Run(args);
         }
 
@@ -66,6 +70,8 @@ namespace U8Edit
                     "Microsoft.Web.WebView2.Wpf", "Microsoft.Web.WebView2.Core" })
                     Check(System.Reflection.Assembly.Load(name).Location == "", name + " loaded from the executable");
                 Check(EmbeddedFiles.LicenseNotices().Contains("MIT License"), "Embedded license notices");
+                LocalizationTests.Run(Check);
+                CatalogTests.Run(Check);
                 Files();
                 EncodingChecks();
                 Tools();
@@ -99,6 +105,15 @@ namespace U8Edit
 
         static void Files()
         {
+            try
+            {
+                Ui.Initialize("fr");
+                var line = Endings.Count("Une seule ligne");
+                Check(line.StatusLabel("\n") == "LF" && line.StatusLabel("\r\n") == "CRLF" &&
+                      Endings.Count("a\rb\nc").StatusLabel("\n") == Ui.Text["Ending.Mixed"],
+                      "Line ending defaults are independent of translated labels");
+            }
+            finally { Ui.Initialize(UiLocale.Reference.Tag); }
             string path = Path.Combine(temp, "sample.txt");
             foreach (var f in TextFormat.Choices)
             {
@@ -543,12 +558,22 @@ namespace U8Edit
             Check(p.Recent.Count == 20 && p.Recent[0] == "example4", "MRU order and cap");
             var root = XElement.Load(Preferences.Store.FileName);
             Check(root.Elements().Select(x => x.Name.LocalName).SequenceEqual(new[] { "fontFamily", "fontSize", "theme", "tabWidth", "recentFiles" }), "Five settings only");
+            Check(p.UiLanguage == null, "Old profiles default to automatic language");
+            Preferences.SaveLanguage(UiLocale.Resolve("pa-Arab"));
+            Preferences.Remember("example4");
+            p = Preferences.Load();
+            Check(p.UiLanguage == "pa-Arab" && p.ThemeName == "Sepia" && p.Recent.Count == 20 &&
+                p.Font == "Arial" && p.Size == 14 && p.Tab == 8, "Saving history keeps language and editor settings");
+            root = XElement.Load(Preferences.Store.FileName);
             var packaged = new UserSettingsFile("u8Edit", null, temp, "TestFamily");
             Check(packaged.FileName == Path.Combine(temp, "Packages", "TestFamily", "LocalState", "settings.xml") &&
                   XElement.DeepEquals(root, packaged.Load()), "Package imports the portable profile");
             packaged.Update(s => { s.SetElementValue("theme", "Dark"); return s; });
             Check(Preferences.Load().ThemeName == "Sepia" && (string)packaged.Load().Element("theme") == "Dark",
                 "Package settings stay independent");
+            Preferences.SaveLanguage(null);
+            Check(Preferences.Load().UiLanguage == null && XElement.Load(Preferences.Store.FileName).Element("uiLanguage") == null &&
+                (string)packaged.Load().Element("uiLanguage") == "pa-Arab", "Reset language independently of package");
             File.Delete(packaged.FileName);
             Check(packaged.Load() == null, "Resetting the packaged copy does not reimport portable settings");
             File.Delete(Preferences.Store.FileName);
@@ -793,6 +818,24 @@ namespace U8Edit
                     string before = sheet.Doc.Text;
                     sheet.Doc.Insert(0, "X\r");
                     Check(sheet.Eols.Label == "Mixed" && sheet.Dirty, "Incremental endings/dirty");
+                    sheet.Active.Select(2, 5);
+                    foreach (var locale in UiLocale.All.OrderBy(l => l == UiLocale.Reference))
+                    {
+                        string tag = locale.Tag;
+                        var language = Children<MenuItem>(menu).Single(item => Equals(item.Header, locale.NativeName));
+                        language.RaiseEvent(new RoutedEventArgs(MenuItem.ClickEvent, language));
+                        w.UpdateLayout();
+                        Check(Ui.Language.Tag == tag && Preferences.Load().UiLanguage == tag &&
+                              menu.FlowDirection == (locale.RightToLeft ? FlowDirection.RightToLeft : FlowDirection.LeftToRight),
+                              "Window language and direction " + tag);
+                        var guideTitle = new UserGuide(locale).Title;
+                        Check(Children<MenuItem>(menu).Any(item => Equals(item.Header, guideTitle)),
+                              "Guide command in the active language " + tag);
+                        Check(w.Current == sheet && sheet.Dirty && sheet.Doc.Text == "X\r" + before &&
+                              sheet.Panes.Count() == 2 && sheet.Active.SelectionStart == 2 && sheet.Active.SelectionLength == 5,
+                              "Language preserves split document, edits and selection " + tag);
+                    }
+                    sheet.Active.Select(0, 0);
                     var dot = Children<System.Windows.Shapes.Ellipse>((Panel)sheet.Tab.Header).Single();
                     var close = Children<Button>((Panel)sheet.Tab.Header).Single();
                     Check(dot.Visibility == Visibility.Visible && close.Visibility == Visibility.Visible &&
@@ -848,15 +891,27 @@ namespace U8Edit
                     light.RaiseEvent(new RoutedEventArgs(MenuItem.ClickEvent, light));
                     await SearchAndTail(w);
                     bool printed = false;
-                    var inspectPreview = w.Dispatcher.BeginInvoke(DispatcherPriority.ApplicationIdle, new Action(() =>
+                    // A printer driver can pump the dispatcher before Print has created its modal window.
+                    var inspectPreview = new DispatcherTimer(DispatcherPriority.Background, w.Dispatcher)
                     {
-                        var preview = w.OwnedWindows.Cast<Window>().First(win => win.Content is DocumentViewer);
-                        var viewer = (DocumentViewer)preview.Content;
-                        printed = viewer.Document.DocumentPaginator.PageCount > 0;
-                        preview.Close();
-                    }));
-                    w.Print(true);
-                    await inspectPreview.Task;
+                        Interval = TimeSpan.FromMilliseconds(25)
+                    };
+                    inspectPreview.Tick += (sender, args) =>
+                    {
+                        var preview = w.OwnedWindows.Cast<Window>().FirstOrDefault(win =>
+                            win.IsVisible && win.IsLoaded && win.Content is DocumentViewer);
+                        if (preview == null) return;
+                        inspectPreview.Stop();
+                        try
+                        {
+                            var viewer = (DocumentViewer)preview.Content;
+                            printed = viewer.Document.DocumentPaginator.PageCount > 0;
+                        }
+                        finally { preview.Close(); }
+                    };
+                    inspectPreview.Start();
+                    try { w.Print(true); }
+                    finally { inspectPreview.Stop(); }
                     Check(printed, "Paginated print preview");
                     await NewEditorWorkflows(w);
                     await CheckLargeDocument(w);
@@ -874,7 +929,7 @@ namespace U8Edit
             };
             app.Run(w);
             if (failure != null)
-                throw failure;
+                System.Runtime.ExceptionServices.ExceptionDispatchInfo.Capture(failure).Throw();
         }
 
         static IEnumerable<T> Children<T>(DependencyObject parent)

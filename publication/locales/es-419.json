@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Revisa el texto antes de guardarlo. Conserva la codificación y los finales de línea, busca en varios archivos y visualiza Markdown al instante.",
+  "description": [
+    "¿Hay símbolos que podrían perderse al guardar? Para cada carácter incompatible del informe, u8Edit muestra la línea, la columna, el punto de código y el nombre Unicode, si lo tiene. Puedes ir directo al texto para corregirlo.",
+    "Consulta la vista previa de Markdown y los diagramas Mermaid mientras escribes. Compara cambios, busca en una carpeta con expresiones regulares o sigue las nuevas entradas de un registro.",
+    "En Windows 11, haz clic derecho en los archivos y selecciona «{explorer}». No se requiere cuenta. Para la vista previa y la exportación de Markdown se necesita Microsoft Edge WebView2 Runtime."
+  ],
+  "features": {
+    "save": "Conservar la codificación y los finales de línea",
+    "encoding": "Ir al carácter incompatible",
+    "markdown": "Ver Markdown y Mermaid y exportar a HTML o PDF",
+    "search": "Buscar y reemplazar con expresiones regulares en los archivos abiertos",
+    "views": "Comparar versiones o dividir la vista",
+    "inspect": "Consultar caracteres Unicode y monitorear registros"
+  },
+  "keywords": [
+    "editor de texto",
+    "expresión regular",
+    "visor de logs",
+    "comparar archivos",
+    "codificación de texto",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "Markdown y vista previa en paralelo",
+    "encoding": "Caracteres incompatibles con la codificación",
+    "compare": "Líneas agregadas y eliminadas",
+    "regex": "Resultados antes de reemplazar",
+    "split": "Dos secciones de un archivo JSON",
+    "dark": "Vista previa con el tema oscuro"
+  },
+  "web": {
+    "slogan": "Cada carácter importa.",
+    "free": "Gratis para Windows 10 y 11",
+    "store": "Descargar de Microsoft Store",
+    "enlarge": "Ampliar",
+    "whatsNew": "Novedades de {version}",
+    "features": "Funciones",
+    "privacy": "Privacidad",
+    "contact": "Contacto",
+    "source": "Código fuente",
+    "explore": "Conoce el editor"
+  }
+}

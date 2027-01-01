@@ -1,0 +1,9 @@
+{
+  "1.0.0": "Kortelės, padalytas rodinys, reguliariosios išraiškos ir „Markdown“ bei „Mermaid“ eksportas be interneto.",
+  "1.1.0": "Pastelinės temos, glausta būsenos juosta ir suderinta peržiūra.",
+  "1.2.0": "Iš failų naršyklės ar komandų eilutės atveriami failai rodomi veikiančioje rengyklėje.",
+  "1.3.0": "Sparčioji paieška, „Unicode“ duomenys, kortelių palyginimas, 24 paletės ir papildoma failų naršyklės komanda.",
+  "1.4.0": "„Windows“ aplankų parinkiklis, versijos informacija ir nuostatos profilyje.",
+  "1.5.0": "Koduotės patikra su perėjimu prie ženklo. Pataisytas BOM aptikimas žurnaluose ir XML tarpų tvarkymas.",
+  "1.6.0": "Vilkite korteles vienoje eilėje, slinkite ratuku ar rodyklėmis. Užvedę žymeklį ant pavadinimo sąraše matysite kelią. Pataisytas tabuliacijos ir tarpų keitimas eilutės viduryje."
+}

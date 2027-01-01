@@ -1,0 +1,8 @@
+{
+  "processing": "Nenhuma edição para Windows requer conta ou inclui publicidade ou análise de utilização. O programador não recebe documentos, preferências ou caminhos recentes. O u8Edit lê os documentos abertos, os ficheiros das pastas consultadas e as imagens locais. Compara, converte e encripta no computador.",
+  "files": "{explorer} transmite os caminhos localmente. Pode ser criado um ficheiro temporário junto ao destino escolhido. Aplicam-se as definições do servidor ou da sincronização. O Windows gere a impressão. Aplicações, histórico e sincronização podem aceder à área de transferência.",
+  "preview": "O WebView2 usa um perfil privado temporário que o editor tenta eliminar quando o motor de apresentação é encerrado. A pré-visualização bloqueia recursos externos. A exportação pode incluir imagens locais. A encriptação não apaga cópias no histórico de anulações, na área de transferência ou em cópias de segurança.",
+  "preferences": "As permissões do Windows protegem o XML legível com idioma, tipo de letra, tema, largura das tabulações e até 20 caminhos que podem incluir o nome de utilizador. A edição portátil pode importar definições antigas junto ao executável.",
+  "control": "A edição da Store pode importar uma vez as definições e os caminhos da portátil. Cada edição mantém depois a sua própria cópia. Para limpar a lista, selecione {recent} → {clear}. Para repor as definições, feche o editor e elimine o ficheiro de definições da edição em causa. Os documentos mantêm-se.",
+  "services": "O Windows, a Store e o WebView2 gerem atualizações e diagnósticos conforme as definições da Microsoft. As ligações em {about} abrem o navegador ou o correio. Ao contactar {contact}, envia o endereço e a mensagem. Omita dados sensíveis."
+}

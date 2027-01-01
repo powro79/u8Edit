@@ -1,0 +1,214 @@
+{
+  "ar": {
+    "badge": "نسخة تجريبية",
+    "note": "يمكن الآن تغيير لغة الواجهة وقراءة دليل الاستخدام دون اتصال. يتوفر 53 خيارًا للّغة والمنطقة."
+  },
+  "bg": {
+    "badge": "Предварителна версия",
+    "note": "Сменяйте езика на интерфейса и четете ръководството офлайн. Предлагат се 53 езикови варианта."
+  },
+  "bn": {
+    "badge": "প্রাক্‌প্রকাশ সংস্করণ",
+    "note": "সম্পাদনার সময় ভাষা বদলান। ইন্টারফেস ও অফলাইন নির্দেশিকার জন্য ভাষা ও অঞ্চলভেদে ৫৩টি বিকল্প রয়েছে।"
+  },
+  "cs": {
+    "badge": "Připravovaná verze",
+    "note": "Jazyk rozhraní můžete změnit za chodu. Rozhraní i příručka bez připojení mají 53 jazykových variant."
+  },
+  "da": {
+    "badge": "Forhåndsversion",
+    "note": "Skift sprog i editoren, og læs vejledningen offline. Vælg mellem 53 sprogvarianter."
+  },
+  "de": {
+    "badge": "Vorschauversion",
+    "note": "Wechseln Sie die Sprache direkt im Editor. Oberfläche und Offline-Handbuch sind in 53 Sprachvarianten verfügbar."
+  },
+  "el": {
+    "badge": "Δοκιμαστική έκδοση",
+    "note": "Αλλάξτε γλώσσα στο περιβάλλον εργασίας και διαβάστε τον οδηγό εκτός σύνδεσης. Υπάρχουν 53 γλωσσικές εκδοχές."
+  },
+  "en-GB": {
+    "badge": "Preview build",
+    "note": "Switch the interface language as you work. Choose from 53 language and regional options for the editor and its offline guide."
+  },
+  "en-US": {
+    "badge": "Preview build",
+    "note": "Change the interface language while you edit. The editor and offline guide now offer 53 language and regional options."
+  },
+  "es-419": {
+    "badge": "Versión preliminar",
+    "note": "Cambia el idioma de la interfaz y consulta la guía sin conexión. Puedes elegir entre 53 variantes de idioma y región."
+  },
+  "es-ES": {
+    "badge": "Versión preliminar",
+    "note": "Cambia el idioma mientras editas. La interfaz y la guía sin conexión están disponibles en 53 variantes lingüísticas."
+  },
+  "et": {
+    "badge": "Eelversioon",
+    "note": "Muuda kasutajaliidese keelt töö käigus. Liidesel ja võrguühenduseta juhendil on 53 keelevarianti."
+  },
+  "fa": {
+    "badge": "نسخهٔ پیش‌نمایش",
+    "note": "هنگام ویرایش زبان رابط را تغییر دهید. برای رابط و راهنمای آفلاین ۵۳ گزینهٔ زبانی و منطقه‌ای دارید."
+  },
+  "fi": {
+    "badge": "Ennakkoversio",
+    "note": "Vaihda kieltä kesken muokkauksen. Käyttöliittymästä ja offline-oppaasta on 53 kieliversiota."
+  },
+  "fr": {
+    "badge": "Version en préparation",
+    "note": "Changez de langue pendant l’édition. L’interface et le guide hors ligne proposent 53 variantes linguistiques et régionales."
+  },
+  "ga": {
+    "badge": "Réamhleagan",
+    "note": "Athraigh teanga an chomhéadain agus léigh an treoir as líne. Tá 53 rogha teanga agus réigiúin ar fáil."
+  },
+  "ha": {
+    "badge": "Sigar gwaji",
+    "note": "Za ku iya sauya harshen manhajar ku karanta jagora ba tare da intanet ba. Akwai zaɓuɓɓukan harshe da yanki 53."
+  },
+  "hi": {
+    "badge": "पूर्वावलोकन संस्करण",
+    "note": "संपादन के दौरान भाषा बदलें। इंटरफ़ेस और ऑफ़लाइन गाइड के लिए भाषा और क्षेत्र के 53 विकल्प हैं।"
+  },
+  "hr": {
+    "badge": "Probna verzija",
+    "note": "Promijenite jezik sučelja i čitajte vodič izvan mreže. Dostupne su 53 jezične inačice."
+  },
+  "hu": {
+    "badge": "Előzetes verzió",
+    "note": "Szerkesztés közben is válthat nyelvet. A felület és az offline útmutató 53 nyelvi változatban érhető el."
+  },
+  "id": {
+    "badge": "Versi pratinjau",
+    "note": "Ubah bahasa saat menyunting. Antarmuka dan panduan luring tersedia dalam 53 pilihan bahasa dan wilayah."
+  },
+  "it": {
+    "badge": "Versione di anteprima",
+    "note": "Cambia lingua durante la modifica. Per l’interfaccia e la guida offline puoi scegliere fra 53 varianti linguistiche e regionali."
+  },
+  "ja": {
+    "badge": "プレビュー版",
+    "note": "編集中に表示言語を切り替えられます。画面とオフラインガイドで、地域別の表記を含む 53 種類の言語設定に対応しました。"
+  },
+  "ko": {
+    "badge": "미리 보기 버전",
+    "note": "편집 중에 표시 언어를 바꿀 수 있습니다. 인터페이스와 오프라인 사용 설명서에서 언어 및 지역별 옵션 53가지를 지원합니다."
+  },
+  "lt": {
+    "badge": "Bandomoji versija",
+    "note": "Keiskite sąsajos kalbą ir skaitykite vadovą be interneto. Galimi 53 kalbos ir regiono variantai."
+  },
+  "lv": {
+    "badge": "Priekšskatījuma versija",
+    "note": "Mainiet saskarnes valodu un lasiet ceļvedi bezsaistē. Pieejami 53 valodas un reģiona varianti."
+  },
+  "mr": {
+    "badge": "पूर्वावलोकन आवृत्ती",
+    "note": "संपादन करताना भाषा बदला. इंटरफेस आणि ऑफलाइन मार्गदर्शकासाठी भाषा व प्रदेशाचे ५३ पर्याय उपलब्ध आहेत."
+  },
+  "mt": {
+    "badge": "Verżjoni preliminari",
+    "note": "Ibdel il-lingwa waqt l-editjar. L-interfaċċa u l-gwida offline joffru 53 għażla ta’ lingwa u reġjun."
+  },
+  "my": {
+    "badge": "အစမ်းဗားရှင်း",
+    "note": "စာတည်းဖြတ်နေစဉ် ဘာသာစကား ပြောင်းနိုင်သည်။ အက်ပ်နှင့် အော့ဖ်လိုင်းလမ်းညွှန်အတွက် ဘာသာစကားနှင့် ဒေသအလိုက် ရွေးချယ်စရာ ၅၃ ခုရှိသည်။"
+  },
+  "nl": {
+    "badge": "Voorlopige versie",
+    "note": "Wissel tijdens het bewerken van taal. Voor de interface en de offline handleiding heb je de keuze uit 53 taal- en regiovarianten."
+  },
+  "pa-Arab": {
+    "badge": "آزمائشی ورژن",
+    "note": "کم کردیاں بولی بدلو تے رہنمائی آف لائن پڑھو۔ انٹرفیس تے رہنمائی لئی بولی تے علاقے دیاں ۵۳ چوناں نیں۔"
+  },
+  "pa-Guru": {
+    "badge": "ਮੁੱਢਲਾ ਸੰਸਕਰਨ",
+    "note": "ਸੋਧ ਕਰਦੇ ਸਮੇਂ ਭਾਸ਼ਾ ਬਦਲੋ। ਇੰਟਰਫੇਸ ਅਤੇ ਆਫ਼ਲਾਈਨ ਗਾਈਡ ਲਈ ਭਾਸ਼ਾ ਅਤੇ ਖੇਤਰ ਦੇ 53 ਵਿਕਲਪ ਹਨ।"
+  },
+  "pl": {
+    "badge": "Wersja zapoznawcza",
+    "note": "Zmieniaj język w trakcie edycji. Interfejs i przewodnik offline są dostępne w 53 wariantach językowych i regionalnych."
+  },
+  "pt-BR": {
+    "badge": "Versão prévia",
+    "note": "Mude o idioma enquanto edita. A interface e o guia offline oferecem 53 opções de idioma e região."
+  },
+  "pt-PT": {
+    "badge": "Versão de pré-visualização",
+    "note": "Altere o idioma durante a edição. A interface e o guia offline disponibilizam 53 variantes linguísticas e regionais."
+  },
+  "ro": {
+    "badge": "Versiune preliminară",
+    "note": "Schimbați limba în timpul editării. Interfața și ghidul offline oferă 53 de variante lingvistice și regionale."
+  },
+  "ru": {
+    "badge": "Предварительная версия",
+    "note": "Меняйте язык во время работы. Для интерфейса и автономного руководства доступно 53 языковых и региональных варианта."
+  },
+  "sk": {
+    "badge": "Ukážková verzia",
+    "note": "Meňte jazyk rozhrania počas úprav. Rozhranie a príručka dostupná offline ponúkajú 53 jazykových variantov."
+  },
+  "sl": {
+    "badge": "Predogledna različica",
+    "note": "Med urejanjem zamenjajte jezik. Vmesnik in priročnik brez povezave ponujata 53 jezikovnih različic."
+  },
+  "sv": {
+    "badge": "Förhandsversion",
+    "note": "Byt språk medan du redigerar. Gränssnittet och offlineguiden finns i 53 språkvarianter."
+  },
+  "sw": {
+    "badge": "Toleo la majaribio",
+    "note": "Badili lugha unapohariri na usome mwongozo bila intaneti. Kuna chaguo 53 za lugha na eneo."
+  },
+  "ta": {
+    "badge": "முன்னோட்டப் பதிப்பு",
+    "note": "திருத்தும்போதே மொழியை மாற்றலாம். இடைமுகத்திற்கும் இணையமில்லா வழிகாட்டிக்கும் 53 மொழி மற்றும் வட்டார விருப்பங்கள் உள்ளன."
+  },
+  "te": {
+    "badge": "ముందస్తు సంచిక",
+    "note": "సవరించేటప్పుడు భాష మార్చండి. ఇంటర్‌ఫేస్, ఆఫ్‌లైన్ మార్గదర్శిని కోసం భాష, ప్రాంతం ఆధారంగా 53 ఎంపికలు ఉన్నాయి."
+  },
+  "th": {
+    "badge": "รุ่นตัวอย่าง",
+    "note": "เปลี่ยนภาษาขณะแก้ไขได้แล้ว อินเทอร์เฟซและคู่มือออฟไลน์มีตัวเลือกภาษาและภูมิภาค 53 แบบ"
+  },
+  "tl": {
+    "badge": "Paunang bersyon",
+    "note": "Palitan ang wika habang nag-e-edit. May 53 pagpipilian para sa wika at rehiyon ng interface at offline na gabay."
+  },
+  "tr": {
+    "badge": "Önizleme sürümü",
+    "note": "Düzenleme sırasında dili değiştirin. Arayüz ve çevrimdışı kılavuz için 53 dil ve bölge seçeneği sunuluyor."
+  },
+  "uk": {
+    "badge": "Попередня версія",
+    "note": "Змінюйте мову під час редагування. Для інтерфейсу й автономного посібника доступні 53 мовні та регіональні варіанти."
+  },
+  "ur": {
+    "badge": "پیشگی نسخہ",
+    "note": "ترمیم کے دوران زبان بدلیں۔ انٹرفیس اور آف لائن رہنما کے لیے زبان اور خطے کے ۵۳ اختیارات ہیں۔"
+  },
+  "uz-Cyrl": {
+    "badge": "Синов версияси",
+    "note": "Таҳрир пайтида тилни алмаштиринг. Интерфейс ва офлайн қўлланма учун 53 та тил ва ҳудуд варианти бор."
+  },
+  "uz-Latn": {
+    "badge": "Sinov versiyasi",
+    "note": "Tahrir paytida tilni almashtiring. Interfeys va oflayn qoʻllanma uchun 53 ta til va hudud varianti bor."
+  },
+  "vi": {
+    "badge": "Bản xem trước",
+    "note": "Đổi ngôn ngữ khi đang chỉnh sửa. Giao diện và hướng dẫn ngoại tuyến có 53 lựa chọn về ngôn ngữ và khu vực."
+  },
+  "zh-Hans": {
+    "badge": "预览版",
+    "note": "编辑时即可切换界面语言。界面和离线指南提供 53 种语言和地区选项。"
+  },
+  "zh-Hant": {
+    "badge": "預覽版",
+    "note": "編輯時可隨時切換顯示語言。介面及離線使用手冊提供 53 種語言與地區選項。"
+  }
+}

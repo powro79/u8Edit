@@ -1,0 +1,9 @@
+{
+  "1.0.0": "Pestañas, vista dividida, expresiones regulares y exportación sin conexión de Markdown y Mermaid.",
+  "1.1.0": "Temas pastel, barra de estado compacta y vista previa con el tema elegido.",
+  "1.2.0": "Los archivos del Explorador o de la línea de comandos se abren en la instancia activa.",
+  "1.3.0": "Búsqueda rápida, datos Unicode, comparación entre pestañas, 24 paletas y comando opcional del Explorador.",
+  "1.4.0": "Selector de carpetas de Windows, información de versión y ajustes en el perfil.",
+  "1.5.0": "Verificación de codificación con acceso al carácter. Se corrigieron la detección de BOM en registros y los espacios en XML.",
+  "1.6.0": "Las pestañas se organizan en una fila. Arrástralas o desplázate con la rueda o las flechas. Coloca el puntero sobre un nombre de la lista para ver la ruta. Se corrigió la conversión de tabulaciones y espacios dentro de una línea."
+}

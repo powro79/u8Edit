@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Dumisha usimbaji wa herufi na miisho ya mistari. Tafuta vibambo visivyoweza kuwakilishwa na uhakiki Markdown unapoandika.",
+  "description": [
+    "Je, kila kibambo kitahifadhiwa? u8Edit huorodhesha vibambo ambavyo usimbaji uliochagua hauwezi kuwakilisha. Ripoti inaonyesha mstari, safu wima, nukta ya msimbo na jina la Unicode ikiwa lipo.",
+    "Hakiki Markdown na michoro ya Mermaid kando ya maandishi. Linganisha matoleo, tafuta katika folda kwa regex au fuatilia faili ya kumbukumbu.",
+    "Katika Windows 11, bofya faili kwa kitufe cha kulia na uchague “{explorer}”. Huhitaji akaunti. Kuhakiki na kuhamisha Markdown kunahitaji Microsoft Edge WebView2 Runtime."
+  ],
+  "features": {
+    "save": "Dumisha usimbaji na miisho ya mistari",
+    "encoding": "Nenda kwenye kibambo kisichoweza kuwakilishwa",
+    "markdown": "Hakiki Markdown na Mermaid na uhamishe kama HTML au PDF",
+    "search": "Tafuta na ubadilishe kwa regex katika faili zilizofunguliwa",
+    "views": "Linganisha matoleo au gawanya mwonekano",
+    "inspect": "Kagua vibambo vya Unicode na ufuatilie kumbukumbu"
+  },
+  "keywords": [
+    "kihariri matini",
+    "regex",
+    "kisoma kumbukumbu",
+    "linganisha faili",
+    "usimbaji wa herufi",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "Markdown pamoja na hakikisho",
+    "encoding": "Vibambo visivyoweza kuwakilishwa",
+    "compare": "Mistari iliyoongezwa na kuondolewa",
+    "regex": "Matokeo kabla ya kubadilisha",
+    "split": "Sehemu mbili za faili ya JSON",
+    "dark": "Hakikisho katika mandhari meusi"
+  },
+  "web": {
+    "slogan": "Kila kibambo kina umuhimu.",
+    "free": "Bila malipo kwa Windows 10 na 11",
+    "store": "Pata kwenye Microsoft Store",
+    "enlarge": "Kuza",
+    "whatsNew": "Mapya katika {version}",
+    "features": "Vipengele",
+    "privacy": "Faragha",
+    "contact": "Mawasiliano",
+    "source": "Msimbo chanzo",
+    "explore": "Fahamu kihariri"
+  }
+}

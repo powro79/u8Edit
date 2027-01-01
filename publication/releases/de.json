@@ -1,0 +1,9 @@
+{
+  "1.0.0": "Tabs, geteilte Ansicht, reguläre Ausdrücke und Offline-Export von Markdown und Mermaid.",
+  "1.1.0": "Pastellfarben, kompakte Statusleiste und Vorschau im Farbschema des Editors.",
+  "1.2.0": "Dateien aus dem Explorer oder von der Befehlszeile öffnen sich im laufenden Editor.",
+  "1.3.0": "Schnellsuche, Unicode-Details, Vergleich offener Tabs, 24 Farbpaletten und optionaler Explorer-Befehl.",
+  "1.4.0": "Windows-Ordnerauswahl, Versionsanzeige im Infofenster und Einstellungen im Windows-Profil.",
+  "1.5.0": "Version 1.5.0 ergänzt das Menü Tools um „Check save encoding“. Der Bericht zählt alle nicht darstellbaren Zeichen und zeigt die ersten 2.000 Fundstellen an. Ein Doppelklick führt direkt zum Zeichen. Der Bericht erscheint auch, wenn die Kodierung das Speichern verhindert.",
+  "1.6.0": "Version 1.6.0 zeigt Tabs in einer Zeile. Ziehen Sie Tabs zum Sortieren. Scrollen Sie mit Mausrad oder Pfeilen. Zeigen Sie in der Liste offener Dateien auf einen Namen, um den Pfad zu sehen. Tabs und Leerzeichen werden auch mitten in der Zeile korrekt umgewandelt."
+}

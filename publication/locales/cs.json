@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Zachovejte kódování i konce řádků. Najděte nepodporované znaky a při psaní sledujte náhled Markdownu.",
+  "description": [
+    "Uloží se všechny znaky správně? V přehledu nepodporovaných znaků uvidíte řádek, sloupec, kódový bod a název znaku podle standardu Unicode, pokud je přiřazen.",
+    "Vedle textu uvidíte Markdown i diagramy Mermaid. Porovnejte verze, prohledejte složku regulárním výrazem nebo sledujte přibývající záznamy.",
+    "Ve Windows 11 klikněte na soubory pravým tlačítkem a vyberte „{explorer}“. Účet nepotřebujete. Náhled a export Markdownu vyžadují Microsoft Edge WebView2 Runtime."
+  ],
+  "features": {
+    "save": "Zachovat kódování a konce řádků",
+    "encoding": "Přejít na nepodporovaný znak",
+    "markdown": "Zobrazit Markdown a Mermaid a exportovat do HTML či PDF",
+    "search": "Hledat a nahrazovat regulárními výrazy v otevřených souborech",
+    "views": "Porovnat verze nebo rozdělit zobrazení",
+    "inspect": "Prozkoumat znaky Unicode a sledovat protokoly"
+  },
+  "keywords": [
+    "textový editor",
+    "regulární výrazy",
+    "prohlížeč logů",
+    "porovnání souborů",
+    "kódování",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "Markdown s živým náhledem",
+    "encoding": "Znaky mimo zvolené kódování",
+    "compare": "Přidané a odebrané řádky",
+    "regex": "Shody před nahrazením",
+    "split": "Dvě části souboru JSON",
+    "dark": "Náhled v tmavém režimu"
+  },
+  "web": {
+    "slogan": "Na každém znaku záleží.",
+    "free": "Zdarma pro Windows 10 a 11",
+    "store": "Získat z obchodu Microsoft Store",
+    "enlarge": "Zvětšit",
+    "whatsNew": "Novinky ve verzi {version}",
+    "features": "Funkce",
+    "privacy": "Soukromí",
+    "contact": "Kontakt",
+    "source": "Zdrojový kód",
+    "explore": "Prohlédněte si editor"
+  }
+}

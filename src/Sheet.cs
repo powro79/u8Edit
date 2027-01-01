@@ -1,3 +1,4 @@
+using EditorIntegration;
 using System;
 using System.IO;
 using System.Linq;
@@ -39,6 +40,7 @@ namespace U8Edit
         public IEnumerable<TextEditor> Panes => panes;
 
         public string Path, Untitled;
+        internal int UntitledNumber;
         public TextFormat Format = TextFormat.Utf8;
         public DiskFile Disk;
         public Endings Eols;
@@ -138,10 +140,10 @@ namespace U8Edit
             var close = new Button
             {
                 Style = (Style)host.FindResource("PaneClose"),
-                Focusable = false,
-                ToolTip = "Close tab"
+                Focusable = false
             };
-            System.Windows.Automation.AutomationProperties.SetName(close, "Close tab");
+            close.SetResourceReference(FrameworkElement.ToolTipProperty, "Tabs.Close");
+            close.SetResourceReference(System.Windows.Automation.AutomationProperties.NameProperty, "Tabs.Close");
             close.Click += (s, e) =>
             {
                 e.Handled = true;
@@ -278,9 +280,10 @@ namespace U8Edit
 
         public void Caption()
         {
+            tabName.FlowDirection = Path == null && Ui.Language.RightToLeft ? FlowDirection.RightToLeft : FlowDirection.LeftToRight;
             tabName.Text = Name;
             modifiedDot.Visibility = Dirty ? Visibility.Visible : Visibility.Hidden;
-            System.Windows.Automation.AutomationProperties.SetName(Tab, Dirty ? Name + ", modified" : Name);
+            System.Windows.Automation.AutomationProperties.SetName(Tab, Dirty ? Ui.Text.Format("Status.Dirty", Ui.Technical(Name)) : Name);
             Tab.ToolTip = Path ?? Name;
         }
 
@@ -449,7 +452,7 @@ namespace U8Edit
         public void Writable()
         {
             if (ReadOnly || Busy)
-                throw new InvalidOperationException("This document is read-only or busy.");
+                throw new InvalidOperationException(Ui.Text["File.Busy"]);
         }
 
         public void Dispose()

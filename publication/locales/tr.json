@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Kodlamayı ve satır sonlarını koruyun. Uyumsuz karakterleri bulun, yazarken Markdown önizlemesini görün.",
+  "description": [
+    "Türkçe karakterler doğru kaydedilecek mi? u8Edit, seçilen kodlamanın desteklemediği karakterleri bulur. Raporda satır ve sütun numaralarını, kod noktasını ve varsa Unicode adını görebilirsiniz.",
+    "Markdown ve Mermaid diyagramlarını metnin yanında görün. Sürümleri karşılaştırın, klasörde düzenli ifadeyle arayın veya bir günlüğü izleyin.",
+    "Windows 11’de dosyalara sağ tıklayıp “{explorer}” seçeneğini kullanın. Hesap gerekmez. Markdown önizleme ve dışa aktarma için Microsoft Edge WebView2 Runtime gerekir."
+  ],
+  "features": {
+    "save": "Kodlamayı ve satır sonlarını koruyun",
+    "encoding": "Uyumsuz karaktere gidin",
+    "markdown": "Markdown ve Mermaid önizlemesini HTML veya PDF olarak dışa aktarın",
+    "search": "Açık dosyalarda düzenli ifadelerle bulun ve değiştirin",
+    "views": "Sürümleri karşılaştırın veya görünümü bölün",
+    "inspect": "Unicode karakterlerini inceleyin ve günlükleri izleyin"
+  },
+  "keywords": [
+    "metin düzenleyici",
+    "düzenli ifade",
+    "günlük izleme",
+    "dosya karşılaştırma",
+    "karakter kodlaması",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "Metinle yan yana Markdown önizlemesi",
+    "encoding": "Uyumsuz karakterler",
+    "compare": "Eklenen ve silinen satırlar",
+    "regex": "Değiştirme öncesi eşleşmeler",
+    "split": "JSON dosyasının iki bölümü",
+    "dark": "Koyu temada önizleme"
+  },
+  "web": {
+    "slogan": "Her karakter önemli.",
+    "free": "Windows 10 ve 11 için ücretsiz",
+    "store": "Microsoft Store’dan edinin",
+    "enlarge": "Büyüt",
+    "whatsNew": "{version} sürümündeki yenilikler",
+    "features": "Özellikler",
+    "privacy": "Gizlilik",
+    "contact": "İletişim",
+    "source": "Kaynak kodu",
+    "explore": "Düzenleyiciyi keşfedin"
+  }
+}

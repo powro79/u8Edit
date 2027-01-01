@@ -1,0 +1,9 @@
+{
+  "1.0.0": "Karty, rozdelené zobrazenie, regulárne výrazy a offline export Markdownu a diagramov Mermaid.",
+  "1.1.0": "Pastelové motívy, kompaktný stavový riadok a zladená ukážka.",
+  "1.2.0": "Súbory z Prieskumníka a príkazového riadka sa otvoria v spustenom editore.",
+  "1.3.0": "Rýchle hľadanie, údaje Unicode, porovnanie kariet, 24 paliet a voliteľný príkaz v Prieskumníkovi.",
+  "1.4.0": "Výber priečinka vo Windowse, číslo verzie a nastavenia v profile.",
+  "1.5.0": "Kontrola kódovania s prechodom na znak. Opravené rozpoznávanie BOM v denníkoch a medzery v XML.",
+  "1.6.0": "Karty v jednom riadku premiestňujte potiahnutím a posúvajte kolieskom alebo šípkami. Ukážte na názov v zozname a zobrazí sa cesta. Opravený prevod tabulátorov a medzier uprostred riadka."
+}

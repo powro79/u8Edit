@@ -1,0 +1,8 @@
+{
+  "processing": "Abas Windows sistēmai paredzētās u8Edit versijas darbojas bez konta, reklāmām un iebūvētas analītikas. Izdevējam netiek sūtīti dokumenti, iestatījumi vai nesenie ceļi. u8Edit lasa atvērtos dokumentus, failus pārlūkotajās vai pārmeklētajās mapēs un vietējos attēlus. Salīdzināšana, pārveide un šifrēšana notiek datorā.",
+  "files": "{explorer} nodod ceļus lokāli. Blakus mērķa failam var izveidoties pagaidu fails. Ir spēkā servera vai sinhronizācijas iestatījumi. Drukāšanu pārvalda Windows. Lietotnes, vēsture un sinhronizācija var piekļūt starpliktuvei.",
+  "preview": "WebView2 izmanto privātu pagaidu profilu, kuru redaktors mēģina dzēst, kad atveidotājs beidz darbu. Priekšskatījums bloķē ārējos resursus. Eksports var ietvert vietējos attēlus. Šifrēšana nedzēš kopijas atsaukšanas vēsturē, starpliktuvē vai dublējumos.",
+  "preferences": "Windows atļaujas aizsargā lasāmu XML failu ar valodu, fontu, motīvu, tabulācijas platumu un līdz 20 ceļiem, kuros var būt lietotājvārds. Pārnēsājamā versija var importēt vecos iestatījumus blakus izpildfailam.",
+  "control": "Store versija var vienreiz importēt pārnēsājamās versijas iestatījumus un ceļus. Pēc tam katra versija saglabā savu kopiju. Lai notīrītu sarakstu, izvēlieties {recent} → {clear}. Lai atiestatītu iestatījumus, aizveriet redaktoru un dzēsiet attiecīgās versijas iestatījumu failu. Dokumenti netiek skarti.",
+  "services": "Windows, Store un WebView2 pārvalda atjauninājumus un diagnostiku pēc Microsoft iestatījumiem. {about} saites atver pārlūku vai pastu. Adresāts {contact} saņem jūsu adresi un ziņu. Nesūtiet sensitīvus datus."
+}

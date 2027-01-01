@@ -1,0 +1,943 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="About.Description" xml:space="preserve">
+    <value>Kihariri cha maandishi cha Windows</value>
+  </data>
+  <data name="About.Notices" xml:space="preserve">
+    <value>Notisi za leseni</value>
+  </data>
+  <data name="Character.Bytes" xml:space="preserve">
+    <value>Baiti baada ya usimbaji</value>
+  </data>
+  <data name="Character.End" xml:space="preserve">
+    <value>Mwisho wa hati</value>
+  </data>
+  <data name="Character.Inspect" xml:space="preserve">
+    <value>Kagua kibambo</value>
+  </data>
+  <data name="Character.NoName" xml:space="preserve">
+    <value>Haina jina lililotolewa</value>
+  </data>
+  <data name="Character.Surrogate" xml:space="preserve">
+    <value>Msimbo mbadala usio na jozi</value>
+  </data>
+  <data name="Character.Unsupported" xml:space="preserve">
+    <value>Haiwezekani kuwakilisha kibambo hiki</value>
+  </data>
+  <data name="Common.About" xml:space="preserve">
+    <value>Kuhusu {0}</value>
+  </data>
+  <data name="Common.Apply" xml:space="preserve">
+    <value>Tekeleza</value>
+  </data>
+  <data name="Common.Browse" xml:space="preserve">
+    <value>Vinjari…</value>
+  </data>
+  <data name="Common.Cancel" xml:space="preserve">
+    <value>Ghairi</value>
+  </data>
+  <data name="Common.Close" xml:space="preserve">
+    <value>Funga</value>
+  </data>
+  <data name="Common.Email" xml:space="preserve">
+    <value>Barua pepe</value>
+  </data>
+  <data name="Common.Folder" xml:space="preserve">
+    <value>Folda</value>
+  </data>
+  <data name="Common.GoTo" xml:space="preserve">
+    <value>Nenda kwa</value>
+  </data>
+  <data name="Common.License" xml:space="preserve">
+    <value>Imetolewa chini ya Leseni ya MIT.</value>
+  </data>
+  <data name="Common.Next" xml:space="preserve">
+    <value>Inayofuata</value>
+  </data>
+  <data name="Common.None" xml:space="preserve">
+    <value>Hakuna</value>
+  </data>
+  <data name="Common.Ok" xml:space="preserve">
+    <value>Sawa</value>
+  </data>
+  <data name="Common.Previous" xml:space="preserve">
+    <value>Iliyotangulia</value>
+  </data>
+  <data name="Common.Text" xml:space="preserve">
+    <value>Maandishi</value>
+  </data>
+  <data name="Common.Website" xml:space="preserve">
+    <value>Tovuti</value>
+  </data>
+  <data name="Compare.Added" xml:space="preserve">
+    <value>Zilizoongezwa (kijani)</value>
+  </data>
+  <data name="Compare.Choose" xml:space="preserve">
+    <value>Chagua faili kwenye diski</value>
+  </data>
+  <data name="Compare.Disk" xml:space="preserve">
+    <value>{0} (diski)</value>
+  </data>
+  <data name="Compare.Left" xml:space="preserve">
+    <value>Kushoto · kichupo cha sasa</value>
+  </data>
+  <data name="Compare.Removed" xml:space="preserve">
+    <value>Zilizoondolewa (nyekundu)</value>
+  </data>
+  <data name="Compare.Right" xml:space="preserve">
+    <value>Kulia · kichupo wazi au faili kwenye diski</value>
+  </data>
+  <data name="Compare.Run" xml:space="preserve">
+    <value>Linganisha</value>
+  </data>
+  <data name="Compare.Tab" xml:space="preserve">
+    <value>{0} (kichupo wazi)</value>
+  </data>
+  <data name="Compare.Title" xml:space="preserve">
+    <value>Linganisha faili</value>
+  </data>
+  <data name="Crypto.Algorithm" xml:space="preserve">
+    <value>Algoriti</value>
+  </data>
+  <data name="Crypto.Associated" xml:space="preserve">
+    <value>Data inayohusiana (hex, si lazima)</value>
+  </data>
+  <data name="Crypto.Authenticated" xml:space="preserve">
+    <value>Usimbaji fiche wenye uthibitishaji. Nonce inayozalishwa ina biti 96. Tumia nonce mpya kila unaposimba data fiche kwa ufunguo uleule.</value>
+  </data>
+  <data name="Crypto.Authentication" xml:space="preserve">
+    <value>Uthibitishaji umeshindikana. Kagua ufunguo, nonce, lebo na maandishi yaliyosimbwa fiche.</value>
+  </data>
+  <data name="Crypto.Cbc" xml:space="preserve">
+    <value>CBC haina uthibitishaji. Haiwezi kutambua kwa uhakika kama data imechezewa au ufunguo si sahihi.</value>
+  </data>
+  <data name="Crypto.Complete" xml:space="preserve">
+    <value>Usimbaji fiche umekamilika. Hifadhi vigezo kabla ya kuchagua “Tekeleza”. Nakala haijumuishi ufunguo wala nenosiri.</value>
+  </data>
+  <data name="Crypto.Copy" xml:space="preserve">
+    <value>Nakili vigezo</value>
+  </data>
+  <data name="Crypto.Decrypt" xml:space="preserve">
+    <value>Fumbua</value>
+  </data>
+  <data name="Crypto.DecryptText" xml:space="preserve">
+    <value>Fumbua maandishi</value>
+  </data>
+  <data name="Crypto.Encrypt" xml:space="preserve">
+    <value>Simba fiche</value>
+  </data>
+  <data name="Crypto.EncryptText" xml:space="preserve">
+    <value>Simba maandishi fiche</value>
+  </data>
+  <data name="Crypto.Error" xml:space="preserve">
+    <value>Hatua imeshindikana. Kagua ufunguo, maandishi yaliyosimbwa fiche na vigezo.</value>
+  </data>
+  <data name="Crypto.Failure" xml:space="preserve">
+    <value>Hatua ya usimbaji fiche imeshindikana. Kagua uimara wa ufunguo, IV, urefu na ujazo.</value>
+  </data>
+  <data name="Crypto.GcmLength" xml:space="preserve">
+    <value>Lebo ya GCM lazima iwe na baiti 12–16.</value>
+  </data>
+  <data name="Crypto.Generate" xml:space="preserve">
+    <value>Sehemu tupu za salt na IV/nonce huzalisha thamani nasibu. Hifadhi vigezo hivi na lebo tofauti ya GCM kabla ya kutekeleza. Maandishi yaliyosimbwa fiche pekee ndiyo yatakayochukua nafasi ya maandishi ya awali.</value>
+  </data>
+  <data name="Crypto.Hash" xml:space="preserve">
+    <value>Hashi ya PBKDF2</value>
+  </data>
+  <data name="Crypto.Hex" xml:space="preserve">
+    <value>Heksadesimali</value>
+  </data>
+  <data name="Crypto.History" xml:space="preserve">
+    <value>Maandishi yasiyosimbwa fiche yanaweza kubaki katika historia ya kutengua, faili zilizohifadhiwa awali, nakala za akiba au historia ya ubao wa kunakili.</value>
+  </data>
+  <data name="Crypto.Input" xml:space="preserve">
+    <value>Nenosiri au ufunguo ghafi</value>
+  </data>
+  <data name="Crypto.Integer" xml:space="preserve">
+    <value>Weka idadi ya marudio kama namba kamili.</value>
+  </data>
+  <data name="Crypto.InvalidHex" xml:space="preserve">
+    <value>Thamani batili ya heksadesimali.</value>
+  </data>
+  <data name="Crypto.Iterations" xml:space="preserve">
+    <value>Marudio</value>
+  </data>
+  <data name="Crypto.IterationsRange" xml:space="preserve">
+    <value>Idadi ya marudio lazima iwe kati ya 1 na 10,000,000.</value>
+  </data>
+  <data name="Crypto.Iv" xml:space="preserve">
+    <value>Nonce ya GCM / IV ya CBC (hex)</value>
+  </data>
+  <data name="Crypto.IvLength" xml:space="preserve">
+    <value>IV lazima iwe na baiti {0}.</value>
+  </data>
+  <data name="Crypto.KeyFormat" xml:space="preserve">
+    <value>Muundo wa ufunguo ghafi</value>
+  </data>
+  <data name="Crypto.KeyLength" xml:space="preserve">
+    <value>Algoriti iliyochaguliwa inahitaji ufunguo wa baiti {0}.</value>
+  </data>
+  <data name="Crypto.KeySource" xml:space="preserve">
+    <value>Chanzo cha ufunguo</value>
+  </data>
+  <data name="Crypto.Legacy" xml:space="preserve">
+    <value>Algoriti ya zamani.</value>
+  </data>
+  <data name="Crypto.NonceLength" xml:space="preserve">
+    <value>Nonce lazima iwe na baiti 8–128.</value>
+  </data>
+  <data name="Crypto.Original" xml:space="preserve">
+    <value>Weka vigezo vya awali. Lebo ya GCM iko kando ya maandishi yaliyosimbwa fiche.</value>
+  </data>
+  <data name="Crypto.Output" xml:space="preserve">
+    <value>Muundo wa maandishi yaliyosimbwa fiche</value>
+  </data>
+  <data name="Crypto.Padding" xml:space="preserve">
+    <value>Ujazo wa CBC</value>
+  </data>
+  <data name="Crypto.Password" xml:space="preserve">
+    <value>Nenosiri (PBKDF2)</value>
+  </data>
+  <data name="Crypto.Range" xml:space="preserve">
+    <value>Chagua sehemu ya maandishi inayoendelea ili kusimba fiche au kufumbua.</value>
+  </data>
+  <data name="Crypto.RawKey" xml:space="preserve">
+    <value>Ufunguo ghafi</value>
+  </data>
+  <data name="Crypto.Salt" xml:space="preserve">
+    <value>Salt ya PBKDF2 (hex)</value>
+  </data>
+  <data name="Crypto.SaltLength" xml:space="preserve">
+    <value>Salt lazima iwe na baiti 8–1024.</value>
+  </data>
+  <data name="Crypto.Secret" xml:space="preserve">
+    <value>Weka ufunguo au nenosiri.</value>
+  </data>
+  <data name="Crypto.Tag" xml:space="preserve">
+    <value>Lebo ya uthibitishaji ya GCM (hex)</value>
+  </data>
+  <data name="Crypto.TagBits" xml:space="preserve">
+    <value>Urefu wa lebo ya GCM (biti)</value>
+  </data>
+  <data name="Crypto.TagLength" xml:space="preserve">
+    <value>Lebo ya uthibitishaji lazima iwe na baiti {0}.</value>
+  </data>
+  <data name="Crypto.TripleLength" xml:space="preserve">
+    <value>Algoriti iliyochaguliwa inahitaji ufunguo wa baiti {0} (au 16 kwa 3DES ya funguo mbili).</value>
+  </data>
+  <data name="Crypto.Unsupported" xml:space="preserve">
+    <value>Chagua algoriti inayotumika.</value>
+  </data>
+  <data name="Edit.Copy" xml:space="preserve">
+    <value>Nakili</value>
+  </data>
+  <data name="Edit.Cut" xml:space="preserve">
+    <value>Kata</value>
+  </data>
+  <data name="Edit.Indent" xml:space="preserve">
+    <value>Ongeza ujongezaji wa mistari iliyochaguliwa</value>
+  </data>
+  <data name="Edit.Paste" xml:space="preserve">
+    <value>Bandika</value>
+  </data>
+  <data name="Edit.Redo" xml:space="preserve">
+    <value>Rudia</value>
+  </data>
+  <data name="Edit.SelectAll" xml:space="preserve">
+    <value>Chagua yote</value>
+  </data>
+  <data name="Edit.Undo" xml:space="preserve">
+    <value>Tengua</value>
+  </data>
+  <data name="Edit.Unindent" xml:space="preserve">
+    <value>Punguza ujongezaji wa mistari iliyochaguliwa</value>
+  </data>
+  <data name="Embedded.Loader" xml:space="preserve">
+    <value>Imeshindikana kuthibitisha kipakiaji cha WebView2 kilichotolewa.</value>
+  </data>
+  <data name="Embedded.Missing" xml:space="preserve">
+    <value>Nyenzo iliyopachikwa haipo</value>
+  </data>
+  <data name="Encoding.Change" xml:space="preserve">
+    <value>Badili usimbaji wa herufi…</value>
+  </data>
+  <data name="Encoding.Changed" xml:space="preserve">
+    <value>Hati imebadilika. Kagua tena usimbaji wa herufi.</value>
+  </data>
+  <data name="Encoding.Check" xml:space="preserve">
+    <value>Kagua usimbaji wa kuhifadhi</value>
+  </data>
+  <data name="Encoding.Choice" xml:space="preserve">
+    <value>Jina la usimbaji au ukurasa wa misimbo wa Windows</value>
+  </data>
+  <data name="Encoding.Edit" xml:space="preserve">
+    <value>Hariri maandishi au chagua usimbaji mwingine kwenye Zana → Badili usimbaji wa herufi.</value>
+  </data>
+  <data name="Encoding.First" xml:space="preserve">
+    <value>Matokeo ya kwanza yanayoonyeshwa: {0:N0}.</value>
+  </data>
+  <data name="Encoding.Go" xml:space="preserve">
+    <value>Nenda kwenye kibambo</value>
+  </data>
+  <data name="Encoding.NotSaved" xml:space="preserve">
+    <value>Faili haikuhifadhiwa.</value>
+  </data>
+  <data name="Encoding.ReloadChanged" xml:space="preserve">
+    <value>Maandishi yalibadilika wakati wa kupakia upya.</value>
+  </data>
+  <data name="Encoding.Reopen" xml:space="preserve">
+    <value>Fungua tena kwa usimbaji</value>
+  </data>
+  <data name="Encoding.Save" xml:space="preserve">
+    <value>Badili usimbaji wa kuhifadhi</value>
+  </data>
+  <data name="Encoding.Still" xml:space="preserve">
+    <value>Usimbaji wa kuhifadhi bado ni {0}.</value>
+  </data>
+  <data name="Encoding.Supported" xml:space="preserve">
+    <value>{0} inaweza kusimba kila kibambo katika hati hii.</value>
+  </data>
+  <data name="Encoding.Unsupported" xml:space="preserve">
+    <value>Vibambo ambavyo {0} haiwezi kuwakilisha: {1:N0}</value>
+  </data>
+  <data name="Encoding.UnsupportedLabel" xml:space="preserve">
+    <value>Vibambo visivyoweza kuwakilishwa</value>
+  </data>
+  <data name="Ending.Change" xml:space="preserve">
+    <value>Badili miisho ya mistari</value>
+  </data>
+  <data name="Ending.Mixed" xml:space="preserve">
+    <value>Mchanganyiko</value>
+  </data>
+  <data name="Explorer.Add" xml:space="preserve">
+    <value>Ongeza au sasisha amri ya Explorer</value>
+  </data>
+  <data name="Explorer.EditWith" xml:space="preserve">
+    <value>Hariri kwa {0}</value>
+  </data>
+  <data name="Explorer.Remove" xml:space="preserve">
+    <value>Ondoa amri ya Explorer</value>
+  </data>
+  <data name="Export.Action" xml:space="preserve">
+    <value>Hamisha kama {0}…</value>
+  </data>
+  <data name="Export.Files" xml:space="preserve">
+    <value>Faili za {0}</value>
+  </data>
+  <data name="File.All" xml:space="preserve">
+    <value>Faili zote</value>
+  </data>
+  <data name="File.Busy" xml:space="preserve">
+    <value>Hati hii ni ya kusoma tu au inatumika.</value>
+  </data>
+  <data name="File.ChangedTail" xml:space="preserve">
+    <value>Hati imebadilika. Washa tena hali ya ufuatiliaji.</value>
+  </data>
+  <data name="File.ClearHistory" xml:space="preserve">
+    <value>Futa historia</value>
+  </data>
+  <data name="File.Destination" xml:space="preserve">
+    <value>Lengwa limebadilika. Chagua lingine au pakia faili upya.</value>
+  </data>
+  <data name="File.Directory" xml:space="preserve">
+    <value>Fungua folda iliyo na faili</value>
+  </data>
+  <data name="File.Discard" xml:space="preserve">
+    <value>Mabadiliko ambayo hayajahifadhiwa yatapotea.</value>
+  </data>
+  <data name="File.Duplicate" xml:space="preserve">
+    <value>Faili hiyo tayari imefunguliwa katika kichupo kingine.</value>
+  </data>
+  <data name="File.Exit" xml:space="preserve">
+    <value>Ondoka</value>
+  </data>
+  <data name="File.Explorer" xml:space="preserve">
+    <value>Muunganisho na Explorer</value>
+  </data>
+  <data name="File.External" xml:space="preserve">
+    <value>Badiliko la nje</value>
+  </data>
+  <data name="File.Folder" xml:space="preserve">
+    <value>Fungua folda…</value>
+  </data>
+  <data name="File.Max" xml:space="preserve">
+    <value>Maandishi ya faili hii yanazidi ukubwa ambao kihariri kinaweza kushughulikia.</value>
+  </data>
+  <data name="File.Monitor" xml:space="preserve">
+    <value>Ufuatiliaji wa faili</value>
+  </data>
+  <data name="File.New" xml:space="preserve">
+    <value>Mpya</value>
+  </data>
+  <data name="File.NotOpen" xml:space="preserve">
+    <value>Chagua lengwa tofauti na hati zilizo wazi.</value>
+  </data>
+  <data name="File.Open" xml:space="preserve">
+    <value>Fungua…</value>
+  </data>
+  <data name="File.Overwrite" xml:space="preserve">
+    <value>Faili kwenye diski imebadilika. Iandikwe upya kwa maudhui ya kihariri?</value>
+  </data>
+  <data name="File.Path" xml:space="preserve">
+    <value>Nakili njia ya faili</value>
+  </data>
+  <data name="File.ReadOnly" xml:space="preserve">
+    <value>Chagua lengwa lingine la faili hii ya kusoma tu.</value>
+  </data>
+  <data name="File.Recent" xml:space="preserve">
+    <value>Faili za hivi karibuni</value>
+  </data>
+  <data name="File.RecentError" xml:space="preserve">
+    <value>Faili iko wazi lakini orodha ya faili za hivi karibuni haikuweza kuhifadhiwa.</value>
+  </data>
+  <data name="File.Recreate" xml:space="preserve">
+    <value>Faili iliondolewa. Iundwe tena?</value>
+  </data>
+  <data name="File.Reload" xml:space="preserve">
+    <value>{0} imebadilika kwenye diski. Ipakiwe upya?</value>
+  </data>
+  <data name="File.Removed" xml:space="preserve">
+    <value>{0} iliondolewa. Maandishi yake bado yako wazi.</value>
+  </data>
+  <data name="File.Save" xml:space="preserve">
+    <value>Hifadhi</value>
+  </data>
+  <data name="File.SaveAs" xml:space="preserve">
+    <value>Hifadhi kama…</value>
+  </data>
+  <data name="File.SaveBeforeTail" xml:space="preserve">
+    <value>Hifadhi au fungua faili kabla ya kuwasha ufuatiliaji.</value>
+  </data>
+  <data name="File.SaveChanges" xml:space="preserve">
+    <value>Uhifadhi mabadiliko ya {0}?</value>
+  </data>
+  <data name="File.SaveFirst" xml:space="preserve">
+    <value>Hifadhi hati hii kwanza.</value>
+  </data>
+  <data name="File.Tail" xml:space="preserve">
+    <value>Hali ya ufuatiliaji</value>
+  </data>
+  <data name="File.Untitled" xml:space="preserve">
+    <value>Bila jina {0}</value>
+  </data>
+  <data name="File.Window" xml:space="preserve">
+    <value>Dirisha jipya</value>
+  </data>
+  <data name="Language.Menu" xml:space="preserve">
+    <value>Lugha</value>
+  </data>
+  <data name="Language.System" xml:space="preserve">
+    <value>Tumia lugha ya Windows</value>
+  </data>
+  <data name="Markdown.Copy" xml:space="preserve">
+    <value>Nakili maandishi yenye umbizo kama yanavyoonekana</value>
+  </data>
+  <data name="Markdown.Empty" xml:space="preserve">
+    <value>Hakuna vichwa vya Markdown.</value>
+  </data>
+  <data name="Markdown.Heading" xml:space="preserve">
+    <value>Kichwa</value>
+  </data>
+  <data name="Markdown.Headings" xml:space="preserve">
+    <value>Vichwa vya Markdown</value>
+  </data>
+  <data name="Markdown.Preview" xml:space="preserve">
+    <value>Hakikisho la Markdown</value>
+  </data>
+  <data name="Markdown.Titles" xml:space="preserve">
+    <value>Vichwa</value>
+  </data>
+  <data name="Menu.Edit" xml:space="preserve">
+    <value>Hariri</value>
+  </data>
+  <data name="Menu.File" xml:space="preserve">
+    <value>Faili</value>
+  </data>
+  <data name="Menu.Help" xml:space="preserve">
+    <value>Usaidizi</value>
+  </data>
+  <data name="Menu.Search" xml:space="preserve">
+    <value>Tafuta</value>
+  </data>
+  <data name="Menu.Tools" xml:space="preserve">
+    <value>Zana</value>
+  </data>
+  <data name="Menu.View" xml:space="preserve">
+    <value>Mwonekano</value>
+  </data>
+  <data name="Open.InvalidRequest" xml:space="preserve">
+    <value>Ombi la kufungua si sahihi.</value>
+  </data>
+  <data name="Open.RequestRejected" xml:space="preserve">
+    <value>Kihariri kinachotumika hakikukubali ombi la kufungua.</value>
+  </data>
+  <data name="Preview.Changed" xml:space="preserve">
+    <value>Maandishi yalibadilika wakati wa kuandaa mwonekano. Hamisha tena.</value>
+  </data>
+  <data name="Preview.Close" xml:space="preserve">
+    <value>Funga hakikisho</value>
+  </data>
+  <data name="Preview.Diagram" xml:space="preserve">
+    <value>Mchoro wa Mermaid</value>
+  </data>
+  <data name="Preview.Disabled" xml:space="preserve">
+    <value>Usanidi wa mchoro na vitendo vya maingiliano vimezimwa.</value>
+  </data>
+  <data name="Preview.Invalid" xml:space="preserve">
+    <value>Muundo wa msimbo wa mchoro si sahihi.</value>
+  </data>
+  <data name="Preview.Load" xml:space="preserve">
+    <value>Inapakia hakikisho…</value>
+  </data>
+  <data name="Preview.MermaidLoad" xml:space="preserve">
+    <value>Imeshindikana kupakia maktaba ya Mermaid iliyojumuishwa.</value>
+  </data>
+  <data name="Preview.Pdf" xml:space="preserve">
+    <value>Imeshindikana kuhamisha kama PDF.</value>
+  </data>
+  <data name="Preview.Rendering" xml:space="preserve">
+    <value>Inaandaa mwonekano…</value>
+  </data>
+  <data name="Preview.Stopped" xml:space="preserve">
+    <value>Kionyeshi cha Markdown kimesimama. Fungua hakikisho tena.</value>
+  </data>
+  <data name="Preview.Timeout" xml:space="preserve">
+    <value>Muda wa kusubiri kionyeshi cha Markdown umekwisha. Funga na ufungue tena hakikisho.</value>
+  </data>
+  <data name="Preview.Unavailable" xml:space="preserve">
+    <value>Hakikisho halipatikani</value>
+  </data>
+  <data name="Print.Action" xml:space="preserve">
+    <value>Chapisha…</value>
+  </data>
+  <data name="Print.Preview" xml:space="preserve">
+    <value>Hakikisho la uchapishaji</value>
+  </data>
+  <data name="Search.Advanced" xml:space="preserve">
+    <value>Utafutaji wa kina…</value>
+  </data>
+  <data name="Search.All" xml:space="preserve">
+    <value>Badilisha yote</value>
+  </data>
+  <data name="Search.Case" xml:space="preserve">
+    <value>Tofautisha herufi kubwa na ndogo</value>
+  </data>
+  <data name="Search.Changed" xml:space="preserve">
+    <value>Hati imebadilika. Rudia utafutaji.</value>
+  </data>
+  <data name="Search.Confirm" xml:space="preserve">
+    <value>Ubadilishe matokeo yote? Matokeo: {0:N0} · Hati: {1:N0}</value>
+  </data>
+  <data name="Search.Count" xml:space="preserve">
+    <value>Hesabu</value>
+  </data>
+  <data name="Search.Current" xml:space="preserve">
+    <value>Hati ya sasa</value>
+  </data>
+  <data name="Search.Empty" xml:space="preserve">
+    <value>Hakuna matokeo</value>
+  </data>
+  <data name="Search.Find" xml:space="preserve">
+    <value>Tafuta</value>
+  </data>
+  <data name="Search.FindAll" xml:space="preserve">
+    <value>Tafuta yote</value>
+  </data>
+  <data name="Search.Folder" xml:space="preserve">
+    <value>Chagua folda iliyopo.</value>
+  </data>
+  <data name="Search.GoTo" xml:space="preserve">
+    <value>Nenda kwenye mstari na safu wima…</value>
+  </data>
+  <data name="Search.InFolder" xml:space="preserve">
+    <value>Tafuta katika folda…</value>
+  </data>
+  <data name="Search.InvalidPosition" xml:space="preserve">
+    <value>Weka mstari na safu wima ndani ya hati hii.</value>
+  </data>
+  <data name="Search.Limit" xml:space="preserve">
+    <value>Ni matokeo {0:N0} ya kwanza pekee yanayoonyeshwa.</value>
+  </data>
+  <data name="Search.LineColumn" xml:space="preserve">
+    <value>Mstari, safu wima</value>
+  </data>
+  <data name="Search.Matches.one" xml:space="preserve">
+    <value>Tokeo {0:N0}</value>
+  </data>
+  <data name="Search.Matches.other" xml:space="preserve">
+    <value>Matokeo {0:N0}</value>
+  </data>
+  <data name="Search.Next" xml:space="preserve">
+    <value>Tafuta linalofuata</value>
+  </data>
+  <data name="Search.Open" xml:space="preserve">
+    <value>Hati zote zilizo wazi</value>
+  </data>
+  <data name="Search.Previous" xml:space="preserve">
+    <value>Tafuta lililotangulia</value>
+  </data>
+  <data name="Search.ReadOnly" xml:space="preserve">
+    <value>Utafutaji katika folda ni wa kusoma tu. Fungua faili ili kubadilisha matokeo.</value>
+  </data>
+  <data name="Search.Regex" xml:space="preserve">
+    <value>Usemi wa kawaida (regex)</value>
+  </data>
+  <data name="Search.Replace" xml:space="preserve">
+    <value>Badilisha</value>
+  </data>
+  <data name="Search.Replaced.one" xml:space="preserve">
+    <value>Tokeo {0:N0} limebadilishwa</value>
+  </data>
+  <data name="Search.Replaced.other" xml:space="preserve">
+    <value>Matokeo {0:N0} yamebadilishwa</value>
+  </data>
+  <data name="Search.Required" xml:space="preserve">
+    <value>Weka maandishi ya kutafuta.</value>
+  </data>
+  <data name="Search.Result" xml:space="preserve">
+    <value>Tokeo hili limebadilika. Tafuta tena.</value>
+  </data>
+  <data name="Search.Scope" xml:space="preserve">
+    <value>Tafuta katika</value>
+  </data>
+  <data name="Search.Searching" xml:space="preserve">
+    <value>Inatafuta…</value>
+  </data>
+  <data name="Search.Select" xml:space="preserve">
+    <value>Chagua maandishi kabla ya kufungua Tafuta ili kutumia upeo huu.</value>
+  </data>
+  <data name="Search.Selected" xml:space="preserve">
+    <value>Tafuta sehemu zote zenye maandishi yaliyochaguliwa</value>
+  </data>
+  <data name="Search.Selection" xml:space="preserve">
+    <value>Sehemu iliyochaguliwa</value>
+  </data>
+  <data name="Search.Skipped" xml:space="preserve">
+    <value>Vipengee vilivyorukwa: {0:N0}</value>
+  </data>
+  <data name="Search.Text" xml:space="preserve">
+    <value>Tafuta maandishi</value>
+  </data>
+  <data name="Search.Title" xml:space="preserve">
+    <value>Tafuta na ubadilishe</value>
+  </data>
+  <data name="Search.With" xml:space="preserve">
+    <value>Badilisha kwa</value>
+  </data>
+  <data name="Search.Word" xml:space="preserve">
+    <value>Neno zima</value>
+  </data>
+  <data name="Search.Wrapped" xml:space="preserve">
+    <value>Utafutaji umeendelea kutoka upande mwingine</value>
+  </data>
+  <data name="Settings.Busy" xml:space="preserve">
+    <value>Faili ya mipangilio inatumika.</value>
+  </data>
+  <data name="Settings.Font" xml:space="preserve">
+    <value>Familia ya fonti</value>
+  </data>
+  <data name="Settings.Invalid" xml:space="preserve">
+    <value>Chagua fonti, ukubwa wa pointi 6–72 na upana wa tabo wa 1–16.</value>
+  </data>
+  <data name="Settings.Size" xml:space="preserve">
+    <value>Ukubwa wa fonti (pointi)</value>
+  </data>
+  <data name="Settings.Tab" xml:space="preserve">
+    <value>Upana wa tabo</value>
+  </data>
+  <data name="Settings.Theme" xml:space="preserve">
+    <value>Mandhari</value>
+  </data>
+  <data name="Settings.Title" xml:space="preserve">
+    <value>Mipangilio</value>
+  </data>
+  <data name="Spell.Available" xml:space="preserve">
+    <value>Ukaguzi wa tahajia unapatikana kwa maandishi ya kawaida na Markdown.</value>
+  </data>
+  <data name="Spell.Install" xml:space="preserve">
+    <value>Sakinisha kamusi ya tahajia ya Windows ya lugha yako au Kiingereza (Marekani).</value>
+  </data>
+  <data name="Stats.Bytes" xml:space="preserve">
+    <value>Baiti</value>
+  </data>
+  <data name="Stats.Characters" xml:space="preserve">
+    <value>Vibambo</value>
+  </data>
+  <data name="Stats.Document" xml:space="preserve">
+    <value>Takwimu za hati</value>
+  </data>
+  <data name="Stats.Title" xml:space="preserve">
+    <value>Takwimu</value>
+  </data>
+  <data name="Stats.Words" xml:space="preserve">
+    <value>Maneno</value>
+  </data>
+  <data name="Status.Dirty" xml:space="preserve">
+    <value>{0}, imebadilishwa</value>
+  </data>
+  <data name="Status.Modified" xml:space="preserve">
+    <value>Imebadilishwa</value>
+  </data>
+  <data name="Status.Position" xml:space="preserve">
+    <value>Mstari {0}, safu {1}</value>
+  </data>
+  <data name="Status.ReadOnly" xml:space="preserve">
+    <value>Soma tu</value>
+  </data>
+  <data name="Status.Saved" xml:space="preserve">
+    <value>Imehifadhiwa</value>
+  </data>
+  <data name="Status.Selected" xml:space="preserve">
+    <value>Vilivyochaguliwa: {0:N0}</value>
+  </data>
+  <data name="Status.Tail" xml:space="preserve">
+    <value>Fuatilia</value>
+  </data>
+  <data name="Tabs.All" xml:space="preserve">
+    <value>Faili zote zilizo wazi</value>
+  </data>
+  <data name="Tabs.Close" xml:space="preserve">
+    <value>Funga kichupo</value>
+  </data>
+  <data name="Tabs.CloseAll" xml:space="preserve">
+    <value>Funga vichupo vyote</value>
+  </data>
+  <data name="Tabs.Left" xml:space="preserve">
+    <value>Sogeza vichupo kushoto</value>
+  </data>
+  <data name="Tabs.New" xml:space="preserve">
+    <value>Faili mpya</value>
+  </data>
+  <data name="Tabs.Others" xml:space="preserve">
+    <value>Funga vichupo vingine</value>
+  </data>
+  <data name="Tabs.Right" xml:space="preserve">
+    <value>Sogeza vichupo kulia</value>
+  </data>
+  <data name="Theme.Air" xml:space="preserve">
+    <value>Hewa</value>
+  </data>
+  <data name="Theme.Autumn" xml:space="preserve">
+    <value>Vuli</value>
+  </data>
+  <data name="Theme.BlackWhite" xml:space="preserve">
+    <value>Nyeusi na nyeupe</value>
+  </data>
+  <data name="Theme.Christmas" xml:space="preserve">
+    <value>Krismasi</value>
+  </data>
+  <data name="Theme.City" xml:space="preserve">
+    <value>Jiji</value>
+  </data>
+  <data name="Theme.Classic" xml:space="preserve">
+    <value>Asili</value>
+  </data>
+  <data name="Theme.Countryside" xml:space="preserve">
+    <value>Mashambani</value>
+  </data>
+  <data name="Theme.DOSBlue" xml:space="preserve">
+    <value>Bluu ya DOS</value>
+  </data>
+  <data name="Theme.Dark" xml:space="preserve">
+    <value>Nyeusi</value>
+  </data>
+  <data name="Theme.Desert" xml:space="preserve">
+    <value>Jangwa</value>
+  </data>
+  <data name="Theme.Earth" xml:space="preserve">
+    <value>Ardhi</value>
+  </data>
+  <data name="Theme.Easter" xml:space="preserve">
+    <value>Pasaka</value>
+  </data>
+  <data name="Theme.Elements" xml:space="preserve">
+    <value>Vipengele</value>
+  </data>
+  <data name="Theme.Fire" xml:space="preserve">
+    <value>Moto</value>
+  </data>
+  <data name="Theme.Forest" xml:space="preserve">
+    <value>Msitu</value>
+  </data>
+  <data name="Theme.GreenPhosphor" xml:space="preserve">
+    <value>Fosforasi ya kijani</value>
+  </data>
+  <data name="Theme.Halloween" xml:space="preserve">
+    <value>Halloween</value>
+  </data>
+  <data name="Theme.Holidays" xml:space="preserve">
+    <value>Sikukuu</value>
+  </data>
+  <data name="Theme.Light" xml:space="preserve">
+    <value>Angavu</value>
+  </data>
+  <data name="Theme.Midnight" xml:space="preserve">
+    <value>Usiku wa manane</value>
+  </data>
+  <data name="Theme.Mountain" xml:space="preserve">
+    <value>Mlima</value>
+  </data>
+  <data name="Theme.NewYear" xml:space="preserve">
+    <value>Mwaka mpya</value>
+  </data>
+  <data name="Theme.Places" xml:space="preserve">
+    <value>Maeneo</value>
+  </data>
+  <data name="Theme.SaintValentine" xml:space="preserve">
+    <value>Siku ya Wapendanao</value>
+  </data>
+  <data name="Theme.Sea" xml:space="preserve">
+    <value>Bahari</value>
+  </data>
+  <data name="Theme.Seasons" xml:space="preserve">
+    <value>Misimu</value>
+  </data>
+  <data name="Theme.Sepia" xml:space="preserve">
+    <value>Kahawia ya zamani</value>
+  </data>
+  <data name="Theme.Spring" xml:space="preserve">
+    <value>Masika</value>
+  </data>
+  <data name="Theme.Summer" xml:space="preserve">
+    <value>Kiangazi</value>
+  </data>
+  <data name="Theme.Title" xml:space="preserve">
+    <value>Mandhari ya rangi</value>
+  </data>
+  <data name="Theme.Water" xml:space="preserve">
+    <value>Maji</value>
+  </data>
+  <data name="Theme.Winter" xml:space="preserve">
+    <value>Baridi</value>
+  </data>
+  <data name="Transform.Addprefix" xml:space="preserve">
+    <value>Ongeza kiambishi awali</value>
+  </data>
+  <data name="Transform.Addsuffix" xml:space="preserve">
+    <value>Ongeza kiambishi tamati</value>
+  </data>
+  <data name="Transform.Base64decode" xml:space="preserve">
+    <value>Simbua Base64</value>
+  </data>
+  <data name="Transform.Base64encode" xml:space="preserve">
+    <value>Simba kwa Base64</value>
+  </data>
+  <data name="Transform.Changed" xml:space="preserve">
+    <value>Hati imebadilika. Rudia ubadilishaji.</value>
+  </data>
+  <data name="Transform.Depth" xml:space="preserve">
+    <value>JSON ina zaidi ya viwango 512 vilivyopachikwa.</value>
+  </data>
+  <data name="Transform.Encode" xml:space="preserve">
+    <value>Kusimba na kusimbua</value>
+  </data>
+  <data name="Transform.Escape" xml:space="preserve">
+    <value>Mfuatano wa asilimia si sahihi.</value>
+  </data>
+  <data name="Transform.EscapeJSONstring" xml:space="preserve">
+    <value>Weka alama za kutorosha katika mfuatano wa JSON</value>
+  </data>
+  <data name="Transform.FormatJSON" xml:space="preserve">
+    <value>Panga umbizo la JSON</value>
+  </data>
+  <data name="Transform.FormatXML" xml:space="preserve">
+    <value>Panga umbizo la XML</value>
+  </data>
+  <data name="Transform.Invalid" xml:space="preserve">
+    <value>JSON si sahihi kwenye kibambo cha {0}.</value>
+  </data>
+  <data name="Transform.Lines" xml:space="preserve">
+    <value>Mistari</value>
+  </data>
+  <data name="Transform.Lowercase" xml:space="preserve">
+    <value>Herufi ndogo</value>
+  </data>
+  <data name="Transform.MinifyJSON" xml:space="preserve">
+    <value>Fupisha JSON</value>
+  </data>
+  <data name="Transform.MinifyXML" xml:space="preserve">
+    <value>Fupisha XML</value>
+  </data>
+  <data name="Transform.Quoted" xml:space="preserve">
+    <value>Chagua mfuatano wa JSON ulio ndani ya alama za kunukuu.</value>
+  </data>
+  <data name="Transform.Removeduplicatelines" xml:space="preserve">
+    <value>Ondoa mistari inayojirudia</value>
+  </data>
+  <data name="Transform.Removeemptylines" xml:space="preserve">
+    <value>Ondoa mistari mitupu</value>
+  </data>
+  <data name="Transform.Removeprefix" xml:space="preserve">
+    <value>Ondoa kiambishi awali</value>
+  </data>
+  <data name="Transform.Removesuffix" xml:space="preserve">
+    <value>Ondoa kiambishi tamati</value>
+  </data>
+  <data name="Transform.Sortascending" xml:space="preserve">
+    <value>Panga kwa kupanda</value>
+  </data>
+  <data name="Transform.Sortdescending" xml:space="preserve">
+    <value>Panga kwa kushuka</value>
+  </data>
+  <data name="Transform.Spacestotabs" xml:space="preserve">
+    <value>Badili nafasi kuwa tabo</value>
+  </data>
+  <data name="Transform.Structured" xml:space="preserve">
+    <value>JSON na XML</value>
+  </data>
+  <data name="Transform.Tabstospaces" xml:space="preserve">
+    <value>Badili tabo kuwa nafasi</value>
+  </data>
+  <data name="Transform.Text" xml:space="preserve">
+    <value>Maandishi na nafasi tupu</value>
+  </data>
+  <data name="Transform.Trimtrailingwhitespace" xml:space="preserve">
+    <value>Ondoa nafasi mwishoni mwa mistari</value>
+  </data>
+  <data name="Transform.URLdecode" xml:space="preserve">
+    <value>Simbua URL</value>
+  </data>
+  <data name="Transform.URLencode" xml:space="preserve">
+    <value>Simba URL</value>
+  </data>
+  <data name="Transform.UnescapeJSONstring" xml:space="preserve">
+    <value>Ondoa alama za kutorosha katika mfuatano wa JSON</value>
+  </data>
+  <data name="Transform.Uppercase" xml:space="preserve">
+    <value>Herufi kubwa</value>
+  </data>
+  <data name="View.Close" xml:space="preserve">
+    <value>Funga folda</value>
+  </data>
+  <data name="View.CloseFolder" xml:space="preserve">
+    <value>Funga kidirisha cha folda</value>
+  </data>
+  <data name="View.Highlight" xml:space="preserve">
+    <value>Angazia maandishi yaliyochaguliwa</value>
+  </data>
+  <data name="View.Horizontal" xml:space="preserve">
+    <value>Mlalo</value>
+  </data>
+  <data name="View.Single" xml:space="preserve">
+    <value>Moja</value>
+  </data>
+  <data name="View.Spell" xml:space="preserve">
+    <value>Kagua tahajia</value>
+  </data>
+  <data name="View.Split" xml:space="preserve">
+    <value>Gawa kihariri</value>
+  </data>
+  <data name="View.Vertical" xml:space="preserve">
+    <value>Wima</value>
+  </data>
+  <data name="View.White" xml:space="preserve">
+    <value>Onyesha nafasi tupu</value>
+  </data>
+  <data name="View.Wrap" xml:space="preserve">
+    <value>Kunja mistari kwa maneno</value>
+  </data>
+</root>

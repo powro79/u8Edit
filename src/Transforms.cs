@@ -1,3 +1,4 @@
+using EditorIntegration;
 using System;
 using System.IO;
 using System.Linq;
@@ -69,7 +70,7 @@ namespace U8Edit
                 case "Unescape JSON string":
                     JsonLayout.Format(text, false);
                     if (!text.TrimStart().StartsWith("\"", StringComparison.Ordinal))
-                        throw new FormatException("Select a quoted JSON string.");
+                        throw new FormatException(Ui.Text["Transform.Quoted"]);
                     return JsonConvert.DeserializeObject<string>(text);
                 case "Format XML":
                 case "Minify XML":
@@ -107,7 +108,7 @@ namespace U8Edit
                     return System.Web.HttpUtility.UrlEncode(text, Utf8);
                 case "URL decode":
                     if (Regex.IsMatch(text, "%(?![0-9a-fA-F]{2})"))
-                        throw new FormatException("Invalid percent escape.");
+                        throw new FormatException(Ui.Text["Transform.Escape"]);
                     return System.Web.HttpUtility.UrlDecode(text, Utf8);
             }
 
@@ -266,7 +267,7 @@ namespace U8Edit
                     stack.Push(c);
                     state = c == '{' ? 'o' : 'a';
                     if (stack.Count > 512)
-                        throw new FormatException("JSON nesting exceeds 512 levels.");
+                        throw new FormatException(Ui.Text["Transform.Depth"]);
                 }
                 else
                 {
@@ -285,7 +286,7 @@ namespace U8Edit
             return b.ToString();
         }
 
-        static Exception Invalid(int at) => new FormatException("Invalid JSON at character " + (at + 1) + ".");
+        static Exception Invalid(int at) => new FormatException(Ui.Text.Format("Transform.Invalid", at + 1));
         static void Break(StringBuilder b, int level)
         {
             b.AppendLine();

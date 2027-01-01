@@ -1,0 +1,9 @@
+{
+  "1.0.0": "Cilnes, dalīts skats, regulārās izteiksmes un Markdown un Mermaid eksports bezsaistē.",
+  "1.1.0": "Pasteļtoņi, kompakta statusa josla un pieskaņots priekšskatījums.",
+  "1.2.0": "Faili no failu pārlūka vai komandrindas tiek atvērti jau palaistajā redaktorā.",
+  "1.3.0": "Ātrā meklēšana, Unicode dati, ciļņu salīdzināšana, 24 paletes un papildu komanda failu pārlūkā.",
+  "1.4.0": "Windows mapju atlasītājs, versijas numurs un iestatījumi profilā.",
+  "1.5.0": "Kodējuma pārbaude ar pāreju uz rakstzīmi. Labota BOM noteikšana žurnālos un atstarpju apstrāde XML failos.",
+  "1.6.0": "Velciet cilnes vienā rindā un ritiniet ar ritenīti vai bultiņām. Norādiet uz nosaukumu sarakstā, lai redzētu ceļu. Labota tabulācijas un atstarpju pārveide rindas vidū."
+}

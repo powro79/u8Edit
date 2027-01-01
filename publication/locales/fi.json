@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Säilytä merkistökoodaus ja rivinvaihdot. Etsi tallennusta estävät merkit ja esikatsele Markdownia kirjoittaessasi.",
+  "description": [
+    "Tallentuvatko kaikki merkit oikein? u8Edit näyttää raportissa kunkin yhteensopimattoman merkin rivin, sarakkeen ja koodipisteen sekä Unicode-nimen, jos merkille on annettu nimi.",
+    "Esikatsele Markdownia ja Mermaid-kaavioita tekstin vieressä. Vertaa versioita, hae kansiosta säännöllisillä lausekkeilla tai seuraa lokia.",
+    "Napsauta tiedostoja hiiren kakkospainikkeella Windows 11:ssä ja valitse ”{explorer}”. Tiliä ei tarvita. Markdownin esikatselu ja vienti vaativat Microsoft Edge WebView2 Runtime -ympäristön."
+  ],
+  "features": {
+    "save": "Säilytä koodaus ja rivinvaihdot",
+    "encoding": "Siirry suoraan ongelmamerkkiin",
+    "markdown": "Esikatsele Markdownia ja Mermaidia ja vie HTML- tai PDF-muotoon",
+    "search": "Etsi ja korvaa avoimissa tiedostoissa säännöllisillä lausekkeilla",
+    "views": "Vertaa versioita tai jaa näkymä",
+    "inspect": "Tutki Unicode-merkkejä ja seuraa lokeja"
+  },
+  "keywords": [
+    "tekstieditori",
+    "säännölliset lausekkeet",
+    "lokikatselin",
+    "tiedostojen vertailu",
+    "merkistökoodaus",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "Markdown ja esikatselu rinnakkain",
+    "encoding": "Koodaukseen sopimattomat merkit",
+    "compare": "Lisätyt ja poistetut rivit",
+    "regex": "Osumat ennen korvausta",
+    "split": "JSON-tiedoston kaksi kohtaa",
+    "dark": "Esikatselu tummalla teemalla"
+  },
+  "web": {
+    "slogan": "Jokainen merkki merkitsee.",
+    "free": "Maksuton Windows 10:lle ja 11:lle",
+    "store": "Hanki Microsoft Storesta",
+    "enlarge": "Suurenna",
+    "whatsNew": "Uutta versiossa {version}",
+    "features": "Ominaisuudet",
+    "privacy": "Tietosuoja",
+    "contact": "Yhteystiedot",
+    "source": "Lähdekoodi",
+    "explore": "Tutustu editoriin"
+  }
+}

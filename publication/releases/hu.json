@@ -1,0 +1,9 @@
+{
+  "1.0.0": "Lapok, osztott nézet, reguláris kifejezések és offline Markdown- és Mermaid-export.",
+  "1.1.0": "Pasztelltémák, tömör állapotsor és illeszkedő előnézet.",
+  "1.2.0": "A Fájlkezelőből vagy parancssorból megnyitott fájlok a futó szerkesztőbe kerülnek.",
+  "1.3.0": "Gyorskeresés, Unicode-adatok, lapok összevetése, 24 paletta és választható fájlkezelőparancs.",
+  "1.4.0": "Windows-mappaválasztó, verziószám és profilban tárolt beállítások.",
+  "1.5.0": "Kódolásellenőrzés ugrással a karakterre. Javult a BOM felismerése naplókban és a szóközkezelés XML-ben.",
+  "1.6.0": "A lapok egy sorban húzhatók és görgővel vagy nyilakkal görgethetők. A listában a névre mutatva látható az útvonal. Javult a tabulátorok és szóközök átalakítása sor közben."
+}

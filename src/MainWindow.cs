@@ -4,6 +4,7 @@ using System.IO;
 using System.Linq;
 using System.Text;
 using System.Diagnostics;
+using System.Globalization;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using System.Threading;
@@ -30,6 +31,7 @@ namespace U8Edit
         [STAThread]
         public static void Main(string[] args)
         {
+            Ui.Start(Preferences.Load().UiLanguage);
             ExternalOpen.ResolvePaths(args);
             try
             {
@@ -43,11 +45,11 @@ namespace U8Edit
             }
             catch (IOException ex)
             {
-                MessageBox.Show(ex.Message, "u8Edit", MessageBoxButton.OK, MessageBoxImage.Error);
+                DialogMessage.Show(null, ex.Message, "u8Edit", MessageBoxButton.OK, MessageBoxImage.Error);
             }
             catch (UnauthorizedAccessException ex)
             {
-                MessageBox.Show(ex.Message, "u8Edit", MessageBoxButton.OK, MessageBoxImage.Error);
+                DialogMessage.Show(null, ex.Message, "u8Edit", MessageBoxButton.OK, MessageBoxImage.Error);
             }
         }
 
@@ -58,7 +60,7 @@ namespace U8Edit
             var app = new Application();
             app.DispatcherUnhandledException += (s, e) =>
             {
-                MessageBox.Show(e.Exception.Message, "u8Edit", MessageBoxButton.OK, MessageBoxImage.Error);
+                DialogMessage.Show(null, e.Exception.Message, "u8Edit", MessageBoxButton.OK, MessageBoxImage.Error);
                 e.Handled = true;
             };
             var window = new MainWindow(args);
@@ -99,6 +101,8 @@ namespace U8Edit
             Visibility = Visibility.Collapsed
         };
         readonly TabControl tabs = new TabControl();
+        double untitledTabWidth;
+        const double StandardTabWidth = 152;
         readonly ObservableCollection<TabItem> tabOrder = new ObservableCollection<TabItem>();
         internal TabDrag TabDrag { get; private set; }
         readonly TreeView tree = new TreeView();
@@ -131,6 +135,7 @@ namespace U8Edit
             Title = "u8Edit";
             FontFamily = new FontFamily("Inter, Segoe UI");
             Resources.MergedDictionaries.Add(LoadStyles("Chrome.xaml"));
+            UpdateLanguageResources();
             using (var stream = EmbeddedFiles.Open("assets/u8Edit.ico"))
             {
                 var frames = new IconBitmapDecoder(stream, BitmapCreateOptions.PreservePixelFormat, BitmapCacheOption.OnLoad).Frames;
@@ -250,6 +255,42 @@ namespace U8Edit
             };
         }
 
+        void UpdateLanguageResources()
+        {
+            foreach (var key in new[] { "Tabs.Close", "Tabs.New", "Tabs.Left", "Tabs.Right", "Tabs.All",
+                "Preview.Close", "View.Close", "Common.Folder" })
+                Resources[key] = Ui.Text[key];
+            Resources["Tabs.NewTip"] = Ui.Text["Tabs.New"] + " (Ctrl+N)";
+            // Tab scrolling and drag insertion rely on equal widths. Reserve room for the
+            // localized title and its number, plus the glyph, change indicator and close button.
+            var sample = new FormattedText(Ui.Text.Format("File.Untitled", 999), CultureInfo.CurrentCulture,
+                Ui.Language.RightToLeft ? FlowDirection.RightToLeft : FlowDirection.LeftToRight,
+                new Typeface(FontFamily, FontStyles.Normal, FontWeights.SemiBold, FontStretches.Normal),
+                FontSize, Brushes.Black, VisualTreeHelper.GetDpi(this).PixelsPerDip);
+            untitledTabWidth = Math.Min(260, Math.Max(StandardTabWidth, Math.Ceiling(sample.Width) + 74));
+            menu.FlowDirection = folder.FlowDirection = fileState.FlowDirection = status.FlowDirection =
+                findBar.FlowDirection = Ui.Language.RightToLeft ? FlowDirection.RightToLeft : FlowDirection.LeftToRight;
+        }
+
+        // Recreate only the presentation. Keep the existing editor controls and their histories.
+        internal void RefreshLanguage()
+        {
+            Prefs.UiLanguage = Ui.Preference?.Tag;
+            UpdateLanguageResources();
+            menu.Items.Clear();
+            keys.Clear();
+            MakeMenus();
+            BuildFindBar();
+            foreach (var page in Sheets)
+            {
+                if (page.Path == null && page.UntitledNumber > 0)
+                    page.Untitled = Ui.Text.Format("File.Untitled", page.UntitledNumber);
+                foreach (var pane in page.Panes) pane.ContextMenu = EditorMenu(page, pane);
+                page.MarkdownView?.Schedule();
+            }
+            Refresh();
+        }
+
         void SetupTabScrolling()
         {
             var row = (Border)tabs.Template.FindName("TabRow", tabs);
@@ -345,7 +386,8 @@ namespace U8Edit
             divider.SetResourceReference(Border.BackgroundProperty, "Outline");
             header.Children.Add(divider);
             menu.SetResourceReference(Control.TemplateProperty, "MenuRow");
-            header.Children.Add(menu);
+            header.Children.Add(new ScrollViewer { Content = menu, HorizontalScrollBarVisibility = ScrollBarVisibility.Auto,
+                VerticalScrollBarVisibility = ScrollBarVisibility.Disabled });
             var frame = new Border { Child = header, BorderThickness = new Thickness(0, 0, 0, 1) };
             frame.SetResourceReference(Border.BorderBrushProperty, "Outline");
             DockPanel.SetDock(frame, Dock.Top);
@@ -372,8 +414,13 @@ namespace U8Edit
         public void Refresh()
         {
             var d = Current;
-            foreach (var sh in Sheets)
+            var pages = Sheets;
+            double width = pages.Any(sh => sh.Path == null) ? untitledTabWidth : StandardTabWidth;
+            foreach (var sh in pages)
+            {
+                if (sh.Tab.Width != width) sh.Tab.Width = width;
                 sh.Caption();
+            }
             if (d == null || d.Active == null)
             {
                 fileState.Text = status.Text = "";
@@ -382,13 +429,14 @@ namespace U8Edit
             }
 
             Title = (d.Path ?? d.Name) + (d.Dirty ? " *" : "") + " — u8Edit";
-            fileState.Text = d.Dirty ? "Modified" : d.Path == null ? "New file" : "Saved";
+            fileState.Text = d.Dirty ? Ui.Text["Status.Modified"] : d.Path == null ? Ui.Text["Tabs.New"] : Ui.Text["Status.Saved"];
             stateDot.Visibility = Visibility.Visible;
             stateDot.Fill = (Brush)FindResource(d.Dirty ? "ModifiedDot" : "SavedDot");
-            string ending = d.Eols.Label == "None" ? (d.Newline == "\n" ? "LF" : "CRLF") : d.Eols.Label;
-            status.Text = (d.Tail ? "Tail   ·   " : d.ReadOnly ? "Read-only   ·   " : "") +
-                "Ln " + d.Active.TextArea.Caret.Line + ", Col " + d.Active.TextArea.Caret.Column +
-                "   ·   " + d.Active.TextArea.Selection.Length + " selected   ·   " + d.Format.Name + "   ·   " + ending;
+            string ending = d.Eols.StatusLabel(d.Newline);
+            status.Text = (d.Tail ? Ui.Text["Status.Tail"] + "   ·   " : d.ReadOnly ? Ui.Text["Status.ReadOnly"] + "   ·   " : "") +
+                Ui.Text.Format("Status.Position", d.Active.TextArea.Caret.Line, d.Active.TextArea.Caret.Column) +
+                "   ·   " + Ui.Text.Format("Status.Selected", d.Active.TextArea.Selection.Length) +
+                "   ·   " + Ui.Technical(d.Format.Name) + "   ·   " + ending;
         }
 
         static ResourceDictionary LoadStyles(string name)
@@ -508,7 +556,7 @@ namespace U8Edit
             }
         }
 
-        internal void Error(Exception ex) => MessageBox.Show(this, ex.Message, "u8Edit", MessageBoxButton.OK, MessageBoxImage.Warning);
+        internal void Error(Exception ex) => DialogMessage.Show(this, ex.Message, "u8Edit", MessageBoxButton.OK, MessageBoxImage.Warning);
         static Func<Task> Sync(Action a) => () =>
         {
             a();
@@ -525,7 +573,7 @@ namespace U8Edit
 
         void New()
         {
-            Add(new Sheet(this, "Untitled " + (++untitled), null, new TextDocument(), null));
+            Add(new Sheet(this, Ui.Text.Format("File.Untitled", ++untitled), null, new TextDocument(), null) { UntitledNumber = untitled });
         }
 
         void Add(Sheet s)
@@ -626,7 +674,7 @@ namespace U8Edit
             }
             catch (Exception ex)
             {
-                Error(new IOException("The file is open, but the recent-files list could not be saved. " + ex.Message));
+                Error(new IOException(Ui.Text["File.RecentError"] + " " + ex.Message));
             }
         }
 
@@ -635,7 +683,7 @@ namespace U8Edit
             var d = new OpenFileDialog
             {
                 Multiselect = true,
-                Filter = "All files|*.*"
+                Filter = Ui.Text["File.All"] + "|*.*"
             };
             if (d.ShowDialog(this) == true)
                 await OpenPaths(d.FileNames);
@@ -652,7 +700,7 @@ namespace U8Edit
                 var dlg = new SaveFileDialog
                 {
                     FileName = s.Path == null ? "" : s.Name,
-                    Filter = "All files|*.*",
+                    Filter = Ui.Text["File.All"] + "|*.*",
                     AddExtension = false,
                     OverwritePrompt = true
                 };
@@ -662,10 +710,10 @@ namespace U8Edit
             }
 
             if (Sheets.Any(sh => sh != s && string.Equals(sh.Path, path, StringComparison.OrdinalIgnoreCase)))
-                throw new IOException("That file is already open in another tab.");
+                throw new IOException(Ui.Text["File.Duplicate"]);
             bool same = string.Equals(s.Path, path, StringComparison.OrdinalIgnoreCase);
             if (same && s.ReadOnly)
-                throw new IOException("Choose a different destination for this read-only file.");
+                throw new IOException(Ui.Text["File.ReadOnly"]);
             byte[] expected = same ? s.Disk.Hash : null;
             if (File.Exists(path))
             {
@@ -675,11 +723,12 @@ namespace U8Edit
                     using (var sha = System.Security.Cryptography.SHA256.Create())
                         return sha.ComputeHash(f);
                 });
-                if (same && !current.SequenceEqual(expected) && MessageBox.Show(this, "The file on disk changed. Overwrite it with the editor contents?", "Save " + s.Name, MessageBoxButton.YesNo, MessageBoxImage.Warning, MessageBoxResult.No) != MessageBoxResult.Yes)
+                if (same && !current.SequenceEqual(expected) && DialogMessage.Show(this, Ui.Text["File.Overwrite"],
+                    Ui.Text["File.Save"] + " " + Ui.Technical(s.Name), MessageBoxButton.YesNo, MessageBoxImage.Warning, MessageBoxResult.No) != MessageBoxResult.Yes)
                     return false;
                 expected = current;
             }
-            else if (same && MessageBox.Show(this, "The file was removed. Create it again?", "Save " + s.Name, MessageBoxButton.YesNo) != MessageBoxResult.Yes)
+            else if (same && DialogMessage.Show(this, Ui.Text["File.Recreate"], Ui.Text["File.Save"] + " " + Ui.Technical(s.Name), MessageBoxButton.YesNo) != MessageBoxResult.Yes)
                 return false;
             else
                 expected = null;
@@ -726,7 +775,7 @@ namespace U8Edit
             if (!s.Dirty)
                 return true;
             Activate(s);
-            var choice = MessageBox.Show(this, "Save changes to " + s.Name + "?", "u8Edit", MessageBoxButton.YesNoCancel, MessageBoxImage.Question);
+            var choice = DialogMessage.Show(this, Ui.Text.Format("File.SaveChanges", Ui.Technical(s.Name)), "u8Edit", MessageBoxButton.YesNoCancel, MessageBoxImage.Question);
             if (choice == MessageBoxResult.Yes)
                 return await Save(s, false) && !s.Dirty;
             return choice == MessageBoxResult.No;
@@ -791,7 +840,7 @@ namespace U8Edit
                     {
                         observed[s] = stamp;
                         if (!s.Tail)
-                            MessageBox.Show(this, s.Name + " was removed. Its text is still open.", "u8Edit");
+                            DialogMessage.Show(this, Ui.Text.Format("File.Removed", Ui.Technical(s.Name)), "u8Edit");
                         continue;
                     }
 
@@ -809,7 +858,8 @@ namespace U8Edit
                         }
 
                         Activate(s);
-                        if (MessageBox.Show(this, s.Name + " changed on disk. Reload it?" + (s.Dirty ? " This discards unsaved edits." : ""), "External change", MessageBoxButton.YesNo, MessageBoxImage.Question, MessageBoxResult.No) != MessageBoxResult.Yes)
+                        if (DialogMessage.Show(this, Ui.Text.Format("File.Reload", Ui.Technical(s.Name)) + (s.Dirty ? " " + Ui.Text["File.Discard"] : ""),
+                            Ui.Text["File.External"], MessageBoxButton.YesNo, MessageBoxImage.Question, MessageBoxResult.No) != MessageBoxResult.Yes)
                         {
                             observed[s] = stamp;
                             declined[s] = current;
@@ -853,7 +903,7 @@ namespace U8Edit
             }
             catch (Exception ex)
             {
-                status.Text = "File monitoring: " + ex.Message;
+                status.Text = Ui.Text["File.Monitor"] + ": " + ex.Message;
             }
             finally
             {
@@ -873,13 +923,13 @@ namespace U8Edit
             }
 
             if (s.Path == null)
-                throw new IOException("Save or open a file before enabling tail mode.");
+                throw new IOException(Ui.Text["File.SaveBeforeTail"]);
             if (!await CanDiscard(s))
                 return;
             int rev = s.Revision;
             var data = await Load(s.Path, s.Format);
             if (s.Revision != rev)
-                throw new IOException("The document changed. Enable tail mode again.");
+                throw new IOException(Ui.Text["File.ChangedTail"]);
             s.Tail = true;
             s.Reload(data.Item2, data.Item1);
             observed.Remove(s);
@@ -887,7 +937,9 @@ namespace U8Edit
 
         void MakeFolder()
         {
-            var top = new PaneHeader(new TextBlock { Text = "Folder" }, "Close folder", () =>
+            var folderTitle = new TextBlock();
+            folderTitle.SetResourceReference(TextBlock.TextProperty, "Common.Folder");
+            var top = new PaneHeader(folderTitle, "View.Close", () =>
             {
                 folder.Visibility = Visibility.Collapsed;
                 tree.Items.Clear();

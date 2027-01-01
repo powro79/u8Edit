@@ -16,9 +16,10 @@ namespace U8Edit
             SetResourceReference(BackgroundProperty, "Surface");
             SetResourceReference(BorderBrushProperty, "Outline");
             var row = new DockPanel();
-            var button = new Button { ToolTip = closeLabel };
+            var button = new Button();
+            button.SetResourceReference(ToolTipProperty, closeLabel);
             button.SetResourceReference(StyleProperty, "PaneClose");
-            AutomationProperties.SetName(button, closeLabel);
+            button.SetResourceReference(AutomationProperties.NameProperty, closeLabel);
             button.Click += (s, e) => close();
             DockPanel.SetDock(button, Dock.Right);
             row.Children.Add(button);

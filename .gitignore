@@ -3,3 +3,7 @@ obj/
 .vs/
 *.user
 u8Edit.config.xml
+publication/__pycache__/
+scripts/validation/__pycache__/
+.playwright-cli/
+output/playwright/

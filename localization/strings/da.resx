@@ -1,0 +1,943 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="About.Description" xml:space="preserve">
+    <value>Teksteditor til Windows</value>
+  </data>
+  <data name="About.Notices" xml:space="preserve">
+    <value>Licensoplysninger</value>
+  </data>
+  <data name="Character.Bytes" xml:space="preserve">
+    <value>Kodede byte</value>
+  </data>
+  <data name="Character.End" xml:space="preserve">
+    <value>Dokumentets slutning</value>
+  </data>
+  <data name="Character.Inspect" xml:space="preserve">
+    <value>Undersøg tegn</value>
+  </data>
+  <data name="Character.NoName" xml:space="preserve">
+    <value>Intet tildelt navn</value>
+  </data>
+  <data name="Character.Surrogate" xml:space="preserve">
+    <value>Surrogat uden makker</value>
+  </data>
+  <data name="Character.Unsupported" xml:space="preserve">
+    <value>Tegnet kan ikke repræsenteres</value>
+  </data>
+  <data name="Common.About" xml:space="preserve">
+    <value>Om {0}</value>
+  </data>
+  <data name="Common.Apply" xml:space="preserve">
+    <value>Anvend</value>
+  </data>
+  <data name="Common.Browse" xml:space="preserve">
+    <value>Gennemse…</value>
+  </data>
+  <data name="Common.Cancel" xml:space="preserve">
+    <value>Annuller</value>
+  </data>
+  <data name="Common.Close" xml:space="preserve">
+    <value>Luk</value>
+  </data>
+  <data name="Common.Email" xml:space="preserve">
+    <value>Mail</value>
+  </data>
+  <data name="Common.Folder" xml:space="preserve">
+    <value>Mappe</value>
+  </data>
+  <data name="Common.GoTo" xml:space="preserve">
+    <value>Gå til</value>
+  </data>
+  <data name="Common.License" xml:space="preserve">
+    <value>Udgivet under MIT-licensen.</value>
+  </data>
+  <data name="Common.Next" xml:space="preserve">
+    <value>Næste</value>
+  </data>
+  <data name="Common.None" xml:space="preserve">
+    <value>Ingen</value>
+  </data>
+  <data name="Common.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Common.Previous" xml:space="preserve">
+    <value>Forrige</value>
+  </data>
+  <data name="Common.Text" xml:space="preserve">
+    <value>Tekst</value>
+  </data>
+  <data name="Common.Website" xml:space="preserve">
+    <value>Websted</value>
+  </data>
+  <data name="Compare.Added" xml:space="preserve">
+    <value>Tilføjet (grøn)</value>
+  </data>
+  <data name="Compare.Choose" xml:space="preserve">
+    <value>Vælg en fil på disken</value>
+  </data>
+  <data name="Compare.Disk" xml:space="preserve">
+    <value>{0} (disk)</value>
+  </data>
+  <data name="Compare.Left" xml:space="preserve">
+    <value>Venstre · aktuel fane</value>
+  </data>
+  <data name="Compare.Removed" xml:space="preserve">
+    <value>Fjernet (rød)</value>
+  </data>
+  <data name="Compare.Right" xml:space="preserve">
+    <value>Højre · åben fane eller fil på disk</value>
+  </data>
+  <data name="Compare.Run" xml:space="preserve">
+    <value>Sammenlign</value>
+  </data>
+  <data name="Compare.Tab" xml:space="preserve">
+    <value>{0} (åben fane)</value>
+  </data>
+  <data name="Compare.Title" xml:space="preserve">
+    <value>Sammenlign filer</value>
+  </data>
+  <data name="Crypto.Algorithm" xml:space="preserve">
+    <value>Algoritme</value>
+  </data>
+  <data name="Crypto.Associated" xml:space="preserve">
+    <value>Tilknyttede data (valgfri hex)</value>
+  </data>
+  <data name="Crypto.Authenticated" xml:space="preserve">
+    <value>Kryptering med godkendelse. En genereret nonce er på 96 bit. Brug en ny nonce ved hver kryptering med samme nøgle.</value>
+  </data>
+  <data name="Crypto.Authentication" xml:space="preserve">
+    <value>Godkendelse mislykkedes. Kontrollér nøgle, nonce, tag og krypteret tekst.</value>
+  </data>
+  <data name="Crypto.Cbc" xml:space="preserve">
+    <value>CBC bruger ikke godkendelse. Manipulation eller en forkert nøgle kan ikke registreres pålideligt.</value>
+  </data>
+  <data name="Crypto.Complete" xml:space="preserve">
+    <value>Krypteringen er fuldført. Gem parametrene, før du vælger »Anvend«. Kopien indeholder hverken nøglen eller adgangskoden.</value>
+  </data>
+  <data name="Crypto.Copy" xml:space="preserve">
+    <value>Kopiér parametre</value>
+  </data>
+  <data name="Crypto.Decrypt" xml:space="preserve">
+    <value>Dekryptér</value>
+  </data>
+  <data name="Crypto.DecryptText" xml:space="preserve">
+    <value>Dekryptér tekst</value>
+  </data>
+  <data name="Crypto.Encrypt" xml:space="preserve">
+    <value>Kryptér</value>
+  </data>
+  <data name="Crypto.EncryptText" xml:space="preserve">
+    <value>Kryptér tekst</value>
+  </data>
+  <data name="Crypto.Error" xml:space="preserve">
+    <value>Handlingen mislykkedes. Kontrollér nøglen, den krypterede tekst og parametrene.</value>
+  </data>
+  <data name="Crypto.Failure" xml:space="preserve">
+    <value>Kryptografisk handling mislykkedes. Kontrollér nøglestyrke, IV, længde og udfyldning.</value>
+  </data>
+  <data name="Crypto.GcmLength" xml:space="preserve">
+    <value>GCM-tags skal være på 12–16 byte.</value>
+  </data>
+  <data name="Crypto.Generate" xml:space="preserve">
+    <value>Tomme felter til salt og IV/nonce giver tilfældige værdier. Gem parametrene og det separate GCM-tag før anvendelse. Kun den krypterede tekst erstatter originalen.</value>
+  </data>
+  <data name="Crypto.Hash" xml:space="preserve">
+    <value>PBKDF2-hash</value>
+  </data>
+  <data name="Crypto.Hex" xml:space="preserve">
+    <value>Hexadecimal</value>
+  </data>
+  <data name="Crypto.History" xml:space="preserve">
+    <value>Klartekst kan være gemt i fortrydelseshistorikken, tidligere gemte filer, sikkerhedskopier eller udklipsholderens historik.</value>
+  </data>
+  <data name="Crypto.Input" xml:space="preserve">
+    <value>Adgangskode eller rå nøgle</value>
+  </data>
+  <data name="Crypto.Integer" xml:space="preserve">
+    <value>Angiv et helt antal gentagelser.</value>
+  </data>
+  <data name="Crypto.InvalidHex" xml:space="preserve">
+    <value>Ugyldig hexadecimal værdi.</value>
+  </data>
+  <data name="Crypto.Iterations" xml:space="preserve">
+    <value>Gentagelser</value>
+  </data>
+  <data name="Crypto.IterationsRange" xml:space="preserve">
+    <value>Antallet af gentagelser skal være mellem 1 og 10.000.000.</value>
+  </data>
+  <data name="Crypto.Iv" xml:space="preserve">
+    <value>Nonce til GCM / IV til CBC (hex)</value>
+  </data>
+  <data name="Crypto.IvLength" xml:space="preserve">
+    <value>IV skal være på {0} byte.</value>
+  </data>
+  <data name="Crypto.KeyFormat" xml:space="preserve">
+    <value>Format for rå nøgle</value>
+  </data>
+  <data name="Crypto.KeyLength" xml:space="preserve">
+    <value>Den valgte algoritme kræver en nøgle på {0} byte.</value>
+  </data>
+  <data name="Crypto.KeySource" xml:space="preserve">
+    <value>Nøglekilde</value>
+  </data>
+  <data name="Crypto.Legacy" xml:space="preserve">
+    <value>Ældre algoritme.</value>
+  </data>
+  <data name="Crypto.NonceLength" xml:space="preserve">
+    <value>Noncen skal være på 8–128 byte.</value>
+  </data>
+  <data name="Crypto.Original" xml:space="preserve">
+    <value>Angiv de oprindelige parametre. GCM-tagget er adskilt fra den krypterede tekst.</value>
+  </data>
+  <data name="Crypto.Output" xml:space="preserve">
+    <value>Format for krypteret tekst</value>
+  </data>
+  <data name="Crypto.Padding" xml:space="preserve">
+    <value>CBC-udfyldning</value>
+  </data>
+  <data name="Crypto.Password" xml:space="preserve">
+    <value>Adgangskode (PBKDF2)</value>
+  </data>
+  <data name="Crypto.Range" xml:space="preserve">
+    <value>Markér et sammenhængende tekstområde til kryptering eller dekryptering.</value>
+  </data>
+  <data name="Crypto.RawKey" xml:space="preserve">
+    <value>Rå nøgle</value>
+  </data>
+  <data name="Crypto.Salt" xml:space="preserve">
+    <value>PBKDF2-salt (hex)</value>
+  </data>
+  <data name="Crypto.SaltLength" xml:space="preserve">
+    <value>Saltet skal være på 8–1024 byte.</value>
+  </data>
+  <data name="Crypto.Secret" xml:space="preserve">
+    <value>Angiv en nøgle eller adgangskode.</value>
+  </data>
+  <data name="Crypto.Tag" xml:space="preserve">
+    <value>GCM-godkendelsestag (hex)</value>
+  </data>
+  <data name="Crypto.TagBits" xml:space="preserve">
+    <value>GCM-taglængde (bit)</value>
+  </data>
+  <data name="Crypto.TagLength" xml:space="preserve">
+    <value>Godkendelsestagget skal være på {0} byte.</value>
+  </data>
+  <data name="Crypto.TripleLength" xml:space="preserve">
+    <value>Den valgte algoritme kræver en nøgle på {0} byte (eller 16 for 3DES med to nøgler).</value>
+  </data>
+  <data name="Crypto.Unsupported" xml:space="preserve">
+    <value>Vælg en understøttet algoritme.</value>
+  </data>
+  <data name="Edit.Copy" xml:space="preserve">
+    <value>Kopiér</value>
+  </data>
+  <data name="Edit.Cut" xml:space="preserve">
+    <value>Klip</value>
+  </data>
+  <data name="Edit.Indent" xml:space="preserve">
+    <value>Indryk markerede linjer</value>
+  </data>
+  <data name="Edit.Paste" xml:space="preserve">
+    <value>Sæt ind</value>
+  </data>
+  <data name="Edit.Redo" xml:space="preserve">
+    <value>Annuller fortryd</value>
+  </data>
+  <data name="Edit.SelectAll" xml:space="preserve">
+    <value>Markér alt</value>
+  </data>
+  <data name="Edit.Undo" xml:space="preserve">
+    <value>Fortryd</value>
+  </data>
+  <data name="Edit.Unindent" xml:space="preserve">
+    <value>Fjern indrykning fra markerede linjer</value>
+  </data>
+  <data name="Embedded.Loader" xml:space="preserve">
+    <value>Den udpakkede WebView2-indlæser kunne ikke bekræftes.</value>
+  </data>
+  <data name="Embedded.Missing" xml:space="preserve">
+    <value>Manglende integreret ressource</value>
+  </data>
+  <data name="Encoding.Change" xml:space="preserve">
+    <value>Skift kodning…</value>
+  </data>
+  <data name="Encoding.Changed" xml:space="preserve">
+    <value>Dokumentet er ændret. Kontrollér kodningen igen.</value>
+  </data>
+  <data name="Encoding.Check" xml:space="preserve">
+    <value>Kontrollér kodning ved lagring</value>
+  </data>
+  <data name="Encoding.Choice" xml:space="preserve">
+    <value>Kodningsnavn eller Windows-tegntabel</value>
+  </data>
+  <data name="Encoding.Edit" xml:space="preserve">
+    <value>Rediger teksten, eller vælg en anden kodning under Værktøjer → Skift kodning.</value>
+  </data>
+  <data name="Encoding.First" xml:space="preserve">
+    <value>Viser de første {0:N0} resultater.</value>
+  </data>
+  <data name="Encoding.Go" xml:space="preserve">
+    <value>Gå til tegn</value>
+  </data>
+  <data name="Encoding.NotSaved" xml:space="preserve">
+    <value>Filen blev ikke gemt.</value>
+  </data>
+  <data name="Encoding.ReloadChanged" xml:space="preserve">
+    <value>Teksten blev ændret under genindlæsning.</value>
+  </data>
+  <data name="Encoding.Reopen" xml:space="preserve">
+    <value>Genåbn med kodning</value>
+  </data>
+  <data name="Encoding.Save" xml:space="preserve">
+    <value>Skift kodning ved lagring</value>
+  </data>
+  <data name="Encoding.Still" xml:space="preserve">
+    <value>Kodningen ved lagring er stadig {0}.</value>
+  </data>
+  <data name="Encoding.Supported" xml:space="preserve">
+    <value>{0} kan kode alle tegn i det aktuelle dokument.</value>
+  </data>
+  <data name="Encoding.Unsupported" xml:space="preserve">
+    <value>Ikke-understøttede tegn i {0}: {1:N0}</value>
+  </data>
+  <data name="Encoding.UnsupportedLabel" xml:space="preserve">
+    <value>Ikke-understøttede tegn</value>
+  </data>
+  <data name="Ending.Change" xml:space="preserve">
+    <value>Skift linjeafslutninger</value>
+  </data>
+  <data name="Ending.Mixed" xml:space="preserve">
+    <value>Blandede</value>
+  </data>
+  <data name="Explorer.Add" xml:space="preserve">
+    <value>Tilføj eller opdater kommando i Stifinder</value>
+  </data>
+  <data name="Explorer.EditWith" xml:space="preserve">
+    <value>Rediger med {0}</value>
+  </data>
+  <data name="Explorer.Remove" xml:space="preserve">
+    <value>Fjern kommando i Stifinder</value>
+  </data>
+  <data name="Export.Action" xml:space="preserve">
+    <value>Eksportér som {0}…</value>
+  </data>
+  <data name="Export.Files" xml:space="preserve">
+    <value>{0}-filer</value>
+  </data>
+  <data name="File.All" xml:space="preserve">
+    <value>Alle filer</value>
+  </data>
+  <data name="File.Busy" xml:space="preserve">
+    <value>Dokumentet er skrivebeskyttet eller i brug.</value>
+  </data>
+  <data name="File.ChangedTail" xml:space="preserve">
+    <value>Dokumentet er ændret. Aktivér filfølgning igen.</value>
+  </data>
+  <data name="File.ClearHistory" xml:space="preserve">
+    <value>Ryd historik</value>
+  </data>
+  <data name="File.Destination" xml:space="preserve">
+    <value>Målet er ændret. Vælg et andet mål, eller genindlæs filen.</value>
+  </data>
+  <data name="File.Directory" xml:space="preserve">
+    <value>Åbn filens mappe</value>
+  </data>
+  <data name="File.Discard" xml:space="preserve">
+    <value>Ikke-gemte ændringer går tabt.</value>
+  </data>
+  <data name="File.Duplicate" xml:space="preserve">
+    <value>Filen er allerede åben på en anden fane.</value>
+  </data>
+  <data name="File.Exit" xml:space="preserve">
+    <value>Afslut</value>
+  </data>
+  <data name="File.Explorer" xml:space="preserve">
+    <value>Integration med Stifinder</value>
+  </data>
+  <data name="File.External" xml:space="preserve">
+    <value>Ekstern ændring</value>
+  </data>
+  <data name="File.Folder" xml:space="preserve">
+    <value>Åbn mappe…</value>
+  </data>
+  <data name="File.Max" xml:space="preserve">
+    <value>Filen overskrider den tekststørrelse, editoren kan håndtere.</value>
+  </data>
+  <data name="File.Monitor" xml:space="preserve">
+    <value>Filovervågning</value>
+  </data>
+  <data name="File.New" xml:space="preserve">
+    <value>Ny</value>
+  </data>
+  <data name="File.NotOpen" xml:space="preserve">
+    <value>Vælg et andet mål end et åbent dokument.</value>
+  </data>
+  <data name="File.Open" xml:space="preserve">
+    <value>Åbn…</value>
+  </data>
+  <data name="File.Overwrite" xml:space="preserve">
+    <value>Filen på disken er ændret. Overskriv den med indholdet i editoren?</value>
+  </data>
+  <data name="File.Path" xml:space="preserve">
+    <value>Kopiér filsti</value>
+  </data>
+  <data name="File.ReadOnly" xml:space="preserve">
+    <value>Vælg et andet mål for denne skrivebeskyttede fil.</value>
+  </data>
+  <data name="File.Recent" xml:space="preserve">
+    <value>Seneste filer</value>
+  </data>
+  <data name="File.RecentError" xml:space="preserve">
+    <value>Filen er åben, men listen over seneste filer kunne ikke gemmes.</value>
+  </data>
+  <data name="File.Recreate" xml:space="preserve">
+    <value>Filen blev fjernet. Opret den igen?</value>
+  </data>
+  <data name="File.Reload" xml:space="preserve">
+    <value>{0} er ændret på disken. Vil du genindlæse filen?</value>
+  </data>
+  <data name="File.Removed" xml:space="preserve">
+    <value>{0} blev fjernet. Teksten er stadig åben.</value>
+  </data>
+  <data name="File.Save" xml:space="preserve">
+    <value>Gem</value>
+  </data>
+  <data name="File.SaveAs" xml:space="preserve">
+    <value>Gem som…</value>
+  </data>
+  <data name="File.SaveBeforeTail" xml:space="preserve">
+    <value>Gem eller åbn en fil, før du aktiverer filfølgning.</value>
+  </data>
+  <data name="File.SaveChanges" xml:space="preserve">
+    <value>Vil du gemme ændringerne i {0}?</value>
+  </data>
+  <data name="File.SaveFirst" xml:space="preserve">
+    <value>Gem dokumentet først.</value>
+  </data>
+  <data name="File.Tail" xml:space="preserve">
+    <value>Følg filens slutning</value>
+  </data>
+  <data name="File.Untitled" xml:space="preserve">
+    <value>Unavngivet {0}</value>
+  </data>
+  <data name="File.Window" xml:space="preserve">
+    <value>Nyt vindue</value>
+  </data>
+  <data name="Language.Menu" xml:space="preserve">
+    <value>Sprog</value>
+  </data>
+  <data name="Language.System" xml:space="preserve">
+    <value>Brug sproget i Windows</value>
+  </data>
+  <data name="Markdown.Copy" xml:space="preserve">
+    <value>Kopiér formateret tekst</value>
+  </data>
+  <data name="Markdown.Empty" xml:space="preserve">
+    <value>Ingen Markdown-overskrifter fundet.</value>
+  </data>
+  <data name="Markdown.Heading" xml:space="preserve">
+    <value>Overskrift</value>
+  </data>
+  <data name="Markdown.Headings" xml:space="preserve">
+    <value>Markdown-overskrifter</value>
+  </data>
+  <data name="Markdown.Preview" xml:space="preserve">
+    <value>Forhåndsvisning af Markdown</value>
+  </data>
+  <data name="Markdown.Titles" xml:space="preserve">
+    <value>Overskrifter</value>
+  </data>
+  <data name="Menu.Edit" xml:space="preserve">
+    <value>Rediger</value>
+  </data>
+  <data name="Menu.File" xml:space="preserve">
+    <value>Filer</value>
+  </data>
+  <data name="Menu.Help" xml:space="preserve">
+    <value>Hjælp</value>
+  </data>
+  <data name="Menu.Search" xml:space="preserve">
+    <value>Søg</value>
+  </data>
+  <data name="Menu.Tools" xml:space="preserve">
+    <value>Værktøjer</value>
+  </data>
+  <data name="Menu.View" xml:space="preserve">
+    <value>Vis</value>
+  </data>
+  <data name="Open.InvalidRequest" xml:space="preserve">
+    <value>Ugyldig anmodning om at åbne en fil.</value>
+  </data>
+  <data name="Open.RequestRejected" xml:space="preserve">
+    <value>Den åbne editor afviste anmodningen om at åbne filen.</value>
+  </data>
+  <data name="Preview.Changed" xml:space="preserve">
+    <value>Teksten blev ændret under gengivelsen. Gentag eksporten.</value>
+  </data>
+  <data name="Preview.Close" xml:space="preserve">
+    <value>Luk forhåndsvisning</value>
+  </data>
+  <data name="Preview.Diagram" xml:space="preserve">
+    <value>Mermaid-diagram</value>
+  </data>
+  <data name="Preview.Disabled" xml:space="preserve">
+    <value>Diagramindstillinger og interaktive handlinger er deaktiveret.</value>
+  </data>
+  <data name="Preview.Invalid" xml:space="preserve">
+    <value>Ugyldig diagramsyntaks.</value>
+  </data>
+  <data name="Preview.Load" xml:space="preserve">
+    <value>Indlæser forhåndsvisning…</value>
+  </data>
+  <data name="Preview.MermaidLoad" xml:space="preserve">
+    <value>Det medfølgende Mermaid-bibliotek kan ikke indlæses.</value>
+  </data>
+  <data name="Preview.Pdf" xml:space="preserve">
+    <value>PDF-eksport mislykkedes.</value>
+  </data>
+  <data name="Preview.Rendering" xml:space="preserve">
+    <value>Gengiver…</value>
+  </data>
+  <data name="Preview.Stopped" xml:space="preserve">
+    <value>Visningen af Markdown er stoppet. Åbn forhåndsvisningen igen.</value>
+  </data>
+  <data name="Preview.Timeout" xml:space="preserve">
+    <value>Det tog for lang tid at vise Markdown. Luk forhåndsvisningen, og åbn den igen.</value>
+  </data>
+  <data name="Preview.Unavailable" xml:space="preserve">
+    <value>Forhåndsvisning er ikke tilgængelig</value>
+  </data>
+  <data name="Print.Action" xml:space="preserve">
+    <value>Udskriv…</value>
+  </data>
+  <data name="Print.Preview" xml:space="preserve">
+    <value>Vis udskrift</value>
+  </data>
+  <data name="Search.Advanced" xml:space="preserve">
+    <value>Avanceret søgning…</value>
+  </data>
+  <data name="Search.All" xml:space="preserve">
+    <value>Erstat alle</value>
+  </data>
+  <data name="Search.Case" xml:space="preserve">
+    <value>Forskel på store og små bogstaver</value>
+  </data>
+  <data name="Search.Changed" xml:space="preserve">
+    <value>Et dokument er ændret. Gentag søgningen.</value>
+  </data>
+  <data name="Search.Confirm" xml:space="preserve">
+    <value>Erstat alle forekomster? Forekomster: {0:N0} · Dokumenter: {1:N0}</value>
+  </data>
+  <data name="Search.Count" xml:space="preserve">
+    <value>Tæl</value>
+  </data>
+  <data name="Search.Current" xml:space="preserve">
+    <value>Aktuelt dokument</value>
+  </data>
+  <data name="Search.Empty" xml:space="preserve">
+    <value>Ingen forekomster</value>
+  </data>
+  <data name="Search.Find" xml:space="preserve">
+    <value>Find</value>
+  </data>
+  <data name="Search.FindAll" xml:space="preserve">
+    <value>Find alle</value>
+  </data>
+  <data name="Search.Folder" xml:space="preserve">
+    <value>Vælg en eksisterende mappe.</value>
+  </data>
+  <data name="Search.GoTo" xml:space="preserve">
+    <value>Gå til linje og kolonne…</value>
+  </data>
+  <data name="Search.InFolder" xml:space="preserve">
+    <value>Søg i mappe…</value>
+  </data>
+  <data name="Search.InvalidPosition" xml:space="preserve">
+    <value>Angiv en linje og kolonne i dette dokument.</value>
+  </data>
+  <data name="Search.Limit" xml:space="preserve">
+    <value>Kun de første {0:N0} resultater vises.</value>
+  </data>
+  <data name="Search.LineColumn" xml:space="preserve">
+    <value>Linje, kolonne</value>
+  </data>
+  <data name="Search.Matches.one" xml:space="preserve">
+    <value>{0:N0} forekomst</value>
+  </data>
+  <data name="Search.Matches.other" xml:space="preserve">
+    <value>{0:N0} forekomster</value>
+  </data>
+  <data name="Search.Next" xml:space="preserve">
+    <value>Find næste</value>
+  </data>
+  <data name="Search.Open" xml:space="preserve">
+    <value>Alle åbne dokumenter</value>
+  </data>
+  <data name="Search.Previous" xml:space="preserve">
+    <value>Find forrige</value>
+  </data>
+  <data name="Search.ReadOnly" xml:space="preserve">
+    <value>Mappesøgning er skrivebeskyttet. Åbn en fil for at erstatte forekomster.</value>
+  </data>
+  <data name="Search.Regex" xml:space="preserve">
+    <value>Regulært udtryk</value>
+  </data>
+  <data name="Search.Replace" xml:space="preserve">
+    <value>Erstat</value>
+  </data>
+  <data name="Search.Replaced.one" xml:space="preserve">
+    <value>{0:N0} erstatning</value>
+  </data>
+  <data name="Search.Replaced.other" xml:space="preserve">
+    <value>{0:N0} erstatninger</value>
+  </data>
+  <data name="Search.Required" xml:space="preserve">
+    <value>Skriv den tekst, du vil finde.</value>
+  </data>
+  <data name="Search.Result" xml:space="preserve">
+    <value>Resultatet er ændret. Gentag søgningen.</value>
+  </data>
+  <data name="Search.Scope" xml:space="preserve">
+    <value>Søg i</value>
+  </data>
+  <data name="Search.Searching" xml:space="preserve">
+    <value>Søger…</value>
+  </data>
+  <data name="Search.Select" xml:space="preserve">
+    <value>Markér teksten, før du åbner Find, for at søge i markeringen.</value>
+  </data>
+  <data name="Search.Selected" xml:space="preserve">
+    <value>Find alle forekomster af markeret tekst</value>
+  </data>
+  <data name="Search.Selection" xml:space="preserve">
+    <value>Markering</value>
+  </data>
+  <data name="Search.Skipped" xml:space="preserve">
+    <value>Oversprungne poster: {0:N0}</value>
+  </data>
+  <data name="Search.Text" xml:space="preserve">
+    <value>Søgetekst</value>
+  </data>
+  <data name="Search.Title" xml:space="preserve">
+    <value>Søg og erstat</value>
+  </data>
+  <data name="Search.With" xml:space="preserve">
+    <value>Erstat med</value>
+  </data>
+  <data name="Search.Word" xml:space="preserve">
+    <value>Hele ord</value>
+  </data>
+  <data name="Search.Wrapped" xml:space="preserve">
+    <value>Søgningen fortsatte fra den anden ende</value>
+  </data>
+  <data name="Settings.Busy" xml:space="preserve">
+    <value>Indstillingsfilen er i brug.</value>
+  </data>
+  <data name="Settings.Font" xml:space="preserve">
+    <value>Skrifttype</value>
+  </data>
+  <data name="Settings.Invalid" xml:space="preserve">
+    <value>Vælg en skrifttype, en størrelse på 6–72 punkt og en tabulatorbredde på 1–16.</value>
+  </data>
+  <data name="Settings.Size" xml:space="preserve">
+    <value>Skriftstørrelse (punkt)</value>
+  </data>
+  <data name="Settings.Tab" xml:space="preserve">
+    <value>Tabulatorbredde</value>
+  </data>
+  <data name="Settings.Theme" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="Settings.Title" xml:space="preserve">
+    <value>Indstillinger</value>
+  </data>
+  <data name="Spell.Available" xml:space="preserve">
+    <value>Stavekontrol er tilgængelig for almindelig tekst og Markdown.</value>
+  </data>
+  <data name="Spell.Install" xml:space="preserve">
+    <value>Installér en Windows-ordbog til stavekontrol på dit sprog eller engelsk (USA).</value>
+  </data>
+  <data name="Stats.Bytes" xml:space="preserve">
+    <value>Byte</value>
+  </data>
+  <data name="Stats.Characters" xml:space="preserve">
+    <value>Tegn</value>
+  </data>
+  <data name="Stats.Document" xml:space="preserve">
+    <value>Dokumentstatistik</value>
+  </data>
+  <data name="Stats.Title" xml:space="preserve">
+    <value>Statistik</value>
+  </data>
+  <data name="Stats.Words" xml:space="preserve">
+    <value>Ord</value>
+  </data>
+  <data name="Status.Dirty" xml:space="preserve">
+    <value>{0}, ændret</value>
+  </data>
+  <data name="Status.Modified" xml:space="preserve">
+    <value>Ændret</value>
+  </data>
+  <data name="Status.Position" xml:space="preserve">
+    <value>Linje {0}, kolonne {1}</value>
+  </data>
+  <data name="Status.ReadOnly" xml:space="preserve">
+    <value>Skrivebeskyttet</value>
+  </data>
+  <data name="Status.Saved" xml:space="preserve">
+    <value>Gemt</value>
+  </data>
+  <data name="Status.Selected" xml:space="preserve">
+    <value>Markeret: {0:N0}</value>
+  </data>
+  <data name="Status.Tail" xml:space="preserve">
+    <value>Følg</value>
+  </data>
+  <data name="Tabs.All" xml:space="preserve">
+    <value>Alle åbne filer</value>
+  </data>
+  <data name="Tabs.Close" xml:space="preserve">
+    <value>Luk fane</value>
+  </data>
+  <data name="Tabs.CloseAll" xml:space="preserve">
+    <value>Luk alle faner</value>
+  </data>
+  <data name="Tabs.Left" xml:space="preserve">
+    <value>Rul faner til venstre</value>
+  </data>
+  <data name="Tabs.New" xml:space="preserve">
+    <value>Ny fil</value>
+  </data>
+  <data name="Tabs.Others" xml:space="preserve">
+    <value>Luk andre faner</value>
+  </data>
+  <data name="Tabs.Right" xml:space="preserve">
+    <value>Rul faner til højre</value>
+  </data>
+  <data name="Theme.Air" xml:space="preserve">
+    <value>Luft</value>
+  </data>
+  <data name="Theme.Autumn" xml:space="preserve">
+    <value>Efterår</value>
+  </data>
+  <data name="Theme.BlackWhite" xml:space="preserve">
+    <value>Sort og hvid</value>
+  </data>
+  <data name="Theme.Christmas" xml:space="preserve">
+    <value>Jul</value>
+  </data>
+  <data name="Theme.City" xml:space="preserve">
+    <value>By</value>
+  </data>
+  <data name="Theme.Classic" xml:space="preserve">
+    <value>Klassisk</value>
+  </data>
+  <data name="Theme.Countryside" xml:space="preserve">
+    <value>Land</value>
+  </data>
+  <data name="Theme.DOSBlue" xml:space="preserve">
+    <value>DOS-blå</value>
+  </data>
+  <data name="Theme.Dark" xml:space="preserve">
+    <value>Mørkt</value>
+  </data>
+  <data name="Theme.Desert" xml:space="preserve">
+    <value>Ørken</value>
+  </data>
+  <data name="Theme.Earth" xml:space="preserve">
+    <value>Jord</value>
+  </data>
+  <data name="Theme.Easter" xml:space="preserve">
+    <value>Påske</value>
+  </data>
+  <data name="Theme.Elements" xml:space="preserve">
+    <value>Elementer</value>
+  </data>
+  <data name="Theme.Fire" xml:space="preserve">
+    <value>Ild</value>
+  </data>
+  <data name="Theme.Forest" xml:space="preserve">
+    <value>Skov</value>
+  </data>
+  <data name="Theme.GreenPhosphor" xml:space="preserve">
+    <value>Grøn fosfor</value>
+  </data>
+  <data name="Theme.Halloween" xml:space="preserve">
+    <value>Halloween</value>
+  </data>
+  <data name="Theme.Holidays" xml:space="preserve">
+    <value>Højtider</value>
+  </data>
+  <data name="Theme.Light" xml:space="preserve">
+    <value>Lyst</value>
+  </data>
+  <data name="Theme.Midnight" xml:space="preserve">
+    <value>Midnat</value>
+  </data>
+  <data name="Theme.Mountain" xml:space="preserve">
+    <value>Bjerg</value>
+  </data>
+  <data name="Theme.NewYear" xml:space="preserve">
+    <value>Nytår</value>
+  </data>
+  <data name="Theme.Places" xml:space="preserve">
+    <value>Steder</value>
+  </data>
+  <data name="Theme.SaintValentine" xml:space="preserve">
+    <value>Valentinsdag</value>
+  </data>
+  <data name="Theme.Sea" xml:space="preserve">
+    <value>Hav</value>
+  </data>
+  <data name="Theme.Seasons" xml:space="preserve">
+    <value>Årstider</value>
+  </data>
+  <data name="Theme.Sepia" xml:space="preserve">
+    <value>Sepia</value>
+  </data>
+  <data name="Theme.Spring" xml:space="preserve">
+    <value>Forår</value>
+  </data>
+  <data name="Theme.Summer" xml:space="preserve">
+    <value>Sommer</value>
+  </data>
+  <data name="Theme.Title" xml:space="preserve">
+    <value>Farvetema</value>
+  </data>
+  <data name="Theme.Water" xml:space="preserve">
+    <value>Vand</value>
+  </data>
+  <data name="Theme.Winter" xml:space="preserve">
+    <value>Vinter</value>
+  </data>
+  <data name="Transform.Addprefix" xml:space="preserve">
+    <value>Tilføj præfiks</value>
+  </data>
+  <data name="Transform.Addsuffix" xml:space="preserve">
+    <value>Tilføj suffiks</value>
+  </data>
+  <data name="Transform.Base64decode" xml:space="preserve">
+    <value>Afkod Base64</value>
+  </data>
+  <data name="Transform.Base64encode" xml:space="preserve">
+    <value>Kod som Base64</value>
+  </data>
+  <data name="Transform.Changed" xml:space="preserve">
+    <value>Dokumentet er ændret. Gentag omdannelsen.</value>
+  </data>
+  <data name="Transform.Depth" xml:space="preserve">
+    <value>JSON har mere end 512 indlejringsniveauer.</value>
+  </data>
+  <data name="Transform.Encode" xml:space="preserve">
+    <value>Kodning og afkodning</value>
+  </data>
+  <data name="Transform.Escape" xml:space="preserve">
+    <value>Ugyldig procentkodning.</value>
+  </data>
+  <data name="Transform.EscapeJSONstring" xml:space="preserve">
+    <value>Tilføj escape-tegn i JSON-streng</value>
+  </data>
+  <data name="Transform.FormatJSON" xml:space="preserve">
+    <value>Formatér JSON</value>
+  </data>
+  <data name="Transform.FormatXML" xml:space="preserve">
+    <value>Formatér XML</value>
+  </data>
+  <data name="Transform.Invalid" xml:space="preserve">
+    <value>Ugyldig JSON ved tegn {0}.</value>
+  </data>
+  <data name="Transform.Lines" xml:space="preserve">
+    <value>Linjer</value>
+  </data>
+  <data name="Transform.Lowercase" xml:space="preserve">
+    <value>Små bogstaver</value>
+  </data>
+  <data name="Transform.MinifyJSON" xml:space="preserve">
+    <value>Minificer JSON</value>
+  </data>
+  <data name="Transform.MinifyXML" xml:space="preserve">
+    <value>Minificer XML</value>
+  </data>
+  <data name="Transform.Quoted" xml:space="preserve">
+    <value>Markér en JSON-streng i anførselstegn.</value>
+  </data>
+  <data name="Transform.Removeduplicatelines" xml:space="preserve">
+    <value>Fjern dubletlinjer</value>
+  </data>
+  <data name="Transform.Removeemptylines" xml:space="preserve">
+    <value>Fjern tomme linjer</value>
+  </data>
+  <data name="Transform.Removeprefix" xml:space="preserve">
+    <value>Fjern præfiks</value>
+  </data>
+  <data name="Transform.Removesuffix" xml:space="preserve">
+    <value>Fjern suffiks</value>
+  </data>
+  <data name="Transform.Sortascending" xml:space="preserve">
+    <value>Sortér stigende</value>
+  </data>
+  <data name="Transform.Sortdescending" xml:space="preserve">
+    <value>Sortér faldende</value>
+  </data>
+  <data name="Transform.Spacestotabs" xml:space="preserve">
+    <value>Mellemrum til tabulatorer</value>
+  </data>
+  <data name="Transform.Structured" xml:space="preserve">
+    <value>JSON og XML</value>
+  </data>
+  <data name="Transform.Tabstospaces" xml:space="preserve">
+    <value>Tabulatorer til mellemrum</value>
+  </data>
+  <data name="Transform.Text" xml:space="preserve">
+    <value>Tekst og blanktegn</value>
+  </data>
+  <data name="Transform.Trimtrailingwhitespace" xml:space="preserve">
+    <value>Fjern afsluttende blanktegn</value>
+  </data>
+  <data name="Transform.URLdecode" xml:space="preserve">
+    <value>Afkod URL</value>
+  </data>
+  <data name="Transform.URLencode" xml:space="preserve">
+    <value>Kod URL</value>
+  </data>
+  <data name="Transform.UnescapeJSONstring" xml:space="preserve">
+    <value>Fjern escape-tegn i JSON-streng</value>
+  </data>
+  <data name="Transform.Uppercase" xml:space="preserve">
+    <value>Store bogstaver</value>
+  </data>
+  <data name="View.Close" xml:space="preserve">
+    <value>Luk mappe</value>
+  </data>
+  <data name="View.CloseFolder" xml:space="preserve">
+    <value>Luk mapperude</value>
+  </data>
+  <data name="View.Highlight" xml:space="preserve">
+    <value>Fremhæv markeret tekst</value>
+  </data>
+  <data name="View.Horizontal" xml:space="preserve">
+    <value>Vandret</value>
+  </data>
+  <data name="View.Single" xml:space="preserve">
+    <value>Enkelt rude</value>
+  </data>
+  <data name="View.Spell" xml:space="preserve">
+    <value>Stavekontrol</value>
+  </data>
+  <data name="View.Split" xml:space="preserve">
+    <value>Opdel editor</value>
+  </data>
+  <data name="View.Vertical" xml:space="preserve">
+    <value>Lodret</value>
+  </data>
+  <data name="View.White" xml:space="preserve">
+    <value>Vis blanktegn</value>
+  </data>
+  <data name="View.Wrap" xml:space="preserve">
+    <value>Tekstombrydning</value>
+  </data>
+</root>

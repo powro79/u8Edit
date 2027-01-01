@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Coinnigh an t-ionchódú agus na deirí líne. Aimsigh carachtair nach féidir a shábháil agus féach ar Markdown agus tú ag clóscríobh.",
+  "description": [
+    "An sábhálfar gach síneadh fada? I gcás gach carachtair sa tuairisc ar an ionchódú, taispeánann u8Edit an líne, an colún, an códphointe agus an t-ainm Unicode, más ann dó.",
+    "Féach ar Markdown agus ar léaráidí Mermaid taobh leis an téacs. Cuir leaganacha i gcomparáid, cuardaigh fillteán le slonn rialta nó lean logchomhad.",
+    "In Windows 11 deaschliceáil ar na comhaid agus roghnaigh “{explorer}”. Ní gá cuntas. Tá Microsoft Edge WebView2 Runtime riachtanach chun Markdown a réamhamharc agus a easpórtáil."
+  ],
+  "features": {
+    "save": "Coinnigh an t-ionchódú agus na deirí líne",
+    "encoding": "Léim chuig carachtar neamh-chomhoiriúnach",
+    "markdown": "Réamhamharc ar Markdown agus Mermaid agus easpórtáil mar HTML nó PDF",
+    "search": "Aimsigh agus ionadaigh téacs le sloinn rialta sna comhaid oscailte",
+    "views": "Déan comparáid idir leaganacha nó scoilt an radharc",
+    "inspect": "Scrúdaigh carachtair Unicode agus lean logchomhaid"
+  },
+  "keywords": [
+    "eagarthóir téacs",
+    "regex",
+    "logchomhaid",
+    "comparáid comhad",
+    "ionchódú",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "Markdown le réamhamharc beo",
+    "encoding": "Carachtair nach dtacaítear leo",
+    "compare": "Línte nua agus línte scriosta",
+    "regex": "Torthaí roimh ionadú",
+    "split": "Dhá chuid den chomhad JSON céanna",
+    "dark": "Réamhamharc leis an téama dorcha"
+  },
+  "web": {
+    "slogan": "Is fiú gach carachtar.",
+    "free": "Saor in aisce do Windows 10 agus 11",
+    "store": "Faigh ó Microsoft Store é",
+    "enlarge": "Méadaigh",
+    "whatsNew": "Nuacht in {version}",
+    "features": "Gnéithe",
+    "privacy": "Príobháideachas",
+    "contact": "Teagmháil",
+    "source": "Cód foinseach",
+    "explore": "Cuir aithne ar an eagarthóir"
+  }
+}

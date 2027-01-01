@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Ohranite kodiranje in konce vrstic. Poiščite nepodprte znake in si med pisanjem oglejte predogled Markdowna.",
+  "description": [
+    "Se bodo šumniki pravilno shranili? Za vsak nepodprt znak v poročilu u8Edit prikaže vrstico, stolpec, kodno točko in ime Unicode, če je znaku dodeljeno.",
+    "Ob besedilu si oglejte Markdown in diagrame Mermaid. Primerjajte različici, preiščite mapo z regularnim izrazom ali spremljajte dnevnik.",
+    "V sistemu Windows 11 z desno tipko kliknite datoteke in izberite »{explorer}«. Račun ni potreben. Za predogled in izvoz Markdowna potrebujete Microsoft Edge WebView2 Runtime."
+  ],
+  "features": {
+    "save": "Ohranite kodiranje in konce vrstic",
+    "encoding": "Skočite na nepodprt znak",
+    "markdown": "Oglejte si Markdown in Mermaid ter izvozite v HTML ali PDF",
+    "search": "Iščite in zamenjujte z regularnimi izrazi v odprtih datotekah",
+    "views": "Primerjajte različici ali razdelite pogled",
+    "inspect": "Preglejte znake Unicode in spremljajte dnevnike"
+  },
+  "keywords": [
+    "urejevalnik besedila",
+    "regularni izrazi",
+    "pregledovalnik dnevnikov",
+    "primerjava datotek",
+    "kodiranje",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "Markdown s sprotnim predogledom",
+    "encoding": "Nepodprti znaki",
+    "compare": "Dodane in odstranjene vrstice",
+    "regex": "Zadetki pred zamenjavo",
+    "split": "Dva dela datoteke JSON",
+    "dark": "Predogled s temno temo"
+  },
+  "web": {
+    "slogan": "Vsak znak šteje.",
+    "free": "Brezplačno za Windows 10 in 11",
+    "store": "Prenesite iz trgovine Microsoft Store",
+    "enlarge": "Povečaj",
+    "whatsNew": "Novosti v različici {version}",
+    "features": "Funkcije",
+    "privacy": "Zasebnost",
+    "contact": "Stik",
+    "source": "Izvorna koda",
+    "explore": "Spoznajte urejevalnik"
+  }
+}

@@ -1,3 +1,4 @@
+using EditorIntegration;
 using System;
 using System.Collections.Generic;
 using System.Globalization;
@@ -44,7 +45,7 @@ namespace U8Edit
         {
             int value = Value(character);
             if (character.Length == 1 && char.IsSurrogate(character[0]))
-                return "Unpaired surrogate";
+                return Ui.Text["Character.Surrogate"];
             var data = entries.Value;
             int low = 0, high = data.Count - 1;
             while (low <= high)
@@ -55,7 +56,7 @@ namespace U8Edit
                 else if (value > entry.Last) low = mid + 1;
                 else return entry.Name.Replace("*", value.ToString("X4"));
             }
-            return "No assigned name (" + CharUnicodeInfo.GetUnicodeCategory(character, 0) + ")";
+            return Ui.Text["Character.NoName"] + " (" + CharUnicodeInfo.GetUnicodeCategory(character, 0) + ")";
         }
 
         internal static string At(TextDocument doc, int offset)
@@ -69,13 +70,13 @@ namespace U8Edit
 
         internal static string Describe(TextDocument doc, int offset, TextFormat format)
         {
-            if (offset >= doc.TextLength) return "End of document";
+            if (offset >= doc.TextLength) return Ui.Text["Character.End"];
             string character = At(doc, offset);
             string bytes;
             try { bytes = BitConverter.ToString(format.Encoding.GetBytes(character)).Replace('-', ' '); }
-            catch (EncoderFallbackException) { bytes = "Cannot represent this character"; }
+            catch (EncoderFallbackException) { bytes = Ui.Text["Character.Unsupported"]; }
             return Name(character) + "\n" + CodePoint(character) +
-                   "\n\nEncoded bytes (" + format.Encoding.WebName.ToUpperInvariant() + ")\n" + bytes;
+                   "\n\n" + Ui.Text["Character.Bytes"] + " (" + format.Encoding.WebName.ToUpperInvariant() + ")\n" + bytes;
         }
     }
 }

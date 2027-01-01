@@ -4,7 +4,7 @@
 #include <wrl.h>
 #include <memory>
 #include <string>
-#include "CommandIdentity.h"
+#include "CommandLanguage.h"
 
 using namespace Microsoft::WRL;
 extern "C" IMAGE_DOS_HEADER __ImageBase;
@@ -45,7 +45,7 @@ class __declspec(uuid(COMMAND_CLSID)) EditCommand final :
 public:
     IFACEMETHODIMP GetTitle(IShellItemArray*, PWSTR* title) override
     {
-        return SHStrDupW(CommandTitle, title);
+        return SHStrDupW(CommandTitle(), title);
     }
 
     IFACEMETHODIMP GetIcon(IShellItemArray*, PWSTR* icon) override

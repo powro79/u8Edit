@@ -1,3 +1,4 @@
+using EditorIntegration;
 using System;
 using System.Globalization;
 using System.Runtime.InteropServices;
@@ -48,7 +49,7 @@ namespace U8Edit
                 if (!factory.Supported(language))
                     language = "en-US";
                 if (!factory.Supported(language))
-                    throw new InvalidOperationException("Install a Windows spelling dictionary for your language or English (US).");
+                    throw new InvalidOperationException(Ui.Text["Spell.Install"]);
                 checker = factory.Create(language);
             }
             finally

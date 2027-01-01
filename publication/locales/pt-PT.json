@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Edite ficheiros mantendo a codificação e os fins de linha. Detete carateres incompatíveis e pré-visualize Markdown enquanto escreve.",
+  "description": [
+    "Será que todos os símbolos ficam intactos ao guardar? Para os carateres incompatíveis apresentados no relatório de codificação, o u8Edit indica a linha, a coluna, o ponto de código e o nome Unicode, se existir.",
+    "Veja o Markdown e os diagramas Mermaid ao lado do texto. Compare versões, pesquise numa pasta com expressões regulares ou acompanhe um ficheiro de registo.",
+    "No Windows 11, clique com o botão direito do rato nos ficheiros e escolha «{explorer}». Não é necessário ter conta. A pré-visualização e a exportação de Markdown requerem o Microsoft Edge WebView2 Runtime."
+  ],
+  "features": {
+    "save": "Manter a codificação e os fins de linha",
+    "encoding": "Ir para os carateres incompatíveis",
+    "markdown": "Pré-visualizar Markdown e Mermaid e exportar em HTML ou PDF",
+    "search": "Localizar e substituir com expressões regulares nos ficheiros abertos",
+    "views": "Comparar versões ou dividir a vista",
+    "inspect": "Examinar carateres Unicode e acompanhar registos"
+  },
+  "keywords": [
+    "editor de texto",
+    "expressões regulares",
+    "leitor de registos",
+    "comparar ficheiros",
+    "codificação",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "Markdown com pré-visualização em tempo real",
+    "encoding": "Carateres incompatíveis com a codificação",
+    "compare": "Linhas acrescentadas e removidas",
+    "regex": "Resultados antes da substituição",
+    "split": "Dois excertos de um ficheiro JSON",
+    "dark": "Pré-visualização no modo escuro"
+  },
+  "web": {
+    "slogan": "Cada caráter conta.",
+    "free": "Gratuito para Windows 10 e 11",
+    "store": "Obter na Microsoft Store",
+    "enlarge": "Ampliar",
+    "whatsNew": "Novidades da versão {version}",
+    "features": "Funcionalidades",
+    "privacy": "Privacidade",
+    "contact": "Contacto",
+    "source": "Código-fonte",
+    "explore": "Descobrir o editor"
+  }
+}

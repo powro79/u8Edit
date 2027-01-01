@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Panatilihin ang encoding at mga dulo ng linya. Hanapin ang mga character na hindi mase-save at i-preview ang Markdown habang nagta-type.",
+  "description": [
+    "Mase-save ba nang tama ang lahat ng character? Tinutukoy ng u8Edit ang mga hindi suportado ng napiling encoding. Makikita sa ulat ang linya, kolum, code point at pangalan sa Unicode kung mayroon.",
+    "Tingnan ang Markdown at mga diagram ng Mermaid sa tabi ng teksto. Maghambing ng bersyon, maghanap sa folder gamit ang regex o subaybayan ang log.",
+    "Sa Windows 11, i-right-click ang mga file at piliin ang “{explorer}”. Hindi kailangan ng account. Kailangan ng Microsoft Edge WebView2 Runtime para sa preview at pag-export ng Markdown."
+  ],
+  "features": {
+    "save": "Panatilihin ang encoding at mga dulo ng linya",
+    "encoding": "Pumunta sa hindi suportadong character",
+    "markdown": "I-preview ang Markdown at Mermaid at i-export sa HTML o PDF",
+    "search": "Maghanap at magpalit gamit ang regex sa mga bukas na file",
+    "views": "Maghambing ng bersyon o hatiin ang view",
+    "inspect": "Suriin ang Unicode at subaybayan ang mga log"
+  },
+  "keywords": [
+    "editor ng teksto",
+    "regex",
+    "pambasa ng log",
+    "paghahambing ng file",
+    "encoding",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "Markdown at live na preview",
+    "encoding": "Mga character na hindi suportado",
+    "compare": "Mga idinagdag at inalis na linya",
+    "regex": "Mga tugma bago palitan",
+    "split": "Dalawang bahagi ng isang JSON file",
+    "dark": "Preview sa madilim na tema"
+  },
+  "web": {
+    "slogan": "Mahalaga ang bawat character.",
+    "free": "Libre para sa Windows 10 at 11",
+    "store": "Kunin sa Microsoft Store",
+    "enlarge": "Palakihin",
+    "whatsNew": "Bago sa {version}",
+    "features": "Mga tampok",
+    "privacy": "Privacy",
+    "contact": "Makipag-ugnayan",
+    "source": "Source code",
+    "explore": "Kilalanin ang editor"
+  }
+}

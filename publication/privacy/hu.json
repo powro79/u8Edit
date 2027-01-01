@@ -1,0 +1,8 @@
+{
+  "processing": "Egyik Windows-kiadáshoz sem kell fiók, nincs reklám vagy beépített elemzés. A kiadó nem kap dokumentumokat, beállításokat vagy útvonalakat. Az u8Edit a megnyitott fájlokat, a böngészett vagy keresett mappák fájljait és a helyi képeket olvassa. Az összevetés, átalakítás és titkosítás helyi.",
+  "files": "A „{explorer}” parancs helyben adja át az útvonalakat. A cél mellett ideiglenes fájl keletkezhet. A kiszolgáló vagy a szinkronizálás beállításai érvényesek. A Windows a kiválasztott nyomtatóra küldi a dokumentumot. Alkalmazások, előzmények és szinkronizálás hozzáférhetnek a vágólaphoz.",
+  "preview": "A WebView2 ideiglenes privát profilját a megjelenítő leállásakor a szerkesztő megpróbálja törölni. Az előnézet tiltja a külső forrásokat. Az export helyi képeket tartalmazhat. A titkosítás nem törli a visszavonási előzmények, a vágólap és a mentések másolatait.",
+  "preferences": "A Windows jogosultságai védik az olvasható XML-fájlt a nyelvvel, betűtípussal, témával, tabulátorszélességgel és legfeljebb 20, akár felhasználónevet tartalmazó útvonallal. A hordozható kiadás átveheti a program melletti régi beállításokat.",
+  "control": "A Store kiadása egyszer importálhatja a hordozható változat beállításait és útvonalait. Ezután a két kiadás külön tárolja a beállításokat. A lista törléséhez válassza a {recent} → {clear} parancsot. Az alapbeállítások visszaállításához zárja be a szerkesztőt, majd törölje az adott kiadás beállításfájlját. A dokumentumok megmaradnak.",
+  "services": "A Windows, a Store és a WebView2 frissítéseit és diagnosztikáját a Microsoft beállításai szabályozzák. A {about} hivatkozásai böngészőt vagy levelezőt nyitnak. A {contact} megkapja címét és üzenetét. Ne küldjön érzékeny adatot."
+}

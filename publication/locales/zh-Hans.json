@@ -1,0 +1,45 @@
+{
+  "shortDescription": "保留原始编码和行尾符，找出无法保存的字符。编写 Markdown 时，随时查看排版效果。",
+  "description": [
+    "所选编码能保存所有字符吗？u8Edit 可找出无法用该编码表示的字符。报告中列出了行号、列号、码位和 Unicode 名称（如有），方便你定位和修改。",
+    "在正文旁实时预览 Markdown 和 Mermaid 图表。你可以对比两个版本，用正则表达式搜索整个文件夹，或跟踪日志的新内容。",
+    "在 Windows 11 中，右键单击所选文件，选择“{explorer}”。无需注册账号。预览和导出 Markdown 需要 Microsoft Edge WebView2 Runtime。"
+  ],
+  "features": {
+    "save": "保留文件编码和行尾符",
+    "encoding": "跳转到不兼容的字符",
+    "markdown": "预览 Markdown 和 Mermaid，导出为 HTML 或 PDF",
+    "search": "在打开的文件中用正则表达式查找和替换",
+    "views": "对比版本或分屏查看同一文件",
+    "inspect": "查看 Unicode 字符信息，跟踪日志"
+  },
+  "keywords": [
+    "文本编辑器",
+    "正则表达式",
+    "日志查看器",
+    "文件对比",
+    "字符编码",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "并排查看 Markdown 源文和实时预览",
+    "encoding": "所选编码不支持的字符",
+    "compare": "对比新增和删除的行",
+    "regex": "替换前核对正则匹配结果",
+    "split": "分屏查看 JSON 文件的不同位置",
+    "dark": "深色模式下的 Markdown 预览"
+  },
+  "web": {
+    "slogan": "每个字符都重要。",
+    "free": "免费下载，适用于 Windows 10 和 11",
+    "store": "从 Microsoft Store 获取",
+    "enlarge": "放大",
+    "whatsNew": "{version} 版新增内容",
+    "features": "功能",
+    "privacy": "隐私",
+    "contact": "联系我们",
+    "source": "源代码",
+    "explore": "了解编辑器"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Kodlash va satr oxirlarini saqlang. Mos kelmaydigan belgilarni toping va yozayotganingizda Markdown natijasini koʻring.",
+  "description": [
+    "Barcha belgilar toʻgʻri saqlanadimi? u8Edit hisobotda keltirilgan nomuvofiq belgining satri, ustuni, kod nuqtasi va, agar mavjud boʻlsa, Unicode nomini koʻrsatadi.",
+    "Matn yonida Markdown va Mermaid chizmalarini koʻring. Versiyalarni taqqoslang, jilddan muntazam ifoda bilan qidiring yoki jurnalni kuzating.",
+    "Windows 11 da fayllarni oʻng tugma bilan bosib, “{explorer}” bandini tanlang. Hisob kerak emas. Markdown natijasini koʻrish va eksport qilish uchun Microsoft Edge WebView2 Runtime kerak."
+  ],
+  "features": {
+    "save": "Kodlash va satr oxirlarini saqlash",
+    "encoding": "Mos kelmaydigan belgiga oʻtish",
+    "markdown": "Markdown va Mermaid natijasini koʻrish, HTML yoki PDF ga eksport qilish",
+    "search": "Ochiq fayllarda muntazam ifoda bilan qidirish va almashtirish",
+    "views": "Versiyalarni taqqoslash yoki oynani boʻlish",
+    "inspect": "Unicode belgilarini tekshirish va jurnallarni kuzatish"
+  },
+  "keywords": [
+    "matn muharriri",
+    "muntazam ifoda",
+    "jurnal koʻrish",
+    "fayllarni taqqoslash",
+    "kodlash",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "Markdown va uning natijasi yonma-yon",
+    "encoding": "Mos kelmaydigan belgilar",
+    "compare": "Qoʻshilgan va oʻchirilgan satrlar",
+    "regex": "Almashtirishdan oldingi natijalar",
+    "split": "Bitta JSON faylining ikki qismi",
+    "dark": "Tungi mavzuda koʻrish"
+  },
+  "web": {
+    "slogan": "Har bir belgi muhim.",
+    "free": "Windows 10 va 11 uchun bepul",
+    "store": "Microsoft Store orqali olish",
+    "enlarge": "Kattalashtirish",
+    "whatsNew": "{version} versiyasidagi yangiliklar",
+    "features": "Imkoniyatlar",
+    "privacy": "Maxfiylik",
+    "contact": "Bogʻlanish",
+    "source": "Manba kodi",
+    "explore": "Muharrir bilan tanishing"
+  }
+}

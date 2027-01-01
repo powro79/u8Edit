@@ -81,11 +81,49 @@ Push-Location $work
 try {
     Copy-Item -LiteralPath $exe.FullName -Destination $stage
     Copy-Item -LiteralPath "$root\lib\$Architecture\WebView2Loader.dll" -Destination $stage
+    # Windows resolves the package description from its own language list.
+    # Keep the first paragraph of each bundled guide as the single source.
+    $registry = [xml][IO.File]::ReadAllText("$root\localization\locales.xml")
+    $defaultResource = $package.Resources.Resource
+    foreach ($locale in $registry.locales.locale) {
+        # The Store language list is narrower than Windows. Never relabel an
+        # unapproved script or language. The editor still embeds every catalog.
+        if ($outputKind -eq 'Submission' -and $locale.HasAttribute('store')) { continue }
+        $tag = $locale.tag
+        $summary = [IO.File]::ReadAllLines("$root\docs\help\$tag.md")[2]
+        if ([string]::IsNullOrWhiteSpace($summary)) { throw "Missing application description for $tag" }
+        # A bare "ha" folder is indexed as unqualified by MakePRI.
+        $strings = [IO.Directory]::CreateDirectory("$stage\Strings\language-$tag")
+        $resw = [xml]'<root><data name="AppDescription" xml:space="preserve"><value /></data></root>'
+        $resw.root.data.value = $summary
+        $resw.Save((Join-Path $strings.FullName 'Resources.resw'))
+        if ($tag -ne $defaultResource.Language) {
+            $resource = $defaultResource.CloneNode($true)
+            $resource.Language = $tag
+            [void]$package.Resources.AppendChild($resource)
+        }
+    }
+    $package.Applications.Application.VisualElements.Description = 'ms-resource:AppDescription'
     $manifest.Save("$stage\AppxManifest.xml")
+    # Explorer runs outside the editor process. Embed the shell label for each
+    # Windows UI language in the native DLL, without a managed runtime dependency.
+    $titles = foreach ($locale in $registry.locales.locale) {
+        $catalog = [xml][IO.File]::ReadAllText("$root\localization\strings\$($locale.tag).resx")
+        $pattern = $catalog.SelectSingleNode("/root/data[@name='Explorer.EditWith']/value").InnerText
+        if (!$pattern -or !$pattern.Contains('{0}')) { throw "Missing Explorer title for $($locale.tag)" }
+        $title = ($pattern -f $editor).Replace('\', '\\').Replace('"', '\"')
+        $multiScript = $locale.tag.EndsWith("-$($locale.script)").ToString().ToLowerInvariant()
+        foreach ($tag in @($locale.tag) + @($locale.aliases -split ' ')) {
+            if ($tag) { '    { L"' + $tag + '", L"' + $locale.script + '", ' + $multiScript + ', L"' + $title + '" },' }
+        }
+    }
     $identityHeader = @"
 #define COMMAND_CLSID "$commandId"
 constexpr wchar_t EditorExecutable[] = L"$editor.exe";
-constexpr wchar_t CommandTitle[] = L"Edit with $editor";
+struct ShellLabel { const wchar_t* language; const wchar_t* script; bool multiScript; const wchar_t* text; };
+constexpr ShellLabel ShellLabels[] = {
+$($titles -join [Environment]::NewLine)
+};
 "@
     [IO.File]::WriteAllText("$work\CommandIdentity.h", $identityHeader)
     & $compiler @compile "/I$work" /LD "$PSScriptRoot\ExplorerCommand.cpp" "/Fe:$stage\ExplorerCommand.dll" @link "/DEF:$PSScriptRoot\ExplorerCommand.def" /IMPLIB:ExplorerCommand.lib
@@ -109,6 +147,8 @@ constexpr wchar_t CommandTitle[] = L"Edit with $editor";
     $priConfig.Save("$work\priconfig.xml")
     & "$tools\makepri.exe" new /pr $stage /cf "$work\priconfig.xml" /mn "$stage\AppxManifest.xml" /of "$stage\resources.pri" /o | Out-Null
     if ($LASTEXITCODE) { throw 'Package resource indexing failed.' }
+    # Only the compiled resources.pri belongs in the package.
+    Move-Item -LiteralPath "$stage\Strings" -Destination "$work\Strings"
 
     $fileName = "$editor-$version-$Architecture-$outputKind.msix"
     $log = & "$tools\makeappx.exe" pack /o /h SHA256 /d $stage /p "$work\$fileName"

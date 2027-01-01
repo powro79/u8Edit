@@ -1,0 +1,8 @@
+{
+  "processing": "Cả hai phiên bản u8Edit dành cho Windows đều không cần tài khoản, không có quảng cáo hay công cụ phân tích tích hợp. Tài liệu, tùy chọn và đường dẫn gần đây không được gửi cho nhà phát hành. u8Edit đọc tài liệu đang mở, tệp trong thư mục được duyệt hoặc tìm kiếm và ảnh cục bộ. Việc so sánh, chuyển đổi và mã hóa diễn ra trên máy.",
+  "files": "{explorer} chuyển đường dẫn trên máy. Có thể tạo tệp tạm cạnh tệp đích. Áp dụng cài đặt của máy chủ hoặc dịch vụ đồng bộ. Windows xử lý in. Ứng dụng, lịch sử và đồng bộ có thể truy cập bảng tạm.",
+  "preview": "WebView2 dùng hồ sơ riêng tư tạm thời mà ứng dụng cố xóa khi trình kết xuất đóng. Bản xem trước chặn tài nguyên bên ngoài. Tệp xuất có thể chứa ảnh cục bộ. Mã hóa không xóa bản sao trong lịch sử hoàn tác, bảng tạm hay bản sao lưu.",
+  "preferences": "Quyền Windows bảo vệ tệp XML đọc được chứa ngôn ngữ, phông, chủ đề, độ rộng tab và tối đa 20 đường dẫn có thể gồm tên người dùng. Bản không cần cài đặt có thể nhập cài đặt cũ từ tệp nằm cùng thư mục với tệp thực thi.",
+  "control": "Bản Microsoft Store có thể nhập cài đặt và đường dẫn từ bản không cần cài đặt một lần. Sau đó, mỗi bản lưu cài đặt riêng. Chọn {recent} → {clear} để xóa danh sách. Để đặt lại cài đặt, hãy đóng ứng dụng và xóa tệp cài đặt tương ứng. Tài liệu vẫn còn trên đĩa.",
+  "services": "Windows, Store và WebView2 quản lý cập nhật và chẩn đoán theo cài đặt Microsoft. Liên kết trong {about} mở trình duyệt hoặc ứng dụng thư điện tử. Người nhận tại {contact} thấy địa chỉ và nội dung thư. Không gửi dữ liệu nhạy cảm."
+}

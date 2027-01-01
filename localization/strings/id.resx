@@ -1,0 +1,937 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="About.Description" xml:space="preserve">
+    <value>Editor teks untuk Windows</value>
+  </data>
+  <data name="About.Notices" xml:space="preserve">
+    <value>Pemberitahuan lisensi</value>
+  </data>
+  <data name="Character.Bytes" xml:space="preserve">
+    <value>Bita terenkode</value>
+  </data>
+  <data name="Character.End" xml:space="preserve">
+    <value>Akhir dokumen</value>
+  </data>
+  <data name="Character.Inspect" xml:space="preserve">
+    <value>Periksa karakter</value>
+  </data>
+  <data name="Character.NoName" xml:space="preserve">
+    <value>Belum diberi nama</value>
+  </data>
+  <data name="Character.Surrogate" xml:space="preserve">
+    <value>Surrogate UTF-16 tanpa pasangan</value>
+  </data>
+  <data name="Character.Unsupported" xml:space="preserve">
+    <value>Karakter ini tidak dapat direpresentasikan</value>
+  </data>
+  <data name="Common.About" xml:space="preserve">
+    <value>Tentang {0}</value>
+  </data>
+  <data name="Common.Apply" xml:space="preserve">
+    <value>Terapkan</value>
+  </data>
+  <data name="Common.Browse" xml:space="preserve">
+    <value>Telusuri…</value>
+  </data>
+  <data name="Common.Cancel" xml:space="preserve">
+    <value>Batal</value>
+  </data>
+  <data name="Common.Close" xml:space="preserve">
+    <value>Tutup</value>
+  </data>
+  <data name="Common.Email" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="Common.Folder" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="Common.GoTo" xml:space="preserve">
+    <value>Buka posisi</value>
+  </data>
+  <data name="Common.License" xml:space="preserve">
+    <value>Dirilis dengan Lisensi MIT.</value>
+  </data>
+  <data name="Common.Next" xml:space="preserve">
+    <value>Berikutnya</value>
+  </data>
+  <data name="Common.None" xml:space="preserve">
+    <value>Tidak ada</value>
+  </data>
+  <data name="Common.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Common.Previous" xml:space="preserve">
+    <value>Sebelumnya</value>
+  </data>
+  <data name="Common.Text" xml:space="preserve">
+    <value>Teks</value>
+  </data>
+  <data name="Common.Website" xml:space="preserve">
+    <value>Situs web</value>
+  </data>
+  <data name="Compare.Added" xml:space="preserve">
+    <value>Ditambahkan (hijau)</value>
+  </data>
+  <data name="Compare.Choose" xml:space="preserve">
+    <value>Pilih berkas di disk</value>
+  </data>
+  <data name="Compare.Disk" xml:space="preserve">
+    <value>{0} (disk)</value>
+  </data>
+  <data name="Compare.Left" xml:space="preserve">
+    <value>Kiri · tab saat ini</value>
+  </data>
+  <data name="Compare.Removed" xml:space="preserve">
+    <value>Dihapus (merah)</value>
+  </data>
+  <data name="Compare.Right" xml:space="preserve">
+    <value>Kanan · tab terbuka atau berkas di disk</value>
+  </data>
+  <data name="Compare.Run" xml:space="preserve">
+    <value>Bandingkan</value>
+  </data>
+  <data name="Compare.Tab" xml:space="preserve">
+    <value>{0} (tab terbuka)</value>
+  </data>
+  <data name="Compare.Title" xml:space="preserve">
+    <value>Bandingkan berkas</value>
+  </data>
+  <data name="Crypto.Algorithm" xml:space="preserve">
+    <value>Algoritma</value>
+  </data>
+  <data name="Crypto.Associated" xml:space="preserve">
+    <value>Data terkait (heks. opsional)</value>
+  </data>
+  <data name="Crypto.Authenticated" xml:space="preserve">
+    <value>Enkripsi terautentikasi. Nonce yang dibuat panjangnya 96 bit. Gunakan nonce baru setiap kali mengenkripsi dengan kunci yang sama.</value>
+  </data>
+  <data name="Crypto.Authentication" xml:space="preserve">
+    <value>Autentikasi gagal. Periksa kunci, nonce, tag, dan teks terenkripsi.</value>
+  </data>
+  <data name="Crypto.Cbc" xml:space="preserve">
+    <value>CBC tidak menyediakan autentikasi. Perubahan tanpa izin atau kunci yang salah tidak dapat dideteksi secara andal.</value>
+  </data>
+  <data name="Crypto.Complete" xml:space="preserve">
+    <value>Enkripsi selesai. Simpan parameter sebelum memilih Terapkan. Salinan parameter tidak menyertakan kunci atau kata sandi Anda.</value>
+  </data>
+  <data name="Crypto.Copy" xml:space="preserve">
+    <value>Salin parameter</value>
+  </data>
+  <data name="Crypto.Decrypt" xml:space="preserve">
+    <value>Dekripsi</value>
+  </data>
+  <data name="Crypto.DecryptText" xml:space="preserve">
+    <value>Dekripsi teks</value>
+  </data>
+  <data name="Crypto.Encrypt" xml:space="preserve">
+    <value>Enkripsi</value>
+  </data>
+  <data name="Crypto.EncryptText" xml:space="preserve">
+    <value>Enkripsi teks</value>
+  </data>
+  <data name="Crypto.Error" xml:space="preserve">
+    <value>Operasi gagal. Periksa kunci, teks terenkripsi, dan parameter.</value>
+  </data>
+  <data name="Crypto.Failure" xml:space="preserve">
+    <value>Operasi kriptografi gagal. Periksa kekuatan kunci, IV, panjang, dan pengisi.</value>
+  </data>
+  <data name="Crypto.GcmLength" xml:space="preserve">
+    <value>Tag GCM harus berisi 12–16 bita.</value>
+  </data>
+  <data name="Crypto.Generate" xml:space="preserve">
+    <value>Jika kolom salt dan IV/nonce kosong, nilai acak akan dibuat. Simpan parameter ini dan tag GCM yang terpisah sebelum menerapkan hasilnya. Teks hanya diganti dengan teks terenkripsi.</value>
+  </data>
+  <data name="Crypto.Hash" xml:space="preserve">
+    <value>Hash PBKDF2</value>
+  </data>
+  <data name="Crypto.Hex" xml:space="preserve">
+    <value>Heksadesimal</value>
+  </data>
+  <data name="Crypto.History" xml:space="preserve">
+    <value>Teks asli mungkin masih tersimpan dalam riwayat pembatalan, berkas yang disimpan sebelumnya, cadangan, atau riwayat papan klip.</value>
+  </data>
+  <data name="Crypto.Input" xml:space="preserve">
+    <value>Kata sandi atau kunci mentah</value>
+  </data>
+  <data name="Crypto.Integer" xml:space="preserve">
+    <value>Masukkan bilangan bulat untuk jumlah iterasi.</value>
+  </data>
+  <data name="Crypto.InvalidHex" xml:space="preserve">
+    <value>Nilai heksadesimal tidak valid.</value>
+  </data>
+  <data name="Crypto.Iterations" xml:space="preserve">
+    <value>Iterasi</value>
+  </data>
+  <data name="Crypto.IterationsRange" xml:space="preserve">
+    <value>Jumlah iterasi harus antara 1 dan 10.000.000.</value>
+  </data>
+  <data name="Crypto.Iv" xml:space="preserve">
+    <value>Nonce untuk GCM / IV untuk CBC (heks.)</value>
+  </data>
+  <data name="Crypto.IvLength" xml:space="preserve">
+    <value>Panjang IV harus {0} bita.</value>
+  </data>
+  <data name="Crypto.KeyFormat" xml:space="preserve">
+    <value>Representasi kunci mentah</value>
+  </data>
+  <data name="Crypto.KeyLength" xml:space="preserve">
+    <value>Algoritma yang dipilih memerlukan kunci sepanjang {0} bita.</value>
+  </data>
+  <data name="Crypto.KeySource" xml:space="preserve">
+    <value>Sumber kunci</value>
+  </data>
+  <data name="Crypto.Legacy" xml:space="preserve">
+    <value>Algoritma lama.</value>
+  </data>
+  <data name="Crypto.NonceLength" xml:space="preserve">
+    <value>Panjang nonce harus 8–128 bita.</value>
+  </data>
+  <data name="Crypto.Original" xml:space="preserve">
+    <value>Masukkan parameter asli. Tag GCM terpisah dari teks terenkripsi.</value>
+  </data>
+  <data name="Crypto.Output" xml:space="preserve">
+    <value>Representasi teks terenkripsi</value>
+  </data>
+  <data name="Crypto.Padding" xml:space="preserve">
+    <value>Pengisi CBC</value>
+  </data>
+  <data name="Crypto.Password" xml:space="preserve">
+    <value>Kata sandi (PBKDF2)</value>
+  </data>
+  <data name="Crypto.Range" xml:space="preserve">
+    <value>Pilih satu rentang teks yang berurutan untuk dienkripsi atau didekripsi.</value>
+  </data>
+  <data name="Crypto.RawKey" xml:space="preserve">
+    <value>Kunci mentah</value>
+  </data>
+  <data name="Crypto.Salt" xml:space="preserve">
+    <value>Salt PBKDF2 (heks.)</value>
+  </data>
+  <data name="Crypto.SaltLength" xml:space="preserve">
+    <value>Panjang salt harus 8–1024 bita.</value>
+  </data>
+  <data name="Crypto.Secret" xml:space="preserve">
+    <value>Masukkan kunci atau kata sandi.</value>
+  </data>
+  <data name="Crypto.Tag" xml:space="preserve">
+    <value>Tag autentikasi GCM (heks.)</value>
+  </data>
+  <data name="Crypto.TagBits" xml:space="preserve">
+    <value>Panjang tag GCM (bit)</value>
+  </data>
+  <data name="Crypto.TagLength" xml:space="preserve">
+    <value>Panjang tag autentikasi harus {0} bita.</value>
+  </data>
+  <data name="Crypto.TripleLength" xml:space="preserve">
+    <value>Algoritma yang dipilih memerlukan kunci sepanjang {0} bita (atau 16 untuk 3DES dengan dua kunci).</value>
+  </data>
+  <data name="Crypto.Unsupported" xml:space="preserve">
+    <value>Pilih algoritma yang didukung.</value>
+  </data>
+  <data name="Edit.Copy" xml:space="preserve">
+    <value>Salin</value>
+  </data>
+  <data name="Edit.Cut" xml:space="preserve">
+    <value>Potong</value>
+  </data>
+  <data name="Edit.Indent" xml:space="preserve">
+    <value>Tambah inden baris terpilih</value>
+  </data>
+  <data name="Edit.Paste" xml:space="preserve">
+    <value>Tempel</value>
+  </data>
+  <data name="Edit.Redo" xml:space="preserve">
+    <value>Ulangi</value>
+  </data>
+  <data name="Edit.SelectAll" xml:space="preserve">
+    <value>Pilih semua</value>
+  </data>
+  <data name="Edit.Undo" xml:space="preserve">
+    <value>Urungkan</value>
+  </data>
+  <data name="Edit.Unindent" xml:space="preserve">
+    <value>Kurangi inden baris terpilih</value>
+  </data>
+  <data name="Embedded.Loader" xml:space="preserve">
+    <value>Pemuat WebView2 yang diekstrak tidak dapat diverifikasi.</value>
+  </data>
+  <data name="Embedded.Missing" xml:space="preserve">
+    <value>Sumber daya tertanam tidak ditemukan</value>
+  </data>
+  <data name="Encoding.Change" xml:space="preserve">
+    <value>Ubah pengodean…</value>
+  </data>
+  <data name="Encoding.Changed" xml:space="preserve">
+    <value>Dokumen berubah. Periksa kembali pengodeannya.</value>
+  </data>
+  <data name="Encoding.Check" xml:space="preserve">
+    <value>Periksa pengodean penyimpanan</value>
+  </data>
+  <data name="Encoding.Choice" xml:space="preserve">
+    <value>Nama pengodean atau halaman kode Windows</value>
+  </data>
+  <data name="Encoding.Edit" xml:space="preserve">
+    <value>Edit teks atau pilih pengodean lain di Alat → Ubah pengodean.</value>
+  </data>
+  <data name="Encoding.First" xml:space="preserve">
+    <value>Menampilkan {0:N0} hasil pertama.</value>
+  </data>
+  <data name="Encoding.Go" xml:space="preserve">
+    <value>Ke karakter</value>
+  </data>
+  <data name="Encoding.NotSaved" xml:space="preserve">
+    <value>Berkas tidak disimpan.</value>
+  </data>
+  <data name="Encoding.ReloadChanged" xml:space="preserve">
+    <value>Teks berubah saat dimuat ulang.</value>
+  </data>
+  <data name="Encoding.Reopen" xml:space="preserve">
+    <value>Buka kembali dengan pengodean</value>
+  </data>
+  <data name="Encoding.Save" xml:space="preserve">
+    <value>Ubah pengodean penyimpanan</value>
+  </data>
+  <data name="Encoding.Still" xml:space="preserve">
+    <value>Pengodean penyimpanan tetap {0}.</value>
+  </data>
+  <data name="Encoding.Supported" xml:space="preserve">
+    <value>Semua karakter dalam dokumen ini dapat dikodekan dengan {0}.</value>
+  </data>
+  <data name="Encoding.Unsupported" xml:space="preserve">
+    <value>Karakter yang tidak didukung dalam {0}: {1:N0}</value>
+  </data>
+  <data name="Encoding.UnsupportedLabel" xml:space="preserve">
+    <value>Karakter tidak didukung</value>
+  </data>
+  <data name="Ending.Change" xml:space="preserve">
+    <value>Ubah akhir baris</value>
+  </data>
+  <data name="Ending.Mixed" xml:space="preserve">
+    <value>Campuran</value>
+  </data>
+  <data name="Explorer.Add" xml:space="preserve">
+    <value>Tambahkan atau perbarui perintah di File Explorer</value>
+  </data>
+  <data name="Explorer.EditWith" xml:space="preserve">
+    <value>Edit dengan {0}</value>
+  </data>
+  <data name="Explorer.Remove" xml:space="preserve">
+    <value>Hapus perintah dari File Explorer</value>
+  </data>
+  <data name="Export.Action" xml:space="preserve">
+    <value>Ekspor {0}…</value>
+  </data>
+  <data name="Export.Files" xml:space="preserve">
+    <value>Berkas {0}</value>
+  </data>
+  <data name="File.All" xml:space="preserve">
+    <value>Semua berkas</value>
+  </data>
+  <data name="File.Busy" xml:space="preserve">
+    <value>Dokumen ini hanya dapat dibaca atau sedang digunakan.</value>
+  </data>
+  <data name="File.ChangedTail" xml:space="preserve">
+    <value>Dokumen berubah. Aktifkan kembali mode ikuti akhir berkas.</value>
+  </data>
+  <data name="File.ClearHistory" xml:space="preserve">
+    <value>Hapus riwayat</value>
+  </data>
+  <data name="File.Destination" xml:space="preserve">
+    <value>Tujuan telah berubah. Pilih tujuan lain atau muat ulang berkas.</value>
+  </data>
+  <data name="File.Directory" xml:space="preserve">
+    <value>Buka folder tempat berkas berada</value>
+  </data>
+  <data name="File.Discard" xml:space="preserve">
+    <value>Perubahan yang belum disimpan akan hilang.</value>
+  </data>
+  <data name="File.Duplicate" xml:space="preserve">
+    <value>Berkas tersebut sudah terbuka di tab lain.</value>
+  </data>
+  <data name="File.Exit" xml:space="preserve">
+    <value>Keluar</value>
+  </data>
+  <data name="File.Explorer" xml:space="preserve">
+    <value>Integrasi File Explorer</value>
+  </data>
+  <data name="File.External" xml:space="preserve">
+    <value>Perubahan eksternal</value>
+  </data>
+  <data name="File.Folder" xml:space="preserve">
+    <value>Buka folder…</value>
+  </data>
+  <data name="File.Max" xml:space="preserve">
+    <value>Ukuran teks berkas ini melebihi batas yang dapat ditangani editor.</value>
+  </data>
+  <data name="File.Monitor" xml:space="preserve">
+    <value>Pemantauan berkas</value>
+  </data>
+  <data name="File.New" xml:space="preserve">
+    <value>Baru</value>
+  </data>
+  <data name="File.NotOpen" xml:space="preserve">
+    <value>Pilih tujuan selain dokumen yang sedang terbuka.</value>
+  </data>
+  <data name="File.Open" xml:space="preserve">
+    <value>Buka…</value>
+  </data>
+  <data name="File.Overwrite" xml:space="preserve">
+    <value>Berkas di disk berubah. Timpa dengan isi editor?</value>
+  </data>
+  <data name="File.Path" xml:space="preserve">
+    <value>Salin jalur berkas</value>
+  </data>
+  <data name="File.ReadOnly" xml:space="preserve">
+    <value>Pilih tujuan lain untuk berkas hanya baca ini.</value>
+  </data>
+  <data name="File.Recent" xml:space="preserve">
+    <value>Berkas terbaru</value>
+  </data>
+  <data name="File.RecentError" xml:space="preserve">
+    <value>Berkas terbuka, tetapi daftar berkas terbaru tidak dapat disimpan.</value>
+  </data>
+  <data name="File.Recreate" xml:space="preserve">
+    <value>Berkas telah dihapus. Buat lagi?</value>
+  </data>
+  <data name="File.Reload" xml:space="preserve">
+    <value>{0} berubah di disk. Muat ulang?</value>
+  </data>
+  <data name="File.Removed" xml:space="preserve">
+    <value>{0} telah dihapus. Teksnya masih terbuka.</value>
+  </data>
+  <data name="File.Save" xml:space="preserve">
+    <value>Simpan</value>
+  </data>
+  <data name="File.SaveAs" xml:space="preserve">
+    <value>Simpan sebagai…</value>
+  </data>
+  <data name="File.SaveBeforeTail" xml:space="preserve">
+    <value>Simpan atau buka berkas sebelum mengaktifkan mode ikuti akhir berkas.</value>
+  </data>
+  <data name="File.SaveChanges" xml:space="preserve">
+    <value>Simpan perubahan pada {0}?</value>
+  </data>
+  <data name="File.SaveFirst" xml:space="preserve">
+    <value>Simpan dokumen ini terlebih dahulu.</value>
+  </data>
+  <data name="File.Tail" xml:space="preserve">
+    <value>Mode ikuti akhir berkas</value>
+  </data>
+  <data name="File.Untitled" xml:space="preserve">
+    <value>Tanpa judul {0}</value>
+  </data>
+  <data name="File.Window" xml:space="preserve">
+    <value>Jendela baru</value>
+  </data>
+  <data name="Language.Menu" xml:space="preserve">
+    <value>Bahasa</value>
+  </data>
+  <data name="Language.System" xml:space="preserve">
+    <value>Gunakan bahasa Windows</value>
+  </data>
+  <data name="Markdown.Copy" xml:space="preserve">
+    <value>Salin teks berformat yang ditampilkan</value>
+  </data>
+  <data name="Markdown.Empty" xml:space="preserve">
+    <value>Tidak ada judul Markdown yang ditemukan.</value>
+  </data>
+  <data name="Markdown.Heading" xml:space="preserve">
+    <value>Judul</value>
+  </data>
+  <data name="Markdown.Headings" xml:space="preserve">
+    <value>Judul Markdown</value>
+  </data>
+  <data name="Markdown.Preview" xml:space="preserve">
+    <value>Pratinjau Markdown</value>
+  </data>
+  <data name="Markdown.Titles" xml:space="preserve">
+    <value>Daftar judul</value>
+  </data>
+  <data name="Menu.Edit" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="Menu.File" xml:space="preserve">
+    <value>Berkas</value>
+  </data>
+  <data name="Menu.Help" xml:space="preserve">
+    <value>Bantuan</value>
+  </data>
+  <data name="Menu.Search" xml:space="preserve">
+    <value>Cari</value>
+  </data>
+  <data name="Menu.Tools" xml:space="preserve">
+    <value>Alat</value>
+  </data>
+  <data name="Menu.View" xml:space="preserve">
+    <value>Tampilan</value>
+  </data>
+  <data name="Open.InvalidRequest" xml:space="preserve">
+    <value>Permintaan membuka berkas tidak valid.</value>
+  </data>
+  <data name="Open.RequestRejected" xml:space="preserve">
+    <value>Editor yang sedang berjalan tidak menerima permintaan untuk membuka berkas.</value>
+  </data>
+  <data name="Preview.Changed" xml:space="preserve">
+    <value>Teks berubah saat dirender. Ekspor ulang.</value>
+  </data>
+  <data name="Preview.Close" xml:space="preserve">
+    <value>Tutup pratinjau</value>
+  </data>
+  <data name="Preview.Diagram" xml:space="preserve">
+    <value>Diagram Mermaid</value>
+  </data>
+  <data name="Preview.Disabled" xml:space="preserve">
+    <value>Konfigurasi diagram dan tindakan interaktif dinonaktifkan.</value>
+  </data>
+  <data name="Preview.Invalid" xml:space="preserve">
+    <value>Sintaks diagram tidak valid.</value>
+  </data>
+  <data name="Preview.Load" xml:space="preserve">
+    <value>Memuat pratinjau…</value>
+  </data>
+  <data name="Preview.MermaidLoad" xml:space="preserve">
+    <value>Pustaka Mermaid yang disertakan tidak dapat dimuat.</value>
+  </data>
+  <data name="Preview.Pdf" xml:space="preserve">
+    <value>Ekspor PDF gagal.</value>
+  </data>
+  <data name="Preview.Rendering" xml:space="preserve">
+    <value>Merender…</value>
+  </data>
+  <data name="Preview.Stopped" xml:space="preserve">
+    <value>Perender Markdown berhenti. Buka kembali pratinjau.</value>
+  </data>
+  <data name="Preview.Timeout" xml:space="preserve">
+    <value>Waktu perender Markdown habis. Tutup dan buka kembali pratinjau.</value>
+  </data>
+  <data name="Preview.Unavailable" xml:space="preserve">
+    <value>Pratinjau tidak tersedia</value>
+  </data>
+  <data name="Print.Action" xml:space="preserve">
+    <value>Cetak…</value>
+  </data>
+  <data name="Print.Preview" xml:space="preserve">
+    <value>Pratinjau cetak</value>
+  </data>
+  <data name="Search.Advanced" xml:space="preserve">
+    <value>Pencarian lanjutan…</value>
+  </data>
+  <data name="Search.All" xml:space="preserve">
+    <value>Ganti semua</value>
+  </data>
+  <data name="Search.Case" xml:space="preserve">
+    <value>Bedakan huruf besar dan kecil</value>
+  </data>
+  <data name="Search.Changed" xml:space="preserve">
+    <value>Dokumen berubah. Ulangi pencarian.</value>
+  </data>
+  <data name="Search.Confirm" xml:space="preserve">
+    <value>Ganti semua kecocokan? Kecocokan: {0:N0} · Dokumen: {1:N0}</value>
+  </data>
+  <data name="Search.Count" xml:space="preserve">
+    <value>Hitung</value>
+  </data>
+  <data name="Search.Current" xml:space="preserve">
+    <value>Dokumen saat ini</value>
+  </data>
+  <data name="Search.Empty" xml:space="preserve">
+    <value>Tidak ada kecocokan</value>
+  </data>
+  <data name="Search.Find" xml:space="preserve">
+    <value>Temukan</value>
+  </data>
+  <data name="Search.FindAll" xml:space="preserve">
+    <value>Temukan semua</value>
+  </data>
+  <data name="Search.Folder" xml:space="preserve">
+    <value>Pilih folder yang sudah ada.</value>
+  </data>
+  <data name="Search.GoTo" xml:space="preserve">
+    <value>Ke baris dan kolom…</value>
+  </data>
+  <data name="Search.InFolder" xml:space="preserve">
+    <value>Cari dalam folder…</value>
+  </data>
+  <data name="Search.InvalidPosition" xml:space="preserve">
+    <value>Masukkan baris dan kolom dalam dokumen ini.</value>
+  </data>
+  <data name="Search.Limit" xml:space="preserve">
+    <value>Hanya {0:N0} hasil pertama yang ditampilkan.</value>
+  </data>
+  <data name="Search.LineColumn" xml:space="preserve">
+    <value>Baris, kolom</value>
+  </data>
+  <data name="Search.Matches.other" xml:space="preserve">
+    <value>{0:N0} kecocokan</value>
+  </data>
+  <data name="Search.Next" xml:space="preserve">
+    <value>Temukan berikutnya</value>
+  </data>
+  <data name="Search.Open" xml:space="preserve">
+    <value>Semua dokumen terbuka</value>
+  </data>
+  <data name="Search.Previous" xml:space="preserve">
+    <value>Temukan sebelumnya</value>
+  </data>
+  <data name="Search.ReadOnly" xml:space="preserve">
+    <value>Pencarian di folder hanya membaca berkas. Buka berkas untuk mengganti teks yang ditemukan.</value>
+  </data>
+  <data name="Search.Regex" xml:space="preserve">
+    <value>Ekspresi reguler</value>
+  </data>
+  <data name="Search.Replace" xml:space="preserve">
+    <value>Ganti</value>
+  </data>
+  <data name="Search.Replaced.other" xml:space="preserve">
+    <value>{0:N0} penggantian</value>
+  </data>
+  <data name="Search.Required" xml:space="preserve">
+    <value>Masukkan teks yang ingin dicari.</value>
+  </data>
+  <data name="Search.Result" xml:space="preserve">
+    <value>Hasil ini berubah. Ulangi pencarian.</value>
+  </data>
+  <data name="Search.Scope" xml:space="preserve">
+    <value>Cari di</value>
+  </data>
+  <data name="Search.Searching" xml:space="preserve">
+    <value>Mencari…</value>
+  </data>
+  <data name="Search.Select" xml:space="preserve">
+    <value>Pilih teks sebelum membuka pencarian untuk menggunakan cakupan ini.</value>
+  </data>
+  <data name="Search.Selected" xml:space="preserve">
+    <value>Temukan semua kemunculan teks terpilih</value>
+  </data>
+  <data name="Search.Selection" xml:space="preserve">
+    <value>Pilihan</value>
+  </data>
+  <data name="Search.Skipped" xml:space="preserve">
+    <value>Entri yang dilewati: {0:N0}</value>
+  </data>
+  <data name="Search.Text" xml:space="preserve">
+    <value>Temukan teks</value>
+  </data>
+  <data name="Search.Title" xml:space="preserve">
+    <value>Temukan dan ganti</value>
+  </data>
+  <data name="Search.With" xml:space="preserve">
+    <value>Ganti dengan</value>
+  </data>
+  <data name="Search.Word" xml:space="preserve">
+    <value>Kata utuh</value>
+  </data>
+  <data name="Search.Wrapped" xml:space="preserve">
+    <value>Dilanjutkan dari ujung lain</value>
+  </data>
+  <data name="Settings.Busy" xml:space="preserve">
+    <value>Berkas pengaturan sedang digunakan.</value>
+  </data>
+  <data name="Settings.Font" xml:space="preserve">
+    <value>Keluarga font</value>
+  </data>
+  <data name="Settings.Invalid" xml:space="preserve">
+    <value>Pilih font, ukuran 6–72 poin, dan lebar tab 1–16.</value>
+  </data>
+  <data name="Settings.Size" xml:space="preserve">
+    <value>Ukuran font (poin)</value>
+  </data>
+  <data name="Settings.Tab" xml:space="preserve">
+    <value>Lebar tab</value>
+  </data>
+  <data name="Settings.Theme" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="Settings.Title" xml:space="preserve">
+    <value>Pengaturan</value>
+  </data>
+  <data name="Spell.Available" xml:space="preserve">
+    <value>Pemeriksaan ejaan tersedia untuk teks biasa dan Markdown.</value>
+  </data>
+  <data name="Spell.Install" xml:space="preserve">
+    <value>Instal kamus ejaan Windows untuk bahasa Anda atau bahasa Inggris (AS).</value>
+  </data>
+  <data name="Stats.Bytes" xml:space="preserve">
+    <value>Bita</value>
+  </data>
+  <data name="Stats.Characters" xml:space="preserve">
+    <value>Karakter</value>
+  </data>
+  <data name="Stats.Document" xml:space="preserve">
+    <value>Statistik dokumen</value>
+  </data>
+  <data name="Stats.Title" xml:space="preserve">
+    <value>Statistik</value>
+  </data>
+  <data name="Stats.Words" xml:space="preserve">
+    <value>Kata</value>
+  </data>
+  <data name="Status.Dirty" xml:space="preserve">
+    <value>{0}, diubah</value>
+  </data>
+  <data name="Status.Modified" xml:space="preserve">
+    <value>Diubah</value>
+  </data>
+  <data name="Status.Position" xml:space="preserve">
+    <value>Baris {0}, Kolom {1}</value>
+  </data>
+  <data name="Status.ReadOnly" xml:space="preserve">
+    <value>Hanya baca</value>
+  </data>
+  <data name="Status.Saved" xml:space="preserve">
+    <value>Disimpan</value>
+  </data>
+  <data name="Status.Selected" xml:space="preserve">
+    <value>Dipilih: {0:N0}</value>
+  </data>
+  <data name="Status.Tail" xml:space="preserve">
+    <value>Ikuti akhir berkas</value>
+  </data>
+  <data name="Tabs.All" xml:space="preserve">
+    <value>Semua berkas terbuka</value>
+  </data>
+  <data name="Tabs.Close" xml:space="preserve">
+    <value>Tutup tab</value>
+  </data>
+  <data name="Tabs.CloseAll" xml:space="preserve">
+    <value>Tutup semua tab</value>
+  </data>
+  <data name="Tabs.Left" xml:space="preserve">
+    <value>Gulir tab ke kiri</value>
+  </data>
+  <data name="Tabs.New" xml:space="preserve">
+    <value>Berkas baru</value>
+  </data>
+  <data name="Tabs.Others" xml:space="preserve">
+    <value>Tutup tab lain</value>
+  </data>
+  <data name="Tabs.Right" xml:space="preserve">
+    <value>Gulir tab ke kanan</value>
+  </data>
+  <data name="Theme.Air" xml:space="preserve">
+    <value>Udara</value>
+  </data>
+  <data name="Theme.Autumn" xml:space="preserve">
+    <value>Musim gugur</value>
+  </data>
+  <data name="Theme.BlackWhite" xml:space="preserve">
+    <value>Hitam putih</value>
+  </data>
+  <data name="Theme.Christmas" xml:space="preserve">
+    <value>Natal</value>
+  </data>
+  <data name="Theme.City" xml:space="preserve">
+    <value>Kota</value>
+  </data>
+  <data name="Theme.Classic" xml:space="preserve">
+    <value>Klasik</value>
+  </data>
+  <data name="Theme.Countryside" xml:space="preserve">
+    <value>Pedesaan</value>
+  </data>
+  <data name="Theme.DOSBlue" xml:space="preserve">
+    <value>Biru DOS</value>
+  </data>
+  <data name="Theme.Dark" xml:space="preserve">
+    <value>Gelap</value>
+  </data>
+  <data name="Theme.Desert" xml:space="preserve">
+    <value>Gurun</value>
+  </data>
+  <data name="Theme.Earth" xml:space="preserve">
+    <value>Tanah</value>
+  </data>
+  <data name="Theme.Easter" xml:space="preserve">
+    <value>Paskah</value>
+  </data>
+  <data name="Theme.Elements" xml:space="preserve">
+    <value>Unsur</value>
+  </data>
+  <data name="Theme.Fire" xml:space="preserve">
+    <value>Api</value>
+  </data>
+  <data name="Theme.Forest" xml:space="preserve">
+    <value>Hutan</value>
+  </data>
+  <data name="Theme.GreenPhosphor" xml:space="preserve">
+    <value>Fosfor hijau</value>
+  </data>
+  <data name="Theme.Halloween" xml:space="preserve">
+    <value>Halloween</value>
+  </data>
+  <data name="Theme.Holidays" xml:space="preserve">
+    <value>Hari raya</value>
+  </data>
+  <data name="Theme.Light" xml:space="preserve">
+    <value>Terang</value>
+  </data>
+  <data name="Theme.Midnight" xml:space="preserve">
+    <value>Tengah malam</value>
+  </data>
+  <data name="Theme.Mountain" xml:space="preserve">
+    <value>Gunung</value>
+  </data>
+  <data name="Theme.NewYear" xml:space="preserve">
+    <value>Tahun Baru</value>
+  </data>
+  <data name="Theme.Places" xml:space="preserve">
+    <value>Tempat</value>
+  </data>
+  <data name="Theme.SaintValentine" xml:space="preserve">
+    <value>Hari Valentine</value>
+  </data>
+  <data name="Theme.Sea" xml:space="preserve">
+    <value>Laut</value>
+  </data>
+  <data name="Theme.Seasons" xml:space="preserve">
+    <value>Musim</value>
+  </data>
+  <data name="Theme.Sepia" xml:space="preserve">
+    <value>Sepia</value>
+  </data>
+  <data name="Theme.Spring" xml:space="preserve">
+    <value>Musim semi</value>
+  </data>
+  <data name="Theme.Summer" xml:space="preserve">
+    <value>Musim panas</value>
+  </data>
+  <data name="Theme.Title" xml:space="preserve">
+    <value>Tema warna</value>
+  </data>
+  <data name="Theme.Water" xml:space="preserve">
+    <value>Air</value>
+  </data>
+  <data name="Theme.Winter" xml:space="preserve">
+    <value>Musim dingin</value>
+  </data>
+  <data name="Transform.Addprefix" xml:space="preserve">
+    <value>Tambahkan awalan</value>
+  </data>
+  <data name="Transform.Addsuffix" xml:space="preserve">
+    <value>Tambahkan akhiran</value>
+  </data>
+  <data name="Transform.Base64decode" xml:space="preserve">
+    <value>Dekode Base64</value>
+  </data>
+  <data name="Transform.Base64encode" xml:space="preserve">
+    <value>Enkode Base64</value>
+  </data>
+  <data name="Transform.Changed" xml:space="preserve">
+    <value>Dokumen berubah. Jalankan transformasi lagi.</value>
+  </data>
+  <data name="Transform.Depth" xml:space="preserve">
+    <value>Kedalaman JSON melebihi 512 tingkat.</value>
+  </data>
+  <data name="Transform.Encode" xml:space="preserve">
+    <value>Pengodean dan pendekodean</value>
+  </data>
+  <data name="Transform.Escape" xml:space="preserve">
+    <value>Urutan escape persen tidak valid.</value>
+  </data>
+  <data name="Transform.EscapeJSONstring" xml:space="preserve">
+    <value>Tambahkan karakter escape pada string JSON</value>
+  </data>
+  <data name="Transform.FormatJSON" xml:space="preserve">
+    <value>Format JSON</value>
+  </data>
+  <data name="Transform.FormatXML" xml:space="preserve">
+    <value>Format XML</value>
+  </data>
+  <data name="Transform.Invalid" xml:space="preserve">
+    <value>JSON tidak valid pada karakter {0}.</value>
+  </data>
+  <data name="Transform.Lines" xml:space="preserve">
+    <value>Baris</value>
+  </data>
+  <data name="Transform.Lowercase" xml:space="preserve">
+    <value>Huruf kecil</value>
+  </data>
+  <data name="Transform.MinifyJSON" xml:space="preserve">
+    <value>Ringkas JSON</value>
+  </data>
+  <data name="Transform.MinifyXML" xml:space="preserve">
+    <value>Ringkas XML</value>
+  </data>
+  <data name="Transform.Quoted" xml:space="preserve">
+    <value>Pilih string JSON yang diapit tanda kutip.</value>
+  </data>
+  <data name="Transform.Removeduplicatelines" xml:space="preserve">
+    <value>Hapus baris duplikat</value>
+  </data>
+  <data name="Transform.Removeemptylines" xml:space="preserve">
+    <value>Hapus baris kosong</value>
+  </data>
+  <data name="Transform.Removeprefix" xml:space="preserve">
+    <value>Hapus awalan</value>
+  </data>
+  <data name="Transform.Removesuffix" xml:space="preserve">
+    <value>Hapus akhiran</value>
+  </data>
+  <data name="Transform.Sortascending" xml:space="preserve">
+    <value>Urutkan menaik</value>
+  </data>
+  <data name="Transform.Sortdescending" xml:space="preserve">
+    <value>Urutkan menurun</value>
+  </data>
+  <data name="Transform.Spacestotabs" xml:space="preserve">
+    <value>Ubah spasi menjadi tab</value>
+  </data>
+  <data name="Transform.Structured" xml:space="preserve">
+    <value>JSON dan XML</value>
+  </data>
+  <data name="Transform.Tabstospaces" xml:space="preserve">
+    <value>Ubah tab menjadi spasi</value>
+  </data>
+  <data name="Transform.Text" xml:space="preserve">
+    <value>Teks dan karakter spasi</value>
+  </data>
+  <data name="Transform.Trimtrailingwhitespace" xml:space="preserve">
+    <value>Hapus spasi di akhir baris</value>
+  </data>
+  <data name="Transform.URLdecode" xml:space="preserve">
+    <value>Dekode URL</value>
+  </data>
+  <data name="Transform.URLencode" xml:space="preserve">
+    <value>Enkode URL</value>
+  </data>
+  <data name="Transform.UnescapeJSONstring" xml:space="preserve">
+    <value>Hapus karakter escape pada string JSON</value>
+  </data>
+  <data name="Transform.Uppercase" xml:space="preserve">
+    <value>Huruf besar</value>
+  </data>
+  <data name="View.Close" xml:space="preserve">
+    <value>Tutup folder</value>
+  </data>
+  <data name="View.CloseFolder" xml:space="preserve">
+    <value>Tutup panel folder</value>
+  </data>
+  <data name="View.Highlight" xml:space="preserve">
+    <value>Sorot teks terpilih</value>
+  </data>
+  <data name="View.Horizontal" xml:space="preserve">
+    <value>Horizontal</value>
+  </data>
+  <data name="View.Single" xml:space="preserve">
+    <value>Tunggal</value>
+  </data>
+  <data name="View.Spell" xml:space="preserve">
+    <value>Periksa ejaan</value>
+  </data>
+  <data name="View.Split" xml:space="preserve">
+    <value>Bagi editor</value>
+  </data>
+  <data name="View.Vertical" xml:space="preserve">
+    <value>Vertikal</value>
+  </data>
+  <data name="View.White" xml:space="preserve">
+    <value>Tampilkan karakter spasi</value>
+  </data>
+  <data name="View.Wrap" xml:space="preserve">
+    <value>Bungkus kata</value>
+  </data>
+</root>

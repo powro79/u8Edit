@@ -12,7 +12,7 @@ namespace EditorIntegration
 
         internal ExplorerCommand(string editor)
         {
-            label = "Edit with " + editor;
+            label = Ui.Text.Format("Explorer.EditWith", editor);
             keyPath = @"Software\Classes\*\shell\" + editor + ".Edit";
             executable = Path.GetFullPath(Assembly.GetEntryAssembly().Location);
         }

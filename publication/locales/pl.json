@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Zachowaj kodowanie i zakończenia wierszy. Znajdź nieobsługiwane znaki i korzystaj z podglądu Markdown podczas pisania.",
+  "description": [
+    "Czy po zapisaniu polskie litery pozostaną na miejscu? Dla każdego nieobsługiwanego znaku w raporcie kodowania u8Edit pokazuje wiersz, kolumnę, punkt kodowy i nazwę Unicode, jeśli została nadana.",
+    "Zobacz podgląd Markdown i diagramy Mermaid obok tekstu. Porównaj wersje, przeszukaj folder wyrażeniem regularnym lub śledź nowe wpisy w dzienniku.",
+    "W Windows 11 kliknij pliki prawym przyciskiem myszy i wybierz „{explorer}”. Konto nie jest potrzebne. Podgląd i eksport Markdown wymagają Microsoft Edge WebView2 Runtime."
+  ],
+  "features": {
+    "save": "Zachowaj kodowanie i zakończenia wierszy",
+    "encoding": "Przejdź do nieobsługiwanego znaku",
+    "markdown": "Wyświetl podgląd Markdown i diagramów Mermaid, a następnie wyeksportuj dokument do HTML lub PDF",
+    "search": "Wyszukuj i zamieniaj wyrażeniami regularnymi w otwartych plikach",
+    "views": "Porównuj wersje lub podziel widok",
+    "inspect": "Sprawdzaj znaki Unicode i śledź dzienniki"
+  },
+  "keywords": [
+    "edytor tekstu",
+    "wyrażenia regularne",
+    "przeglądarka logów",
+    "porównywanie plików",
+    "kodowanie",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "Markdown z podglądem na żywo",
+    "encoding": "Nieobsługiwane znaki",
+    "compare": "Dodane i usunięte wiersze",
+    "regex": "Wystąpienia przed zamianą",
+    "split": "Dwa fragmenty pliku JSON",
+    "dark": "Podgląd w trybie ciemnym"
+  },
+  "web": {
+    "slogan": "Liczy się każdy znak.",
+    "free": "Bezpłatnie dla Windows 10 i 11",
+    "store": "Pobierz z Microsoft Store",
+    "enlarge": "Powiększ",
+    "whatsNew": "Nowości w wersji {version}",
+    "features": "Funkcje",
+    "privacy": "Prywatność",
+    "contact": "Kontakt",
+    "source": "Kod źródłowy",
+    "explore": "Poznaj edytor"
+  }
+}

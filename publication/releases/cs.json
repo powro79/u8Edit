@@ -1,0 +1,9 @@
+{
+  "1.0.0": "Karty, rozdělené zobrazení, regulární výrazy a offline export Markdownu a Mermaid.",
+  "1.1.0": "Pastelové motivy, kompaktní stavový řádek a sladěný náhled.",
+  "1.2.0": "Soubory z Průzkumníka i příkazového řádku se otevřou v běžícím editoru.",
+  "1.3.0": "Rychlé hledání, údaje Unicode, porovnání karet, 24 palet a volitelný příkaz Průzkumníka.",
+  "1.4.0": "Výběr složky ve Windows, číslo verze a nastavení v profilu.",
+  "1.5.0": "Kontrola kódování s přechodem na znak. Opravy rozpoznání BOM v protokolech a mezer v XML.",
+  "1.6.0": "Karty v jednom řádku přetahujte a posouvejte kolečkem nebo šipkami. Ukázáním na název v seznamu zobrazíte cestu. Opraven převod tabulátorů a mezer uprostřed řádku."
+}

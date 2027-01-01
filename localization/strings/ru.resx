@@ -1,0 +1,949 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="About.Description" xml:space="preserve">
+    <value>Текстовый редактор для Windows</value>
+  </data>
+  <data name="About.Notices" xml:space="preserve">
+    <value>Сведения о лицензиях</value>
+  </data>
+  <data name="Character.Bytes" xml:space="preserve">
+    <value>Байты в выбранной кодировке</value>
+  </data>
+  <data name="Character.End" xml:space="preserve">
+    <value>Конец документа</value>
+  </data>
+  <data name="Character.Inspect" xml:space="preserve">
+    <value>Изучить символ</value>
+  </data>
+  <data name="Character.NoName" xml:space="preserve">
+    <value>Имя не присвоено</value>
+  </data>
+  <data name="Character.Surrogate" xml:space="preserve">
+    <value>Непарный суррогат</value>
+  </data>
+  <data name="Character.Unsupported" xml:space="preserve">
+    <value>Символ нельзя представить в этой кодировке</value>
+  </data>
+  <data name="Common.About" xml:space="preserve">
+    <value>О программе {0}</value>
+  </data>
+  <data name="Common.Apply" xml:space="preserve">
+    <value>Применить</value>
+  </data>
+  <data name="Common.Browse" xml:space="preserve">
+    <value>Обзор…</value>
+  </data>
+  <data name="Common.Cancel" xml:space="preserve">
+    <value>Отмена</value>
+  </data>
+  <data name="Common.Close" xml:space="preserve">
+    <value>Закрыть</value>
+  </data>
+  <data name="Common.Email" xml:space="preserve">
+    <value>Эл. почта</value>
+  </data>
+  <data name="Common.Folder" xml:space="preserve">
+    <value>Папка</value>
+  </data>
+  <data name="Common.GoTo" xml:space="preserve">
+    <value>Перейти к</value>
+  </data>
+  <data name="Common.License" xml:space="preserve">
+    <value>Программа выпущена по лицензии MIT.</value>
+  </data>
+  <data name="Common.Next" xml:space="preserve">
+    <value>Далее</value>
+  </data>
+  <data name="Common.None" xml:space="preserve">
+    <value>Нет</value>
+  </data>
+  <data name="Common.Ok" xml:space="preserve">
+    <value>ОК</value>
+  </data>
+  <data name="Common.Previous" xml:space="preserve">
+    <value>Назад</value>
+  </data>
+  <data name="Common.Text" xml:space="preserve">
+    <value>Текст</value>
+  </data>
+  <data name="Common.Website" xml:space="preserve">
+    <value>Сайт</value>
+  </data>
+  <data name="Compare.Added" xml:space="preserve">
+    <value>Добавлено (зелёный)</value>
+  </data>
+  <data name="Compare.Choose" xml:space="preserve">
+    <value>Выбрать файл на диске</value>
+  </data>
+  <data name="Compare.Disk" xml:space="preserve">
+    <value>{0} (на диске)</value>
+  </data>
+  <data name="Compare.Left" xml:space="preserve">
+    <value>Слева · текущая вкладка</value>
+  </data>
+  <data name="Compare.Removed" xml:space="preserve">
+    <value>Удалено (красный)</value>
+  </data>
+  <data name="Compare.Right" xml:space="preserve">
+    <value>Справа · открытая вкладка или файл на диске</value>
+  </data>
+  <data name="Compare.Run" xml:space="preserve">
+    <value>Сравнить</value>
+  </data>
+  <data name="Compare.Tab" xml:space="preserve">
+    <value>{0} (открытая вкладка)</value>
+  </data>
+  <data name="Compare.Title" xml:space="preserve">
+    <value>Сравнить файлы</value>
+  </data>
+  <data name="Crypto.Algorithm" xml:space="preserve">
+    <value>Алгоритм</value>
+  </data>
+  <data name="Crypto.Associated" xml:space="preserve">
+    <value>Связанные данные (hex, необязательно)</value>
+  </data>
+  <data name="Crypto.Authenticated" xml:space="preserve">
+    <value>Шифрование с аутентификацией. Генерируется 96-битное одноразовое значение (nonce). При каждом шифровании с тем же ключом используйте новое значение nonce.</value>
+  </data>
+  <data name="Crypto.Authentication" xml:space="preserve">
+    <value>Ошибка аутентификации. Проверьте ключ, nonce, тег и шифротекст.</value>
+  </data>
+  <data name="Crypto.Cbc" xml:space="preserve">
+    <value>CBC не обеспечивает аутентификацию. Нельзя надёжно обнаружить подмену данных или неверный ключ.</value>
+  </data>
+  <data name="Crypto.Complete" xml:space="preserve">
+    <value>Шифрование завершено. Перед нажатием кнопки «Применить» сохраните параметры. Ключ и пароль не копируются.</value>
+  </data>
+  <data name="Crypto.Copy" xml:space="preserve">
+    <value>Копировать параметры</value>
+  </data>
+  <data name="Crypto.Decrypt" xml:space="preserve">
+    <value>Расшифровать</value>
+  </data>
+  <data name="Crypto.DecryptText" xml:space="preserve">
+    <value>Расшифровать текст</value>
+  </data>
+  <data name="Crypto.Encrypt" xml:space="preserve">
+    <value>Зашифровать</value>
+  </data>
+  <data name="Crypto.EncryptText" xml:space="preserve">
+    <value>Зашифровать текст</value>
+  </data>
+  <data name="Crypto.Error" xml:space="preserve">
+    <value>Не удалось выполнить операцию. Проверьте ключ, шифротекст и параметры.</value>
+  </data>
+  <data name="Crypto.Failure" xml:space="preserve">
+    <value>Ошибка криптографической операции. Проверьте стойкость ключа, IV, длину и дополнение.</value>
+  </data>
+  <data name="Crypto.GcmLength" xml:space="preserve">
+    <value>Длина тега GCM должна составлять от 12 до 16 байт.</value>
+  </data>
+  <data name="Crypto.Generate" xml:space="preserve">
+    <value>Для пустых полей соли и IV/nonce создаются случайные значения. Перед применением сохраните параметры и отдельный тег GCM. Исходный текст заменяется только шифротекстом.</value>
+  </data>
+  <data name="Crypto.Hash" xml:space="preserve">
+    <value>Хеш-функция PBKDF2</value>
+  </data>
+  <data name="Crypto.Hex" xml:space="preserve">
+    <value>Шестнадцатеричный формат</value>
+  </data>
+  <data name="Crypto.History" xml:space="preserve">
+    <value>Открытый текст может остаться в истории отмены, ранее сохранённых файлах, резервных копиях или журнале буфера обмена.</value>
+  </data>
+  <data name="Crypto.Input" xml:space="preserve">
+    <value>Пароль или готовый ключ</value>
+  </data>
+  <data name="Crypto.Integer" xml:space="preserve">
+    <value>Введите целое число итераций.</value>
+  </data>
+  <data name="Crypto.InvalidHex" xml:space="preserve">
+    <value>Недопустимое шестнадцатеричное значение.</value>
+  </data>
+  <data name="Crypto.Iterations" xml:space="preserve">
+    <value>Число итераций</value>
+  </data>
+  <data name="Crypto.IterationsRange" xml:space="preserve">
+    <value>Число итераций должно быть от 1 до 10 000 000.</value>
+  </data>
+  <data name="Crypto.Iv" xml:space="preserve">
+    <value>Nonce для GCM / IV для CBC (hex)</value>
+  </data>
+  <data name="Crypto.IvLength" xml:space="preserve">
+    <value>Требуемая длина IV в байтах: {0}.</value>
+  </data>
+  <data name="Crypto.KeyFormat" xml:space="preserve">
+    <value>Представление готового ключа</value>
+  </data>
+  <data name="Crypto.KeyLength" xml:space="preserve">
+    <value>Требуемая длина ключа в байтах для выбранного алгоритма: {0}.</value>
+  </data>
+  <data name="Crypto.KeySource" xml:space="preserve">
+    <value>Источник ключа</value>
+  </data>
+  <data name="Crypto.Legacy" xml:space="preserve">
+    <value>Устаревший алгоритм.</value>
+  </data>
+  <data name="Crypto.NonceLength" xml:space="preserve">
+    <value>Длина nonce должна составлять от 8 до 128 байт.</value>
+  </data>
+  <data name="Crypto.Original" xml:space="preserve">
+    <value>Введите исходные параметры. Введите тег GCM отдельно от шифротекста.</value>
+  </data>
+  <data name="Crypto.Output" xml:space="preserve">
+    <value>Представление шифротекста</value>
+  </data>
+  <data name="Crypto.Padding" xml:space="preserve">
+    <value>Дополнение CBC</value>
+  </data>
+  <data name="Crypto.Password" xml:space="preserve">
+    <value>Пароль (PBKDF2)</value>
+  </data>
+  <data name="Crypto.Range" xml:space="preserve">
+    <value>Для шифрования или расшифровки выделите непрерывный фрагмент текста.</value>
+  </data>
+  <data name="Crypto.RawKey" xml:space="preserve">
+    <value>Готовый ключ</value>
+  </data>
+  <data name="Crypto.Salt" xml:space="preserve">
+    <value>Соль PBKDF2 (hex)</value>
+  </data>
+  <data name="Crypto.SaltLength" xml:space="preserve">
+    <value>Длина соли должна составлять от 8 до 1024 байт.</value>
+  </data>
+  <data name="Crypto.Secret" xml:space="preserve">
+    <value>Введите ключ или пароль.</value>
+  </data>
+  <data name="Crypto.Tag" xml:space="preserve">
+    <value>Тег аутентификации GCM (hex)</value>
+  </data>
+  <data name="Crypto.TagBits" xml:space="preserve">
+    <value>Длина тега GCM (биты)</value>
+  </data>
+  <data name="Crypto.TagLength" xml:space="preserve">
+    <value>Требуемая длина тега аутентификации в байтах: {0}.</value>
+  </data>
+  <data name="Crypto.TripleLength" xml:space="preserve">
+    <value>Требуемая длина ключа в байтах для выбранного алгоритма: {0} (или 16 для 3DES с двумя ключами).</value>
+  </data>
+  <data name="Crypto.Unsupported" xml:space="preserve">
+    <value>Выберите поддерживаемый алгоритм.</value>
+  </data>
+  <data name="Edit.Copy" xml:space="preserve">
+    <value>Копировать</value>
+  </data>
+  <data name="Edit.Cut" xml:space="preserve">
+    <value>Вырезать</value>
+  </data>
+  <data name="Edit.Indent" xml:space="preserve">
+    <value>Увеличить отступ выделенных строк</value>
+  </data>
+  <data name="Edit.Paste" xml:space="preserve">
+    <value>Вставить</value>
+  </data>
+  <data name="Edit.Redo" xml:space="preserve">
+    <value>Повторить</value>
+  </data>
+  <data name="Edit.SelectAll" xml:space="preserve">
+    <value>Выделить всё</value>
+  </data>
+  <data name="Edit.Undo" xml:space="preserve">
+    <value>Отменить</value>
+  </data>
+  <data name="Edit.Unindent" xml:space="preserve">
+    <value>Уменьшить отступ выделенных строк</value>
+  </data>
+  <data name="Embedded.Loader" xml:space="preserve">
+    <value>Не удалось проверить извлечённый загрузчик WebView2.</value>
+  </data>
+  <data name="Embedded.Missing" xml:space="preserve">
+    <value>Отсутствует встроенный ресурс</value>
+  </data>
+  <data name="Encoding.Change" xml:space="preserve">
+    <value>Изменить кодировку…</value>
+  </data>
+  <data name="Encoding.Changed" xml:space="preserve">
+    <value>Документ изменился. Проверьте кодировку ещё раз.</value>
+  </data>
+  <data name="Encoding.Check" xml:space="preserve">
+    <value>Проверить кодировку сохранения</value>
+  </data>
+  <data name="Encoding.Choice" xml:space="preserve">
+    <value>Имя кодировки или кодовая страница Windows</value>
+  </data>
+  <data name="Encoding.Edit" xml:space="preserve">
+    <value>Исправьте текст или выберите другую кодировку в меню Инструменты → Изменить кодировку.</value>
+  </data>
+  <data name="Encoding.First" xml:space="preserve">
+    <value>Показаны первые результаты. Количество: {0:N0}.</value>
+  </data>
+  <data name="Encoding.Go" xml:space="preserve">
+    <value>Перейти к символу</value>
+  </data>
+  <data name="Encoding.NotSaved" xml:space="preserve">
+    <value>Файл не сохранён.</value>
+  </data>
+  <data name="Encoding.ReloadChanged" xml:space="preserve">
+    <value>При повторном чтении текст изменился.</value>
+  </data>
+  <data name="Encoding.Reopen" xml:space="preserve">
+    <value>Открыть заново в кодировке</value>
+  </data>
+  <data name="Encoding.Save" xml:space="preserve">
+    <value>Изменить кодировку сохранения</value>
+  </data>
+  <data name="Encoding.Still" xml:space="preserve">
+    <value>Кодировка сохранения по-прежнему {0}.</value>
+  </data>
+  <data name="Encoding.Supported" xml:space="preserve">
+    <value>В кодировке {0} можно сохранить все символы документа.</value>
+  </data>
+  <data name="Encoding.Unsupported" xml:space="preserve">
+    <value>Неподдерживаемые символы в {0}: {1:N0}</value>
+  </data>
+  <data name="Encoding.UnsupportedLabel" xml:space="preserve">
+    <value>Неподдерживаемые символы</value>
+  </data>
+  <data name="Ending.Change" xml:space="preserve">
+    <value>Изменить окончания строк</value>
+  </data>
+  <data name="Ending.Mixed" xml:space="preserve">
+    <value>Смешанные</value>
+  </data>
+  <data name="Explorer.Add" xml:space="preserve">
+    <value>Добавить или обновить команду Проводника</value>
+  </data>
+  <data name="Explorer.EditWith" xml:space="preserve">
+    <value>Редактировать в {0}</value>
+  </data>
+  <data name="Explorer.Remove" xml:space="preserve">
+    <value>Удалить команду Проводника</value>
+  </data>
+  <data name="Export.Action" xml:space="preserve">
+    <value>Экспортировать {0}…</value>
+  </data>
+  <data name="Export.Files" xml:space="preserve">
+    <value>Файлы {0}</value>
+  </data>
+  <data name="File.All" xml:space="preserve">
+    <value>Все файлы</value>
+  </data>
+  <data name="File.Busy" xml:space="preserve">
+    <value>Документ доступен только для чтения или занят.</value>
+  </data>
+  <data name="File.ChangedTail" xml:space="preserve">
+    <value>Документ изменился. Снова включите режим слежения.</value>
+  </data>
+  <data name="File.ClearHistory" xml:space="preserve">
+    <value>Очистить историю</value>
+  </data>
+  <data name="File.Destination" xml:space="preserve">
+    <value>Файл назначения изменился. Выберите другой или загрузите файл заново.</value>
+  </data>
+  <data name="File.Directory" xml:space="preserve">
+    <value>Открыть папку файла</value>
+  </data>
+  <data name="File.Discard" xml:space="preserve">
+    <value>Несохранённые изменения будут потеряны.</value>
+  </data>
+  <data name="File.Duplicate" xml:space="preserve">
+    <value>Файл уже открыт в другой вкладке.</value>
+  </data>
+  <data name="File.Exit" xml:space="preserve">
+    <value>Выход</value>
+  </data>
+  <data name="File.Explorer" xml:space="preserve">
+    <value>Интеграция с Проводником</value>
+  </data>
+  <data name="File.External" xml:space="preserve">
+    <value>Внешнее изменение</value>
+  </data>
+  <data name="File.Folder" xml:space="preserve">
+    <value>Открыть папку…</value>
+  </data>
+  <data name="File.Max" xml:space="preserve">
+    <value>В файле больше текста, чем может обработать редактор.</value>
+  </data>
+  <data name="File.Monitor" xml:space="preserve">
+    <value>Наблюдение за файлом</value>
+  </data>
+  <data name="File.New" xml:space="preserve">
+    <value>Создать</value>
+  </data>
+  <data name="File.NotOpen" xml:space="preserve">
+    <value>Выберите в качестве цели файл, который не открыт в редакторе.</value>
+  </data>
+  <data name="File.Open" xml:space="preserve">
+    <value>Открыть…</value>
+  </data>
+  <data name="File.Overwrite" xml:space="preserve">
+    <value>Файл на диске изменился. Перезаписать его содержимым редактора?</value>
+  </data>
+  <data name="File.Path" xml:space="preserve">
+    <value>Копировать путь к файлу</value>
+  </data>
+  <data name="File.ReadOnly" xml:space="preserve">
+    <value>Этот файл доступен только для чтения. Выберите другое место сохранения.</value>
+  </data>
+  <data name="File.Recent" xml:space="preserve">
+    <value>Последние файлы</value>
+  </data>
+  <data name="File.RecentError" xml:space="preserve">
+    <value>Файл открыт, но сохранить список последних файлов не удалось.</value>
+  </data>
+  <data name="File.Recreate" xml:space="preserve">
+    <value>Файл удалён. Создать его заново?</value>
+  </data>
+  <data name="File.Reload" xml:space="preserve">
+    <value>Файл {0} на диске изменился. Загрузить заново?</value>
+  </data>
+  <data name="File.Removed" xml:space="preserve">
+    <value>Файл {0} удалён. Его текст по-прежнему открыт.</value>
+  </data>
+  <data name="File.Save" xml:space="preserve">
+    <value>Сохранить</value>
+  </data>
+  <data name="File.SaveAs" xml:space="preserve">
+    <value>Сохранить как…</value>
+  </data>
+  <data name="File.SaveBeforeTail" xml:space="preserve">
+    <value>Прежде чем включить режим слежения, сохраните или откройте файл.</value>
+  </data>
+  <data name="File.SaveChanges" xml:space="preserve">
+    <value>Сохранить изменения в файле {0}?</value>
+  </data>
+  <data name="File.SaveFirst" xml:space="preserve">
+    <value>Сначала сохраните документ.</value>
+  </data>
+  <data name="File.Tail" xml:space="preserve">
+    <value>Режим слежения</value>
+  </data>
+  <data name="File.Untitled" xml:space="preserve">
+    <value>Без названия {0}</value>
+  </data>
+  <data name="File.Window" xml:space="preserve">
+    <value>Новое окно</value>
+  </data>
+  <data name="Language.Menu" xml:space="preserve">
+    <value>Язык</value>
+  </data>
+  <data name="Language.System" xml:space="preserve">
+    <value>Использовать язык Windows</value>
+  </data>
+  <data name="Markdown.Copy" xml:space="preserve">
+    <value>Копировать отображаемый текст с форматированием</value>
+  </data>
+  <data name="Markdown.Empty" xml:space="preserve">
+    <value>Заголовки Markdown не найдены.</value>
+  </data>
+  <data name="Markdown.Heading" xml:space="preserve">
+    <value>Заголовок</value>
+  </data>
+  <data name="Markdown.Headings" xml:space="preserve">
+    <value>Заголовки Markdown</value>
+  </data>
+  <data name="Markdown.Preview" xml:space="preserve">
+    <value>Предпросмотр Markdown</value>
+  </data>
+  <data name="Markdown.Titles" xml:space="preserve">
+    <value>Заголовки</value>
+  </data>
+  <data name="Menu.Edit" xml:space="preserve">
+    <value>Правка</value>
+  </data>
+  <data name="Menu.File" xml:space="preserve">
+    <value>Файл</value>
+  </data>
+  <data name="Menu.Help" xml:space="preserve">
+    <value>Справка</value>
+  </data>
+  <data name="Menu.Search" xml:space="preserve">
+    <value>Поиск</value>
+  </data>
+  <data name="Menu.Tools" xml:space="preserve">
+    <value>Инструменты</value>
+  </data>
+  <data name="Menu.View" xml:space="preserve">
+    <value>Вид</value>
+  </data>
+  <data name="Open.InvalidRequest" xml:space="preserve">
+    <value>Недопустимый запрос на открытие.</value>
+  </data>
+  <data name="Open.RequestRejected" xml:space="preserve">
+    <value>Запущенный редактор отклонил запрос на открытие.</value>
+  </data>
+  <data name="Preview.Changed" xml:space="preserve">
+    <value>При отрисовке текст изменился. Повторите экспорт.</value>
+  </data>
+  <data name="Preview.Close" xml:space="preserve">
+    <value>Закрыть предпросмотр</value>
+  </data>
+  <data name="Preview.Diagram" xml:space="preserve">
+    <value>Диаграмма Mermaid</value>
+  </data>
+  <data name="Preview.Disabled" xml:space="preserve">
+    <value>Настройка диаграмм и интерактивные действия отключены.</value>
+  </data>
+  <data name="Preview.Invalid" xml:space="preserve">
+    <value>Ошибка в синтаксисе диаграммы.</value>
+  </data>
+  <data name="Preview.Load" xml:space="preserve">
+    <value>Загрузка предпросмотра…</value>
+  </data>
+  <data name="Preview.MermaidLoad" xml:space="preserve">
+    <value>Не удалось загрузить встроенную библиотеку Mermaid.</value>
+  </data>
+  <data name="Preview.Pdf" xml:space="preserve">
+    <value>Не удалось экспортировать в PDF.</value>
+  </data>
+  <data name="Preview.Rendering" xml:space="preserve">
+    <value>Отрисовка…</value>
+  </data>
+  <data name="Preview.Stopped" xml:space="preserve">
+    <value>Обработчик Markdown остановился. Снова откройте предпросмотр.</value>
+  </data>
+  <data name="Preview.Timeout" xml:space="preserve">
+    <value>Истекло время ожидания обработки Markdown. Закройте и снова откройте предпросмотр.</value>
+  </data>
+  <data name="Preview.Unavailable" xml:space="preserve">
+    <value>Предпросмотр недоступен</value>
+  </data>
+  <data name="Print.Action" xml:space="preserve">
+    <value>Печать…</value>
+  </data>
+  <data name="Print.Preview" xml:space="preserve">
+    <value>Предварительный просмотр печати</value>
+  </data>
+  <data name="Search.Advanced" xml:space="preserve">
+    <value>Расширенный поиск…</value>
+  </data>
+  <data name="Search.All" xml:space="preserve">
+    <value>Заменить всё</value>
+  </data>
+  <data name="Search.Case" xml:space="preserve">
+    <value>Учитывать регистр</value>
+  </data>
+  <data name="Search.Changed" xml:space="preserve">
+    <value>Документ изменился. Повторите поиск.</value>
+  </data>
+  <data name="Search.Confirm" xml:space="preserve">
+    <value>Заменить все совпадения? Совпадений: {0:N0} · Документов: {1:N0}</value>
+  </data>
+  <data name="Search.Count" xml:space="preserve">
+    <value>Подсчитать</value>
+  </data>
+  <data name="Search.Current" xml:space="preserve">
+    <value>Текущий документ</value>
+  </data>
+  <data name="Search.Empty" xml:space="preserve">
+    <value>Совпадений нет</value>
+  </data>
+  <data name="Search.Find" xml:space="preserve">
+    <value>Найти</value>
+  </data>
+  <data name="Search.FindAll" xml:space="preserve">
+    <value>Найти все</value>
+  </data>
+  <data name="Search.Folder" xml:space="preserve">
+    <value>Выберите существующую папку.</value>
+  </data>
+  <data name="Search.GoTo" xml:space="preserve">
+    <value>Перейти к строке и столбцу…</value>
+  </data>
+  <data name="Search.InFolder" xml:space="preserve">
+    <value>Найти в папке…</value>
+  </data>
+  <data name="Search.InvalidPosition" xml:space="preserve">
+    <value>Укажите строку и столбец в пределах документа.</value>
+  </data>
+  <data name="Search.Limit" xml:space="preserve">
+    <value>В списке только первые результаты. Количество: {0:N0}.</value>
+  </data>
+  <data name="Search.LineColumn" xml:space="preserve">
+    <value>Строка, столбец</value>
+  </data>
+  <data name="Search.Matches.few" xml:space="preserve">
+    <value>{0:N0} совпадения</value>
+  </data>
+  <data name="Search.Matches.many" xml:space="preserve">
+    <value>{0:N0} совпадений</value>
+  </data>
+  <data name="Search.Matches.one" xml:space="preserve">
+    <value>{0:N0} совпадение</value>
+  </data>
+  <data name="Search.Next" xml:space="preserve">
+    <value>Найти далее</value>
+  </data>
+  <data name="Search.Open" xml:space="preserve">
+    <value>Все открытые документы</value>
+  </data>
+  <data name="Search.Previous" xml:space="preserve">
+    <value>Найти предыдущее</value>
+  </data>
+  <data name="Search.ReadOnly" xml:space="preserve">
+    <value>При поиске в папке файлы открываются только для чтения. Чтобы заменить совпадения, откройте файл.</value>
+  </data>
+  <data name="Search.Regex" xml:space="preserve">
+    <value>Регулярное выражение</value>
+  </data>
+  <data name="Search.Replace" xml:space="preserve">
+    <value>Заменить</value>
+  </data>
+  <data name="Search.Replaced.few" xml:space="preserve">
+    <value>{0:N0} замены</value>
+  </data>
+  <data name="Search.Replaced.many" xml:space="preserve">
+    <value>{0:N0} замен</value>
+  </data>
+  <data name="Search.Replaced.one" xml:space="preserve">
+    <value>{0:N0} замена</value>
+  </data>
+  <data name="Search.Required" xml:space="preserve">
+    <value>Введите текст для поиска.</value>
+  </data>
+  <data name="Search.Result" xml:space="preserve">
+    <value>Результат изменился. Повторите поиск.</value>
+  </data>
+  <data name="Search.Scope" xml:space="preserve">
+    <value>Искать в</value>
+  </data>
+  <data name="Search.Searching" xml:space="preserve">
+    <value>Поиск…</value>
+  </data>
+  <data name="Search.Select" xml:space="preserve">
+    <value>Чтобы искать в этой области, выделите текст перед открытием поиска.</value>
+  </data>
+  <data name="Search.Selected" xml:space="preserve">
+    <value>Найти все вхождения выделенного текста</value>
+  </data>
+  <data name="Search.Selection" xml:space="preserve">
+    <value>Выделение</value>
+  </data>
+  <data name="Search.Skipped" xml:space="preserve">
+    <value>Пропущено записей: {0:N0}</value>
+  </data>
+  <data name="Search.Text" xml:space="preserve">
+    <value>Найти текст</value>
+  </data>
+  <data name="Search.Title" xml:space="preserve">
+    <value>Найти и заменить</value>
+  </data>
+  <data name="Search.With" xml:space="preserve">
+    <value>Заменить на</value>
+  </data>
+  <data name="Search.Word" xml:space="preserve">
+    <value>Слово целиком</value>
+  </data>
+  <data name="Search.Wrapped" xml:space="preserve">
+    <value>Поиск продолжен с другого конца</value>
+  </data>
+  <data name="Settings.Busy" xml:space="preserve">
+    <value>Файл настроек занят.</value>
+  </data>
+  <data name="Settings.Font" xml:space="preserve">
+    <value>Гарнитура шрифта</value>
+  </data>
+  <data name="Settings.Invalid" xml:space="preserve">
+    <value>Выберите шрифт, размер от 6 до 72 пунктов и ширину табуляции от 1 до 16.</value>
+  </data>
+  <data name="Settings.Size" xml:space="preserve">
+    <value>Размер шрифта (пункты)</value>
+  </data>
+  <data name="Settings.Tab" xml:space="preserve">
+    <value>Ширина табуляции</value>
+  </data>
+  <data name="Settings.Theme" xml:space="preserve">
+    <value>Тема</value>
+  </data>
+  <data name="Settings.Title" xml:space="preserve">
+    <value>Настройки</value>
+  </data>
+  <data name="Spell.Available" xml:space="preserve">
+    <value>Проверка орфографии доступна для обычного текста и Markdown.</value>
+  </data>
+  <data name="Spell.Install" xml:space="preserve">
+    <value>Установите словарь проверки орфографии Windows для вашего языка или английского (США).</value>
+  </data>
+  <data name="Stats.Bytes" xml:space="preserve">
+    <value>Байты</value>
+  </data>
+  <data name="Stats.Characters" xml:space="preserve">
+    <value>Символы</value>
+  </data>
+  <data name="Stats.Document" xml:space="preserve">
+    <value>Статистика документа</value>
+  </data>
+  <data name="Stats.Title" xml:space="preserve">
+    <value>Статистика</value>
+  </data>
+  <data name="Stats.Words" xml:space="preserve">
+    <value>Слова</value>
+  </data>
+  <data name="Status.Dirty" xml:space="preserve">
+    <value>{0}, изменено</value>
+  </data>
+  <data name="Status.Modified" xml:space="preserve">
+    <value>Изменено</value>
+  </data>
+  <data name="Status.Position" xml:space="preserve">
+    <value>Стр. {0}, стлб. {1}</value>
+  </data>
+  <data name="Status.ReadOnly" xml:space="preserve">
+    <value>Только чтение</value>
+  </data>
+  <data name="Status.Saved" xml:space="preserve">
+    <value>Сохранено</value>
+  </data>
+  <data name="Status.Selected" xml:space="preserve">
+    <value>Выделено: {0:N0}</value>
+  </data>
+  <data name="Status.Tail" xml:space="preserve">
+    <value>Слежение</value>
+  </data>
+  <data name="Tabs.All" xml:space="preserve">
+    <value>Все открытые файлы</value>
+  </data>
+  <data name="Tabs.Close" xml:space="preserve">
+    <value>Закрыть вкладку</value>
+  </data>
+  <data name="Tabs.CloseAll" xml:space="preserve">
+    <value>Закрыть все вкладки</value>
+  </data>
+  <data name="Tabs.Left" xml:space="preserve">
+    <value>Прокрутить вкладки влево</value>
+  </data>
+  <data name="Tabs.New" xml:space="preserve">
+    <value>Новый файл</value>
+  </data>
+  <data name="Tabs.Others" xml:space="preserve">
+    <value>Закрыть другие вкладки</value>
+  </data>
+  <data name="Tabs.Right" xml:space="preserve">
+    <value>Прокрутить вкладки вправо</value>
+  </data>
+  <data name="Theme.Air" xml:space="preserve">
+    <value>Воздух</value>
+  </data>
+  <data name="Theme.Autumn" xml:space="preserve">
+    <value>Осень</value>
+  </data>
+  <data name="Theme.BlackWhite" xml:space="preserve">
+    <value>Чёрно-белая</value>
+  </data>
+  <data name="Theme.Christmas" xml:space="preserve">
+    <value>Рождество</value>
+  </data>
+  <data name="Theme.City" xml:space="preserve">
+    <value>Город</value>
+  </data>
+  <data name="Theme.Classic" xml:space="preserve">
+    <value>Классическая</value>
+  </data>
+  <data name="Theme.Countryside" xml:space="preserve">
+    <value>Деревня</value>
+  </data>
+  <data name="Theme.DOSBlue" xml:space="preserve">
+    <value>Синяя DOS</value>
+  </data>
+  <data name="Theme.Dark" xml:space="preserve">
+    <value>Тёмная</value>
+  </data>
+  <data name="Theme.Desert" xml:space="preserve">
+    <value>Пустыня</value>
+  </data>
+  <data name="Theme.Earth" xml:space="preserve">
+    <value>Земля</value>
+  </data>
+  <data name="Theme.Easter" xml:space="preserve">
+    <value>Пасха</value>
+  </data>
+  <data name="Theme.Elements" xml:space="preserve">
+    <value>Стихии</value>
+  </data>
+  <data name="Theme.Fire" xml:space="preserve">
+    <value>Огонь</value>
+  </data>
+  <data name="Theme.Forest" xml:space="preserve">
+    <value>Лес</value>
+  </data>
+  <data name="Theme.GreenPhosphor" xml:space="preserve">
+    <value>Зелёный люминофор</value>
+  </data>
+  <data name="Theme.Halloween" xml:space="preserve">
+    <value>Хеллоуин</value>
+  </data>
+  <data name="Theme.Holidays" xml:space="preserve">
+    <value>Праздники</value>
+  </data>
+  <data name="Theme.Light" xml:space="preserve">
+    <value>Светлая</value>
+  </data>
+  <data name="Theme.Midnight" xml:space="preserve">
+    <value>Полночь</value>
+  </data>
+  <data name="Theme.Mountain" xml:space="preserve">
+    <value>Горы</value>
+  </data>
+  <data name="Theme.NewYear" xml:space="preserve">
+    <value>Новый год</value>
+  </data>
+  <data name="Theme.Places" xml:space="preserve">
+    <value>Места</value>
+  </data>
+  <data name="Theme.SaintValentine" xml:space="preserve">
+    <value>День святого Валентина</value>
+  </data>
+  <data name="Theme.Sea" xml:space="preserve">
+    <value>Море</value>
+  </data>
+  <data name="Theme.Seasons" xml:space="preserve">
+    <value>Времена года</value>
+  </data>
+  <data name="Theme.Sepia" xml:space="preserve">
+    <value>Сепия</value>
+  </data>
+  <data name="Theme.Spring" xml:space="preserve">
+    <value>Весна</value>
+  </data>
+  <data name="Theme.Summer" xml:space="preserve">
+    <value>Лето</value>
+  </data>
+  <data name="Theme.Title" xml:space="preserve">
+    <value>Цветовая тема</value>
+  </data>
+  <data name="Theme.Water" xml:space="preserve">
+    <value>Вода</value>
+  </data>
+  <data name="Theme.Winter" xml:space="preserve">
+    <value>Зима</value>
+  </data>
+  <data name="Transform.Addprefix" xml:space="preserve">
+    <value>Добавить префикс</value>
+  </data>
+  <data name="Transform.Addsuffix" xml:space="preserve">
+    <value>Добавить суффикс</value>
+  </data>
+  <data name="Transform.Base64decode" xml:space="preserve">
+    <value>Декодировать Base64</value>
+  </data>
+  <data name="Transform.Base64encode" xml:space="preserve">
+    <value>Кодировать в Base64</value>
+  </data>
+  <data name="Transform.Changed" xml:space="preserve">
+    <value>Документ изменился. Повторите преобразование.</value>
+  </data>
+  <data name="Transform.Depth" xml:space="preserve">
+    <value>Вложенность JSON превышает 512 уровней.</value>
+  </data>
+  <data name="Transform.Encode" xml:space="preserve">
+    <value>Кодирование и декодирование</value>
+  </data>
+  <data name="Transform.Escape" xml:space="preserve">
+    <value>Недопустимая последовательность со знаком процента.</value>
+  </data>
+  <data name="Transform.EscapeJSONstring" xml:space="preserve">
+    <value>Экранировать строку JSON</value>
+  </data>
+  <data name="Transform.FormatJSON" xml:space="preserve">
+    <value>Форматировать JSON</value>
+  </data>
+  <data name="Transform.FormatXML" xml:space="preserve">
+    <value>Форматировать XML</value>
+  </data>
+  <data name="Transform.Invalid" xml:space="preserve">
+    <value>Ошибка JSON в позиции {0}.</value>
+  </data>
+  <data name="Transform.Lines" xml:space="preserve">
+    <value>Строки</value>
+  </data>
+  <data name="Transform.Lowercase" xml:space="preserve">
+    <value>Строчные буквы</value>
+  </data>
+  <data name="Transform.MinifyJSON" xml:space="preserve">
+    <value>Минимизировать JSON</value>
+  </data>
+  <data name="Transform.MinifyXML" xml:space="preserve">
+    <value>Минимизировать XML</value>
+  </data>
+  <data name="Transform.Quoted" xml:space="preserve">
+    <value>Выделите строку JSON в кавычках.</value>
+  </data>
+  <data name="Transform.Removeduplicatelines" xml:space="preserve">
+    <value>Удалить повторяющиеся строки</value>
+  </data>
+  <data name="Transform.Removeemptylines" xml:space="preserve">
+    <value>Удалить пустые строки</value>
+  </data>
+  <data name="Transform.Removeprefix" xml:space="preserve">
+    <value>Удалить префикс</value>
+  </data>
+  <data name="Transform.Removesuffix" xml:space="preserve">
+    <value>Удалить суффикс</value>
+  </data>
+  <data name="Transform.Sortascending" xml:space="preserve">
+    <value>По возрастанию</value>
+  </data>
+  <data name="Transform.Sortdescending" xml:space="preserve">
+    <value>По убыванию</value>
+  </data>
+  <data name="Transform.Spacestotabs" xml:space="preserve">
+    <value>Пробелы в табуляции</value>
+  </data>
+  <data name="Transform.Structured" xml:space="preserve">
+    <value>JSON и XML</value>
+  </data>
+  <data name="Transform.Tabstospaces" xml:space="preserve">
+    <value>Табуляции в пробелы</value>
+  </data>
+  <data name="Transform.Text" xml:space="preserve">
+    <value>Текст и пробельные символы</value>
+  </data>
+  <data name="Transform.Trimtrailingwhitespace" xml:space="preserve">
+    <value>Удалить пробелы в конце строк</value>
+  </data>
+  <data name="Transform.URLdecode" xml:space="preserve">
+    <value>Декодировать URL</value>
+  </data>
+  <data name="Transform.URLencode" xml:space="preserve">
+    <value>Кодировать URL</value>
+  </data>
+  <data name="Transform.UnescapeJSONstring" xml:space="preserve">
+    <value>Снять экранирование строки JSON</value>
+  </data>
+  <data name="Transform.Uppercase" xml:space="preserve">
+    <value>Прописные буквы</value>
+  </data>
+  <data name="View.Close" xml:space="preserve">
+    <value>Закрыть папку</value>
+  </data>
+  <data name="View.CloseFolder" xml:space="preserve">
+    <value>Закрыть панель папки</value>
+  </data>
+  <data name="View.Highlight" xml:space="preserve">
+    <value>Подсветить выделенный текст</value>
+  </data>
+  <data name="View.Horizontal" xml:space="preserve">
+    <value>По горизонтали</value>
+  </data>
+  <data name="View.Single" xml:space="preserve">
+    <value>Одна область</value>
+  </data>
+  <data name="View.Spell" xml:space="preserve">
+    <value>Проверять орфографию</value>
+  </data>
+  <data name="View.Split" xml:space="preserve">
+    <value>Разделить редактор</value>
+  </data>
+  <data name="View.Vertical" xml:space="preserve">
+    <value>По вертикали</value>
+  </data>
+  <data name="View.White" xml:space="preserve">
+    <value>Показать пробельные символы</value>
+  </data>
+  <data name="View.Wrap" xml:space="preserve">
+    <value>Переносить по словам</value>
+  </data>
+</root>

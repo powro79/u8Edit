@@ -1,3 +1,4 @@
+using EditorIntegration;
 using System;
 using System.IO;
 using System.Linq;
@@ -71,7 +72,11 @@ namespace U8Edit
         }
 
         public string Preferred => Windows >= Unix && Windows >= Mac ? "\r\n" : Unix >= Mac ? "\n" : "\r";
-        public string Label => (Windows > 0 ? 1 : 0) + (Unix > 0 ? 1 : 0) + (Mac > 0 ? 1 : 0) > 1 ? "Mixed" : Windows > 0 ? "CRLF" : Unix > 0 ? "LF" : Mac > 0 ? "CR" : "None";
+        public string Label => (Windows > 0 ? 1 : 0) + (Unix > 0 ? 1 : 0) + (Mac > 0 ? 1 : 0) > 1
+            ? Ui.Text["Ending.Mixed"] : Windows > 0 ? "CRLF" : Unix > 0 ? "LF" : Mac > 0 ? "CR" : null;
+
+        // A single line has no terminator yet. Show the format used for the next Enter.
+        public string StatusLabel(string newline) => Label ?? (newline == "\n" ? "LF" : newline == "\r" ? "CR" : "CRLF");
     }
 
     internal sealed class DiskFile
@@ -151,7 +156,7 @@ namespace U8Edit
             {
                 var modified = File.GetLastWriteTimeUtc(path);
                 if (stream.Length > int.MaxValue)
-                    throw new IOException("This file exceeds the editor's addressable text size.");
+                    throw new IOException(Ui.Text["File.Max"]);
                 byte[] bytes = new byte[(int)stream.Length];
                 int pos = 0;
                 while (pos < bytes.Length)
@@ -304,7 +309,7 @@ namespace U8Edit
                     using (var sha = SHA256.Create())
                     {
                         if (!sha.ComputeHash(existing).SequenceEqual(expected))
-                            throw new IOException("The destination changed. Choose a different destination or reload the file.");
+                            throw new IOException(Ui.Text["File.Destination"]);
                         File.Replace(temp, path, null);
                     }
                 }

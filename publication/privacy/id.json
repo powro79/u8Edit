@@ -1,0 +1,8 @@
+{
+  "processing": "Kedua edisi u8Edit untuk Windows tidak memerlukan akun dan bebas iklan serta analitik bawaan. Dokumen, preferensi, dan jalur terbaru tidak dikirim ke penerbit. u8Edit membaca dokumen terbuka, berkas dalam folder yang Anda jelajahi atau telusuri, serta gambar lokal. Perbandingan, konversi, dan enkripsi berlangsung di komputer.",
+  "files": "{explorer} meneruskan jalur secara lokal. Berkas sementara dapat dibuat di samping tujuan. Pengaturan server atau sinkronisasi berlaku. Windows menangani pencetakan. Aplikasi lain, riwayat, dan sinkronisasi dapat mengakses papan klip.",
+  "preview": "WebView2 memakai profil privat sementara. Saat perender ditutup, u8Edit mencoba menghapus profil tersebut. Pratinjau memblokir sumber eksternal. Ekspor bisa menyertakan gambar lokal. Enkripsi tidak menghapus salinan di riwayat pembatalan, papan klip, atau cadangan.",
+  "preferences": "Izin Windows melindungi berkas XML yang dapat dibaca dan berisi bahasa, font, tema, lebar tab, dan hingga 20 jalur yang mungkin memuat nama pengguna. Edisi portabel dapat mengimpor pengaturan lama di sebelah berkas program.",
+  "control": "Edisi Microsoft Store dapat mengimpor pengaturan dan jalur dari edisi portabel satu kali. Setelah itu, setiap edisi menyimpan pengaturannya sendiri. Pilih {recent} → {clear} untuk mengosongkan daftar. Untuk menyetel ulang pengaturan, tutup editor dan hapus berkas pengaturan edisi tersebut. Dokumen tetap ada di disk.",
+  "services": "Windows, Store, dan WebView2 mengelola pembaruan dan diagnostik sesuai pengaturan Microsoft. Tautan di {about} membuka peramban atau surel. Penerima di {contact} mendapatkan alamat dan pesan Anda. Jangan sertakan data sensitif."
+}

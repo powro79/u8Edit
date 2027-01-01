@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Saglabājiet kodējumu un rindu beigas. Atrodiet neatbalstītās rakstzīmes un rakstot skatiet Markdown priekšskatījumu.",
+  "description": [
+    "Vai saglabāsies visas rakstzīmes? Katrai pārskatā iekļautajai rakstzīmei, ko izvēlētais kodējums neatbalsta, u8Edit parāda rindu, kolonnu, koda punktu un Unicode nosaukumu, ja tāds ir piešķirts.",
+    "Blakus tekstam skatiet Markdown un Mermaid diagrammas. Salīdziniet versijas, meklējiet mapē ar regulārajām izteiksmēm vai sekojiet žurnālam.",
+    "Sistēmā Windows 11 ar peles labo pogu noklikšķiniet uz failiem un izvēlieties “{explorer}”. Konts nav vajadzīgs. Markdown priekšskatīšanai un eksportam nepieciešams Microsoft Edge WebView2 Runtime."
+  ],
+  "features": {
+    "save": "Saglabāt kodējumu un rindu beigas",
+    "encoding": "Pāriet pie neatbalstītas rakstzīmes",
+    "markdown": "Priekšskatīt Markdown un Mermaid, eksportēt HTML vai PDF",
+    "search": "Meklēt un aizstāt atvērtajos failos ar regulārajām izteiksmēm",
+    "views": "Salīdzināt versijas vai sadalīt skatu",
+    "inspect": "Pētīt Unicode rakstzīmes un sekot žurnāliem"
+  },
+  "keywords": [
+    "teksta redaktors",
+    "regulārās izteiksmes",
+    "žurnālu skatītājs",
+    "failu salīdzināšana",
+    "kodējums",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "Markdown blakus priekšskatījumam",
+    "encoding": "Neatbalstītas rakstzīmes",
+    "compare": "Pievienotās un dzēstās rindas",
+    "regex": "Atbilstības pirms aizstāšanas",
+    "split": "Divas JSON faila daļas",
+    "dark": "Priekšskatījums tumšajā režīmā"
+  },
+  "web": {
+    "slogan": "Katrai rakstzīmei ir nozīme.",
+    "free": "Bez maksas operētājsistēmām Windows 10 un 11",
+    "store": "Iegūt veikalā Microsoft Store",
+    "enlarge": "Palielināt",
+    "whatsNew": "Jaunumi versijā {version}",
+    "features": "Iespējas",
+    "privacy": "Privātums",
+    "contact": "Saziņa",
+    "source": "Pirmkods",
+    "explore": "Iepazīstiet redaktoru"
+  }
+}

@@ -1,0 +1,937 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="About.Description" xml:space="preserve">
+    <value>Windows အတွက် စာသားတည်းဖြတ်ကိရိယာ</value>
+  </data>
+  <data name="About.Notices" xml:space="preserve">
+    <value>လိုင်စင်အသိပေးချက်များ</value>
+  </data>
+  <data name="Character.Bytes" xml:space="preserve">
+    <value>ကုဒ်ပြောင်းထားသောဘိုက်များ</value>
+  </data>
+  <data name="Character.End" xml:space="preserve">
+    <value>စာတမ်းအဆုံး</value>
+  </data>
+  <data name="Character.Inspect" xml:space="preserve">
+    <value>အက္ခရာစစ်ရန်</value>
+  </data>
+  <data name="Character.NoName" xml:space="preserve">
+    <value>အမည်မပေးထားပါ</value>
+  </data>
+  <data name="Character.Surrogate" xml:space="preserve">
+    <value>အတွဲမရှိသော ဆာရိုဂိတ်</value>
+  </data>
+  <data name="Character.Unsupported" xml:space="preserve">
+    <value>ဤအက္ခရာကို ကိုယ်စားမပြုနိုင်ပါ</value>
+  </data>
+  <data name="Common.About" xml:space="preserve">
+    <value>{0} အကြောင်း</value>
+  </data>
+  <data name="Common.Apply" xml:space="preserve">
+    <value>အသုံးပြုရန်</value>
+  </data>
+  <data name="Common.Browse" xml:space="preserve">
+    <value>ရှာကြည့်ရန်…</value>
+  </data>
+  <data name="Common.Cancel" xml:space="preserve">
+    <value>မလုပ်တော့ပါ</value>
+  </data>
+  <data name="Common.Close" xml:space="preserve">
+    <value>ပိတ်ရန်</value>
+  </data>
+  <data name="Common.Email" xml:space="preserve">
+    <value>အီးမေးလ်</value>
+  </data>
+  <data name="Common.Folder" xml:space="preserve">
+    <value>ဖိုင်တွဲ</value>
+  </data>
+  <data name="Common.GoTo" xml:space="preserve">
+    <value>သွားရန်</value>
+  </data>
+  <data name="Common.License" xml:space="preserve">
+    <value>MIT လိုင်စင်ဖြင့် ထုတ်ဝေထားသည်။</value>
+  </data>
+  <data name="Common.Next" xml:space="preserve">
+    <value>နောက်တစ်ခု</value>
+  </data>
+  <data name="Common.None" xml:space="preserve">
+    <value>မရှိ</value>
+  </data>
+  <data name="Common.Ok" xml:space="preserve">
+    <value>အိုကေ</value>
+  </data>
+  <data name="Common.Previous" xml:space="preserve">
+    <value>ယခင်တစ်ခု</value>
+  </data>
+  <data name="Common.Text" xml:space="preserve">
+    <value>စာသား</value>
+  </data>
+  <data name="Common.Website" xml:space="preserve">
+    <value>ဝဘ်ဆိုက်</value>
+  </data>
+  <data name="Compare.Added" xml:space="preserve">
+    <value>ထည့်ထားသည် (အစိမ်း)</value>
+  </data>
+  <data name="Compare.Choose" xml:space="preserve">
+    <value>ဒစ်ပေါ်ရှိဖိုင် ရွေးရန်</value>
+  </data>
+  <data name="Compare.Disk" xml:space="preserve">
+    <value>{0} (ဒစ်ပေါ်ရှိဖိုင်)</value>
+  </data>
+  <data name="Compare.Left" xml:space="preserve">
+    <value>ဘယ် · လက်ရှိတက်ဘ်</value>
+  </data>
+  <data name="Compare.Removed" xml:space="preserve">
+    <value>ဖယ်ထားသည် (အနီ)</value>
+  </data>
+  <data name="Compare.Right" xml:space="preserve">
+    <value>ညာ · ဖွင့်ထားသောတက်ဘ် သို့မဟုတ် ဒစ်ပေါ်ရှိဖိုင်</value>
+  </data>
+  <data name="Compare.Run" xml:space="preserve">
+    <value>နှိုင်းယှဉ်ရန်</value>
+  </data>
+  <data name="Compare.Tab" xml:space="preserve">
+    <value>{0} (ဖွင့်ထားသောတက်ဘ်)</value>
+  </data>
+  <data name="Compare.Title" xml:space="preserve">
+    <value>ဖိုင်များ နှိုင်းယှဉ်ရန်</value>
+  </data>
+  <data name="Crypto.Algorithm" xml:space="preserve">
+    <value>အယ်လ်ဂိုရစ်သမ်</value>
+  </data>
+  <data name="Crypto.Associated" xml:space="preserve">
+    <value>ဆက်စပ်ဒေတာ (ဟက်စ်၊ မထည့်လည်းရ)</value>
+  </data>
+  <data name="Crypto.Authenticated" xml:space="preserve">
+    <value>စစ်မှန်ကြောင်း အတည်ပြုနိုင်သော စာဝှက်စနစ်ဖြစ်သည်။ ထုတ်ပေးသော nonce သည် 96 ဘစ်ဖြစ်သည်။ သော့တစ်ခုတည်းဖြင့် စာဝှက်တိုင်း nonce အသစ်သုံးပါ။</value>
+  </data>
+  <data name="Crypto.Authentication" xml:space="preserve">
+    <value>စစ်မှန်ကြောင်း အတည်မပြုနိုင်ပါ။ သော့၊ nonce၊ တဂ်နှင့် စာဝှက်ကို စစ်ပါ။</value>
+  </data>
+  <data name="Crypto.Cbc" xml:space="preserve">
+    <value>CBC တွင် စစ်မှန်ကြောင်း အတည်ပြုခြင်း မပါပါ။ ခွင့်မပြုဘဲ ပြင်ဆင်ထားမှု သို့မဟုတ် သော့မှားခြင်းကို ယုံကြည်စိတ်ချစွာ မသိနိုင်ပါ။</value>
+  </data>
+  <data name="Crypto.Complete" xml:space="preserve">
+    <value>စာဝှက်ပြီးပါပြီ။ “အသုံးပြုရန်” ကို မရွေးမီ သတ်မှတ်ချက်များကို သိမ်းပါ။ သော့နှင့် စကားဝှက်ကို ကူးယူမည်မဟုတ်ပါ။</value>
+  </data>
+  <data name="Crypto.Copy" xml:space="preserve">
+    <value>သတ်မှတ်ချက်များ ကူးရန်</value>
+  </data>
+  <data name="Crypto.Decrypt" xml:space="preserve">
+    <value>စာဝှက်ဖြေရန်</value>
+  </data>
+  <data name="Crypto.DecryptText" xml:space="preserve">
+    <value>စာဝှက်ဖြေရန်</value>
+  </data>
+  <data name="Crypto.Encrypt" xml:space="preserve">
+    <value>စာဝှက်ရန်</value>
+  </data>
+  <data name="Crypto.EncryptText" xml:space="preserve">
+    <value>စာသားကို စာဝှက်ရန်</value>
+  </data>
+  <data name="Crypto.Error" xml:space="preserve">
+    <value>လုပ်ဆောင်မှု မအောင်မြင်ပါ။ သော့၊ စာဝှက်နှင့် သတ်မှတ်ချက်များကို စစ်ပါ။</value>
+  </data>
+  <data name="Crypto.Failure" xml:space="preserve">
+    <value>စာဝှက်ဆိုင်ရာ လုပ်ဆောင်မှု မအောင်မြင်ပါ။ သော့ခိုင်မာမှု၊ IV၊ အလျားနှင့် အဖြည့်ကို စစ်ပါ။</value>
+  </data>
+  <data name="Crypto.GcmLength" xml:space="preserve">
+    <value>GCM တဂ်များတွင် 12–16 ဘိုက် ပါရမည်။</value>
+  </data>
+  <data name="Crypto.Generate" xml:space="preserve">
+    <value>ဆားတန်ဖိုးနှင့် IV/nonce ကွက်များ အလွတ်ထားလျှင် ကျပန်းတန်ဖိုးများ ထုတ်ပေးသည်။ အသုံးမပြုမီ ဤသတ်မှတ်ချက်များနှင့် သီးခြား GCM တဂ်ကို သိမ်းပါ။ စာသားကို စာဝှက်ဖြင့်သာ အစားထိုးသည်။</value>
+  </data>
+  <data name="Crypto.Hash" xml:space="preserve">
+    <value>PBKDF2 ဟက်ရှ်</value>
+  </data>
+  <data name="Crypto.Hex" xml:space="preserve">
+    <value>ဆယ့်ခြောက်အခြေ</value>
+  </data>
+  <data name="Crypto.History" xml:space="preserve">
+    <value>မဝှက်ထားသောစာသားသည် ပြန်ဖျက်မှုမှတ်တမ်း၊ ယခင်သိမ်းခဲ့သောဖိုင်များ၊ အရန်မိတ္တူများ သို့မဟုတ် ကလစ်ဘုတ်မှတ်တမ်းတွင် ကျန်နေနိုင်သည်။</value>
+  </data>
+  <data name="Crypto.Input" xml:space="preserve">
+    <value>စကားဝှက် သို့မဟုတ် တိုက်ရိုက်ထည့်သော သော့</value>
+  </data>
+  <data name="Crypto.Integer" xml:space="preserve">
+    <value>အကြိမ်ရေကို ကိန်းပြည့်ဖြင့် ထည့်ပါ။</value>
+  </data>
+  <data name="Crypto.InvalidHex" xml:space="preserve">
+    <value>ဟက်စ်တန်ဖိုး မမှန်ပါ။</value>
+  </data>
+  <data name="Crypto.Iterations" xml:space="preserve">
+    <value>အကြိမ်ရေ</value>
+  </data>
+  <data name="Crypto.IterationsRange" xml:space="preserve">
+    <value>အကြိမ်ရေသည် 1 မှ 10,000,000 အတွင်း ဖြစ်ရမည်။</value>
+  </data>
+  <data name="Crypto.Iv" xml:space="preserve">
+    <value>GCM အတွက် Nonce / CBC အတွက် IV (ဟက်စ်)</value>
+  </data>
+  <data name="Crypto.IvLength" xml:space="preserve">
+    <value>IV သည် {0} ဘိုက် ရှိရမည်။</value>
+  </data>
+  <data name="Crypto.KeyFormat" xml:space="preserve">
+    <value>တိုက်ရိုက်ထည့်သော သော့၏ ပုံစံ</value>
+  </data>
+  <data name="Crypto.KeyLength" xml:space="preserve">
+    <value>ရွေးထားသော အယ်လ်ဂိုရစ်သမ်အတွက် {0} ဘိုက်ရှိ သော့လိုသည်။</value>
+  </data>
+  <data name="Crypto.KeySource" xml:space="preserve">
+    <value>သော့ရင်းမြစ်</value>
+  </data>
+  <data name="Crypto.Legacy" xml:space="preserve">
+    <value>စနစ်ဟောင်း အယ်လ်ဂိုရစ်သမ်။</value>
+  </data>
+  <data name="Crypto.NonceLength" xml:space="preserve">
+    <value>Nonce သည် 8–128 ဘိုက် ရှိရမည်။</value>
+  </data>
+  <data name="Crypto.Original" xml:space="preserve">
+    <value>မူလသတ်မှတ်ချက်များ ထည့်ပါ။ GCM တဂ်သည် စာဝှက်နှင့် သီးခြားဖြစ်သည်။</value>
+  </data>
+  <data name="Crypto.Output" xml:space="preserve">
+    <value>စာဝှက် ဖော်ပြပုံ</value>
+  </data>
+  <data name="Crypto.Padding" xml:space="preserve">
+    <value>CBC အဖြည့်</value>
+  </data>
+  <data name="Crypto.Password" xml:space="preserve">
+    <value>စကားဝှက် (PBKDF2)</value>
+  </data>
+  <data name="Crypto.Range" xml:space="preserve">
+    <value>စာဝှက်ရန် သို့မဟုတ် စာဝှက်ဖြေရန် ဆက်တိုက်ရှိသော စာသားတစ်ပိုင်း ရွေးပါ။</value>
+  </data>
+  <data name="Crypto.RawKey" xml:space="preserve">
+    <value>တိုက်ရိုက်ထည့်သော သော့</value>
+  </data>
+  <data name="Crypto.Salt" xml:space="preserve">
+    <value>PBKDF2 ဆားတန်ဖိုး (ဟက်စ်)</value>
+  </data>
+  <data name="Crypto.SaltLength" xml:space="preserve">
+    <value>ဆားတန်ဖိုးသည် 8–1024 ဘိုက် ရှိရမည်။</value>
+  </data>
+  <data name="Crypto.Secret" xml:space="preserve">
+    <value>သော့ သို့မဟုတ် စကားဝှက် ထည့်ပါ။</value>
+  </data>
+  <data name="Crypto.Tag" xml:space="preserve">
+    <value>GCM အတည်ပြုတဂ် (ဟက်စ်)</value>
+  </data>
+  <data name="Crypto.TagBits" xml:space="preserve">
+    <value>GCM တဂ်အလျား (ဘစ်)</value>
+  </data>
+  <data name="Crypto.TagLength" xml:space="preserve">
+    <value>စစ်မှန်ကြောင်းအတည်ပြုသည့် တဂ်သည် {0} ဘိုက် ရှိရမည်။</value>
+  </data>
+  <data name="Crypto.TripleLength" xml:space="preserve">
+    <value>ရွေးထားသော အယ်လ်ဂိုရစ်သမ်အတွက် {0} ဘိုက်ရှိ သော့လိုသည် (သော့နှစ်ခုသုံး 3DES အတွက် 16 ဘိုက်လည်း ရသည်)။</value>
+  </data>
+  <data name="Crypto.Unsupported" xml:space="preserve">
+    <value>ပံ့ပိုးထားသော အယ်လ်ဂိုရစ်သမ် ရွေးပါ။</value>
+  </data>
+  <data name="Edit.Copy" xml:space="preserve">
+    <value>ကူးရန်</value>
+  </data>
+  <data name="Edit.Cut" xml:space="preserve">
+    <value>ဖြတ်ရန်</value>
+  </data>
+  <data name="Edit.Indent" xml:space="preserve">
+    <value>ရွေးထားသောစာကြောင်းများ အတွင်းရွှေ့ရန်</value>
+  </data>
+  <data name="Edit.Paste" xml:space="preserve">
+    <value>ကူးထည့်ရန်</value>
+  </data>
+  <data name="Edit.Redo" xml:space="preserve">
+    <value>ပြန်လုပ်ရန်</value>
+  </data>
+  <data name="Edit.SelectAll" xml:space="preserve">
+    <value>အားလုံးရွေးရန်</value>
+  </data>
+  <data name="Edit.Undo" xml:space="preserve">
+    <value>ပြန်ဖျက်ရန်</value>
+  </data>
+  <data name="Edit.Unindent" xml:space="preserve">
+    <value>ရွေးထားသောစာကြောင်းများ အပြင်ရွှေ့ရန်</value>
+  </data>
+  <data name="Embedded.Loader" xml:space="preserve">
+    <value>ထုတ်ယူထားသော WebView2 လုတ်ဒါကို အတည်မပြုနိုင်ပါ။</value>
+  </data>
+  <data name="Embedded.Missing" xml:space="preserve">
+    <value>ထည့်သွင်းထားသော အရင်းအမြစ် မတွေ့ပါ</value>
+  </data>
+  <data name="Encoding.Change" xml:space="preserve">
+    <value>ကုဒ်စနစ်ပြောင်းရန်…</value>
+  </data>
+  <data name="Encoding.Changed" xml:space="preserve">
+    <value>စာတမ်းပြောင်းသွားသည်။ ကုဒ်စနစ်ကို ထပ်စစ်ပါ။</value>
+  </data>
+  <data name="Encoding.Check" xml:space="preserve">
+    <value>သိမ်းမည့်ကုဒ်စနစ် စစ်ရန်</value>
+  </data>
+  <data name="Encoding.Choice" xml:space="preserve">
+    <value>ကုဒ်စနစ်အမည် သို့မဟုတ် Windows ကုဒ်စာမျက်နှာ</value>
+  </data>
+  <data name="Encoding.Edit" xml:space="preserve">
+    <value>စာသားကိုပြင်ပါ သို့မဟုတ် ကိရိယာများ → ကုဒ်စနစ်ပြောင်းရန် တွင် အခြားကုဒ်စနစ် ရွေးပါ။</value>
+  </data>
+  <data name="Encoding.First" xml:space="preserve">
+    <value>ပထမရလဒ် {0:N0} ခုကို ပြထားသည်။</value>
+  </data>
+  <data name="Encoding.Go" xml:space="preserve">
+    <value>အက္ခရာသို့ သွားရန်</value>
+  </data>
+  <data name="Encoding.NotSaved" xml:space="preserve">
+    <value>ဖိုင်မသိမ်းခဲ့ပါ။</value>
+  </data>
+  <data name="Encoding.ReloadChanged" xml:space="preserve">
+    <value>ပြန်ဖတ်နေစဉ် စာသားပြောင်းသွားသည်။</value>
+  </data>
+  <data name="Encoding.Reopen" xml:space="preserve">
+    <value>ကုဒ်စနစ်ရွေး၍ ပြန်ဖွင့်ရန်</value>
+  </data>
+  <data name="Encoding.Save" xml:space="preserve">
+    <value>သိမ်းမည့်ကုဒ်စနစ် ပြောင်းရန်</value>
+  </data>
+  <data name="Encoding.Still" xml:space="preserve">
+    <value>သိမ်းမည့်ကုဒ်စနစ်မှာ {0} ပင်ဖြစ်သည်။</value>
+  </data>
+  <data name="Encoding.Supported" xml:space="preserve">
+    <value>လက်ရှိစာတမ်းရှိ အက္ခရာအားလုံးကို {0} ဖြင့် ကုဒ်ပြောင်းနိုင်သည်။</value>
+  </data>
+  <data name="Encoding.Unsupported" xml:space="preserve">
+    <value>{0} တွင် မပံ့ပိုးသော အက္ခရာ {1:N0} လုံး</value>
+  </data>
+  <data name="Encoding.UnsupportedLabel" xml:space="preserve">
+    <value>မပံ့ပိုးသော အက္ခရာများ</value>
+  </data>
+  <data name="Ending.Change" xml:space="preserve">
+    <value>စာကြောင်းအဆုံးများ ပြောင်းရန်</value>
+  </data>
+  <data name="Ending.Mixed" xml:space="preserve">
+    <value>ရောနေသည်</value>
+  </data>
+  <data name="Explorer.Add" xml:space="preserve">
+    <value>အိတ်စ်ပလော်ရာ အမိန့်ထည့်ရန် သို့မဟုတ် မွမ်းမံရန်</value>
+  </data>
+  <data name="Explorer.EditWith" xml:space="preserve">
+    <value>{0} ဖြင့် တည်းဖြတ်ရန်</value>
+  </data>
+  <data name="Explorer.Remove" xml:space="preserve">
+    <value>အိတ်စ်ပလော်ရာ အမိန့်ဖယ်ရန်</value>
+  </data>
+  <data name="Export.Action" xml:space="preserve">
+    <value>{0} အဖြစ် ထုတ်ယူရန်…</value>
+  </data>
+  <data name="Export.Files" xml:space="preserve">
+    <value>{0} ဖိုင်များ</value>
+  </data>
+  <data name="File.All" xml:space="preserve">
+    <value>ဖိုင်အားလုံး</value>
+  </data>
+  <data name="File.Busy" xml:space="preserve">
+    <value>ဤစာတမ်းသည် ဖတ်ရန်သာဖြစ်သည် သို့မဟုတ် အသုံးပြုနေသည်။</value>
+  </data>
+  <data name="File.ChangedTail" xml:space="preserve">
+    <value>စာတမ်းပြောင်းသွားသည်။ စောင့်ကြည့်မုဒ်ကို ပြန်ဖွင့်ပါ။</value>
+  </data>
+  <data name="File.ClearHistory" xml:space="preserve">
+    <value>မှတ်တမ်းရှင်းရန်</value>
+  </data>
+  <data name="File.Destination" xml:space="preserve">
+    <value>သိမ်းမည့်နေရာ ပြောင်းသွားသည်။ အခြားနေရာရွေးပါ သို့မဟုတ် ဖိုင်ကို ပြန်ဖတ်ပါ။</value>
+  </data>
+  <data name="File.Directory" xml:space="preserve">
+    <value>ဖိုင်ပါသည့်ဖိုင်တွဲ ဖွင့်ရန်</value>
+  </data>
+  <data name="File.Discard" xml:space="preserve">
+    <value>မသိမ်းရသေးသော ပြင်ဆင်ချက်များ ဆုံးရှုံးပါမည်။</value>
+  </data>
+  <data name="File.Duplicate" xml:space="preserve">
+    <value>ထိုဖိုင်ကို အခြားတက်ဘ်တွင် ဖွင့်ထားပြီးဖြစ်သည်။</value>
+  </data>
+  <data name="File.Exit" xml:space="preserve">
+    <value>ထွက်ရန်</value>
+  </data>
+  <data name="File.Explorer" xml:space="preserve">
+    <value>ဖိုင်အိတ်စ်ပလော်ရာနှင့် ချိတ်ဆက်မှု</value>
+  </data>
+  <data name="File.External" xml:space="preserve">
+    <value>ပြင်ပပြောင်းလဲမှု</value>
+  </data>
+  <data name="File.Folder" xml:space="preserve">
+    <value>ဖိုင်တွဲဖွင့်ရန်…</value>
+  </data>
+  <data name="File.Max" xml:space="preserve">
+    <value>ဖိုင်၏စာသားအရွယ်သည် တည်းဖြတ်ကိရိယာ ကိုင်တွယ်နိုင်သော ပမာဏထက် ကျော်နေသည်။</value>
+  </data>
+  <data name="File.Monitor" xml:space="preserve">
+    <value>ဖိုင်စောင့်ကြည့်ခြင်း</value>
+  </data>
+  <data name="File.New" xml:space="preserve">
+    <value>အသစ်</value>
+  </data>
+  <data name="File.NotOpen" xml:space="preserve">
+    <value>ဖွင့်ထားသော စာတမ်းမဟုတ်သည့် သိမ်းမည့်နေရာ ရွေးပါ။</value>
+  </data>
+  <data name="File.Open" xml:space="preserve">
+    <value>ဖွင့်ရန်…</value>
+  </data>
+  <data name="File.Overwrite" xml:space="preserve">
+    <value>ဒစ်ပေါ်ရှိဖိုင် ပြောင်းသွားသည်။ တည်းဖြတ်ကိရိယာမှ အကြောင်းအရာဖြင့် ထပ်ရေးမလား။</value>
+  </data>
+  <data name="File.Path" xml:space="preserve">
+    <value>ဖိုင်လမ်းကြောင်း ကူးရန်</value>
+  </data>
+  <data name="File.ReadOnly" xml:space="preserve">
+    <value>ဤဖတ်ရန်သာဖြစ်သော ဖိုင်အတွက် အခြားသိမ်းမည့်နေရာ ရွေးပါ။</value>
+  </data>
+  <data name="File.Recent" xml:space="preserve">
+    <value>မကြာသေးမီက ဖိုင်များ</value>
+  </data>
+  <data name="File.RecentError" xml:space="preserve">
+    <value>ဖိုင်ကိုဖွင့်ပြီးဖြစ်သော်လည်း မကြာသေးမီက ဖိုင်စာရင်းကို မသိမ်းနိုင်ပါ။</value>
+  </data>
+  <data name="File.Recreate" xml:space="preserve">
+    <value>ဖိုင်ကို ဖယ်ရှားလိုက်သည်။ ပြန်ဖန်တီးမလား။</value>
+  </data>
+  <data name="File.Reload" xml:space="preserve">
+    <value>ဒစ်ပေါ်ရှိ {0} ပြောင်းသွားသည်။ ပြန်ဖတ်မလား။</value>
+  </data>
+  <data name="File.Removed" xml:space="preserve">
+    <value>{0} ကို ဖယ်ရှားလိုက်သည်။ စာသားကို ဖွင့်ထားဆဲဖြစ်သည်။</value>
+  </data>
+  <data name="File.Save" xml:space="preserve">
+    <value>သိမ်းရန်</value>
+  </data>
+  <data name="File.SaveAs" xml:space="preserve">
+    <value>အမည်ပြောင်းသိမ်းရန်…</value>
+  </data>
+  <data name="File.SaveBeforeTail" xml:space="preserve">
+    <value>စောင့်ကြည့်မုဒ် မဖွင့်မီ ဖိုင်သိမ်းပါ သို့မဟုတ် ဖွင့်ပါ။</value>
+  </data>
+  <data name="File.SaveChanges" xml:space="preserve">
+    <value>{0} ၏ ပြောင်းလဲမှုများကို သိမ်းမလား။</value>
+  </data>
+  <data name="File.SaveFirst" xml:space="preserve">
+    <value>ဤစာတမ်းကို အရင်သိမ်းပါ။</value>
+  </data>
+  <data name="File.Tail" xml:space="preserve">
+    <value>စောင့်ကြည့်မုဒ်</value>
+  </data>
+  <data name="File.Untitled" xml:space="preserve">
+    <value>အမည်မဲ့ {0}</value>
+  </data>
+  <data name="File.Window" xml:space="preserve">
+    <value>ဝင်းဒိုးအသစ်</value>
+  </data>
+  <data name="Language.Menu" xml:space="preserve">
+    <value>ဘာသာစကား</value>
+  </data>
+  <data name="Language.System" xml:space="preserve">
+    <value>Windows ဘာသာစကားကို သုံးရန်</value>
+  </data>
+  <data name="Markdown.Copy" xml:space="preserve">
+    <value>ဖော်ပြထားသော ပုံစံပါစာသား ကူးရန်</value>
+  </data>
+  <data name="Markdown.Empty" xml:space="preserve">
+    <value>Markdown ခေါင်းစဉ်များ မတွေ့ပါ။</value>
+  </data>
+  <data name="Markdown.Heading" xml:space="preserve">
+    <value>ခေါင်းစဉ်</value>
+  </data>
+  <data name="Markdown.Headings" xml:space="preserve">
+    <value>Markdown ခေါင်းစဉ်များ</value>
+  </data>
+  <data name="Markdown.Preview" xml:space="preserve">
+    <value>Markdown အကြိုကြည့်ရန်</value>
+  </data>
+  <data name="Markdown.Titles" xml:space="preserve">
+    <value>ခေါင်းစဉ်များ</value>
+  </data>
+  <data name="Menu.Edit" xml:space="preserve">
+    <value>တည်းဖြတ်ရန်</value>
+  </data>
+  <data name="Menu.File" xml:space="preserve">
+    <value>ဖိုင်</value>
+  </data>
+  <data name="Menu.Help" xml:space="preserve">
+    <value>အကူအညီ</value>
+  </data>
+  <data name="Menu.Search" xml:space="preserve">
+    <value>ရှာဖွေရန်</value>
+  </data>
+  <data name="Menu.Tools" xml:space="preserve">
+    <value>ကိရိယာများ</value>
+  </data>
+  <data name="Menu.View" xml:space="preserve">
+    <value>မြင်ကွင်း</value>
+  </data>
+  <data name="Open.InvalidRequest" xml:space="preserve">
+    <value>ဖိုင်ဖွင့်ရန် တောင်းဆိုချက် မမှန်ပါ။</value>
+  </data>
+  <data name="Open.RequestRejected" xml:space="preserve">
+    <value>ဖွင့်ထားသည့် တည်းဖြတ်ကိရိယာက ဖိုင်ဖွင့်ရန် တောင်းဆိုချက်ကို လက်မခံပါ။</value>
+  </data>
+  <data name="Preview.Changed" xml:space="preserve">
+    <value>ပုံဖော်နေစဉ် စာသားပြောင်းသွားသည်။ ထပ်မံထုတ်ယူပါ။</value>
+  </data>
+  <data name="Preview.Close" xml:space="preserve">
+    <value>အကြိုမြင်ကွင်း ပိတ်ရန်</value>
+  </data>
+  <data name="Preview.Diagram" xml:space="preserve">
+    <value>Mermaid ပုံပြဇယား</value>
+  </data>
+  <data name="Preview.Disabled" xml:space="preserve">
+    <value>ပုံပြဇယား ဆက်တင်နှင့် အပြန်အလှန်လုပ်ဆောင်မှုများ ပိတ်ထားသည်။</value>
+  </data>
+  <data name="Preview.Invalid" xml:space="preserve">
+    <value>ပုံပြဇယား ရေးနည်းမမှန်ပါ။</value>
+  </data>
+  <data name="Preview.Load" xml:space="preserve">
+    <value>အကြိုမြင်ကွင်း ဖွင့်နေသည်…</value>
+  </data>
+  <data name="Preview.MermaidLoad" xml:space="preserve">
+    <value>ပါရှိသည့် Mermaid လိုင်ဘရီကို မဖွင့်နိုင်ပါ။</value>
+  </data>
+  <data name="Preview.Pdf" xml:space="preserve">
+    <value>PDF ထုတ်ယူမှု မအောင်မြင်ပါ။</value>
+  </data>
+  <data name="Preview.Rendering" xml:space="preserve">
+    <value>ပုံဖော်နေသည်…</value>
+  </data>
+  <data name="Preview.Stopped" xml:space="preserve">
+    <value>Markdown ဖော်ပြစနစ် ရပ်သွားသည်။ အကြိုမြင်ကွင်း ပြန်ဖွင့်ပါ။</value>
+  </data>
+  <data name="Preview.Timeout" xml:space="preserve">
+    <value>Markdown ပုံဖော်ချိန် ကုန်သွားသည်။ အကြိုမြင်ကွင်း ပိတ်ပြီး ပြန်ဖွင့်ပါ။</value>
+  </data>
+  <data name="Preview.Unavailable" xml:space="preserve">
+    <value>အကြိုကြည့်၍ မရပါ</value>
+  </data>
+  <data name="Print.Action" xml:space="preserve">
+    <value>ပုံနှိပ်ရန်…</value>
+  </data>
+  <data name="Print.Preview" xml:space="preserve">
+    <value>မပုံနှိပ်မီ အကြိုကြည့်ရန်</value>
+  </data>
+  <data name="Search.Advanced" xml:space="preserve">
+    <value>အဆင့်မြင့်ရှာဖွေမှု…</value>
+  </data>
+  <data name="Search.All" xml:space="preserve">
+    <value>အားလုံးအစားထိုးရန်</value>
+  </data>
+  <data name="Search.Case" xml:space="preserve">
+    <value>စာလုံးအကြီးအသေး ခွဲခြားရန်</value>
+  </data>
+  <data name="Search.Changed" xml:space="preserve">
+    <value>စာတမ်းတစ်ခု ပြောင်းသွားသည်။ ပြန်ရှာပါ။</value>
+  </data>
+  <data name="Search.Confirm" xml:space="preserve">
+    <value>ကိုက်ညီသမျှ အစားထိုးမလား။ ကိုက်ညီမှု {0:N0} ခု · စာတမ်း {1:N0} ခု</value>
+  </data>
+  <data name="Search.Count" xml:space="preserve">
+    <value>ရေတွက်ရန်</value>
+  </data>
+  <data name="Search.Current" xml:space="preserve">
+    <value>လက်ရှိစာတမ်း</value>
+  </data>
+  <data name="Search.Empty" xml:space="preserve">
+    <value>ကိုက်ညီမှုမရှိပါ</value>
+  </data>
+  <data name="Search.Find" xml:space="preserve">
+    <value>ရှာရန်</value>
+  </data>
+  <data name="Search.FindAll" xml:space="preserve">
+    <value>အားလုံးရှာရန်</value>
+  </data>
+  <data name="Search.Folder" xml:space="preserve">
+    <value>ရှိပြီးသားဖိုင်တွဲ ရွေးပါ။</value>
+  </data>
+  <data name="Search.GoTo" xml:space="preserve">
+    <value>စာကြောင်းနှင့် ကော်လံသို့ သွားရန်…</value>
+  </data>
+  <data name="Search.InFolder" xml:space="preserve">
+    <value>ဖိုင်တွဲထဲ ရှာရန်…</value>
+  </data>
+  <data name="Search.InvalidPosition" xml:space="preserve">
+    <value>ဤစာတမ်းအတွင်းရှိ စာကြောင်းနှင့် ကော်လံ ထည့်ပါ။</value>
+  </data>
+  <data name="Search.Limit" xml:space="preserve">
+    <value>ပထမရလဒ် {0:N0} ခုကိုသာ ဖော်ပြထားသည်။</value>
+  </data>
+  <data name="Search.LineColumn" xml:space="preserve">
+    <value>စာကြောင်း၊ ကော်လံ</value>
+  </data>
+  <data name="Search.Matches.other" xml:space="preserve">
+    <value>ကိုက်ညီမှု {0:N0} ခု</value>
+  </data>
+  <data name="Search.Next" xml:space="preserve">
+    <value>နောက်တစ်ခုရှာရန်</value>
+  </data>
+  <data name="Search.Open" xml:space="preserve">
+    <value>ဖွင့်ထားသော စာတမ်းအားလုံး</value>
+  </data>
+  <data name="Search.Previous" xml:space="preserve">
+    <value>ယခင်တစ်ခု ရှာရန်</value>
+  </data>
+  <data name="Search.ReadOnly" xml:space="preserve">
+    <value>ဖိုင်တွဲထဲ ရှာရာတွင် ဖတ်ရုံသာ ဖတ်သည်။ အစားထိုးရန် ဖိုင်ဖွင့်ပါ။</value>
+  </data>
+  <data name="Search.Regex" xml:space="preserve">
+    <value>ပုံမှန်အသုံးအနှုန်း (Regex)</value>
+  </data>
+  <data name="Search.Replace" xml:space="preserve">
+    <value>အစားထိုးရန်</value>
+  </data>
+  <data name="Search.Replaced.other" xml:space="preserve">
+    <value>{0:N0} ခု အစားထိုးပြီး</value>
+  </data>
+  <data name="Search.Required" xml:space="preserve">
+    <value>ရှာမည့်စာသား ထည့်ပါ။</value>
+  </data>
+  <data name="Search.Result" xml:space="preserve">
+    <value>ဤရလဒ် ပြောင်းသွားသည်။ ပြန်ရှာပါ။</value>
+  </data>
+  <data name="Search.Scope" xml:space="preserve">
+    <value>ရှာမည့်နေရာ</value>
+  </data>
+  <data name="Search.Searching" xml:space="preserve">
+    <value>ရှာနေသည်…</value>
+  </data>
+  <data name="Search.Select" xml:space="preserve">
+    <value>ဤအပိုင်းတွင် ရှာရန် ရှာဖွေမှု မဖွင့်မီ စာသားရွေးပါ။</value>
+  </data>
+  <data name="Search.Selected" xml:space="preserve">
+    <value>ရွေးထားသောစာသားနှင့် ကိုက်ညီသမျှ ရှာရန်</value>
+  </data>
+  <data name="Search.Selection" xml:space="preserve">
+    <value>ရွေးထားသည့်အပိုင်း</value>
+  </data>
+  <data name="Search.Skipped" xml:space="preserve">
+    <value>ကျော်ထားသည့်အရာ {0:N0} ခု</value>
+  </data>
+  <data name="Search.Text" xml:space="preserve">
+    <value>စာသားရှာရန်</value>
+  </data>
+  <data name="Search.Title" xml:space="preserve">
+    <value>ရှာ၍ အစားထိုးရန်</value>
+  </data>
+  <data name="Search.With" xml:space="preserve">
+    <value>အစားထိုးမည့်အရာ</value>
+  </data>
+  <data name="Search.Word" xml:space="preserve">
+    <value>စကားလုံးအပြည့်</value>
+  </data>
+  <data name="Search.Wrapped" xml:space="preserve">
+    <value>အခြားတစ်ဖက်မှ ဆက်ရှာသည်</value>
+  </data>
+  <data name="Settings.Busy" xml:space="preserve">
+    <value>ဆက်တင်ဖိုင်ကို အသုံးပြုနေသည်။</value>
+  </data>
+  <data name="Settings.Font" xml:space="preserve">
+    <value>ဖောင့်အုပ်စု</value>
+  </data>
+  <data name="Settings.Invalid" xml:space="preserve">
+    <value>ဖောင့်၊ အရွယ် 6–72 ပွိုင့်နှင့် တက်ဘ်အကျယ် 1–16 ကို ရွေးပါ။</value>
+  </data>
+  <data name="Settings.Size" xml:space="preserve">
+    <value>ဖောင့်အရွယ် (ပွိုင့်)</value>
+  </data>
+  <data name="Settings.Tab" xml:space="preserve">
+    <value>တက်ဘ်အကျယ်</value>
+  </data>
+  <data name="Settings.Theme" xml:space="preserve">
+    <value>အပြင်အဆင်</value>
+  </data>
+  <data name="Settings.Title" xml:space="preserve">
+    <value>ဆက်တင်များ</value>
+  </data>
+  <data name="Spell.Available" xml:space="preserve">
+    <value>ရိုးရိုးစာသားနှင့် Markdown တွင် စာလုံးပေါင်းစစ်နိုင်သည်။</value>
+  </data>
+  <data name="Spell.Install" xml:space="preserve">
+    <value>သင့်ဘာသာစကား သို့မဟုတ် အင်္ဂလိပ် (အမေရိကန်) အတွက် Windows စာလုံးပေါင်းအဘိဓာန် ထည့်သွင်းပါ။</value>
+  </data>
+  <data name="Stats.Bytes" xml:space="preserve">
+    <value>ဘိုက်များ</value>
+  </data>
+  <data name="Stats.Characters" xml:space="preserve">
+    <value>အက္ခရာများ</value>
+  </data>
+  <data name="Stats.Document" xml:space="preserve">
+    <value>စာတမ်းစာရင်းအင်း</value>
+  </data>
+  <data name="Stats.Title" xml:space="preserve">
+    <value>စာရင်းအင်း</value>
+  </data>
+  <data name="Stats.Words" xml:space="preserve">
+    <value>စကားလုံးများ</value>
+  </data>
+  <data name="Status.Dirty" xml:space="preserve">
+    <value>{0}၊ ပြင်ထားသည်</value>
+  </data>
+  <data name="Status.Modified" xml:space="preserve">
+    <value>ပြင်ထားသည်</value>
+  </data>
+  <data name="Status.Position" xml:space="preserve">
+    <value>စာကြောင်း {0}၊ ကော်လံ {1}</value>
+  </data>
+  <data name="Status.ReadOnly" xml:space="preserve">
+    <value>ဖတ်ရန်သာ</value>
+  </data>
+  <data name="Status.Saved" xml:space="preserve">
+    <value>သိမ်းပြီး</value>
+  </data>
+  <data name="Status.Selected" xml:space="preserve">
+    <value>ရွေးထားသည်: {0:N0}</value>
+  </data>
+  <data name="Status.Tail" xml:space="preserve">
+    <value>ဖိုင်အဆုံး စောင့်ကြည့်ရန်</value>
+  </data>
+  <data name="Tabs.All" xml:space="preserve">
+    <value>ဖွင့်ထားသော ဖိုင်အားလုံး</value>
+  </data>
+  <data name="Tabs.Close" xml:space="preserve">
+    <value>တက်ဘ်ပိတ်ရန်</value>
+  </data>
+  <data name="Tabs.CloseAll" xml:space="preserve">
+    <value>တက်ဘ်အားလုံး ပိတ်ရန်</value>
+  </data>
+  <data name="Tabs.Left" xml:space="preserve">
+    <value>တက်ဘ်များကို ဘယ်သို့ရွှေ့ရန်</value>
+  </data>
+  <data name="Tabs.New" xml:space="preserve">
+    <value>ဖိုင်အသစ်</value>
+  </data>
+  <data name="Tabs.Others" xml:space="preserve">
+    <value>အခြားတက်ဘ်များ ပိတ်ရန်</value>
+  </data>
+  <data name="Tabs.Right" xml:space="preserve">
+    <value>တက်ဘ်များကို ညာသို့ရွှေ့ရန်</value>
+  </data>
+  <data name="Theme.Air" xml:space="preserve">
+    <value>လေ</value>
+  </data>
+  <data name="Theme.Autumn" xml:space="preserve">
+    <value>ဆောင်းဦး</value>
+  </data>
+  <data name="Theme.BlackWhite" xml:space="preserve">
+    <value>အဖြူအမည်း</value>
+  </data>
+  <data name="Theme.Christmas" xml:space="preserve">
+    <value>ခရစ္စမတ်</value>
+  </data>
+  <data name="Theme.City" xml:space="preserve">
+    <value>မြို့</value>
+  </data>
+  <data name="Theme.Classic" xml:space="preserve">
+    <value>ဂန္ထဝင်</value>
+  </data>
+  <data name="Theme.Countryside" xml:space="preserve">
+    <value>ကျေးလက်</value>
+  </data>
+  <data name="Theme.DOSBlue" xml:space="preserve">
+    <value>DOS အပြာ</value>
+  </data>
+  <data name="Theme.Dark" xml:space="preserve">
+    <value>အမှောင်</value>
+  </data>
+  <data name="Theme.Desert" xml:space="preserve">
+    <value>သဲကန္တာရ</value>
+  </data>
+  <data name="Theme.Earth" xml:space="preserve">
+    <value>မြေ</value>
+  </data>
+  <data name="Theme.Easter" xml:space="preserve">
+    <value>အီစတာ</value>
+  </data>
+  <data name="Theme.Elements" xml:space="preserve">
+    <value>ဓာတ်ကြီးလေးပါး</value>
+  </data>
+  <data name="Theme.Fire" xml:space="preserve">
+    <value>မီး</value>
+  </data>
+  <data name="Theme.Forest" xml:space="preserve">
+    <value>တော</value>
+  </data>
+  <data name="Theme.GreenPhosphor" xml:space="preserve">
+    <value>ဖော့စဖာအစိမ်း</value>
+  </data>
+  <data name="Theme.Halloween" xml:space="preserve">
+    <value>ဟယ်လိုဝင်း</value>
+  </data>
+  <data name="Theme.Holidays" xml:space="preserve">
+    <value>ပွဲတော်များ</value>
+  </data>
+  <data name="Theme.Light" xml:space="preserve">
+    <value>အလင်း</value>
+  </data>
+  <data name="Theme.Midnight" xml:space="preserve">
+    <value>သန်းခေါင်</value>
+  </data>
+  <data name="Theme.Mountain" xml:space="preserve">
+    <value>တောင်</value>
+  </data>
+  <data name="Theme.NewYear" xml:space="preserve">
+    <value>နှစ်သစ်ကူး</value>
+  </data>
+  <data name="Theme.Places" xml:space="preserve">
+    <value>နေရာများ</value>
+  </data>
+  <data name="Theme.SaintValentine" xml:space="preserve">
+    <value>ချစ်သူများနေ့</value>
+  </data>
+  <data name="Theme.Sea" xml:space="preserve">
+    <value>ပင်လယ်</value>
+  </data>
+  <data name="Theme.Seasons" xml:space="preserve">
+    <value>ရာသီများ</value>
+  </data>
+  <data name="Theme.Sepia" xml:space="preserve">
+    <value>နီညို</value>
+  </data>
+  <data name="Theme.Spring" xml:space="preserve">
+    <value>နွေဦး</value>
+  </data>
+  <data name="Theme.Summer" xml:space="preserve">
+    <value>နွေ</value>
+  </data>
+  <data name="Theme.Title" xml:space="preserve">
+    <value>အရောင်အပြင်အဆင်</value>
+  </data>
+  <data name="Theme.Water" xml:space="preserve">
+    <value>ရေ</value>
+  </data>
+  <data name="Theme.Winter" xml:space="preserve">
+    <value>ဆောင်း</value>
+  </data>
+  <data name="Transform.Addprefix" xml:space="preserve">
+    <value>ရှေ့ဆက်ထည့်ရန်</value>
+  </data>
+  <data name="Transform.Addsuffix" xml:space="preserve">
+    <value>နောက်ဆက်ထည့်ရန်</value>
+  </data>
+  <data name="Transform.Base64decode" xml:space="preserve">
+    <value>Base64 ကုဒ်ဖြေရန်</value>
+  </data>
+  <data name="Transform.Base64encode" xml:space="preserve">
+    <value>Base64 ကုဒ်ပြောင်းရန်</value>
+  </data>
+  <data name="Transform.Changed" xml:space="preserve">
+    <value>စာတမ်းပြောင်းသွားသည်။ အသွင်ပြောင်းမှု ပြန်လုပ်ပါ။</value>
+  </data>
+  <data name="Transform.Depth" xml:space="preserve">
+    <value>JSON အဆင့်ဆင့်ထည့်မှု 512 ဆင့် ကျော်နေသည်။</value>
+  </data>
+  <data name="Transform.Encode" xml:space="preserve">
+    <value>ကုဒ်ပြောင်းခြင်းနှင့် ကုဒ်ဖြေခြင်း</value>
+  </data>
+  <data name="Transform.Escape" xml:space="preserve">
+    <value>ရာခိုင်နှုန်းသင်္ကေတဖြင့် escape လုပ်ထားပုံ မမှန်ပါ။</value>
+  </data>
+  <data name="Transform.EscapeJSONstring" xml:space="preserve">
+    <value>JSON စာတန်းတွင် အထူးသင်္ကေတများကို escape လုပ်ရန်</value>
+  </data>
+  <data name="Transform.FormatJSON" xml:space="preserve">
+    <value>JSON ပုံစံချရန်</value>
+  </data>
+  <data name="Transform.FormatXML" xml:space="preserve">
+    <value>XML ပုံစံချရန်</value>
+  </data>
+  <data name="Transform.Invalid" xml:space="preserve">
+    <value>အက္ခရာ {0} တွင် JSON မမှန်ပါ။</value>
+  </data>
+  <data name="Transform.Lines" xml:space="preserve">
+    <value>စာကြောင်းများ</value>
+  </data>
+  <data name="Transform.Lowercase" xml:space="preserve">
+    <value>စာလုံးအသေး</value>
+  </data>
+  <data name="Transform.MinifyJSON" xml:space="preserve">
+    <value>JSON ကျစ်လျစ်စေရန်</value>
+  </data>
+  <data name="Transform.MinifyXML" xml:space="preserve">
+    <value>XML ကျစ်လျစ်စေရန်</value>
+  </data>
+  <data name="Transform.Quoted" xml:space="preserve">
+    <value>ကိုးကားအမှတ်အတွင်းရှိ JSON စာတန်း ရွေးပါ။</value>
+  </data>
+  <data name="Transform.Removeduplicatelines" xml:space="preserve">
+    <value>ထပ်နေသောစာကြောင်းများ ဖယ်ရန်</value>
+  </data>
+  <data name="Transform.Removeemptylines" xml:space="preserve">
+    <value>စာကြောင်းလွတ်များ ဖယ်ရန်</value>
+  </data>
+  <data name="Transform.Removeprefix" xml:space="preserve">
+    <value>ရှေ့ဆက်ဖယ်ရန်</value>
+  </data>
+  <data name="Transform.Removesuffix" xml:space="preserve">
+    <value>နောက်ဆက်ဖယ်ရန်</value>
+  </data>
+  <data name="Transform.Sortascending" xml:space="preserve">
+    <value>ငယ်စဉ်ကြီးလိုက် စီရန်</value>
+  </data>
+  <data name="Transform.Sortdescending" xml:space="preserve">
+    <value>ကြီးစဉ်ငယ်လိုက် စီရန်</value>
+  </data>
+  <data name="Transform.Spacestotabs" xml:space="preserve">
+    <value>နေရာလွတ်ကို တက်ဘ်ပြောင်းရန်</value>
+  </data>
+  <data name="Transform.Structured" xml:space="preserve">
+    <value>JSON နှင့် XML</value>
+  </data>
+  <data name="Transform.Tabstospaces" xml:space="preserve">
+    <value>တက်ဘ်ကို နေရာလွတ်ပြောင်းရန်</value>
+  </data>
+  <data name="Transform.Text" xml:space="preserve">
+    <value>စာသားနှင့် နေရာလွတ်များ</value>
+  </data>
+  <data name="Transform.Trimtrailingwhitespace" xml:space="preserve">
+    <value>စာကြောင်းအဆုံး နေရာလွတ်များ ဖယ်ရန်</value>
+  </data>
+  <data name="Transform.URLdecode" xml:space="preserve">
+    <value>URL ကုဒ်ဖြေရန်</value>
+  </data>
+  <data name="Transform.URLencode" xml:space="preserve">
+    <value>URL ကုဒ်ပြောင်းရန်</value>
+  </data>
+  <data name="Transform.UnescapeJSONstring" xml:space="preserve">
+    <value>JSON စာတန်းရှိ escape များ ပြန်ဖြေရန်</value>
+  </data>
+  <data name="Transform.Uppercase" xml:space="preserve">
+    <value>စာလုံးအကြီး</value>
+  </data>
+  <data name="View.Close" xml:space="preserve">
+    <value>ဖိုင်တွဲပိတ်ရန်</value>
+  </data>
+  <data name="View.CloseFolder" xml:space="preserve">
+    <value>ဖိုင်တွဲအကန့် ပိတ်ရန်</value>
+  </data>
+  <data name="View.Highlight" xml:space="preserve">
+    <value>ရွေးထားသောစာသား ထင်ရှားစေရန်</value>
+  </data>
+  <data name="View.Horizontal" xml:space="preserve">
+    <value>အလျားလိုက်</value>
+  </data>
+  <data name="View.Single" xml:space="preserve">
+    <value>တစ်ကန့်တည်း</value>
+  </data>
+  <data name="View.Spell" xml:space="preserve">
+    <value>စာလုံးပေါင်းစစ်ရန်</value>
+  </data>
+  <data name="View.Split" xml:space="preserve">
+    <value>တည်းဖြတ်ကိရိယာ ခွဲရန်</value>
+  </data>
+  <data name="View.Vertical" xml:space="preserve">
+    <value>ဒေါင်လိုက်</value>
+  </data>
+  <data name="View.White" xml:space="preserve">
+    <value>နေရာလွတ်များ ပြရန်</value>
+  </data>
+  <data name="View.Wrap" xml:space="preserve">
+    <value>စကားလုံးအလိုက် လိုင်းချိုးရန်</value>
+  </data>
+</root>

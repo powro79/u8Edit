@@ -1,0 +1,943 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="About.Description" xml:space="preserve">
+    <value>Trình soạn thảo văn bản cho Windows</value>
+  </data>
+  <data name="About.Notices" xml:space="preserve">
+    <value>Thông báo giấy phép</value>
+  </data>
+  <data name="Character.Bytes" xml:space="preserve">
+    <value>Các byte theo bảng mã</value>
+  </data>
+  <data name="Character.End" xml:space="preserve">
+    <value>Cuối tài liệu</value>
+  </data>
+  <data name="Character.Inspect" xml:space="preserve">
+    <value>Kiểm tra ký tự</value>
+  </data>
+  <data name="Character.NoName" xml:space="preserve">
+    <value>Chưa có tên</value>
+  </data>
+  <data name="Character.Surrogate" xml:space="preserve">
+    <value>Mã thay thế không ghép cặp</value>
+  </data>
+  <data name="Character.Unsupported" xml:space="preserve">
+    <value>Không thể biểu diễn ký tự này</value>
+  </data>
+  <data name="Common.About" xml:space="preserve">
+    <value>Giới thiệu {0}</value>
+  </data>
+  <data name="Common.Apply" xml:space="preserve">
+    <value>Áp dụng</value>
+  </data>
+  <data name="Common.Browse" xml:space="preserve">
+    <value>Duyệt…</value>
+  </data>
+  <data name="Common.Cancel" xml:space="preserve">
+    <value>Hủy</value>
+  </data>
+  <data name="Common.Close" xml:space="preserve">
+    <value>Đóng</value>
+  </data>
+  <data name="Common.Email" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="Common.Folder" xml:space="preserve">
+    <value>Thư mục</value>
+  </data>
+  <data name="Common.GoTo" xml:space="preserve">
+    <value>Đi tới</value>
+  </data>
+  <data name="Common.License" xml:space="preserve">
+    <value>Phát hành theo giấy phép MIT.</value>
+  </data>
+  <data name="Common.Next" xml:space="preserve">
+    <value>Tiếp</value>
+  </data>
+  <data name="Common.None" xml:space="preserve">
+    <value>Không có</value>
+  </data>
+  <data name="Common.Ok" xml:space="preserve">
+    <value>Đồng ý</value>
+  </data>
+  <data name="Common.Previous" xml:space="preserve">
+    <value>Trước</value>
+  </data>
+  <data name="Common.Text" xml:space="preserve">
+    <value>Văn bản</value>
+  </data>
+  <data name="Common.Website" xml:space="preserve">
+    <value>Trang web</value>
+  </data>
+  <data name="Compare.Added" xml:space="preserve">
+    <value>Đã thêm (xanh lá)</value>
+  </data>
+  <data name="Compare.Choose" xml:space="preserve">
+    <value>Chọn tệp trên đĩa</value>
+  </data>
+  <data name="Compare.Disk" xml:space="preserve">
+    <value>{0} (trên đĩa)</value>
+  </data>
+  <data name="Compare.Left" xml:space="preserve">
+    <value>Trái · thẻ hiện tại</value>
+  </data>
+  <data name="Compare.Removed" xml:space="preserve">
+    <value>Đã xóa (đỏ)</value>
+  </data>
+  <data name="Compare.Right" xml:space="preserve">
+    <value>Phải · thẻ đang mở hoặc tệp trên đĩa</value>
+  </data>
+  <data name="Compare.Run" xml:space="preserve">
+    <value>So sánh</value>
+  </data>
+  <data name="Compare.Tab" xml:space="preserve">
+    <value>{0} (thẻ đang mở)</value>
+  </data>
+  <data name="Compare.Title" xml:space="preserve">
+    <value>So sánh tệp</value>
+  </data>
+  <data name="Crypto.Algorithm" xml:space="preserve">
+    <value>Thuật toán</value>
+  </data>
+  <data name="Crypto.Associated" xml:space="preserve">
+    <value>Dữ liệu liên kết (hex, tùy chọn)</value>
+  </data>
+  <data name="Crypto.Authenticated" xml:space="preserve">
+    <value>Mã hóa có xác thực. Nonce được tạo dài 96 bit. Mỗi lần mã hóa bằng cùng một khóa phải dùng một nonce mới.</value>
+  </data>
+  <data name="Crypto.Authentication" xml:space="preserve">
+    <value>Xác thực thất bại. Kiểm tra khóa, nonce, thẻ và bản mã.</value>
+  </data>
+  <data name="Crypto.Cbc" xml:space="preserve">
+    <value>CBC không có xác thực nên không thể phát hiện một cách đáng tin cậy dữ liệu bị sửa đổi hay khóa sai.</value>
+  </data>
+  <data name="Crypto.Complete" xml:space="preserve">
+    <value>Đã mã hóa xong. Hãy lưu các tham số trước khi chọn Áp dụng. Bản sao các tham số không chứa khóa hay mật khẩu của bạn.</value>
+  </data>
+  <data name="Crypto.Copy" xml:space="preserve">
+    <value>Sao chép tham số</value>
+  </data>
+  <data name="Crypto.Decrypt" xml:space="preserve">
+    <value>Giải mã</value>
+  </data>
+  <data name="Crypto.DecryptText" xml:space="preserve">
+    <value>Giải mã văn bản</value>
+  </data>
+  <data name="Crypto.Encrypt" xml:space="preserve">
+    <value>Mã hóa</value>
+  </data>
+  <data name="Crypto.EncryptText" xml:space="preserve">
+    <value>Mã hóa văn bản</value>
+  </data>
+  <data name="Crypto.Error" xml:space="preserve">
+    <value>Thao tác thất bại. Kiểm tra khóa, bản mã và tham số.</value>
+  </data>
+  <data name="Crypto.Failure" xml:space="preserve">
+    <value>Thao tác mật mã thất bại. Kiểm tra độ mạnh của khóa, IV, độ dài và phần đệm.</value>
+  </data>
+  <data name="Crypto.GcmLength" xml:space="preserve">
+    <value>Thẻ GCM phải dài 12–16 byte.</value>
+  </data>
+  <data name="Crypto.Generate" xml:space="preserve">
+    <value>Khi để trống trường salt và IV/nonce, chương trình sẽ tạo giá trị ngẫu nhiên. Lưu các tham số này và thẻ GCM tách rời trước khi áp dụng. Chỉ bản mã sẽ thay thế văn bản.</value>
+  </data>
+  <data name="Crypto.Hash" xml:space="preserve">
+    <value>Hàm băm PBKDF2</value>
+  </data>
+  <data name="Crypto.Hex" xml:space="preserve">
+    <value>Thập lục phân</value>
+  </data>
+  <data name="Crypto.History" xml:space="preserve">
+    <value>Bản rõ có thể còn trong lịch sử hoàn tác, tệp đã lưu trước đó, bản sao lưu hoặc lịch sử bảng tạm.</value>
+  </data>
+  <data name="Crypto.Input" xml:space="preserve">
+    <value>Mật khẩu hoặc khóa thô</value>
+  </data>
+  <data name="Crypto.Integer" xml:space="preserve">
+    <value>Nhập số vòng lặp là số nguyên.</value>
+  </data>
+  <data name="Crypto.InvalidHex" xml:space="preserve">
+    <value>Giá trị thập lục phân không hợp lệ.</value>
+  </data>
+  <data name="Crypto.Iterations" xml:space="preserve">
+    <value>Số vòng lặp</value>
+  </data>
+  <data name="Crypto.IterationsRange" xml:space="preserve">
+    <value>Số vòng lặp phải từ 1 đến 10.000.000.</value>
+  </data>
+  <data name="Crypto.Iv" xml:space="preserve">
+    <value>Nonce cho GCM / IV cho CBC (hex)</value>
+  </data>
+  <data name="Crypto.IvLength" xml:space="preserve">
+    <value>IV phải dài {0} byte.</value>
+  </data>
+  <data name="Crypto.KeyFormat" xml:space="preserve">
+    <value>Cách biểu diễn khóa thô</value>
+  </data>
+  <data name="Crypto.KeyLength" xml:space="preserve">
+    <value>Thuật toán đã chọn cần khóa dài {0} byte.</value>
+  </data>
+  <data name="Crypto.KeySource" xml:space="preserve">
+    <value>Nguồn khóa</value>
+  </data>
+  <data name="Crypto.Legacy" xml:space="preserve">
+    <value>Thuật toán cũ.</value>
+  </data>
+  <data name="Crypto.NonceLength" xml:space="preserve">
+    <value>Nonce phải dài 8–128 byte.</value>
+  </data>
+  <data name="Crypto.Original" xml:space="preserve">
+    <value>Nhập tham số ban đầu. Thẻ GCM tách biệt với bản mã.</value>
+  </data>
+  <data name="Crypto.Output" xml:space="preserve">
+    <value>Cách biểu diễn bản mã</value>
+  </data>
+  <data name="Crypto.Padding" xml:space="preserve">
+    <value>Đệm CBC</value>
+  </data>
+  <data name="Crypto.Password" xml:space="preserve">
+    <value>Mật khẩu (PBKDF2)</value>
+  </data>
+  <data name="Crypto.Range" xml:space="preserve">
+    <value>Chọn một vùng văn bản liên tục để mã hóa hoặc giải mã.</value>
+  </data>
+  <data name="Crypto.RawKey" xml:space="preserve">
+    <value>Khóa thô</value>
+  </data>
+  <data name="Crypto.Salt" xml:space="preserve">
+    <value>Salt PBKDF2 (hex)</value>
+  </data>
+  <data name="Crypto.SaltLength" xml:space="preserve">
+    <value>Salt phải dài 8–1024 byte.</value>
+  </data>
+  <data name="Crypto.Secret" xml:space="preserve">
+    <value>Nhập khóa hoặc mật khẩu.</value>
+  </data>
+  <data name="Crypto.Tag" xml:space="preserve">
+    <value>Thẻ xác thực GCM (hex)</value>
+  </data>
+  <data name="Crypto.TagBits" xml:space="preserve">
+    <value>Độ dài thẻ GCM (bit)</value>
+  </data>
+  <data name="Crypto.TagLength" xml:space="preserve">
+    <value>Thẻ xác thực phải dài {0} byte.</value>
+  </data>
+  <data name="Crypto.TripleLength" xml:space="preserve">
+    <value>Thuật toán đã chọn cần khóa dài {0} byte (hoặc 16 với 3DES hai khóa).</value>
+  </data>
+  <data name="Crypto.Unsupported" xml:space="preserve">
+    <value>Chọn thuật toán được hỗ trợ.</value>
+  </data>
+  <data name="Edit.Copy" xml:space="preserve">
+    <value>Sao chép</value>
+  </data>
+  <data name="Edit.Cut" xml:space="preserve">
+    <value>Cắt</value>
+  </data>
+  <data name="Edit.Indent" xml:space="preserve">
+    <value>Tăng thụt lề các dòng đã chọn</value>
+  </data>
+  <data name="Edit.Paste" xml:space="preserve">
+    <value>Dán</value>
+  </data>
+  <data name="Edit.Redo" xml:space="preserve">
+    <value>Làm lại</value>
+  </data>
+  <data name="Edit.SelectAll" xml:space="preserve">
+    <value>Chọn tất cả</value>
+  </data>
+  <data name="Edit.Undo" xml:space="preserve">
+    <value>Hoàn tác</value>
+  </data>
+  <data name="Edit.Unindent" xml:space="preserve">
+    <value>Giảm thụt lề các dòng đã chọn</value>
+  </data>
+  <data name="Embedded.Loader" xml:space="preserve">
+    <value>Không xác minh được trình nạp WebView2 đã trích xuất.</value>
+  </data>
+  <data name="Embedded.Missing" xml:space="preserve">
+    <value>Thiếu tài nguyên nhúng</value>
+  </data>
+  <data name="Encoding.Change" xml:space="preserve">
+    <value>Đổi bảng mã…</value>
+  </data>
+  <data name="Encoding.Changed" xml:space="preserve">
+    <value>Tài liệu đã thay đổi. Hãy kiểm tra lại bảng mã.</value>
+  </data>
+  <data name="Encoding.Check" xml:space="preserve">
+    <value>Kiểm tra bảng mã khi lưu</value>
+  </data>
+  <data name="Encoding.Choice" xml:space="preserve">
+    <value>Tên bảng mã hoặc trang mã Windows</value>
+  </data>
+  <data name="Encoding.Edit" xml:space="preserve">
+    <value>Sửa văn bản hoặc chọn bảng mã khác trong Công cụ → Đổi bảng mã.</value>
+  </data>
+  <data name="Encoding.First" xml:space="preserve">
+    <value>Đang hiển thị {0:N0} kết quả đầu tiên.</value>
+  </data>
+  <data name="Encoding.Go" xml:space="preserve">
+    <value>Đi tới ký tự</value>
+  </data>
+  <data name="Encoding.NotSaved" xml:space="preserve">
+    <value>Tệp chưa được lưu.</value>
+  </data>
+  <data name="Encoding.ReloadChanged" xml:space="preserve">
+    <value>Văn bản đã thay đổi khi tải lại.</value>
+  </data>
+  <data name="Encoding.Reopen" xml:space="preserve">
+    <value>Mở lại với bảng mã</value>
+  </data>
+  <data name="Encoding.Save" xml:space="preserve">
+    <value>Đổi bảng mã khi lưu</value>
+  </data>
+  <data name="Encoding.Still" xml:space="preserve">
+    <value>Bảng mã khi lưu vẫn là {0}.</value>
+  </data>
+  <data name="Encoding.Supported" xml:space="preserve">
+    <value>{0} có thể biểu diễn mọi ký tự trong tài liệu này.</value>
+  </data>
+  <data name="Encoding.Unsupported" xml:space="preserve">
+    <value>Ký tự không được {0} hỗ trợ: {1:N0}</value>
+  </data>
+  <data name="Encoding.UnsupportedLabel" xml:space="preserve">
+    <value>Ký tự không được hỗ trợ</value>
+  </data>
+  <data name="Ending.Change" xml:space="preserve">
+    <value>Đổi ký tự xuống dòng</value>
+  </data>
+  <data name="Ending.Mixed" xml:space="preserve">
+    <value>Hỗn hợp</value>
+  </data>
+  <data name="Explorer.Add" xml:space="preserve">
+    <value>Thêm hoặc cập nhật lệnh trong Explorer</value>
+  </data>
+  <data name="Explorer.EditWith" xml:space="preserve">
+    <value>Chỉnh sửa bằng {0}</value>
+  </data>
+  <data name="Explorer.Remove" xml:space="preserve">
+    <value>Gỡ lệnh khỏi Explorer</value>
+  </data>
+  <data name="Export.Action" xml:space="preserve">
+    <value>Xuất {0}…</value>
+  </data>
+  <data name="Export.Files" xml:space="preserve">
+    <value>Tệp {0}</value>
+  </data>
+  <data name="File.All" xml:space="preserve">
+    <value>Tất cả tệp</value>
+  </data>
+  <data name="File.Busy" xml:space="preserve">
+    <value>Tài liệu này chỉ đọc hoặc đang bận.</value>
+  </data>
+  <data name="File.ChangedTail" xml:space="preserve">
+    <value>Tài liệu đã thay đổi. Hãy bật lại chế độ theo dõi.</value>
+  </data>
+  <data name="File.ClearHistory" xml:space="preserve">
+    <value>Xóa lịch sử</value>
+  </data>
+  <data name="File.Destination" xml:space="preserve">
+    <value>Đích đã thay đổi. Chọn đích khác hoặc tải lại tệp.</value>
+  </data>
+  <data name="File.Directory" xml:space="preserve">
+    <value>Mở thư mục chứa tệp</value>
+  </data>
+  <data name="File.Discard" xml:space="preserve">
+    <value>Các chỉnh sửa chưa lưu sẽ bị mất.</value>
+  </data>
+  <data name="File.Duplicate" xml:space="preserve">
+    <value>Tệp đó đã mở ở thẻ khác.</value>
+  </data>
+  <data name="File.Exit" xml:space="preserve">
+    <value>Thoát</value>
+  </data>
+  <data name="File.Explorer" xml:space="preserve">
+    <value>Tích hợp Explorer</value>
+  </data>
+  <data name="File.External" xml:space="preserve">
+    <value>Thay đổi bên ngoài</value>
+  </data>
+  <data name="File.Folder" xml:space="preserve">
+    <value>Mở thư mục…</value>
+  </data>
+  <data name="File.Max" xml:space="preserve">
+    <value>Tệp vượt quá kích thước văn bản mà trình soạn thảo có thể xử lý.</value>
+  </data>
+  <data name="File.Monitor" xml:space="preserve">
+    <value>Giám sát tệp</value>
+  </data>
+  <data name="File.New" xml:space="preserve">
+    <value>Mới</value>
+  </data>
+  <data name="File.NotOpen" xml:space="preserve">
+    <value>Chọn đích khác với các tài liệu đang mở.</value>
+  </data>
+  <data name="File.Open" xml:space="preserve">
+    <value>Mở…</value>
+  </data>
+  <data name="File.Overwrite" xml:space="preserve">
+    <value>Tệp trên đĩa đã thay đổi. Ghi đè bằng nội dung trong trình soạn thảo?</value>
+  </data>
+  <data name="File.Path" xml:space="preserve">
+    <value>Sao chép đường dẫn tệp</value>
+  </data>
+  <data name="File.ReadOnly" xml:space="preserve">
+    <value>Chọn đích khác cho tệp chỉ đọc này.</value>
+  </data>
+  <data name="File.Recent" xml:space="preserve">
+    <value>Tệp gần đây</value>
+  </data>
+  <data name="File.RecentError" xml:space="preserve">
+    <value>Đã mở tệp nhưng không lưu được danh sách tệp gần đây.</value>
+  </data>
+  <data name="File.Recreate" xml:space="preserve">
+    <value>Tệp đã bị xóa. Tạo lại tệp?</value>
+  </data>
+  <data name="File.Reload" xml:space="preserve">
+    <value>{0} đã thay đổi trên đĩa. Tải lại?</value>
+  </data>
+  <data name="File.Removed" xml:space="preserve">
+    <value>{0} đã bị xóa. Văn bản vẫn đang mở.</value>
+  </data>
+  <data name="File.Save" xml:space="preserve">
+    <value>Lưu</value>
+  </data>
+  <data name="File.SaveAs" xml:space="preserve">
+    <value>Lưu thành…</value>
+  </data>
+  <data name="File.SaveBeforeTail" xml:space="preserve">
+    <value>Lưu hoặc mở tệp trước khi bật chế độ theo dõi.</value>
+  </data>
+  <data name="File.SaveChanges" xml:space="preserve">
+    <value>Lưu thay đổi vào {0}?</value>
+  </data>
+  <data name="File.SaveFirst" xml:space="preserve">
+    <value>Hãy lưu tài liệu này trước.</value>
+  </data>
+  <data name="File.Tail" xml:space="preserve">
+    <value>Chế độ theo dõi</value>
+  </data>
+  <data name="File.Untitled" xml:space="preserve">
+    <value>Chưa đặt tên {0}</value>
+  </data>
+  <data name="File.Window" xml:space="preserve">
+    <value>Cửa sổ mới</value>
+  </data>
+  <data name="Language.Menu" xml:space="preserve">
+    <value>Ngôn ngữ</value>
+  </data>
+  <data name="Language.System" xml:space="preserve">
+    <value>Dùng ngôn ngữ Windows</value>
+  </data>
+  <data name="Markdown.Copy" xml:space="preserve">
+    <value>Sao chép văn bản đã hiển thị kèm định dạng</value>
+  </data>
+  <data name="Markdown.Empty" xml:space="preserve">
+    <value>Không tìm thấy tiêu đề Markdown.</value>
+  </data>
+  <data name="Markdown.Heading" xml:space="preserve">
+    <value>Tiêu đề</value>
+  </data>
+  <data name="Markdown.Headings" xml:space="preserve">
+    <value>Tiêu đề Markdown</value>
+  </data>
+  <data name="Markdown.Preview" xml:space="preserve">
+    <value>Xem trước Markdown</value>
+  </data>
+  <data name="Markdown.Titles" xml:space="preserve">
+    <value>Các tiêu đề</value>
+  </data>
+  <data name="Menu.Edit" xml:space="preserve">
+    <value>Chỉnh sửa</value>
+  </data>
+  <data name="Menu.File" xml:space="preserve">
+    <value>Tệp</value>
+  </data>
+  <data name="Menu.Help" xml:space="preserve">
+    <value>Trợ giúp</value>
+  </data>
+  <data name="Menu.Search" xml:space="preserve">
+    <value>Tìm kiếm</value>
+  </data>
+  <data name="Menu.Tools" xml:space="preserve">
+    <value>Công cụ</value>
+  </data>
+  <data name="Menu.View" xml:space="preserve">
+    <value>Xem</value>
+  </data>
+  <data name="Open.InvalidRequest" xml:space="preserve">
+    <value>Yêu cầu mở không hợp lệ.</value>
+  </data>
+  <data name="Open.RequestRejected" xml:space="preserve">
+    <value>Trình soạn thảo đang chạy không nhận yêu cầu mở.</value>
+  </data>
+  <data name="Preview.Changed" xml:space="preserve">
+    <value>Văn bản đã thay đổi khi kết xuất. Hãy xuất lại.</value>
+  </data>
+  <data name="Preview.Close" xml:space="preserve">
+    <value>Đóng bản xem trước</value>
+  </data>
+  <data name="Preview.Diagram" xml:space="preserve">
+    <value>Sơ đồ Mermaid</value>
+  </data>
+  <data name="Preview.Disabled" xml:space="preserve">
+    <value>Đã tắt cấu hình sơ đồ và các thao tác tương tác.</value>
+  </data>
+  <data name="Preview.Invalid" xml:space="preserve">
+    <value>Cú pháp sơ đồ không hợp lệ.</value>
+  </data>
+  <data name="Preview.Load" xml:space="preserve">
+    <value>Đang tải bản xem trước…</value>
+  </data>
+  <data name="Preview.MermaidLoad" xml:space="preserve">
+    <value>Không tải được thư viện Mermaid đi kèm.</value>
+  </data>
+  <data name="Preview.Pdf" xml:space="preserve">
+    <value>Xuất PDF thất bại.</value>
+  </data>
+  <data name="Preview.Rendering" xml:space="preserve">
+    <value>Đang kết xuất…</value>
+  </data>
+  <data name="Preview.Stopped" xml:space="preserve">
+    <value>Trình kết xuất Markdown đã dừng. Mở lại bản xem trước.</value>
+  </data>
+  <data name="Preview.Timeout" xml:space="preserve">
+    <value>Trình kết xuất Markdown đã hết thời gian chờ. Đóng và mở lại bản xem trước.</value>
+  </data>
+  <data name="Preview.Unavailable" xml:space="preserve">
+    <value>Không thể xem trước</value>
+  </data>
+  <data name="Print.Action" xml:space="preserve">
+    <value>In…</value>
+  </data>
+  <data name="Print.Preview" xml:space="preserve">
+    <value>Xem trước khi in</value>
+  </data>
+  <data name="Search.Advanced" xml:space="preserve">
+    <value>Tìm nâng cao…</value>
+  </data>
+  <data name="Search.All" xml:space="preserve">
+    <value>Thay thế tất cả</value>
+  </data>
+  <data name="Search.Case" xml:space="preserve">
+    <value>Phân biệt chữ hoa và chữ thường</value>
+  </data>
+  <data name="Search.Changed" xml:space="preserve">
+    <value>Một tài liệu đã thay đổi. Hãy tìm lại.</value>
+  </data>
+  <data name="Search.Confirm" xml:space="preserve">
+    <value>Thay thế tất cả? Kết quả: {0:N0} · Tài liệu: {1:N0}</value>
+  </data>
+  <data name="Search.Count" xml:space="preserve">
+    <value>Đếm</value>
+  </data>
+  <data name="Search.Current" xml:space="preserve">
+    <value>Tài liệu hiện tại</value>
+  </data>
+  <data name="Search.Empty" xml:space="preserve">
+    <value>Không có kết quả</value>
+  </data>
+  <data name="Search.Find" xml:space="preserve">
+    <value>Tìm</value>
+  </data>
+  <data name="Search.FindAll" xml:space="preserve">
+    <value>Tìm tất cả</value>
+  </data>
+  <data name="Search.Folder" xml:space="preserve">
+    <value>Chọn thư mục có sẵn.</value>
+  </data>
+  <data name="Search.GoTo" xml:space="preserve">
+    <value>Đi tới dòng và cột…</value>
+  </data>
+  <data name="Search.InFolder" xml:space="preserve">
+    <value>Tìm trong thư mục…</value>
+  </data>
+  <data name="Search.InvalidPosition" xml:space="preserve">
+    <value>Nhập dòng và cột trong phạm vi tài liệu.</value>
+  </data>
+  <data name="Search.Limit" xml:space="preserve">
+    <value>Chỉ liệt kê {0:N0} kết quả đầu tiên.</value>
+  </data>
+  <data name="Search.LineColumn" xml:space="preserve">
+    <value>Dòng, cột</value>
+  </data>
+  <data name="Search.Matches.one" xml:space="preserve">
+    <value>{0:N0} kết quả</value>
+  </data>
+  <data name="Search.Matches.other" xml:space="preserve">
+    <value>{0:N0} kết quả</value>
+  </data>
+  <data name="Search.Next" xml:space="preserve">
+    <value>Tìm tiếp</value>
+  </data>
+  <data name="Search.Open" xml:space="preserve">
+    <value>Tất cả tài liệu đang mở</value>
+  </data>
+  <data name="Search.Previous" xml:space="preserve">
+    <value>Tìm trước</value>
+  </data>
+  <data name="Search.ReadOnly" xml:space="preserve">
+    <value>Khi tìm trong thư mục, bạn chỉ có thể đọc tệp. Hãy mở tệp để thay thế văn bản tìm được.</value>
+  </data>
+  <data name="Search.Regex" xml:space="preserve">
+    <value>Biểu thức chính quy</value>
+  </data>
+  <data name="Search.Replace" xml:space="preserve">
+    <value>Thay thế</value>
+  </data>
+  <data name="Search.Replaced.one" xml:space="preserve">
+    <value>Đã thay thế {0:N0} kết quả</value>
+  </data>
+  <data name="Search.Replaced.other" xml:space="preserve">
+    <value>Đã thay thế {0:N0} kết quả</value>
+  </data>
+  <data name="Search.Required" xml:space="preserve">
+    <value>Nhập văn bản cần tìm.</value>
+  </data>
+  <data name="Search.Result" xml:space="preserve">
+    <value>Kết quả đã thay đổi. Hãy tìm lại.</value>
+  </data>
+  <data name="Search.Scope" xml:space="preserve">
+    <value>Tìm trong</value>
+  </data>
+  <data name="Search.Searching" xml:space="preserve">
+    <value>Đang tìm…</value>
+  </data>
+  <data name="Search.Select" xml:space="preserve">
+    <value>Chọn văn bản trước khi mở Tìm để dùng phạm vi này.</value>
+  </data>
+  <data name="Search.Selected" xml:space="preserve">
+    <value>Tìm mọi lần xuất hiện của văn bản đã chọn</value>
+  </data>
+  <data name="Search.Selection" xml:space="preserve">
+    <value>Vùng chọn</value>
+  </data>
+  <data name="Search.Skipped" xml:space="preserve">
+    <value>Mục đã bỏ qua: {0:N0}</value>
+  </data>
+  <data name="Search.Text" xml:space="preserve">
+    <value>Tìm văn bản</value>
+  </data>
+  <data name="Search.Title" xml:space="preserve">
+    <value>Tìm và thay thế</value>
+  </data>
+  <data name="Search.With" xml:space="preserve">
+    <value>Thay bằng</value>
+  </data>
+  <data name="Search.Word" xml:space="preserve">
+    <value>Nguyên từ</value>
+  </data>
+  <data name="Search.Wrapped" xml:space="preserve">
+    <value>Đã tìm tiếp từ đầu hoặc cuối tài liệu</value>
+  </data>
+  <data name="Settings.Busy" xml:space="preserve">
+    <value>Tệp cài đặt đang bận.</value>
+  </data>
+  <data name="Settings.Font" xml:space="preserve">
+    <value>Họ phông chữ</value>
+  </data>
+  <data name="Settings.Invalid" xml:space="preserve">
+    <value>Chọn phông chữ, cỡ 6–72 điểm và độ rộng tab 1–16.</value>
+  </data>
+  <data name="Settings.Size" xml:space="preserve">
+    <value>Cỡ chữ (điểm)</value>
+  </data>
+  <data name="Settings.Tab" xml:space="preserve">
+    <value>Độ rộng tab</value>
+  </data>
+  <data name="Settings.Theme" xml:space="preserve">
+    <value>Chủ đề</value>
+  </data>
+  <data name="Settings.Title" xml:space="preserve">
+    <value>Cài đặt</value>
+  </data>
+  <data name="Spell.Available" xml:space="preserve">
+    <value>Có thể kiểm tra chính tả cho văn bản thuần túy và Markdown.</value>
+  </data>
+  <data name="Spell.Install" xml:space="preserve">
+    <value>Cài từ điển chính tả Windows cho ngôn ngữ của bạn hoặc tiếng Anh (Mỹ).</value>
+  </data>
+  <data name="Stats.Bytes" xml:space="preserve">
+    <value>Byte</value>
+  </data>
+  <data name="Stats.Characters" xml:space="preserve">
+    <value>Ký tự</value>
+  </data>
+  <data name="Stats.Document" xml:space="preserve">
+    <value>Thống kê tài liệu</value>
+  </data>
+  <data name="Stats.Title" xml:space="preserve">
+    <value>Thống kê</value>
+  </data>
+  <data name="Stats.Words" xml:space="preserve">
+    <value>Từ</value>
+  </data>
+  <data name="Status.Dirty" xml:space="preserve">
+    <value>{0}, đã sửa</value>
+  </data>
+  <data name="Status.Modified" xml:space="preserve">
+    <value>Đã sửa</value>
+  </data>
+  <data name="Status.Position" xml:space="preserve">
+    <value>Dòng {0}, cột {1}</value>
+  </data>
+  <data name="Status.ReadOnly" xml:space="preserve">
+    <value>Chỉ đọc</value>
+  </data>
+  <data name="Status.Saved" xml:space="preserve">
+    <value>Đã lưu</value>
+  </data>
+  <data name="Status.Selected" xml:space="preserve">
+    <value>Đã chọn: {0:N0}</value>
+  </data>
+  <data name="Status.Tail" xml:space="preserve">
+    <value>Theo dõi</value>
+  </data>
+  <data name="Tabs.All" xml:space="preserve">
+    <value>Tất cả tệp đang mở</value>
+  </data>
+  <data name="Tabs.Close" xml:space="preserve">
+    <value>Đóng thẻ</value>
+  </data>
+  <data name="Tabs.CloseAll" xml:space="preserve">
+    <value>Đóng mọi thẻ</value>
+  </data>
+  <data name="Tabs.Left" xml:space="preserve">
+    <value>Cuộn thẻ sang trái</value>
+  </data>
+  <data name="Tabs.New" xml:space="preserve">
+    <value>Tệp mới</value>
+  </data>
+  <data name="Tabs.Others" xml:space="preserve">
+    <value>Đóng các thẻ khác</value>
+  </data>
+  <data name="Tabs.Right" xml:space="preserve">
+    <value>Cuộn thẻ sang phải</value>
+  </data>
+  <data name="Theme.Air" xml:space="preserve">
+    <value>Không khí</value>
+  </data>
+  <data name="Theme.Autumn" xml:space="preserve">
+    <value>Mùa thu</value>
+  </data>
+  <data name="Theme.BlackWhite" xml:space="preserve">
+    <value>Đen trắng</value>
+  </data>
+  <data name="Theme.Christmas" xml:space="preserve">
+    <value>Giáng sinh</value>
+  </data>
+  <data name="Theme.City" xml:space="preserve">
+    <value>Thành phố</value>
+  </data>
+  <data name="Theme.Classic" xml:space="preserve">
+    <value>Cổ điển</value>
+  </data>
+  <data name="Theme.Countryside" xml:space="preserve">
+    <value>Đồng quê</value>
+  </data>
+  <data name="Theme.DOSBlue" xml:space="preserve">
+    <value>Xanh lam DOS</value>
+  </data>
+  <data name="Theme.Dark" xml:space="preserve">
+    <value>Tối</value>
+  </data>
+  <data name="Theme.Desert" xml:space="preserve">
+    <value>Sa mạc</value>
+  </data>
+  <data name="Theme.Earth" xml:space="preserve">
+    <value>Đất</value>
+  </data>
+  <data name="Theme.Easter" xml:space="preserve">
+    <value>Lễ Phục sinh</value>
+  </data>
+  <data name="Theme.Elements" xml:space="preserve">
+    <value>Nguyên tố</value>
+  </data>
+  <data name="Theme.Fire" xml:space="preserve">
+    <value>Lửa</value>
+  </data>
+  <data name="Theme.Forest" xml:space="preserve">
+    <value>Rừng</value>
+  </data>
+  <data name="Theme.GreenPhosphor" xml:space="preserve">
+    <value>Lân quang xanh</value>
+  </data>
+  <data name="Theme.Halloween" xml:space="preserve">
+    <value>Halloween</value>
+  </data>
+  <data name="Theme.Holidays" xml:space="preserve">
+    <value>Ngày lễ</value>
+  </data>
+  <data name="Theme.Light" xml:space="preserve">
+    <value>Sáng</value>
+  </data>
+  <data name="Theme.Midnight" xml:space="preserve">
+    <value>Nửa đêm</value>
+  </data>
+  <data name="Theme.Mountain" xml:space="preserve">
+    <value>Núi</value>
+  </data>
+  <data name="Theme.NewYear" xml:space="preserve">
+    <value>Năm mới</value>
+  </data>
+  <data name="Theme.Places" xml:space="preserve">
+    <value>Địa điểm</value>
+  </data>
+  <data name="Theme.SaintValentine" xml:space="preserve">
+    <value>Lễ Tình nhân</value>
+  </data>
+  <data name="Theme.Sea" xml:space="preserve">
+    <value>Biển</value>
+  </data>
+  <data name="Theme.Seasons" xml:space="preserve">
+    <value>Bốn mùa</value>
+  </data>
+  <data name="Theme.Sepia" xml:space="preserve">
+    <value>Nâu đỏ</value>
+  </data>
+  <data name="Theme.Spring" xml:space="preserve">
+    <value>Mùa xuân</value>
+  </data>
+  <data name="Theme.Summer" xml:space="preserve">
+    <value>Mùa hè</value>
+  </data>
+  <data name="Theme.Title" xml:space="preserve">
+    <value>Chủ đề màu</value>
+  </data>
+  <data name="Theme.Water" xml:space="preserve">
+    <value>Nước</value>
+  </data>
+  <data name="Theme.Winter" xml:space="preserve">
+    <value>Mùa đông</value>
+  </data>
+  <data name="Transform.Addprefix" xml:space="preserve">
+    <value>Thêm tiền tố</value>
+  </data>
+  <data name="Transform.Addsuffix" xml:space="preserve">
+    <value>Thêm hậu tố</value>
+  </data>
+  <data name="Transform.Base64decode" xml:space="preserve">
+    <value>Giải mã Base64</value>
+  </data>
+  <data name="Transform.Base64encode" xml:space="preserve">
+    <value>Mã hóa Base64</value>
+  </data>
+  <data name="Transform.Changed" xml:space="preserve">
+    <value>Tài liệu đã thay đổi. Hãy chuyển đổi lại.</value>
+  </data>
+  <data name="Transform.Depth" xml:space="preserve">
+    <value>JSON lồng quá 512 cấp.</value>
+  </data>
+  <data name="Transform.Encode" xml:space="preserve">
+    <value>Mã hóa và giải mã</value>
+  </data>
+  <data name="Transform.Escape" xml:space="preserve">
+    <value>Chuỗi thoát dùng dấu phần trăm không hợp lệ.</value>
+  </data>
+  <data name="Transform.EscapeJSONstring" xml:space="preserve">
+    <value>Thêm ký tự thoát vào chuỗi JSON</value>
+  </data>
+  <data name="Transform.FormatJSON" xml:space="preserve">
+    <value>Định dạng JSON</value>
+  </data>
+  <data name="Transform.FormatXML" xml:space="preserve">
+    <value>Định dạng XML</value>
+  </data>
+  <data name="Transform.Invalid" xml:space="preserve">
+    <value>JSON không hợp lệ ở ký tự {0}.</value>
+  </data>
+  <data name="Transform.Lines" xml:space="preserve">
+    <value>Dòng</value>
+  </data>
+  <data name="Transform.Lowercase" xml:space="preserve">
+    <value>Chữ thường</value>
+  </data>
+  <data name="Transform.MinifyJSON" xml:space="preserve">
+    <value>Thu gọn JSON</value>
+  </data>
+  <data name="Transform.MinifyXML" xml:space="preserve">
+    <value>Thu gọn XML</value>
+  </data>
+  <data name="Transform.Quoted" xml:space="preserve">
+    <value>Chọn chuỗi JSON trong dấu ngoặc kép.</value>
+  </data>
+  <data name="Transform.Removeduplicatelines" xml:space="preserve">
+    <value>Xóa dòng trùng</value>
+  </data>
+  <data name="Transform.Removeemptylines" xml:space="preserve">
+    <value>Xóa dòng trống</value>
+  </data>
+  <data name="Transform.Removeprefix" xml:space="preserve">
+    <value>Xóa tiền tố</value>
+  </data>
+  <data name="Transform.Removesuffix" xml:space="preserve">
+    <value>Xóa hậu tố</value>
+  </data>
+  <data name="Transform.Sortascending" xml:space="preserve">
+    <value>Sắp xếp tăng dần</value>
+  </data>
+  <data name="Transform.Sortdescending" xml:space="preserve">
+    <value>Sắp xếp giảm dần</value>
+  </data>
+  <data name="Transform.Spacestotabs" xml:space="preserve">
+    <value>Đổi dấu cách thành tab</value>
+  </data>
+  <data name="Transform.Structured" xml:space="preserve">
+    <value>JSON và XML</value>
+  </data>
+  <data name="Transform.Tabstospaces" xml:space="preserve">
+    <value>Đổi tab thành dấu cách</value>
+  </data>
+  <data name="Transform.Text" xml:space="preserve">
+    <value>Văn bản và khoảng trắng</value>
+  </data>
+  <data name="Transform.Trimtrailingwhitespace" xml:space="preserve">
+    <value>Xóa khoảng trắng cuối dòng</value>
+  </data>
+  <data name="Transform.URLdecode" xml:space="preserve">
+    <value>Giải mã URL</value>
+  </data>
+  <data name="Transform.URLencode" xml:space="preserve">
+    <value>Mã hóa URL</value>
+  </data>
+  <data name="Transform.UnescapeJSONstring" xml:space="preserve">
+    <value>Bỏ ký tự thoát của chuỗi JSON</value>
+  </data>
+  <data name="Transform.Uppercase" xml:space="preserve">
+    <value>Chữ hoa</value>
+  </data>
+  <data name="View.Close" xml:space="preserve">
+    <value>Đóng thư mục</value>
+  </data>
+  <data name="View.CloseFolder" xml:space="preserve">
+    <value>Đóng ngăn thư mục</value>
+  </data>
+  <data name="View.Highlight" xml:space="preserve">
+    <value>Tô sáng văn bản đã chọn</value>
+  </data>
+  <data name="View.Horizontal" xml:space="preserve">
+    <value>Ngang</value>
+  </data>
+  <data name="View.Single" xml:space="preserve">
+    <value>Một ngăn</value>
+  </data>
+  <data name="View.Spell" xml:space="preserve">
+    <value>Kiểm tra chính tả</value>
+  </data>
+  <data name="View.Split" xml:space="preserve">
+    <value>Chia cửa sổ soạn thảo</value>
+  </data>
+  <data name="View.Vertical" xml:space="preserve">
+    <value>Dọc</value>
+  </data>
+  <data name="View.White" xml:space="preserve">
+    <value>Hiện khoảng trắng</value>
+  </data>
+  <data name="View.Wrap" xml:space="preserve">
+    <value>Ngắt dòng theo từ</value>
+  </data>
+</root>

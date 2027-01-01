@@ -1,0 +1,9 @@
+{
+  "1.0.0": "Faner, delt visning, regulære udtryk og offlineeksport af Markdown og Mermaid.",
+  "1.1.0": "Pasteltemaer, kompakt statuslinje og tilpasset visning.",
+  "1.2.0": "Filer fra Stifinder eller kommandolinjen åbner i den aktive editor.",
+  "1.3.0": "Hurtigsøgning, Unicode-oplysninger, sammenligning af faner, 24 paletter og valgfri kommando i Stifinder.",
+  "1.4.0": "Windows-mappevælger, versionsnummer og indstillinger i brugerprofilen.",
+  "1.5.0": "Kontrollér kodningen og gå til tegnet. Rettelser til BOM i logfiler og mellemrum i XML.",
+  "1.6.0": "Træk faner på én række. Rul med hjulet eller pilene. Peg på et navn i listen for at se stien. Konvertering mellem tabulatorer og mellemrum midt på linjen er rettet."
+}

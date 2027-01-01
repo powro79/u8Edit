@@ -1,0 +1,22 @@
+{
+  "de": {
+    "language": "de-DE",
+    "lastParagraph": "Klicken Sie unter Windows 11 mit der rechten Maustaste auf eine oder mehrere Dateien und wählen Sie „Edit with u8Edit“. Die Oberfläche ist auf Englisch. Sie benötigen kein Konto. Für Markdown-Vorschau und Export ist die Microsoft Edge WebView2 Runtime erforderlich.",
+    "oldWebsiteLabel": "Oberfläche auf Englisch"
+  },
+  "en-US": {
+    "language": "en-US",
+    "lastParagraph": "On Windows 11, right-click one or more files and choose “Edit with u8Edit”. The interface is in English. No account is required. Markdown preview and export require the Microsoft Edge WebView2 Runtime.",
+    "oldWebsiteLabel": "Interface in English"
+  },
+  "fr": {
+    "language": "fr-FR",
+    "lastParagraph": "Sous Windows 11, faites un clic droit sur un ou plusieurs fichiers et choisissez « Edit with u8Edit ». L’interface est en anglais. Aucun compte n’est nécessaire. L’aperçu et l’export Markdown nécessitent le composant Microsoft Edge WebView2 Runtime.",
+    "oldWebsiteLabel": "Interface en anglais"
+  },
+  "nl": {
+    "language": "nl-NL",
+    "lastParagraph": "Klik in Windows 11 met de rechtermuisknop op een of meer bestanden en kies ‘Edit with u8Edit’. De interface is in het Engels. Je hebt geen account nodig. Voor het weergeven en exporteren van Markdown is de Microsoft Edge WebView2 Runtime vereist.",
+    "oldWebsiteLabel": "Engelstalige interface"
+  }
+}

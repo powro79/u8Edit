@@ -65,14 +65,36 @@ namespace U8Edit
             ((MenuItem)parent).SubmenuOpened += (s, e) => m.IsChecked = Current != null && state();
         }
 
+        static string TransformTitle(string op) => Ui.Text["Transform." + op.Replace(" ", "")];
+
+        void AddLanguage(MenuItem parent, UiLocale locale)
+        {
+            var option = Group(parent, locale == null ? Ui.Text["Language.System"] : locale.NativeName);
+            if (locale != null) option.FlowDirection = locale.RightToLeft ? FlowDirection.RightToLeft : FlowDirection.LeftToRight;
+            option.IsChecked = Ui.Preference == locale;
+            option.Click += (s, e) =>
+            {
+                e.Handled = true;
+                if (Ui.Preference == locale) return;
+                try
+                {
+                    Ui.Save(locale, Preferences.SaveLanguage);
+                    Ui.Start(locale?.Tag);
+                    foreach (var window in Application.Current.Windows.OfType<MainWindow>().ToArray())
+                        window.RefreshLanguage();
+                }
+                catch (Exception ex) { Error(ex); }
+            };
+        }
+
         void MakeMenus()
         {
-            var f = Group(menu, "_File");
-            Command(f, "_New", New, "Ctrl+N");
-            Command(f, "New window", () => new MainWindow(new string[0]).Show(), "Ctrl+Shift+N");
-            Item(f, "_Open…", Open, "Ctrl+O");
-            Command(f, "Open _folder…", Folder);
-            recents = Group(f, "Recent files");
+            var f = Group(menu, Ui.Access(Ui.Text["Menu.File"], 'F', '_'));
+            Command(f, Ui.Access(Ui.Text["File.New"], 'N', '_'), New, "Ctrl+N");
+            Command(f, Ui.Text["File.Window"], () => new MainWindow(new string[0]).Show(), "Ctrl+Shift+N");
+            Item(f, Ui.Access(Ui.Text["File.Open"], 'O', '_'), Open, "Ctrl+O");
+            Command(f, Ui.Access(Ui.Text["File.Folder"], 'f', '_'), Folder);
+            recents = Group(f, Ui.Text["File.Recent"]);
             recents.SubmenuOpened += (s, e) =>
             {
                 recents.Items.Clear();
@@ -80,31 +102,31 @@ namespace U8Edit
                     Item(recents, path.Replace("_", "__"), () => OpenPath(path));
                 if (recents.Items.Count > 0)
                     Line(recents);
-                Command(recents, "Clear history", () => Prefs = Preferences.Update(p => p.Recent.Clear()));
+                Command(recents, Ui.Text["File.ClearHistory"], () => Prefs = Preferences.Update(p => p.Recent.Clear()));
             };
-            recents.Items.Add(new MenuItem { Header = "Clear history" });
+            recents.Items.Add(new MenuItem { Header = Ui.Text["File.ClearHistory"] });
             Line(f);
-            Item(f, "_Save", () => Save(Current, false), "Ctrl+S");
-            Item(f, "Save _as…", () => Save(Current, true), "Ctrl+Shift+S");
-            Item(f, "Reopen with encoding…", () => EncodingCommand(true));
+            Item(f, Ui.Access(Ui.Text["File.Save"], 'S', '_'), () => Save(Current, false), "Ctrl+S");
+            Item(f, Ui.Access(Ui.Text["File.SaveAs"], 'a', '_'), () => Save(Current, true), "Ctrl+Shift+S");
+            Item(f, Ui.Text["Encoding.Reopen"] + "…", () => EncodingCommand(true));
             Line(f);
-            Item(f, "Close _tab", () => CloseMany(new[] { Current }), "Ctrl+W");
-            Item(f, "Close other tabs", () => CloseMany(Sheets.Where(sh => sh != Current)));
-            Item(f, "Close all tabs", () => CloseMany(Sheets));
+            Item(f, Ui.Access(Ui.Text["Tabs.Close"], 't', '_'), () => CloseMany(new[] { Current }), "Ctrl+W");
+            Item(f, Ui.Text["Tabs.Others"], () => CloseMany(Sheets.Where(sh => sh != Current)));
+            Item(f, Ui.Text["Tabs.CloseAll"], () => CloseMany(Sheets));
             Line(f);
-            Command(f, "Copy file path", () => Clipboard.SetText(RequirePath()));
-            Command(f, "Open containing folder", () => System.Diagnostics.Process.Start("explorer.exe", "/select,\"" + RequirePath() + "\""));
-            Item(f, "Compare files…", Compare);
-            Item(f, "Tail mode", ToggleTail);
+            Command(f, Ui.Text["File.Path"], () => Clipboard.SetText(RequirePath()));
+            Command(f, Ui.Text["File.Directory"], () => System.Diagnostics.Process.Start("explorer.exe", "/select,\"" + RequirePath() + "\""));
+            Item(f, Ui.Text["Compare.Title"] + "…", Compare);
+            Item(f, Ui.Text["File.Tail"], ToggleTail);
             Line(f);
-            Command(f, "Print preview…", () => Print(true));
-            Command(f, "_Print…", () => Print(false), "Ctrl+P");
+            Command(f, Ui.Text["Print.Preview"] + "…", () => Print(true));
+            Command(f, Ui.Access(Ui.Text["Print.Action"], 'P', '_'), () => Print(false), "Ctrl+P");
             if (PackageIdentity.Family == null)
             {
-                var explorer = Group(f, "Explorer integration");
+                var explorer = Group(f, Ui.Text["File.Explorer"]);
                 var integration = new ExplorerCommand("u8Edit");
-                var add = Item(explorer, "Add or update Explorer command", Sync(() => integration.SetEnabled(true)));
-                var remove = Item(explorer, "Remove Explorer command", Sync(() => integration.SetEnabled(false)));
+                var add = Item(explorer, Ui.Text["Explorer.Add"], Sync(() => integration.SetEnabled(true)));
+                var remove = Item(explorer, Ui.Text["Explorer.Remove"], Sync(() => integration.SetEnabled(false)));
                 explorer.SubmenuOpened += (s, e) =>
                 {
                     add.IsEnabled = !integration.PointsHere;
@@ -112,104 +134,101 @@ namespace U8Edit
                 };
             }
             Line(f);
-            Command(f, "E_xit", () => Dispatcher.BeginInvoke(new Action(Close)));
-            var edit = Group(menu, "_Edit");
-            Command(edit, "_Undo", () =>
+            Command(f, Ui.Access(Ui.Text["File.Exit"], 'x', '_'), () => Dispatcher.BeginInvoke(new Action(Close)));
+            var edit = Group(menu, Ui.Access(Ui.Text["Menu.Edit"], 'E', '_'));
+            Command(edit, Ui.Access(Ui.Text["Edit.Undo"], 'U', '_'), () =>
             {
                 Current.Writable();
                 Current.Active.Undo();
             }, "Ctrl+Z");
-            Command(edit, "_Redo", () =>
+            Command(edit, Ui.Access(Ui.Text["Edit.Redo"], 'R', '_'), () =>
             {
                 Current.Writable();
                 Current.Active.Redo();
             }, "Ctrl+Y");
             Line(edit);
-            Command(edit, "Cu_t", () =>
+            Command(edit, Ui.Access(Ui.Text["Edit.Cut"], 't', '_'), () =>
             {
                 Current.Writable();
                 Current.Active.Cut();
             }, "Ctrl+X");
-            Command(edit, "_Copy", () => Current.Active.Copy(), "Ctrl+C");
-            Command(edit, "_Paste", () =>
+            Command(edit, Ui.Access(Ui.Text["Edit.Copy"], 'C', '_'), () => Current.Active.Copy(), "Ctrl+C");
+            Command(edit, Ui.Access(Ui.Text["Edit.Paste"], 'P', '_'), () =>
             {
                 Current.Writable();
                 Current.Active.Paste();
             }, "Ctrl+V");
-            Command(edit, "Select _all", () => Current.Active.SelectAll(), "Ctrl+A");
+            Command(edit, Ui.Access(Ui.Text["Edit.SelectAll"], 'a', '_'), () => Current.Active.SelectAll(), "Ctrl+A");
             Line(edit);
-            Command(edit, "Indent selected lines", () => Indent(true));
-            Command(edit, "Unindent selected lines", () => Indent(false));
-            var search = Group(menu, "_Search");
-            Command(search, "_Find…", OpenFind, "Ctrl+F");
-            Command(search, "Find next", () => FindNext(false), "F3");
-            Command(search, "Find previous", () => FindNext(true), "Shift+F3");
-            Command(search, "Advanced find…", () => Search(false));
-            Command(search, "_Replace…", () => Search(true), "Ctrl+H");
-            Command(search, "Find all selected text", () => Search(false, true));
-            Command(search, "Find in folder…", () => Search(false, false, true), "Ctrl+Shift+F");
-            Command(search, "_Go to line and column…", Goto, "Ctrl+G");
-            var view = Group(menu, "_View");
-            Toggle(view, "Word wrap", () => Current.Wrap, () =>
+            Command(edit, Ui.Text["Edit.Indent"], () => Indent(true));
+            Command(edit, Ui.Text["Edit.Unindent"], () => Indent(false));
+            var search = Group(menu, Ui.Access(Ui.Text["Menu.Search"], 'S', '_'));
+            Command(search, Ui.Access(Ui.Text["Search.Find"] + "…", 'F', '_'), OpenFind, "Ctrl+F");
+            Command(search, Ui.Text["Search.Next"], () => FindNext(false), "F3");
+            Command(search, Ui.Text["Search.Previous"], () => FindNext(true), "Shift+F3");
+            Command(search, Ui.Text["Search.Advanced"], () => Search(false));
+            Command(search, Ui.Access(Ui.Text["Search.Replace"] + "…", 'R', '_'), () => Search(true), "Ctrl+H");
+            Command(search, Ui.Text["Search.Selected"], () => Search(false, true));
+            Command(search, Ui.Text["Search.InFolder"], () => Search(false, false, true), "Ctrl+Shift+F");
+            Command(search, Ui.Access(Ui.Text["Search.GoTo"], 'G', '_'), Goto, "Ctrl+G");
+            var view = Group(menu, Ui.Access(Ui.Text["Menu.View"], 'V', '_'));
+            Toggle(view, Ui.Text["View.Wrap"], () => Current.Wrap, () =>
             {
                 Current.Wrap = !Current.Wrap;
                 Current.Apply();
             });
-            Toggle(view, "Show whitespace", () => Current.White, () =>
+            Toggle(view, Ui.Text["View.White"], () => Current.White, () =>
             {
                 Current.White = !Current.White;
                 Current.Apply();
             });
-            Toggle(view, "Highlight selected text", () => Current.Highlight, () =>
+            Toggle(view, Ui.Text["View.Highlight"], () => Current.Highlight, () =>
             {
                 Current.Highlight = !Current.Highlight;
                 Current.Apply();
             });
-            Toggle(view, "Check spelling", () => Current.Speller != null, Spell);
-            var split = Group(view, "Split editor");
-            foreach (var d in new[]
-            {
-                "Horizontal",
-                "Vertical",
-                "Single"
-            }
-
-            )
-                Command(split, d, () => Current.Split(d));
-            Toggle(view, "Markdown preview", () => Current.MarkdownView != null, () =>
+            Toggle(view, Ui.Text["View.Spell"], () => Current.Speller != null, Spell);
+            var split = Group(view, Ui.Text["View.Split"]);
+            foreach (var direction in new[] { "Horizontal", "Vertical", "Single" })
+                Command(split, Ui.Text["View." + direction], () => Current.Split(direction));
+            Toggle(view, Ui.Text["Markdown.Preview"], () => Current.MarkdownView != null, () =>
             {
                 if (Current.MarkdownView == null)
                     ShowPreview(Current, true);
                 else
                     HidePreview(Current);
             });
-            Command(view, "Markdown headings…", () => Headings());
-            Command(view, "Close folder pane", () =>
+            Command(view, Ui.Text["Markdown.Headings"] + "…", () => Headings());
+            Command(view, Ui.Text["View.CloseFolder"], () =>
             {
                 tree.Items.Clear();
                 folder.Visibility = Visibility.Collapsed;
             });
             Line(view);
-            var themes = Group(view, "Colour theme");
+            var language = Group(view, Ui.Text["Language.Menu"]);
+            AddLanguage(language, null);
+            Line(language);
+            foreach (var locale in UiLocale.All) AddLanguage(language, locale);
+            var themes = Group(view, Ui.Text["Theme.Title"]);
             Action<MenuItem, string> addTheme = (parent, name) =>
-                Toggle(parent, name, () => Prefs.ThemeName == name, () =>
+                Toggle(parent, Ui.ThemeName(name), () => Prefs.ThemeName == name, () =>
                     ApplyPreferences(Preferences.Update(p => p.ThemeName = name)));
             addTheme(themes, "Light");
             addTheme(themes, "Dark");
             Line(themes);
             foreach (var group in Palette.All.GroupBy(p => p.Group))
             {
-                var category = Group(themes, group.Key);
+                var category = Group(themes, Ui.ThemeName(group.Key));
                 foreach (var palette in group) addTheme(category, palette.Name);
             }
-            var tools = Group(menu, "_Tools");
+            var tools = Group(menu, Ui.Access(Ui.Text["Menu.Tools"], 'T', '_'));
             TransformMenus(tools);
             Line(tools);
-            Command(tools, "Inspect character…", InspectCharacter);
-            Item(tools, "Document statistics", Statistics);
-            Item(tools, "Check save encoding…", () => CheckEncoding(Current, Current.Format, EncodingAction.Check));
-            Item(tools, "Change encoding…", () => EncodingCommand(false));
-            var eol = Group(tools, "Change line endings");
+            Command(tools, Ui.Text["Character.Inspect"] + "…", InspectCharacter);
+            Item(tools, Ui.Text["Stats.Document"], Statistics);
+            Item(tools, Ui.Text["Encoding.Check"] + "…", () => CheckEncoding(Current, Current.Format, EncodingAction.Check));
+            Item(tools, Ui.Text["Encoding.Change"], () => EncodingCommand(false));
+            var eol = Group(tools, Ui.Text["Ending.Change"]);
             Command(eol, "Windows (CRLF)", () => ChangeNewline("\r\n"));
             Command(eol, "Unix (LF)", () => ChangeNewline("\n"));
             var md = Group(tools, "Markdown");
@@ -221,79 +240,94 @@ namespace U8Edit
             }
 
             )
-                Item(md, op == "Copy" ? "Copy rendered rich text" : "Export " + op + "…", () => MarkdownExport(op));
+                Item(md, op == "Copy" ? Ui.Text["Markdown.Copy"] : Ui.Text.Format("Export.Action", op), () => MarkdownExport(op));
             Line(tools);
-            Command(tools, "Settings…", () =>
+            Command(tools, Ui.Text["Settings.Title"] + "…", () =>
             {
                 var p = FormWindow.Settings(this, Prefs);
                 if (p != null)
                     ApplyPreferences(p);
             });
-            var help = Group(menu, "_Help");
-            Command(help, "License notices", () =>
+            var help = Group(menu, Ui.Access(Ui.Text["Menu.Help"], 'H', '_'));
+            var guide = new UserGuide(Ui.Language);
+            Command(help, guide.Title, () =>
             {
-                var dialog = new FormWindow(this, "License notices", 640);
-                dialog.Fields.Children.Add(new TextBox {
-                    Text = EmbeddedFiles.LicenseNotices(), IsReadOnly = true, TextWrapping = TextWrapping.Wrap,
-                    Height = 350, VerticalScrollBarVisibility = ScrollBarVisibility.Auto
-                });
-                dialog.Button("Close", dialog.Close, true, true);
+                var dialog = new FormWindow(this, guide.Title + " — u8Edit", 620);
+                var content = new TextBox {
+                    Text = guide.Body, IsReadOnly = true, TextWrapping = TextWrapping.Wrap, Padding = new Thickness(12),
+                    Height = Math.Min(460, SystemParameters.WorkArea.Height * 0.6),
+                    VerticalScrollBarVisibility = ScrollBarVisibility.Auto
+                };
+                System.Windows.Automation.AutomationProperties.SetName(content, guide.Title);
+                dialog.Fields.Children.Add(content);
+                dialog.Button(Ui.Text["Common.Close"], dialog.Close, true, true);
                 dialog.ShowDialog();
             });
-            Command(help, "_About u8Edit", () => new AboutWindow(this).ShowDialog());
+            Command(help, Ui.Text["About.Notices"], () =>
+            {
+                var dialog = new FormWindow(this, Ui.Text["About.Notices"], 640);
+                dialog.Fields.Children.Add(new TextBox {
+                    Text = EmbeddedFiles.LicenseNotices(), IsReadOnly = true, TextWrapping = TextWrapping.Wrap,
+                    FlowDirection = FlowDirection.LeftToRight,
+                    Height = 350, VerticalScrollBarVisibility = ScrollBarVisibility.Auto
+                });
+                dialog.Button(Ui.Text["Common.Close"], dialog.Close, true, true);
+                dialog.ShowDialog();
+            });
+            Command(help, Ui.Access(Ui.Text.Format("Common.About", "u8Edit"), 'A', '_'), () => new AboutWindow(this).ShowDialog());
         }
 
         void TransformMenus(ItemsControl rootMenu)
         {
             var names = new[]
             {
-                "Text and whitespace",
-                "Lines",
-                "JSON and XML",
-                "Encoding and decoding"
+                Ui.Text["Transform.Text"],
+                Ui.Text["Transform.Lines"],
+                Ui.Text["Transform.Structured"],
+                Ui.Text["Transform.Encode"]
             };
             for (int i = 0; i < names.Length; i++)
             {
                 var m = Group(rootMenu, names[i]);
                 foreach (var op in Transforms.Groups[i])
-                    Item(m, op, () => Transform(op));
+                    Item(m, TransformTitle(op), () => Transform(op));
             }
 
-            Command(rootMenu, "Encrypt…", () => Crypt(true));
-            Command(rootMenu, "Decrypt…", () => Crypt(false));
+            Command(rootMenu, Ui.Text["Crypto.Encrypt"] + "…", () => Crypt(true));
+            Command(rootMenu, Ui.Text["Crypto.Decrypt"] + "…", () => Crypt(false));
         }
 
         public ContextMenu EditorMenu(Sheet page, TextEditor pane)
         {
-            var m = new ContextMenu();
+            var m = new ContextMenu { FlowDirection = Ui.Language.RightToLeft ? FlowDirection.RightToLeft : FlowDirection.LeftToRight };
             m.Opened += (s, e) =>
             {
                 page.Active = pane;
                 Activate(page);
             };
-            Command(m, "Undo", () =>
+            Command(m, Ui.Text["Edit.Undo"], () =>
             {
                 page.Writable();
                 pane.Undo();
             });
-            Command(m, "Redo", () =>
+            Command(m, Ui.Text["Edit.Redo"], () =>
             {
                 page.Writable();
                 pane.Redo();
             });
             Line(m);
-            Command(m, "Cut", () =>
+            Command(m, Ui.Text["Edit.Cut"], () =>
             {
                 page.Writable();
                 pane.Cut();
             });
-            Command(m, "Copy", pane.Copy);
-            Command(m, "Paste", () =>
+            Command(m, Ui.Text["Edit.Copy"], pane.Copy);
+            Command(m, Ui.Text["Edit.Paste"], () =>
             {
                 page.Writable();
                 pane.Paste();
             });
-            Command(m, "Select all", pane.SelectAll);
+            Command(m, Ui.Text["Edit.SelectAll"], pane.SelectAll);
             Line(m);
             TransformMenus(m);
             return m;
@@ -302,7 +336,7 @@ namespace U8Edit
         string RequirePath()
         {
             if (Current.Path == null)
-                throw new IOException("Save this document first.");
+                throw new IOException(Ui.Text["File.SaveFirst"]);
             return Current.Path;
         }
 
@@ -343,7 +377,7 @@ namespace U8Edit
             string arg = "";
             if (op.EndsWith("prefix") || op.EndsWith("suffix"))
             {
-                arg = FormWindow.Prompt(this, op, "Text");
+                arg = FormWindow.Prompt(this, TransformTitle(op), Ui.Text["Common.Text"]);
                 if (arg == null)
                     return;
             }
@@ -357,7 +391,7 @@ namespace U8Edit
                 return Transforms.Run(op, source.GetText(r.Offset, r.Length), width, arg, column);
             }).ToArray());
             if (s.Disposed || s.Revision != version)
-                throw new IOException("The document changed. Run the transformation again.");
+                throw new IOException(Ui.Text["Transform.Changed"]);
             s.Writable();
             using (s.Doc.RunUpdate())
                 for (int i = ranges.Length - 1; i >= 0; i--)
@@ -371,7 +405,7 @@ namespace U8Edit
             s.Writable();
             var ranges = Ranges(s);
             if (ranges.Length != 1)
-                throw new InvalidOperationException("Select a continuous text range for encryption or decryption.");
+                throw new InvalidOperationException(Ui.Text["Crypto.Range"]);
             var range = ranges[0];
             var dialog = new CryptoWindow(this, encrypt, s.Doc.GetText(range.Offset, range.Length));
             if (dialog.ShowDialog() == true)
@@ -419,7 +453,7 @@ namespace U8Edit
             else
                 s.Writable();
             var choices = TextFormat.Choices.GroupBy(x => x.Name).Select(g => g.First()).ToList();
-            var choice = FormWindow.Pick(this, reopen ? "Reopen with encoding" : "Change save encoding", "Encoding name or Windows code page", choices.Select(x => x.Name), s.Format.Name, true);
+            var choice = FormWindow.Pick(this, reopen ? Ui.Text["Encoding.Reopen"] : Ui.Text["Encoding.Save"], Ui.Text["Encoding.Choice"], choices.Select(x => x.Name), s.Format.Name, true);
             if (choice == null)
                 return;
             var format = choices.FirstOrDefault(x => string.Equals(x.Name, choice, StringComparison.OrdinalIgnoreCase));
@@ -436,7 +470,7 @@ namespace U8Edit
                 int v = s.Revision;
                 var data = await Load(s.Path, format);
                 if (v != s.Revision)
-                    throw new IOException("The text changed during reload.");
+                    throw new IOException(Ui.Text["Encoding.ReloadChanged"]);
                 s.Reload(data.Item2, data.Item1);
             }
             else
@@ -451,8 +485,8 @@ namespace U8Edit
             var source = sheet.Doc.CreateSnapshot();
             var report = await Task.Run(() => EncodingReport.Scan(source, format));
             if (sheet.Disposed || sheet.Revision != revision)
-                throw new IOException((action == EncodingAction.FailedSave ? "The file was not saved. " : "") +
-                    "The document changed. Check the encoding again.");
+                throw new IOException((action == EncodingAction.FailedSave ? Ui.Text["Encoding.NotSaved"] + " " : "") +
+                    Ui.Text["Encoding.Changed"]);
 
             if (report.Count == 0 && action == EncodingAction.Change)
             {
@@ -461,23 +495,22 @@ namespace U8Edit
                 return;
             }
 
-            var dialog = new FormWindow(this, "Check save encoding — " + sheet.Name, 560);
+            var dialog = new FormWindow(this, Ui.Text["Encoding.Check"] + " — " + Ui.Technical(sheet.Name), 560);
             if (action == EncodingAction.FailedSave)
-                dialog.Note("The file was not saved.");
+                dialog.Note(Ui.Text["Encoding.NotSaved"]);
             else if (action == EncodingAction.Change)
-                dialog.Note("The save encoding is still " + sheet.Format.Name + ".");
+                dialog.Note(Ui.Text.Format("Encoding.Still", Ui.Technical(sheet.Format.Name)));
             if (report.Count == 0)
             {
-                dialog.Note(format.Name + " can encode every character in the current document.");
-                dialog.Button("Close", dialog.Close, true, true);
+                dialog.Note(Ui.Text.Format("Encoding.Supported", Ui.Technical(format.Name)));
+                dialog.Button(Ui.Text["Common.Close"], dialog.Close, true, true);
                 dialog.ShowDialog();
                 return;
             }
 
-            string summary = format.Name + " cannot encode " + report.Count.ToString("N0") +
-                (report.Count == 1 ? " character." : " characters.");
+            string summary = Ui.Text.Format("Encoding.Unsupported", Ui.Technical(format.Name), report.Count);
             if (report.Count > report.Offsets.Count)
-                summary += " Showing the first " + report.Offsets.Count.ToString("N0") + ".";
+                summary += " " + Ui.Text.Format("Encoding.First", report.Offsets.Count);
             dialog.Note(summary).FontWeight = FontWeights.SemiBold;
             var results = new ListBox
             {
@@ -490,17 +523,17 @@ namespace U8Edit
                 ItemsSource = report.Offsets.Select(offset =>
                 {
                     var line = sheet.Doc.GetLineByOffset(offset);
-                    string position = "Ln " + line.LineNumber + ", Col " + (offset - line.Offset + 1);
+                    string position = Ui.Text.Format("Status.Position", line.LineNumber, offset - line.Offset + 1);
                     string character = CharacterInfo.At(sheet.Doc, offset);
                     return $"{position,-18}  {CharacterInfo.CodePoint(character),-8}  {CharacterInfo.Name(character)}";
                 }).ToArray(),
                 SelectedIndex = 0
             };
-            System.Windows.Automation.AutomationProperties.SetName(results, "Unsupported characters");
+            System.Windows.Automation.AutomationProperties.SetName(results, Ui.Text["Encoding.UnsupportedLabel"]);
             dialog.Fields.Children.Add(results);
-            dialog.Note("Edit the text or choose another encoding under Tools → Change encoding.");
-            dialog.Button("Go to character", () => dialog.DialogResult = true, true);
-            dialog.Button("Close", dialog.Close, false, true);
+            dialog.Note(Ui.Text["Encoding.Edit"]);
+            dialog.Button(Ui.Text["Encoding.Go"], () => dialog.DialogResult = true, true);
+            dialog.Button(Ui.Text["Common.Close"], dialog.Close, false, true);
             results.MouseDoubleClick += (sender, args) => dialog.DialogResult = true;
             dialog.Loaded += (sender, args) => results.Focus();
             if (dialog.ShowDialog() != true || results.SelectedIndex < 0) return;
@@ -513,13 +546,13 @@ namespace U8Edit
         void Goto()
         {
             var s = Current;
-            string value = FormWindow.Prompt(this, "Go to", "Line, column", s.Active.TextArea.Caret.Line + ", 1");
+            string value = FormWindow.Prompt(this, Ui.Text["Common.GoTo"], Ui.Text["Search.LineColumn"], s.Active.TextArea.Caret.Line + ", 1");
             if (value == null)
                 return;
             var m = Regex.Match(value, @"^\s*(\d+)(?:\s*[:,]\s*(\d+))?\s*$");
             int line, column = 1;
             if (!m.Success || !int.TryParse(m.Groups[1].Value, out line) || line < 1 || line > s.Doc.LineCount || m.Groups[2].Success && !int.TryParse(m.Groups[2].Value, out column) || column < 1 || column > s.Doc.GetLineByNumber(line).Length + 1)
-                throw new FormatException("Enter a line and column within this document.");
+                throw new FormatException(Ui.Text["Search.InvalidPosition"]);
             s.Select(s.Doc.GetOffset(line, column), 0);
         }
 
@@ -534,7 +567,7 @@ namespace U8Edit
             else
             {
                 if (!s.Markdown && s.Active.SyntaxHighlighting != null)
-                    throw new InvalidOperationException("Spelling is available for plain text and Markdown.");
+                    throw new InvalidOperationException(Ui.Text["Spell.Available"]);
                 s.Speller = new Spelling();
             }
 
@@ -557,42 +590,46 @@ namespace U8Edit
                 int words = 0;
                 for (var match = Regex.Match(text, @"[\p{L}\p{N}]+(?:['’][\p{L}\p{N}]+)*"); match.Success; match = match.NextMatch())
                     words++;
-                return "Lines     " + lines.ToString("N0") + "\nWords     " + words.ToString("N0")
-                    + "\nCharacters     " + chars.ToString("N0") + "\nBytes (" + fmt.Name + ")     "
+                return Ui.Text["Transform.Lines"] + "     " + lines.ToString("N0")
+                    + "\n" + Ui.Text["Stats.Words"] + "     " + words.ToString("N0")
+                    + "\n" + Ui.Text["Stats.Characters"] + "     " + chars.ToString("N0")
+                    + "\n" + Ui.Text["Stats.Bytes"] + " (" + fmt.Name + ")     "
                     + ((long)fmt.Encoding.GetByteCount(text) + fmt.Prefix.Length).ToString("N0");
             });
-            MessageBox.Show(this, stats, s.Name + " — Statistics");
+            DialogMessage.Show(this, stats, s.Name + " — " + Ui.Text["Stats.Title"]);
         }
 
         async Task Compare()
         {
             var s = Current;
-            var dialog = new FormWindow(this, "Compare files", 600);
-            dialog.Field("Left · current tab", new TextBox { IsReadOnly = true, Text = s.Path ?? s.Name });
+            var dialog = new FormWindow(this, Ui.Text["Compare.Title"], 600);
+            dialog.Field(Ui.Text["Compare.Left"], new TextBox { IsReadOnly = true, Text = s.Path ?? s.Name,
+                                                               FlowDirection = FlowDirection.LeftToRight });
             var others = Sheets.Where(page => page != s).ToArray();
-            var choices = new ComboBox { MinHeight = 24 };
+            var choices = new ComboBox { MinHeight = 24, FlowDirection = FlowDirection.LeftToRight };
             foreach (var page in others)
                 choices.Items.Add(new ComboBoxItem { Content = (page.Path ?? page.Name) + (page.Dirty ? " *" : ""), Tag = page });
             if (choices.Items.Count > 0) choices.SelectedIndex = 0;
-            dialog.Field("Right · open tab or file on disk", choices);
-            dialog.Button("Browse…", () =>
+            dialog.Field(Ui.Text["Compare.Right"], choices);
+            dialog.Button(Ui.Text["Common.Browse"], () =>
             {
-                var disk = new OpenFileDialog { Title = "Choose a file on disk" };
+                var disk = new OpenFileDialog { Title = Ui.Text["Compare.Choose"] };
                 if (disk.ShowDialog(dialog) != true) return;
-                var entry = new ComboBoxItem { Content = disk.FileName + " (disk)", Tag = disk.FileName };
+                var entry = new ComboBoxItem { Content = Ui.Text.Format("Compare.Disk", Ui.Technical(disk.FileName)), Tag = disk.FileName };
                 choices.Items.Add(entry);
                 choices.SelectedItem = entry;
             });
-            var compare = dialog.Button("Compare", () => dialog.DialogResult = true, true);
+            var compare = dialog.Button(Ui.Text["Compare.Run"], () => dialog.DialogResult = true, true);
             compare.IsEnabled = choices.SelectedItem != null;
             choices.SelectionChanged += (sender, args) => compare.IsEnabled = choices.SelectedItem != null;
-            dialog.Button("Cancel", dialog.Close, false, true);
+            dialog.Button(Ui.Text["Common.Cancel"], dialog.Close, false, true);
             if (dialog.ShowDialog() != true) return;
             object target = ((ComboBoxItem)choices.SelectedItem).Tag;
             var rightTab = target as Sheet;
             var right = rightTab?.Doc.CreateSnapshot();
             var source = s.Doc.CreateSnapshot();
-            string rightName = rightTab == null ? target + " (disk)" : (rightTab.Path ?? rightTab.Name) + " (open tab)";
+            string rightName = rightTab == null ? Ui.Text.Format("Compare.Disk", Ui.Technical((string)target)) :
+                Ui.Text.Format("Compare.Tab", Ui.Technical(rightTab.Path ?? rightTab.Name));
             var model = await Task.Run(() => InlineDiffBuilder.Diff(source.Text, right == null ?
                 DiskFile.Read((string)target).Text : right.Text, false, false));
             var list = new ListBox
@@ -632,21 +669,24 @@ namespace U8Edit
             var panel = new DockPanel();
             var label = new TextBlock
             {
-                Text = "Removed (red)   " + s.Name + "       Added (green)   " + rightName,
+                Text = Ui.Text["Compare.Removed"] + "   " + Ui.Technical(s.Name) + "       " + Ui.Text["Compare.Added"] + "   " + rightName,
+                FlowDirection = Ui.Language.RightToLeft ? FlowDirection.RightToLeft : FlowDirection.LeftToRight,
+                TextWrapping = TextWrapping.Wrap,
                 Margin = new Thickness(8)
             };
-            DockPanel.SetDock(label, Dock.Top);
-            panel.Children.Add(label);
+            var legend = new ScrollViewer { Content = label, MaxHeight = 110, VerticalScrollBarVisibility = ScrollBarVisibility.Auto };
+            DockPanel.SetDock(legend, Dock.Top);
+            panel.Children.Add(legend);
             panel.Children.Add(list);
             new Window
             {
                 Owner = this,
-                Title = "Compare files",
+                Title = Ui.Text["Compare.Title"],
                 FontFamily = FontFamily,
                 Background = (Brush)FindResource("Surface"),
                 Foreground = (Brush)FindResource("Ink"),
-                Width = 850,
-                Height = 580,
+                Width = Math.Min(850, SystemParameters.WorkArea.Width),
+                Height = Math.Min(580, SystemParameters.WorkArea.Height),
                 WindowStartupLocation = WindowStartupLocation.CenterOwner,
                 Content = panel
             }.ShowDialog();
@@ -703,9 +743,9 @@ namespace U8Edit
                         new Window
                         {
                             Owner = this,
-                            Title = "Print preview — " + s.Name,
-                            Width = 820,
-                            Height = 660,
+                            Title = Ui.Text["Print.Preview"] + " — " + Ui.Technical(s.Name),
+                            Width = Math.Min(820, SystemParameters.WorkArea.Width),
+                            Height = Math.Min(660, SystemParameters.WorkArea.Height),
                             Content = viewer,
                             WindowStartupLocation = WindowStartupLocation.CenterOwner
                         }.ShowDialog();
@@ -724,11 +764,11 @@ namespace U8Edit
             var outline = Outline.Parse(s.Doc.Text, true, CancellationToken.None);
             if (outline.Headings.Count == 0)
             {
-                MessageBox.Show(this, "No Markdown headings found.", "Headings");
+                DialogMessage.Show(this, Ui.Text["Markdown.Empty"], Ui.Text["Markdown.Titles"]);
                 return;
             }
 
-            var title = FormWindow.Pick(this, "Markdown headings", "Heading", outline.Headings.Select(h => h.ToString()));
+            var title = FormWindow.Pick(this, Ui.Text["Markdown.Headings"], Ui.Text["Markdown.Heading"], outline.Headings.Select(h => h.ToString()));
             var item = outline.Headings.FirstOrDefault(h => h.ToString() == title);
             if (item != null)
                 s.Select(s.Doc.GetLineByNumber(item.Line).Offset, 0);
@@ -767,7 +807,7 @@ namespace U8Edit
                 var ext = action.ToLowerInvariant();
                 var dlg = new SaveFileDialog
                 {
-                    Filter = action + " files|*." + ext,
+                    Filter = Ui.Text.Format("Export.Files", action) + "|*." + ext,
                     DefaultExt = ext,
                     FileName = Path.GetFileNameWithoutExtension(s.Name) + "." + ext
                 };
@@ -775,7 +815,7 @@ namespace U8Edit
                     return;
                 path = dlg.FileName;
                 if (Sheets.Any(sh => string.Equals(sh.Path, path, StringComparison.OrdinalIgnoreCase)))
-                    throw new IOException("Choose a destination other than an open document.");
+                    throw new IOException(Ui.Text["File.NotOpen"]);
             }
 
             bool temporary = s.MarkdownView == null;

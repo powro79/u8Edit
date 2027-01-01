@@ -1,0 +1,949 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="About.Description" xml:space="preserve">
+    <value>Uređivač teksta za Windows</value>
+  </data>
+  <data name="About.Notices" xml:space="preserve">
+    <value>Obavijesti o licencama</value>
+  </data>
+  <data name="Character.Bytes" xml:space="preserve">
+    <value>Kodirani bajtovi</value>
+  </data>
+  <data name="Character.End" xml:space="preserve">
+    <value>Kraj dokumenta</value>
+  </data>
+  <data name="Character.Inspect" xml:space="preserve">
+    <value>Pregledaj znak</value>
+  </data>
+  <data name="Character.NoName" xml:space="preserve">
+    <value>Nema dodijeljenog naziva</value>
+  </data>
+  <data name="Character.Surrogate" xml:space="preserve">
+    <value>Nespareni surogat</value>
+  </data>
+  <data name="Character.Unsupported" xml:space="preserve">
+    <value>Ovaj se znak ne može prikazati</value>
+  </data>
+  <data name="Common.About" xml:space="preserve">
+    <value>O programu {0}</value>
+  </data>
+  <data name="Common.Apply" xml:space="preserve">
+    <value>Primijeni</value>
+  </data>
+  <data name="Common.Browse" xml:space="preserve">
+    <value>Pregledaj…</value>
+  </data>
+  <data name="Common.Cancel" xml:space="preserve">
+    <value>Odustani</value>
+  </data>
+  <data name="Common.Close" xml:space="preserve">
+    <value>Zatvori</value>
+  </data>
+  <data name="Common.Email" xml:space="preserve">
+    <value>E-pošta</value>
+  </data>
+  <data name="Common.Folder" xml:space="preserve">
+    <value>Mapa</value>
+  </data>
+  <data name="Common.GoTo" xml:space="preserve">
+    <value>Idi na</value>
+  </data>
+  <data name="Common.License" xml:space="preserve">
+    <value>Objavljeno pod licencom MIT.</value>
+  </data>
+  <data name="Common.Next" xml:space="preserve">
+    <value>Sljedeće</value>
+  </data>
+  <data name="Common.None" xml:space="preserve">
+    <value>Nema</value>
+  </data>
+  <data name="Common.Ok" xml:space="preserve">
+    <value>U redu</value>
+  </data>
+  <data name="Common.Previous" xml:space="preserve">
+    <value>Prethodno</value>
+  </data>
+  <data name="Common.Text" xml:space="preserve">
+    <value>Tekst</value>
+  </data>
+  <data name="Common.Website" xml:space="preserve">
+    <value>Web-mjesto</value>
+  </data>
+  <data name="Compare.Added" xml:space="preserve">
+    <value>Dodano (zeleno)</value>
+  </data>
+  <data name="Compare.Choose" xml:space="preserve">
+    <value>Odaberi datoteku na disku</value>
+  </data>
+  <data name="Compare.Disk" xml:space="preserve">
+    <value>{0} (disk)</value>
+  </data>
+  <data name="Compare.Left" xml:space="preserve">
+    <value>Lijevo · trenutačna kartica</value>
+  </data>
+  <data name="Compare.Removed" xml:space="preserve">
+    <value>Uklonjeno (crveno)</value>
+  </data>
+  <data name="Compare.Right" xml:space="preserve">
+    <value>Desno · otvorena kartica ili datoteka na disku</value>
+  </data>
+  <data name="Compare.Run" xml:space="preserve">
+    <value>Usporedi</value>
+  </data>
+  <data name="Compare.Tab" xml:space="preserve">
+    <value>{0} (otvorena kartica)</value>
+  </data>
+  <data name="Compare.Title" xml:space="preserve">
+    <value>Usporedi datoteke</value>
+  </data>
+  <data name="Crypto.Algorithm" xml:space="preserve">
+    <value>Algoritam</value>
+  </data>
+  <data name="Crypto.Associated" xml:space="preserve">
+    <value>Povezani podaci (neobavezno, heks.)</value>
+  </data>
+  <data name="Crypto.Authenticated" xml:space="preserve">
+    <value>Autentificirano šifriranje. Generirani nonce ima 96 bitova. Za svako šifriranje istim ključem koristite novi nonce.</value>
+  </data>
+  <data name="Crypto.Authentication" xml:space="preserve">
+    <value>Autentifikacija nije uspjela. Provjerite ključ, nonce, oznaku i šifrat.</value>
+  </data>
+  <data name="Crypto.Cbc" xml:space="preserve">
+    <value>CBC nema autentifikaciju. Ne može pouzdano otkriti neovlaštene izmjene ni pogrešan ključ.</value>
+  </data>
+  <data name="Crypto.Complete" xml:space="preserve">
+    <value>Šifriranje je dovršeno. Spremite parametre prije nego što odaberete „Primijeni”. Kopija ne sadrži ključ ni lozinku.</value>
+  </data>
+  <data name="Crypto.Copy" xml:space="preserve">
+    <value>Kopiraj parametre</value>
+  </data>
+  <data name="Crypto.Decrypt" xml:space="preserve">
+    <value>Dešifriraj</value>
+  </data>
+  <data name="Crypto.DecryptText" xml:space="preserve">
+    <value>Dešifriraj tekst</value>
+  </data>
+  <data name="Crypto.Encrypt" xml:space="preserve">
+    <value>Šifriraj</value>
+  </data>
+  <data name="Crypto.EncryptText" xml:space="preserve">
+    <value>Šifriraj tekst</value>
+  </data>
+  <data name="Crypto.Error" xml:space="preserve">
+    <value>Operacija nije uspjela. Provjerite ključ, šifrat i parametre.</value>
+  </data>
+  <data name="Crypto.Failure" xml:space="preserve">
+    <value>Kriptografska operacija nije uspjela. Provjerite snagu ključa, IV, duljinu i popunjavanje.</value>
+  </data>
+  <data name="Crypto.GcmLength" xml:space="preserve">
+    <value>Oznake GCM moraju sadržavati 12–16 bajtova.</value>
+  </data>
+  <data name="Crypto.Generate" xml:space="preserve">
+    <value>Prazna polja za sol i IV/nonce popunjavaju se slučajnim vrijednostima. Prije primjene spremite ove parametre i zasebnu oznaku GCM. Tekst će se zamijeniti samo šifratom.</value>
+  </data>
+  <data name="Crypto.Hash" xml:space="preserve">
+    <value>Sažetak PBKDF2</value>
+  </data>
+  <data name="Crypto.Hex" xml:space="preserve">
+    <value>Heksadekadski</value>
+  </data>
+  <data name="Crypto.History" xml:space="preserve">
+    <value>Nešifrirani tekst može ostati u povijesti poništavanja radnji, prethodno spremljenim datotekama, sigurnosnim kopijama ili povijesti međuspremnika.</value>
+  </data>
+  <data name="Crypto.Input" xml:space="preserve">
+    <value>Lozinka ili neobrađeni ključ</value>
+  </data>
+  <data name="Crypto.Integer" xml:space="preserve">
+    <value>Unesite cijeli broj ponavljanja.</value>
+  </data>
+  <data name="Crypto.InvalidHex" xml:space="preserve">
+    <value>Neispravna heksadekadska vrijednost.</value>
+  </data>
+  <data name="Crypto.Iterations" xml:space="preserve">
+    <value>Broj ponavljanja</value>
+  </data>
+  <data name="Crypto.IterationsRange" xml:space="preserve">
+    <value>Broj ponavljanja mora biti između 1 i 10 000 000.</value>
+  </data>
+  <data name="Crypto.Iv" xml:space="preserve">
+    <value>Nonce za GCM / IV za CBC (heks.)</value>
+  </data>
+  <data name="Crypto.IvLength" xml:space="preserve">
+    <value>Potrebna duljina IV-a u bajtovima: {0}.</value>
+  </data>
+  <data name="Crypto.KeyFormat" xml:space="preserve">
+    <value>Prikaz neobrađenog ključa</value>
+  </data>
+  <data name="Crypto.KeyLength" xml:space="preserve">
+    <value>Duljina ključa u bajtovima za odabrani algoritam: {0}.</value>
+  </data>
+  <data name="Crypto.KeySource" xml:space="preserve">
+    <value>Izvor ključa</value>
+  </data>
+  <data name="Crypto.Legacy" xml:space="preserve">
+    <value>Zastarjeli algoritam.</value>
+  </data>
+  <data name="Crypto.NonceLength" xml:space="preserve">
+    <value>Nonce mora imati 8–128 bajtova.</value>
+  </data>
+  <data name="Crypto.Original" xml:space="preserve">
+    <value>Unesite izvorne parametre. Oznaka GCM odvojena je od šifrata.</value>
+  </data>
+  <data name="Crypto.Output" xml:space="preserve">
+    <value>Prikaz šifrata</value>
+  </data>
+  <data name="Crypto.Padding" xml:space="preserve">
+    <value>Popunjavanje CBC</value>
+  </data>
+  <data name="Crypto.Password" xml:space="preserve">
+    <value>Lozinka (PBKDF2)</value>
+  </data>
+  <data name="Crypto.Range" xml:space="preserve">
+    <value>Odaberite neprekinuti dio teksta za šifriranje ili dešifriranje.</value>
+  </data>
+  <data name="Crypto.RawKey" xml:space="preserve">
+    <value>Neobrađeni ključ</value>
+  </data>
+  <data name="Crypto.Salt" xml:space="preserve">
+    <value>Sol PBKDF2 (heks.)</value>
+  </data>
+  <data name="Crypto.SaltLength" xml:space="preserve">
+    <value>Sol mora imati 8–1024 bajta.</value>
+  </data>
+  <data name="Crypto.Secret" xml:space="preserve">
+    <value>Unesite ključ ili lozinku.</value>
+  </data>
+  <data name="Crypto.Tag" xml:space="preserve">
+    <value>Autentifikacijska oznaka GCM (heks.)</value>
+  </data>
+  <data name="Crypto.TagBits" xml:space="preserve">
+    <value>Duljina oznake GCM (bitovi)</value>
+  </data>
+  <data name="Crypto.TagLength" xml:space="preserve">
+    <value>Potrebna duljina autentifikacijske oznake u bajtovima: {0}.</value>
+  </data>
+  <data name="Crypto.TripleLength" xml:space="preserve">
+    <value>Duljina ključa u bajtovima za odabrani algoritam: {0} (ili 16 za 3DES s dva ključa).</value>
+  </data>
+  <data name="Crypto.Unsupported" xml:space="preserve">
+    <value>Odaberite podržani algoritam.</value>
+  </data>
+  <data name="Edit.Copy" xml:space="preserve">
+    <value>Kopiraj</value>
+  </data>
+  <data name="Edit.Cut" xml:space="preserve">
+    <value>Izreži</value>
+  </data>
+  <data name="Edit.Indent" xml:space="preserve">
+    <value>Uvuci odabrane retke</value>
+  </data>
+  <data name="Edit.Paste" xml:space="preserve">
+    <value>Zalijepi</value>
+  </data>
+  <data name="Edit.Redo" xml:space="preserve">
+    <value>Ponovi</value>
+  </data>
+  <data name="Edit.SelectAll" xml:space="preserve">
+    <value>Odaberi sve</value>
+  </data>
+  <data name="Edit.Undo" xml:space="preserve">
+    <value>Poništi</value>
+  </data>
+  <data name="Edit.Unindent" xml:space="preserve">
+    <value>Smanji uvlaku odabranih redaka</value>
+  </data>
+  <data name="Embedded.Loader" xml:space="preserve">
+    <value>Nije moguće provjeriti izdvojeni učitavač WebView2.</value>
+  </data>
+  <data name="Embedded.Missing" xml:space="preserve">
+    <value>Nedostaje ugrađeni resurs</value>
+  </data>
+  <data name="Encoding.Change" xml:space="preserve">
+    <value>Promijeni kodiranje…</value>
+  </data>
+  <data name="Encoding.Changed" xml:space="preserve">
+    <value>Dokument je promijenjen. Ponovno provjerite kodiranje.</value>
+  </data>
+  <data name="Encoding.Check" xml:space="preserve">
+    <value>Provjeri kodiranje za spremanje</value>
+  </data>
+  <data name="Encoding.Choice" xml:space="preserve">
+    <value>Naziv kodiranja ili kodna stranica sustava Windows</value>
+  </data>
+  <data name="Encoding.Edit" xml:space="preserve">
+    <value>Uredite tekst ili odaberite drugo kodiranje putem Alati → Promijeni kodiranje.</value>
+  </data>
+  <data name="Encoding.First" xml:space="preserve">
+    <value>Prikaz prvih {0:N0} rezultata.</value>
+  </data>
+  <data name="Encoding.Go" xml:space="preserve">
+    <value>Idi na znak</value>
+  </data>
+  <data name="Encoding.NotSaved" xml:space="preserve">
+    <value>Datoteka nije spremljena.</value>
+  </data>
+  <data name="Encoding.ReloadChanged" xml:space="preserve">
+    <value>Tekst se promijenio tijekom ponovnog učitavanja.</value>
+  </data>
+  <data name="Encoding.Reopen" xml:space="preserve">
+    <value>Ponovno otvori s kodiranjem</value>
+  </data>
+  <data name="Encoding.Save" xml:space="preserve">
+    <value>Promijeni kodiranje za spremanje</value>
+  </data>
+  <data name="Encoding.Still" xml:space="preserve">
+    <value>Kodiranje za spremanje i dalje je {0}.</value>
+  </data>
+  <data name="Encoding.Supported" xml:space="preserve">
+    <value>Kodiranje {0} podržava sve znakove u trenutačnom dokumentu.</value>
+  </data>
+  <data name="Encoding.Unsupported" xml:space="preserve">
+    <value>Nepodržani znakovi u kodiranju {0}: {1:N0}</value>
+  </data>
+  <data name="Encoding.UnsupportedLabel" xml:space="preserve">
+    <value>Nepodržani znakovi</value>
+  </data>
+  <data name="Ending.Change" xml:space="preserve">
+    <value>Promijeni završetke redaka</value>
+  </data>
+  <data name="Ending.Mixed" xml:space="preserve">
+    <value>Mješovito</value>
+  </data>
+  <data name="Explorer.Add" xml:space="preserve">
+    <value>Dodaj ili ažuriraj naredbu u Eksploreru</value>
+  </data>
+  <data name="Explorer.EditWith" xml:space="preserve">
+    <value>Uredi u programu {0}</value>
+  </data>
+  <data name="Explorer.Remove" xml:space="preserve">
+    <value>Ukloni naredbu iz Eksplorera</value>
+  </data>
+  <data name="Export.Action" xml:space="preserve">
+    <value>Izvezi {0}…</value>
+  </data>
+  <data name="Export.Files" xml:space="preserve">
+    <value>Datoteke vrste {0}</value>
+  </data>
+  <data name="File.All" xml:space="preserve">
+    <value>Sve datoteke</value>
+  </data>
+  <data name="File.Busy" xml:space="preserve">
+    <value>Ovaj je dokument samo za čitanje ili je zauzet.</value>
+  </data>
+  <data name="File.ChangedTail" xml:space="preserve">
+    <value>Dokument je promijenjen. Ponovno uključite praćenje kraja datoteke.</value>
+  </data>
+  <data name="File.ClearHistory" xml:space="preserve">
+    <value>Očisti povijest</value>
+  </data>
+  <data name="File.Destination" xml:space="preserve">
+    <value>Odredište se promijenilo. Odaberite drugo ili ponovno učitajte datoteku.</value>
+  </data>
+  <data name="File.Directory" xml:space="preserve">
+    <value>Otvori mapu s datotekom</value>
+  </data>
+  <data name="File.Discard" xml:space="preserve">
+    <value>Nespremljene promjene bit će odbačene.</value>
+  </data>
+  <data name="File.Duplicate" xml:space="preserve">
+    <value>Ta je datoteka već otvorena na drugoj kartici.</value>
+  </data>
+  <data name="File.Exit" xml:space="preserve">
+    <value>Izlaz</value>
+  </data>
+  <data name="File.Explorer" xml:space="preserve">
+    <value>Integracija s Eksplorerom za datoteke</value>
+  </data>
+  <data name="File.External" xml:space="preserve">
+    <value>Vanjska promjena</value>
+  </data>
+  <data name="File.Folder" xml:space="preserve">
+    <value>Otvori mapu…</value>
+  </data>
+  <data name="File.Max" xml:space="preserve">
+    <value>Datoteka sadrži više teksta nego što uređivač može obraditi.</value>
+  </data>
+  <data name="File.Monitor" xml:space="preserve">
+    <value>Praćenje datoteke</value>
+  </data>
+  <data name="File.New" xml:space="preserve">
+    <value>Novo</value>
+  </data>
+  <data name="File.NotOpen" xml:space="preserve">
+    <value>Odaberite odredište koje nije otvoreni dokument.</value>
+  </data>
+  <data name="File.Open" xml:space="preserve">
+    <value>Otvori…</value>
+  </data>
+  <data name="File.Overwrite" xml:space="preserve">
+    <value>Datoteka na disku se promijenila. Želite li njezin sadržaj zamijeniti tekstom iz uređivača?</value>
+  </data>
+  <data name="File.Path" xml:space="preserve">
+    <value>Kopiraj putanju datoteke</value>
+  </data>
+  <data name="File.ReadOnly" xml:space="preserve">
+    <value>Odaberite drugo odredište za ovu datoteku samo za čitanje.</value>
+  </data>
+  <data name="File.Recent" xml:space="preserve">
+    <value>Nedavne datoteke</value>
+  </data>
+  <data name="File.RecentError" xml:space="preserve">
+    <value>Datoteka je otvorena, ali popis nedavnih datoteka nije moguće spremiti.</value>
+  </data>
+  <data name="File.Recreate" xml:space="preserve">
+    <value>Datoteka je uklonjena. Ponovno je stvoriti?</value>
+  </data>
+  <data name="File.Reload" xml:space="preserve">
+    <value>Datoteka {0} je promijenjena na disku. Ponovno je učitati?</value>
+  </data>
+  <data name="File.Removed" xml:space="preserve">
+    <value>Datoteka {0} je uklonjena. Tekst je i dalje otvoren.</value>
+  </data>
+  <data name="File.Save" xml:space="preserve">
+    <value>Spremi</value>
+  </data>
+  <data name="File.SaveAs" xml:space="preserve">
+    <value>Spremi kao…</value>
+  </data>
+  <data name="File.SaveBeforeTail" xml:space="preserve">
+    <value>Spremite ili otvorite datoteku prije uključivanja praćenja kraja datoteke.</value>
+  </data>
+  <data name="File.SaveChanges" xml:space="preserve">
+    <value>Spremiti promjene u datoteci {0}?</value>
+  </data>
+  <data name="File.SaveFirst" xml:space="preserve">
+    <value>Najprije spremite ovaj dokument.</value>
+  </data>
+  <data name="File.Tail" xml:space="preserve">
+    <value>Prati kraj datoteke</value>
+  </data>
+  <data name="File.Untitled" xml:space="preserve">
+    <value>Bez naslova {0}</value>
+  </data>
+  <data name="File.Window" xml:space="preserve">
+    <value>Novi prozor</value>
+  </data>
+  <data name="Language.Menu" xml:space="preserve">
+    <value>Jezik</value>
+  </data>
+  <data name="Language.System" xml:space="preserve">
+    <value>Koristi jezik sustava Windows</value>
+  </data>
+  <data name="Markdown.Copy" xml:space="preserve">
+    <value>Kopiraj prikazani oblikovani tekst</value>
+  </data>
+  <data name="Markdown.Empty" xml:space="preserve">
+    <value>Nisu pronađeni naslovi u Markdownu.</value>
+  </data>
+  <data name="Markdown.Heading" xml:space="preserve">
+    <value>Naslov</value>
+  </data>
+  <data name="Markdown.Headings" xml:space="preserve">
+    <value>Naslovi u Markdownu</value>
+  </data>
+  <data name="Markdown.Preview" xml:space="preserve">
+    <value>Pretpregled Markdowna</value>
+  </data>
+  <data name="Markdown.Titles" xml:space="preserve">
+    <value>Naslovi</value>
+  </data>
+  <data name="Menu.Edit" xml:space="preserve">
+    <value>Uređivanje</value>
+  </data>
+  <data name="Menu.File" xml:space="preserve">
+    <value>Datoteka</value>
+  </data>
+  <data name="Menu.Help" xml:space="preserve">
+    <value>Pomoć</value>
+  </data>
+  <data name="Menu.Search" xml:space="preserve">
+    <value>Pretraživanje</value>
+  </data>
+  <data name="Menu.Tools" xml:space="preserve">
+    <value>Alati</value>
+  </data>
+  <data name="Menu.View" xml:space="preserve">
+    <value>Prikaz</value>
+  </data>
+  <data name="Open.InvalidRequest" xml:space="preserve">
+    <value>Neispravan zahtjev za otvaranje.</value>
+  </data>
+  <data name="Open.RequestRejected" xml:space="preserve">
+    <value>Pokrenuti uređivač nije prihvatio zahtjev za otvaranje.</value>
+  </data>
+  <data name="Preview.Changed" xml:space="preserve">
+    <value>Tekst je promijenjen tijekom iscrtavanja. Ponovite izvoz.</value>
+  </data>
+  <data name="Preview.Close" xml:space="preserve">
+    <value>Zatvori pretpregled</value>
+  </data>
+  <data name="Preview.Diagram" xml:space="preserve">
+    <value>Dijagram Mermaid</value>
+  </data>
+  <data name="Preview.Disabled" xml:space="preserve">
+    <value>Konfiguracija dijagrama i interaktivne radnje su onemogućene.</value>
+  </data>
+  <data name="Preview.Invalid" xml:space="preserve">
+    <value>Neispravna sintaksa dijagrama.</value>
+  </data>
+  <data name="Preview.Load" xml:space="preserve">
+    <value>Učitavanje pretpregleda…</value>
+  </data>
+  <data name="Preview.MermaidLoad" xml:space="preserve">
+    <value>Nije moguće učitati priloženu biblioteku Mermaid.</value>
+  </data>
+  <data name="Preview.Pdf" xml:space="preserve">
+    <value>Izvoz u PDF nije uspio.</value>
+  </data>
+  <data name="Preview.Rendering" xml:space="preserve">
+    <value>Iscrtavanje…</value>
+  </data>
+  <data name="Preview.Stopped" xml:space="preserve">
+    <value>Prikazivač Markdowna je zaustavljen. Ponovno otvorite pretpregled.</value>
+  </data>
+  <data name="Preview.Timeout" xml:space="preserve">
+    <value>Isteklo je vrijeme za prikaz Markdowna. Zatvorite i ponovno otvorite pretpregled.</value>
+  </data>
+  <data name="Preview.Unavailable" xml:space="preserve">
+    <value>Pretpregled nije dostupan</value>
+  </data>
+  <data name="Print.Action" xml:space="preserve">
+    <value>Ispiši…</value>
+  </data>
+  <data name="Print.Preview" xml:space="preserve">
+    <value>Pretpregled ispisa</value>
+  </data>
+  <data name="Search.Advanced" xml:space="preserve">
+    <value>Napredno pretraživanje…</value>
+  </data>
+  <data name="Search.All" xml:space="preserve">
+    <value>Zamijeni sve</value>
+  </data>
+  <data name="Search.Case" xml:space="preserve">
+    <value>Razlikuj velika i mala slova</value>
+  </data>
+  <data name="Search.Changed" xml:space="preserve">
+    <value>Dokument je promijenjen. Ponovite pretraživanje.</value>
+  </data>
+  <data name="Search.Confirm" xml:space="preserve">
+    <value>Zamijeniti sva podudaranja? Podudaranja: {0:N0} · Dokumenti: {1:N0}</value>
+  </data>
+  <data name="Search.Count" xml:space="preserve">
+    <value>Prebroji</value>
+  </data>
+  <data name="Search.Current" xml:space="preserve">
+    <value>Trenutačni dokument</value>
+  </data>
+  <data name="Search.Empty" xml:space="preserve">
+    <value>Nema podudaranja</value>
+  </data>
+  <data name="Search.Find" xml:space="preserve">
+    <value>Pronađi</value>
+  </data>
+  <data name="Search.FindAll" xml:space="preserve">
+    <value>Pronađi sve</value>
+  </data>
+  <data name="Search.Folder" xml:space="preserve">
+    <value>Odaberite postojeću mapu.</value>
+  </data>
+  <data name="Search.GoTo" xml:space="preserve">
+    <value>Idi na redak i stupac…</value>
+  </data>
+  <data name="Search.InFolder" xml:space="preserve">
+    <value>Pronađi u mapi…</value>
+  </data>
+  <data name="Search.InvalidPosition" xml:space="preserve">
+    <value>Unesite redak i stupac unutar ovog dokumenta.</value>
+  </data>
+  <data name="Search.Limit" xml:space="preserve">
+    <value>Navedeno je samo prvih {0:N0} rezultata.</value>
+  </data>
+  <data name="Search.LineColumn" xml:space="preserve">
+    <value>Redak, stupac</value>
+  </data>
+  <data name="Search.Matches.few" xml:space="preserve">
+    <value>{0:N0} podudaranja</value>
+  </data>
+  <data name="Search.Matches.one" xml:space="preserve">
+    <value>{0:N0} podudaranje</value>
+  </data>
+  <data name="Search.Matches.other" xml:space="preserve">
+    <value>{0:N0} podudaranja</value>
+  </data>
+  <data name="Search.Next" xml:space="preserve">
+    <value>Pronađi sljedeće</value>
+  </data>
+  <data name="Search.Open" xml:space="preserve">
+    <value>Svi otvoreni dokumenti</value>
+  </data>
+  <data name="Search.Previous" xml:space="preserve">
+    <value>Pronađi prethodno</value>
+  </data>
+  <data name="Search.ReadOnly" xml:space="preserve">
+    <value>Pretraživanje mape dopušta samo čitanje. Otvorite datoteku za zamjenu podudaranja.</value>
+  </data>
+  <data name="Search.Regex" xml:space="preserve">
+    <value>Regularni izraz</value>
+  </data>
+  <data name="Search.Replace" xml:space="preserve">
+    <value>Zamijeni</value>
+  </data>
+  <data name="Search.Replaced.few" xml:space="preserve">
+    <value>{0:N0} zamjene</value>
+  </data>
+  <data name="Search.Replaced.one" xml:space="preserve">
+    <value>{0:N0} zamjena</value>
+  </data>
+  <data name="Search.Replaced.other" xml:space="preserve">
+    <value>{0:N0} zamjena</value>
+  </data>
+  <data name="Search.Required" xml:space="preserve">
+    <value>Unesite tekst koji tražite.</value>
+  </data>
+  <data name="Search.Result" xml:space="preserve">
+    <value>Rezultat je promijenjen. Ponovite pretraživanje.</value>
+  </data>
+  <data name="Search.Scope" xml:space="preserve">
+    <value>Pretraži u</value>
+  </data>
+  <data name="Search.Searching" xml:space="preserve">
+    <value>Pretraživanje…</value>
+  </data>
+  <data name="Search.Select" xml:space="preserve">
+    <value>Za ovaj opseg odaberite tekst prije otvaranja pretraživanja.</value>
+  </data>
+  <data name="Search.Selected" xml:space="preserve">
+    <value>Pronađi sva pojavljivanja odabranog teksta</value>
+  </data>
+  <data name="Search.Selection" xml:space="preserve">
+    <value>Odabir</value>
+  </data>
+  <data name="Search.Skipped" xml:space="preserve">
+    <value>Preskočeni unosi: {0:N0}</value>
+  </data>
+  <data name="Search.Text" xml:space="preserve">
+    <value>Pronađi tekst</value>
+  </data>
+  <data name="Search.Title" xml:space="preserve">
+    <value>Pronađi i zamijeni</value>
+  </data>
+  <data name="Search.With" xml:space="preserve">
+    <value>Zamijeni s</value>
+  </data>
+  <data name="Search.Word" xml:space="preserve">
+    <value>Cijela riječ</value>
+  </data>
+  <data name="Search.Wrapped" xml:space="preserve">
+    <value>Nastavak s drugog kraja</value>
+  </data>
+  <data name="Settings.Busy" xml:space="preserve">
+    <value>Datoteka postavki je zauzeta.</value>
+  </data>
+  <data name="Settings.Font" xml:space="preserve">
+    <value>Porodica fonta</value>
+  </data>
+  <data name="Settings.Invalid" xml:space="preserve">
+    <value>Odaberite font, veličinu 6–72 točke i širinu tabulatora 1–16.</value>
+  </data>
+  <data name="Settings.Size" xml:space="preserve">
+    <value>Veličina fonta (točke)</value>
+  </data>
+  <data name="Settings.Tab" xml:space="preserve">
+    <value>Širina tabulatora</value>
+  </data>
+  <data name="Settings.Theme" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="Settings.Title" xml:space="preserve">
+    <value>Postavke</value>
+  </data>
+  <data name="Spell.Available" xml:space="preserve">
+    <value>Provjera pravopisa dostupna je za običan tekst i Markdown.</value>
+  </data>
+  <data name="Spell.Install" xml:space="preserve">
+    <value>Instalirajte pravopisni rječnik za Windows za svoj jezik ili engleski (SAD).</value>
+  </data>
+  <data name="Stats.Bytes" xml:space="preserve">
+    <value>Bajtovi</value>
+  </data>
+  <data name="Stats.Characters" xml:space="preserve">
+    <value>Znakovi</value>
+  </data>
+  <data name="Stats.Document" xml:space="preserve">
+    <value>Statistika dokumenta</value>
+  </data>
+  <data name="Stats.Title" xml:space="preserve">
+    <value>Statistika</value>
+  </data>
+  <data name="Stats.Words" xml:space="preserve">
+    <value>Riječi</value>
+  </data>
+  <data name="Status.Dirty" xml:space="preserve">
+    <value>{0}, izmijenjeno</value>
+  </data>
+  <data name="Status.Modified" xml:space="preserve">
+    <value>Izmijenjeno</value>
+  </data>
+  <data name="Status.Position" xml:space="preserve">
+    <value>Redak {0}, stupac {1}</value>
+  </data>
+  <data name="Status.ReadOnly" xml:space="preserve">
+    <value>Samo za čitanje</value>
+  </data>
+  <data name="Status.Saved" xml:space="preserve">
+    <value>Spremljeno</value>
+  </data>
+  <data name="Status.Selected" xml:space="preserve">
+    <value>Odabrano: {0:N0}</value>
+  </data>
+  <data name="Status.Tail" xml:space="preserve">
+    <value>Praćenje kraja</value>
+  </data>
+  <data name="Tabs.All" xml:space="preserve">
+    <value>Sve otvorene datoteke</value>
+  </data>
+  <data name="Tabs.Close" xml:space="preserve">
+    <value>Zatvori karticu</value>
+  </data>
+  <data name="Tabs.CloseAll" xml:space="preserve">
+    <value>Zatvori sve kartice</value>
+  </data>
+  <data name="Tabs.Left" xml:space="preserve">
+    <value>Pomakni kartice ulijevo</value>
+  </data>
+  <data name="Tabs.New" xml:space="preserve">
+    <value>Nova datoteka</value>
+  </data>
+  <data name="Tabs.Others" xml:space="preserve">
+    <value>Zatvori druge kartice</value>
+  </data>
+  <data name="Tabs.Right" xml:space="preserve">
+    <value>Pomakni kartice udesno</value>
+  </data>
+  <data name="Theme.Air" xml:space="preserve">
+    <value>Zrak</value>
+  </data>
+  <data name="Theme.Autumn" xml:space="preserve">
+    <value>Jesen</value>
+  </data>
+  <data name="Theme.BlackWhite" xml:space="preserve">
+    <value>Crno-bijela</value>
+  </data>
+  <data name="Theme.Christmas" xml:space="preserve">
+    <value>Božić</value>
+  </data>
+  <data name="Theme.City" xml:space="preserve">
+    <value>Grad</value>
+  </data>
+  <data name="Theme.Classic" xml:space="preserve">
+    <value>Klasična</value>
+  </data>
+  <data name="Theme.Countryside" xml:space="preserve">
+    <value>Selo</value>
+  </data>
+  <data name="Theme.DOSBlue" xml:space="preserve">
+    <value>Plava DOS</value>
+  </data>
+  <data name="Theme.Dark" xml:space="preserve">
+    <value>Tamna</value>
+  </data>
+  <data name="Theme.Desert" xml:space="preserve">
+    <value>Pustinja</value>
+  </data>
+  <data name="Theme.Earth" xml:space="preserve">
+    <value>Zemlja</value>
+  </data>
+  <data name="Theme.Easter" xml:space="preserve">
+    <value>Uskrs</value>
+  </data>
+  <data name="Theme.Elements" xml:space="preserve">
+    <value>Elementi</value>
+  </data>
+  <data name="Theme.Fire" xml:space="preserve">
+    <value>Vatra</value>
+  </data>
+  <data name="Theme.Forest" xml:space="preserve">
+    <value>Šuma</value>
+  </data>
+  <data name="Theme.GreenPhosphor" xml:space="preserve">
+    <value>Zeleni fosfor</value>
+  </data>
+  <data name="Theme.Halloween" xml:space="preserve">
+    <value>Noć vještica</value>
+  </data>
+  <data name="Theme.Holidays" xml:space="preserve">
+    <value>Blagdani</value>
+  </data>
+  <data name="Theme.Light" xml:space="preserve">
+    <value>Svijetla</value>
+  </data>
+  <data name="Theme.Midnight" xml:space="preserve">
+    <value>Ponoć</value>
+  </data>
+  <data name="Theme.Mountain" xml:space="preserve">
+    <value>Planina</value>
+  </data>
+  <data name="Theme.NewYear" xml:space="preserve">
+    <value>Nova godina</value>
+  </data>
+  <data name="Theme.Places" xml:space="preserve">
+    <value>Mjesta</value>
+  </data>
+  <data name="Theme.SaintValentine" xml:space="preserve">
+    <value>Valentinovo</value>
+  </data>
+  <data name="Theme.Sea" xml:space="preserve">
+    <value>More</value>
+  </data>
+  <data name="Theme.Seasons" xml:space="preserve">
+    <value>Godišnja doba</value>
+  </data>
+  <data name="Theme.Sepia" xml:space="preserve">
+    <value>Sepija</value>
+  </data>
+  <data name="Theme.Spring" xml:space="preserve">
+    <value>Proljeće</value>
+  </data>
+  <data name="Theme.Summer" xml:space="preserve">
+    <value>Ljeto</value>
+  </data>
+  <data name="Theme.Title" xml:space="preserve">
+    <value>Tema boja</value>
+  </data>
+  <data name="Theme.Water" xml:space="preserve">
+    <value>Voda</value>
+  </data>
+  <data name="Theme.Winter" xml:space="preserve">
+    <value>Zima</value>
+  </data>
+  <data name="Transform.Addprefix" xml:space="preserve">
+    <value>Dodaj prefiks</value>
+  </data>
+  <data name="Transform.Addsuffix" xml:space="preserve">
+    <value>Dodaj sufiks</value>
+  </data>
+  <data name="Transform.Base64decode" xml:space="preserve">
+    <value>Dekodiraj iz Base64</value>
+  </data>
+  <data name="Transform.Base64encode" xml:space="preserve">
+    <value>Kodiraj u Base64</value>
+  </data>
+  <data name="Transform.Changed" xml:space="preserve">
+    <value>Dokument je promijenjen. Ponovno pokrenite pretvorbu.</value>
+  </data>
+  <data name="Transform.Depth" xml:space="preserve">
+    <value>Ugnježđivanje JSON-a premašuje 512 razina.</value>
+  </data>
+  <data name="Transform.Encode" xml:space="preserve">
+    <value>Kodiranje i dekodiranje</value>
+  </data>
+  <data name="Transform.Escape" xml:space="preserve">
+    <value>Neispravan slijed sa znakom postotka.</value>
+  </data>
+  <data name="Transform.EscapeJSONstring" xml:space="preserve">
+    <value>Dodaj izlazne znakove u niz JSON</value>
+  </data>
+  <data name="Transform.FormatJSON" xml:space="preserve">
+    <value>Oblikuj JSON</value>
+  </data>
+  <data name="Transform.FormatXML" xml:space="preserve">
+    <value>Oblikuj XML</value>
+  </data>
+  <data name="Transform.Invalid" xml:space="preserve">
+    <value>Neispravan JSON na znaku {0}.</value>
+  </data>
+  <data name="Transform.Lines" xml:space="preserve">
+    <value>Redci</value>
+  </data>
+  <data name="Transform.Lowercase" xml:space="preserve">
+    <value>Mala slova</value>
+  </data>
+  <data name="Transform.MinifyJSON" xml:space="preserve">
+    <value>Sažmi JSON</value>
+  </data>
+  <data name="Transform.MinifyXML" xml:space="preserve">
+    <value>Sažmi XML</value>
+  </data>
+  <data name="Transform.Quoted" xml:space="preserve">
+    <value>Odaberite niz JSON u navodnicima.</value>
+  </data>
+  <data name="Transform.Removeduplicatelines" xml:space="preserve">
+    <value>Ukloni ponovljene retke</value>
+  </data>
+  <data name="Transform.Removeemptylines" xml:space="preserve">
+    <value>Ukloni prazne retke</value>
+  </data>
+  <data name="Transform.Removeprefix" xml:space="preserve">
+    <value>Ukloni prefiks</value>
+  </data>
+  <data name="Transform.Removesuffix" xml:space="preserve">
+    <value>Ukloni sufiks</value>
+  </data>
+  <data name="Transform.Sortascending" xml:space="preserve">
+    <value>Sortiraj uzlazno</value>
+  </data>
+  <data name="Transform.Sortdescending" xml:space="preserve">
+    <value>Sortiraj silazno</value>
+  </data>
+  <data name="Transform.Spacestotabs" xml:space="preserve">
+    <value>Pretvori razmake u tabulatore</value>
+  </data>
+  <data name="Transform.Structured" xml:space="preserve">
+    <value>JSON i XML</value>
+  </data>
+  <data name="Transform.Tabstospaces" xml:space="preserve">
+    <value>Pretvori tabulatore u razmake</value>
+  </data>
+  <data name="Transform.Text" xml:space="preserve">
+    <value>Tekst i prazni znakovi</value>
+  </data>
+  <data name="Transform.Trimtrailingwhitespace" xml:space="preserve">
+    <value>Ukloni prazne znakove na kraju retka</value>
+  </data>
+  <data name="Transform.URLdecode" xml:space="preserve">
+    <value>Dekodiraj URL</value>
+  </data>
+  <data name="Transform.URLencode" xml:space="preserve">
+    <value>Kodiraj URL</value>
+  </data>
+  <data name="Transform.UnescapeJSONstring" xml:space="preserve">
+    <value>Ukloni izlazne znakove iz niza JSON</value>
+  </data>
+  <data name="Transform.Uppercase" xml:space="preserve">
+    <value>Velika slova</value>
+  </data>
+  <data name="View.Close" xml:space="preserve">
+    <value>Zatvori mapu</value>
+  </data>
+  <data name="View.CloseFolder" xml:space="preserve">
+    <value>Zatvori okno mapa</value>
+  </data>
+  <data name="View.Highlight" xml:space="preserve">
+    <value>Istakni odabrani tekst</value>
+  </data>
+  <data name="View.Horizontal" xml:space="preserve">
+    <value>Vodoravno</value>
+  </data>
+  <data name="View.Single" xml:space="preserve">
+    <value>Jedno okno</value>
+  </data>
+  <data name="View.Spell" xml:space="preserve">
+    <value>Provjeri pravopis</value>
+  </data>
+  <data name="View.Split" xml:space="preserve">
+    <value>Podijeli uređivač</value>
+  </data>
+  <data name="View.Vertical" xml:space="preserve">
+    <value>Okomito</value>
+  </data>
+  <data name="View.White" xml:space="preserve">
+    <value>Prikaži prazne znakove</value>
+  </data>
+  <data name="View.Wrap" xml:space="preserve">
+    <value>Prelamaj riječi</value>
+  </data>
+</root>

@@ -1,0 +1,45 @@
+{
+  "shortDescription": "Bearbeiten Sie Text mit der ursprünglichen Codierung und den ursprünglichen Zeilenenden. Prüfen Sie Zeichen und sehen Sie die Markdown-Vorschau beim Schreiben.",
+  "description": [
+    "Bleiben beim Speichern alle Zeichen erhalten? u8Edit prüft das Dokument auf Zeichen, die sich mit der gewählten Codierung nicht darstellen lassen. Springen Sie direkt zur Fundstelle und prüfen Sie Zeile, Spalte, Codepunkt und, falls vorhanden, den Unicode-Namen.",
+    "Schreiben Sie Markdown mit einer Live-Vorschau neben dem Text, auch für Mermaid-Diagramme. Vergleichen Sie zwei Versionen, durchsuchen Sie einen Ordner mit einem regulären Ausdruck oder verfolgen Sie neue Einträge in einer Protokolldatei. Teilen Sie die Ansicht, um zwei Stellen derselben Datei im Blick zu behalten.",
+    "Klicken Sie unter Windows 11 mit der rechten Maustaste auf eine oder mehrere Dateien und wählen Sie „{explorer}“. Sie benötigen kein Konto. Für Markdown-Vorschau und Export ist die Microsoft Edge WebView2 Runtime erforderlich."
+  ],
+  "features": {
+    "save": "Behalten Sie die ursprüngliche Codierung und die Zeilenenden beim Speichern bei.",
+    "encoding": "Finden Sie nicht darstellbare Zeichen und springen Sie direkt zur jeweiligen Stelle.",
+    "markdown": "Prüfen Sie Markdown und Mermaid-Diagramme in der Vorschau und exportieren Sie HTML oder PDF.",
+    "search": "Suchen und ersetzen Sie Text mit regulären Ausdrücken in geöffneten Dateien.",
+    "views": "Vergleichen Sie Versionen oder teilen Sie die Ansicht eines Dokuments.",
+    "inspect": "Untersuchen Sie Unicode-Zeichen und verfolgen Sie neue Protokolleinträge."
+  },
+  "keywords": [
+    "Texteditor",
+    "Markdown",
+    "Unicode",
+    "reguläre Ausdrücke",
+    "Protokolldateien",
+    "Dateivergleich",
+    "Zeichencodierung"
+  ],
+  "captions": {
+    "markdown": "Schreiben Sie Markdown mit der Vorschau neben dem Text.",
+    "encoding": "Finden Sie Zeichen, die die gewählte Codierung nicht unterstützt.",
+    "compare": "Prüfen Sie hinzugefügte und entfernte Zeilen in zwei Versionen.",
+    "regex": "Prüfen Sie die Treffer eines regulären Ausdrucks vor dem Ersetzen.",
+    "split": "Behalten Sie zwei Stellen derselben JSON-Datei im Blick.",
+    "dark": "Lesen Sie Markdown und die Live-Vorschau im dunklen Modus."
+  },
+  "web": {
+    "slogan": "Jedes Zeichen zählt.",
+    "free": "Kostenlos für Windows 10 und 11",
+    "store": "Im Microsoft Store abrufen",
+    "enlarge": "Vergrößern",
+    "whatsNew": "Neu in {version}",
+    "features": "Funktionen",
+    "privacy": "Datenschutz",
+    "contact": "Kontakt",
+    "source": "Quellcode",
+    "explore": "Editor entdecken"
+  }
+}

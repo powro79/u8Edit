@@ -1,0 +1,9 @@
+{
+  "1.0.0": "Tabbladen, gesplitste weergave, reguliere expressies en offline export van Markdown en Mermaid.",
+  "1.1.0": "Pastelthema’s, compacte statusbalk en een voorbeeld dat het thema van de editor volgt.",
+  "1.2.0": "Bestanden uit Verkenner of vanaf de opdrachtregel openen in de actieve editor.",
+  "1.3.0": "Snel zoeken, Unicode-informatie, open tabbladen vergelijken, 24 kleurenpaletten en een optionele opdracht in Verkenner.",
+  "1.4.0": "De Windows-mapkiezer, versienummer in het informatievenster en instellingen in je Windows-profiel.",
+  "1.5.0": "Versie 1.5.0 voegt ‘Check save encoding’ toe aan het menu Tools. Het rapport telt alle tekens die niet in de codering passen en toont de eerste 2.000 gevallen. Dubbelklik om naar een teken te gaan. Het rapport verschijnt ook als de codering het opslaan verhindert.",
+  "1.6.0": "In versie 1.6.0 staan de tabbladen op één rij. Sleep ze om ze te verplaatsen. Scrol met het muiswiel of de pijlen. Klik op de pijl omlaag voor alle open bestanden. Wijs een naam aan om het pad te zien. Tabs en spaties worden ook midden in een regel juist omgezet."
+}

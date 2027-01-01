@@ -1,0 +1,937 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="About.Description" xml:space="preserve">
+    <value>Windows 文字編輯器</value>
+  </data>
+  <data name="About.Notices" xml:space="preserve">
+    <value>授權聲明</value>
+  </data>
+  <data name="Character.Bytes" xml:space="preserve">
+    <value>編碼後的位元組</value>
+  </data>
+  <data name="Character.End" xml:space="preserve">
+    <value>文件結尾</value>
+  </data>
+  <data name="Character.Inspect" xml:space="preserve">
+    <value>檢查字元</value>
+  </data>
+  <data name="Character.NoName" xml:space="preserve">
+    <value>未指定名稱</value>
+  </data>
+  <data name="Character.Surrogate" xml:space="preserve">
+    <value>未配對的代理項</value>
+  </data>
+  <data name="Character.Unsupported" xml:space="preserve">
+    <value>無法表示此字元</value>
+  </data>
+  <data name="Common.About" xml:space="preserve">
+    <value>關於 {0}</value>
+  </data>
+  <data name="Common.Apply" xml:space="preserve">
+    <value>套用</value>
+  </data>
+  <data name="Common.Browse" xml:space="preserve">
+    <value>瀏覽…</value>
+  </data>
+  <data name="Common.Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="Common.Close" xml:space="preserve">
+    <value>關閉</value>
+  </data>
+  <data name="Common.Email" xml:space="preserve">
+    <value>電子郵件</value>
+  </data>
+  <data name="Common.Folder" xml:space="preserve">
+    <value>資料夾</value>
+  </data>
+  <data name="Common.GoTo" xml:space="preserve">
+    <value>移至</value>
+  </data>
+  <data name="Common.License" xml:space="preserve">
+    <value>依 MIT 授權條款發行。</value>
+  </data>
+  <data name="Common.Next" xml:space="preserve">
+    <value>下一個</value>
+  </data>
+  <data name="Common.None" xml:space="preserve">
+    <value>無</value>
+  </data>
+  <data name="Common.Ok" xml:space="preserve">
+    <value>確定</value>
+  </data>
+  <data name="Common.Previous" xml:space="preserve">
+    <value>上一個</value>
+  </data>
+  <data name="Common.Text" xml:space="preserve">
+    <value>文字</value>
+  </data>
+  <data name="Common.Website" xml:space="preserve">
+    <value>網站</value>
+  </data>
+  <data name="Compare.Added" xml:space="preserve">
+    <value>新增（綠色）</value>
+  </data>
+  <data name="Compare.Choose" xml:space="preserve">
+    <value>選擇磁碟上的檔案</value>
+  </data>
+  <data name="Compare.Disk" xml:space="preserve">
+    <value>{0}（磁碟）</value>
+  </data>
+  <data name="Compare.Left" xml:space="preserve">
+    <value>左側 · 目前的索引標籤</value>
+  </data>
+  <data name="Compare.Removed" xml:space="preserve">
+    <value>刪除（紅色）</value>
+  </data>
+  <data name="Compare.Right" xml:space="preserve">
+    <value>右側 · 已開啟的索引標籤或磁碟檔案</value>
+  </data>
+  <data name="Compare.Run" xml:space="preserve">
+    <value>比較</value>
+  </data>
+  <data name="Compare.Tab" xml:space="preserve">
+    <value>{0}（已開啟的索引標籤）</value>
+  </data>
+  <data name="Compare.Title" xml:space="preserve">
+    <value>比較檔案</value>
+  </data>
+  <data name="Crypto.Algorithm" xml:space="preserve">
+    <value>演算法</value>
+  </data>
+  <data name="Crypto.Associated" xml:space="preserve">
+    <value>關聯資料（可選，十六進位）</value>
+  </data>
+  <data name="Crypto.Authenticated" xml:space="preserve">
+    <value>驗證加密。產生的 Nonce 長度為 96 位元。若使用相同金鑰，每次加密都必須使用新的 Nonce。</value>
+  </data>
+  <data name="Crypto.Authentication" xml:space="preserve">
+    <value>驗證失敗。請檢查金鑰、Nonce、標籤和密文。</value>
+  </data>
+  <data name="Crypto.Cbc" xml:space="preserve">
+    <value>CBC 不提供驗證功能，無法可靠地偵測資料是否遭竄改或金鑰是否有誤。</value>
+  </data>
+  <data name="Crypto.Complete" xml:space="preserve">
+    <value>加密完成。請在選取「套用」前儲存參數。複製的參數不含金鑰或密碼。</value>
+  </data>
+  <data name="Crypto.Copy" xml:space="preserve">
+    <value>複製參數</value>
+  </data>
+  <data name="Crypto.Decrypt" xml:space="preserve">
+    <value>解密</value>
+  </data>
+  <data name="Crypto.DecryptText" xml:space="preserve">
+    <value>解密文字</value>
+  </data>
+  <data name="Crypto.Encrypt" xml:space="preserve">
+    <value>加密</value>
+  </data>
+  <data name="Crypto.EncryptText" xml:space="preserve">
+    <value>加密文字</value>
+  </data>
+  <data name="Crypto.Error" xml:space="preserve">
+    <value>操作失敗。請檢查金鑰、密文和參數。</value>
+  </data>
+  <data name="Crypto.Failure" xml:space="preserve">
+    <value>加密或解密失敗。請檢查金鑰強度、IV、長度和填補方式。</value>
+  </data>
+  <data name="Crypto.GcmLength" xml:space="preserve">
+    <value>GCM 標籤必須為 12–16 位元組。</value>
+  </data>
+  <data name="Crypto.Generate" xml:space="preserve">
+    <value>鹽值和 IV/Nonce 欄位留空時會產生隨機值。套用前請儲存這些參數以及單獨的 GCM 標籤。只有密文會取代原文。</value>
+  </data>
+  <data name="Crypto.Hash" xml:space="preserve">
+    <value>PBKDF2 雜湊</value>
+  </data>
+  <data name="Crypto.Hex" xml:space="preserve">
+    <value>十六進位</value>
+  </data>
+  <data name="Crypto.History" xml:space="preserve">
+    <value>明文可能仍保留在復原歷程記錄、以前儲存的檔案、備份或剪貼簿歷程記錄中。</value>
+  </data>
+  <data name="Crypto.Input" xml:space="preserve">
+    <value>密碼或原始金鑰</value>
+  </data>
+  <data name="Crypto.Integer" xml:space="preserve">
+    <value>反覆運算次數必須是整數。</value>
+  </data>
+  <data name="Crypto.InvalidHex" xml:space="preserve">
+    <value>十六進位值無效。</value>
+  </data>
+  <data name="Crypto.Iterations" xml:space="preserve">
+    <value>反覆運算次數</value>
+  </data>
+  <data name="Crypto.IterationsRange" xml:space="preserve">
+    <value>反覆運算次數必須介於 1 和 10,000,000 之間。</value>
+  </data>
+  <data name="Crypto.Iv" xml:space="preserve">
+    <value>GCM 的 Nonce / CBC 的 IV（十六進位）</value>
+  </data>
+  <data name="Crypto.IvLength" xml:space="preserve">
+    <value>IV 必須為 {0} 位元組。</value>
+  </data>
+  <data name="Crypto.KeyFormat" xml:space="preserve">
+    <value>原始金鑰格式</value>
+  </data>
+  <data name="Crypto.KeyLength" xml:space="preserve">
+    <value>所選演算法需要 {0} 位元組的金鑰。</value>
+  </data>
+  <data name="Crypto.KeySource" xml:space="preserve">
+    <value>金鑰來源</value>
+  </data>
+  <data name="Crypto.Legacy" xml:space="preserve">
+    <value>舊版演算法。</value>
+  </data>
+  <data name="Crypto.NonceLength" xml:space="preserve">
+    <value>Nonce 必須為 8–128 位元組。</value>
+  </data>
+  <data name="Crypto.Original" xml:space="preserve">
+    <value>請輸入原始參數。GCM 標籤與密文分開存放。</value>
+  </data>
+  <data name="Crypto.Output" xml:space="preserve">
+    <value>密文格式</value>
+  </data>
+  <data name="Crypto.Padding" xml:space="preserve">
+    <value>CBC 填補方式</value>
+  </data>
+  <data name="Crypto.Password" xml:space="preserve">
+    <value>密碼（PBKDF2）</value>
+  </data>
+  <data name="Crypto.Range" xml:space="preserve">
+    <value>請選擇一段連續的文字進行加密或解密。</value>
+  </data>
+  <data name="Crypto.RawKey" xml:space="preserve">
+    <value>原始金鑰</value>
+  </data>
+  <data name="Crypto.Salt" xml:space="preserve">
+    <value>PBKDF2 鹽值（十六進位）</value>
+  </data>
+  <data name="Crypto.SaltLength" xml:space="preserve">
+    <value>鹽值必須為 8–1024 位元組。</value>
+  </data>
+  <data name="Crypto.Secret" xml:space="preserve">
+    <value>請輸入金鑰或密碼。</value>
+  </data>
+  <data name="Crypto.Tag" xml:space="preserve">
+    <value>GCM 驗證標籤（十六進位）</value>
+  </data>
+  <data name="Crypto.TagBits" xml:space="preserve">
+    <value>GCM 標籤長度（位元）</value>
+  </data>
+  <data name="Crypto.TagLength" xml:space="preserve">
+    <value>驗證標籤必須為 {0} 位元組。</value>
+  </data>
+  <data name="Crypto.TripleLength" xml:space="preserve">
+    <value>所選演算法需要 {0} 位元組的金鑰（雙金鑰 3DES 也可用 16 位元組）。</value>
+  </data>
+  <data name="Crypto.Unsupported" xml:space="preserve">
+    <value>請選擇支援的演算法。</value>
+  </data>
+  <data name="Edit.Copy" xml:space="preserve">
+    <value>複製</value>
+  </data>
+  <data name="Edit.Cut" xml:space="preserve">
+    <value>剪下</value>
+  </data>
+  <data name="Edit.Indent" xml:space="preserve">
+    <value>增加所選行的縮排</value>
+  </data>
+  <data name="Edit.Paste" xml:space="preserve">
+    <value>貼上</value>
+  </data>
+  <data name="Edit.Redo" xml:space="preserve">
+    <value>取消復原</value>
+  </data>
+  <data name="Edit.SelectAll" xml:space="preserve">
+    <value>全選</value>
+  </data>
+  <data name="Edit.Undo" xml:space="preserve">
+    <value>復原</value>
+  </data>
+  <data name="Edit.Unindent" xml:space="preserve">
+    <value>減少所選行的縮排</value>
+  </data>
+  <data name="Embedded.Loader" xml:space="preserve">
+    <value>無法驗證提取的 WebView2 載入程式。</value>
+  </data>
+  <data name="Embedded.Missing" xml:space="preserve">
+    <value>缺少嵌入資源</value>
+  </data>
+  <data name="Encoding.Change" xml:space="preserve">
+    <value>變更編碼…</value>
+  </data>
+  <data name="Encoding.Changed" xml:space="preserve">
+    <value>文件已變更。請重新檢查編碼。</value>
+  </data>
+  <data name="Encoding.Check" xml:space="preserve">
+    <value>檢查儲存編碼</value>
+  </data>
+  <data name="Encoding.Choice" xml:space="preserve">
+    <value>編碼名稱或 Windows 內碼表</value>
+  </data>
+  <data name="Encoding.Edit" xml:space="preserve">
+    <value>請編輯文字，或在「工具 → 變更編碼」中選擇其他編碼。</value>
+  </data>
+  <data name="Encoding.First" xml:space="preserve">
+    <value>顯示前 {0:N0} 個結果。</value>
+  </data>
+  <data name="Encoding.Go" xml:space="preserve">
+    <value>移至字元</value>
+  </data>
+  <data name="Encoding.NotSaved" xml:space="preserve">
+    <value>檔案未儲存。</value>
+  </data>
+  <data name="Encoding.ReloadChanged" xml:space="preserve">
+    <value>重新載入期間文字已變更。</value>
+  </data>
+  <data name="Encoding.Reopen" xml:space="preserve">
+    <value>以指定編碼重新開啟</value>
+  </data>
+  <data name="Encoding.Save" xml:space="preserve">
+    <value>變更儲存編碼</value>
+  </data>
+  <data name="Encoding.Still" xml:space="preserve">
+    <value>儲存編碼仍為 {0}。</value>
+  </data>
+  <data name="Encoding.Supported" xml:space="preserve">
+    <value>{0} 可為目前文件中的所有字元編碼。</value>
+  </data>
+  <data name="Encoding.Unsupported" xml:space="preserve">
+    <value>{0} 不支援的字元數：{1:N0}</value>
+  </data>
+  <data name="Encoding.UnsupportedLabel" xml:space="preserve">
+    <value>不支援的字元</value>
+  </data>
+  <data name="Ending.Change" xml:space="preserve">
+    <value>變更行尾字元</value>
+  </data>
+  <data name="Ending.Mixed" xml:space="preserve">
+    <value>混合</value>
+  </data>
+  <data name="Explorer.Add" xml:space="preserve">
+    <value>新增或更新檔案總管命令</value>
+  </data>
+  <data name="Explorer.EditWith" xml:space="preserve">
+    <value>使用 {0} 編輯</value>
+  </data>
+  <data name="Explorer.Remove" xml:space="preserve">
+    <value>移除檔案總管命令</value>
+  </data>
+  <data name="Export.Action" xml:space="preserve">
+    <value>匯出為 {0}…</value>
+  </data>
+  <data name="Export.Files" xml:space="preserve">
+    <value>{0} 檔案</value>
+  </data>
+  <data name="File.All" xml:space="preserve">
+    <value>所有檔案</value>
+  </data>
+  <data name="File.Busy" xml:space="preserve">
+    <value>此文件唯讀或正被佔用。</value>
+  </data>
+  <data name="File.ChangedTail" xml:space="preserve">
+    <value>文件已變更。請重新啟用追蹤模式。</value>
+  </data>
+  <data name="File.ClearHistory" xml:space="preserve">
+    <value>清除歷程記錄</value>
+  </data>
+  <data name="File.Destination" xml:space="preserve">
+    <value>目標已變更。請選擇其他目標或重新載入檔案。</value>
+  </data>
+  <data name="File.Directory" xml:space="preserve">
+    <value>開啟所在資料夾</value>
+  </data>
+  <data name="File.Discard" xml:space="preserve">
+    <value>尚未儲存的變更將會遺失。</value>
+  </data>
+  <data name="File.Duplicate" xml:space="preserve">
+    <value>此檔案已在另一個索引標籤中開啟。</value>
+  </data>
+  <data name="File.Exit" xml:space="preserve">
+    <value>結束</value>
+  </data>
+  <data name="File.Explorer" xml:space="preserve">
+    <value>檔案總管整合</value>
+  </data>
+  <data name="File.External" xml:space="preserve">
+    <value>外部變更</value>
+  </data>
+  <data name="File.Folder" xml:space="preserve">
+    <value>開啟資料夾…</value>
+  </data>
+  <data name="File.Max" xml:space="preserve">
+    <value>此檔案超出編輯器可處理的文字大小。</value>
+  </data>
+  <data name="File.Monitor" xml:space="preserve">
+    <value>檔案監視</value>
+  </data>
+  <data name="File.New" xml:space="preserve">
+    <value>新增</value>
+  </data>
+  <data name="File.NotOpen" xml:space="preserve">
+    <value>請另選儲存位置，以免覆寫已開啟的文件。</value>
+  </data>
+  <data name="File.Open" xml:space="preserve">
+    <value>開啟…</value>
+  </data>
+  <data name="File.Overwrite" xml:space="preserve">
+    <value>磁碟上的檔案已變更。是否用編輯器中的內容覆寫該檔案？</value>
+  </data>
+  <data name="File.Path" xml:space="preserve">
+    <value>複製檔案路徑</value>
+  </data>
+  <data name="File.ReadOnly" xml:space="preserve">
+    <value>請為此唯讀檔案選擇其他目標。</value>
+  </data>
+  <data name="File.Recent" xml:space="preserve">
+    <value>最近使用的檔案</value>
+  </data>
+  <data name="File.RecentError" xml:space="preserve">
+    <value>檔案已開啟，但無法儲存最近使用的檔案清單。</value>
+  </data>
+  <data name="File.Recreate" xml:space="preserve">
+    <value>檔案已被刪除。是否重新建立？</value>
+  </data>
+  <data name="File.Reload" xml:space="preserve">
+    <value>磁碟上的 {0} 已變更。是否重新載入？</value>
+  </data>
+  <data name="File.Removed" xml:space="preserve">
+    <value>{0} 已被刪除，其文字仍處於開啟狀態。</value>
+  </data>
+  <data name="File.Save" xml:space="preserve">
+    <value>儲存</value>
+  </data>
+  <data name="File.SaveAs" xml:space="preserve">
+    <value>另存新檔…</value>
+  </data>
+  <data name="File.SaveBeforeTail" xml:space="preserve">
+    <value>請先儲存或開啟檔案，再啟用追蹤模式。</value>
+  </data>
+  <data name="File.SaveChanges" xml:space="preserve">
+    <value>是否儲存對 {0} 的變更？</value>
+  </data>
+  <data name="File.SaveFirst" xml:space="preserve">
+    <value>請先儲存此文件。</value>
+  </data>
+  <data name="File.Tail" xml:space="preserve">
+    <value>追蹤模式</value>
+  </data>
+  <data name="File.Untitled" xml:space="preserve">
+    <value>無標題 {0}</value>
+  </data>
+  <data name="File.Window" xml:space="preserve">
+    <value>新增視窗</value>
+  </data>
+  <data name="Language.Menu" xml:space="preserve">
+    <value>語言</value>
+  </data>
+  <data name="Language.System" xml:space="preserve">
+    <value>使用 Windows 語言</value>
+  </data>
+  <data name="Markdown.Copy" xml:space="preserve">
+    <value>複製轉譯後的格式化文字</value>
+  </data>
+  <data name="Markdown.Empty" xml:space="preserve">
+    <value>未找到 Markdown 標題。</value>
+  </data>
+  <data name="Markdown.Heading" xml:space="preserve">
+    <value>標題</value>
+  </data>
+  <data name="Markdown.Headings" xml:space="preserve">
+    <value>Markdown 標題</value>
+  </data>
+  <data name="Markdown.Preview" xml:space="preserve">
+    <value>Markdown 預覽</value>
+  </data>
+  <data name="Markdown.Titles" xml:space="preserve">
+    <value>標題清單</value>
+  </data>
+  <data name="Menu.Edit" xml:space="preserve">
+    <value>編輯</value>
+  </data>
+  <data name="Menu.File" xml:space="preserve">
+    <value>檔案</value>
+  </data>
+  <data name="Menu.Help" xml:space="preserve">
+    <value>說明</value>
+  </data>
+  <data name="Menu.Search" xml:space="preserve">
+    <value>搜尋</value>
+  </data>
+  <data name="Menu.Tools" xml:space="preserve">
+    <value>工具</value>
+  </data>
+  <data name="Menu.View" xml:space="preserve">
+    <value>檢視</value>
+  </data>
+  <data name="Open.InvalidRequest" xml:space="preserve">
+    <value>開啟要求無效。</value>
+  </data>
+  <data name="Open.RequestRejected" xml:space="preserve">
+    <value>正在執行的編輯器未接受開啟要求。</value>
+  </data>
+  <data name="Preview.Changed" xml:space="preserve">
+    <value>轉譯期間文字已變更。請重新匯出。</value>
+  </data>
+  <data name="Preview.Close" xml:space="preserve">
+    <value>關閉預覽</value>
+  </data>
+  <data name="Preview.Diagram" xml:space="preserve">
+    <value>Mermaid 圖表</value>
+  </data>
+  <data name="Preview.Disabled" xml:space="preserve">
+    <value>已停用圖表設定和互動操作。</value>
+  </data>
+  <data name="Preview.Invalid" xml:space="preserve">
+    <value>圖表語法無效。</value>
+  </data>
+  <data name="Preview.Load" xml:space="preserve">
+    <value>正在載入預覽…</value>
+  </data>
+  <data name="Preview.MermaidLoad" xml:space="preserve">
+    <value>無法載入內附的 Mermaid 程式庫。</value>
+  </data>
+  <data name="Preview.Pdf" xml:space="preserve">
+    <value>PDF 匯出失敗。</value>
+  </data>
+  <data name="Preview.Rendering" xml:space="preserve">
+    <value>正在轉譯…</value>
+  </data>
+  <data name="Preview.Stopped" xml:space="preserve">
+    <value>Markdown 轉譯器已停止。請重新開啟預覽。</value>
+  </data>
+  <data name="Preview.Timeout" xml:space="preserve">
+    <value>Markdown 轉譯器逾時。請關閉並重新開啟預覽。</value>
+  </data>
+  <data name="Preview.Unavailable" xml:space="preserve">
+    <value>無法預覽</value>
+  </data>
+  <data name="Print.Action" xml:space="preserve">
+    <value>列印…</value>
+  </data>
+  <data name="Print.Preview" xml:space="preserve">
+    <value>列印預覽</value>
+  </data>
+  <data name="Search.Advanced" xml:space="preserve">
+    <value>進階尋找…</value>
+  </data>
+  <data name="Search.All" xml:space="preserve">
+    <value>全部取代</value>
+  </data>
+  <data name="Search.Case" xml:space="preserve">
+    <value>區分大小寫</value>
+  </data>
+  <data name="Search.Changed" xml:space="preserve">
+    <value>有文件已變更。請重新搜尋。</value>
+  </data>
+  <data name="Search.Confirm" xml:space="preserve">
+    <value>是否全部取代？相符項目：{0:N0} · 文件：{1:N0}</value>
+  </data>
+  <data name="Search.Count" xml:space="preserve">
+    <value>計數</value>
+  </data>
+  <data name="Search.Current" xml:space="preserve">
+    <value>目前的文件</value>
+  </data>
+  <data name="Search.Empty" xml:space="preserve">
+    <value>無相符項目</value>
+  </data>
+  <data name="Search.Find" xml:space="preserve">
+    <value>尋找</value>
+  </data>
+  <data name="Search.FindAll" xml:space="preserve">
+    <value>尋找全部</value>
+  </data>
+  <data name="Search.Folder" xml:space="preserve">
+    <value>請選擇現有資料夾。</value>
+  </data>
+  <data name="Search.GoTo" xml:space="preserve">
+    <value>移至行與欄…</value>
+  </data>
+  <data name="Search.InFolder" xml:space="preserve">
+    <value>在資料夾中尋找…</value>
+  </data>
+  <data name="Search.InvalidPosition" xml:space="preserve">
+    <value>請輸入文件範圍內的行號和欄號。</value>
+  </data>
+  <data name="Search.Limit" xml:space="preserve">
+    <value>僅列出前 {0:N0} 個結果。</value>
+  </data>
+  <data name="Search.LineColumn" xml:space="preserve">
+    <value>行，欄</value>
+  </data>
+  <data name="Search.Matches.other" xml:space="preserve">
+    <value>{0:N0} 個相符項目</value>
+  </data>
+  <data name="Search.Next" xml:space="preserve">
+    <value>尋找下一個</value>
+  </data>
+  <data name="Search.Open" xml:space="preserve">
+    <value>所有已開啟的文件</value>
+  </data>
+  <data name="Search.Previous" xml:space="preserve">
+    <value>尋找上一個</value>
+  </data>
+  <data name="Search.ReadOnly" xml:space="preserve">
+    <value>資料夾搜尋為唯讀模式。請開啟檔案以取代相符項目。</value>
+  </data>
+  <data name="Search.Regex" xml:space="preserve">
+    <value>正規表示式</value>
+  </data>
+  <data name="Search.Replace" xml:space="preserve">
+    <value>取代</value>
+  </data>
+  <data name="Search.Replaced.other" xml:space="preserve">
+    <value>已取代 {0:N0} 處</value>
+  </data>
+  <data name="Search.Required" xml:space="preserve">
+    <value>請輸入要尋找的文字。</value>
+  </data>
+  <data name="Search.Result" xml:space="preserve">
+    <value>該結果已變更。請重新搜尋。</value>
+  </data>
+  <data name="Search.Scope" xml:space="preserve">
+    <value>尋找範圍</value>
+  </data>
+  <data name="Search.Searching" xml:space="preserve">
+    <value>正在搜尋…</value>
+  </data>
+  <data name="Search.Select" xml:space="preserve">
+    <value>如要在選取範圍中尋找，請先選擇文字，再開啟尋找。</value>
+  </data>
+  <data name="Search.Selected" xml:space="preserve">
+    <value>尋找所選文字的所有相符項目</value>
+  </data>
+  <data name="Search.Selection" xml:space="preserve">
+    <value>選取範圍</value>
+  </data>
+  <data name="Search.Skipped" xml:space="preserve">
+    <value>已略過的項目：{0:N0}</value>
+  </data>
+  <data name="Search.Text" xml:space="preserve">
+    <value>要尋找的文字</value>
+  </data>
+  <data name="Search.Title" xml:space="preserve">
+    <value>尋找與取代</value>
+  </data>
+  <data name="Search.With" xml:space="preserve">
+    <value>取代為</value>
+  </data>
+  <data name="Search.Word" xml:space="preserve">
+    <value>全字拼寫須符合</value>
+  </data>
+  <data name="Search.Wrapped" xml:space="preserve">
+    <value>已從另一端繼續尋找</value>
+  </data>
+  <data name="Settings.Busy" xml:space="preserve">
+    <value>設定檔使用中。</value>
+  </data>
+  <data name="Settings.Font" xml:space="preserve">
+    <value>字型</value>
+  </data>
+  <data name="Settings.Invalid" xml:space="preserve">
+    <value>請選擇字型、6–72 磅的字型大小以及 1–16 的定位字元寬度。</value>
+  </data>
+  <data name="Settings.Size" xml:space="preserve">
+    <value>字型大小（磅）</value>
+  </data>
+  <data name="Settings.Tab" xml:space="preserve">
+    <value>定位字元寬度</value>
+  </data>
+  <data name="Settings.Theme" xml:space="preserve">
+    <value>佈景主題</value>
+  </data>
+  <data name="Settings.Title" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="Spell.Available" xml:space="preserve">
+    <value>拼字檢查適用於純文字和 Markdown。</value>
+  </data>
+  <data name="Spell.Install" xml:space="preserve">
+    <value>請安裝適用於你的語言或英語（美國）的 Windows 拼字詞典。</value>
+  </data>
+  <data name="Stats.Bytes" xml:space="preserve">
+    <value>位元組數</value>
+  </data>
+  <data name="Stats.Characters" xml:space="preserve">
+    <value>字元數</value>
+  </data>
+  <data name="Stats.Document" xml:space="preserve">
+    <value>文件統計資訊</value>
+  </data>
+  <data name="Stats.Title" xml:space="preserve">
+    <value>統計資訊</value>
+  </data>
+  <data name="Stats.Words" xml:space="preserve">
+    <value>字詞數</value>
+  </data>
+  <data name="Status.Dirty" xml:space="preserve">
+    <value>{0}，已修改</value>
+  </data>
+  <data name="Status.Modified" xml:space="preserve">
+    <value>已修改</value>
+  </data>
+  <data name="Status.Position" xml:space="preserve">
+    <value>第 {0} 行，第 {1} 欄</value>
+  </data>
+  <data name="Status.ReadOnly" xml:space="preserve">
+    <value>唯讀</value>
+  </data>
+  <data name="Status.Saved" xml:space="preserve">
+    <value>已儲存</value>
+  </data>
+  <data name="Status.Selected" xml:space="preserve">
+    <value>已選：{0:N0}</value>
+  </data>
+  <data name="Status.Tail" xml:space="preserve">
+    <value>追蹤</value>
+  </data>
+  <data name="Tabs.All" xml:space="preserve">
+    <value>所有已開啟的檔案</value>
+  </data>
+  <data name="Tabs.Close" xml:space="preserve">
+    <value>關閉索引標籤</value>
+  </data>
+  <data name="Tabs.CloseAll" xml:space="preserve">
+    <value>關閉所有索引標籤</value>
+  </data>
+  <data name="Tabs.Left" xml:space="preserve">
+    <value>向左捲動索引標籤</value>
+  </data>
+  <data name="Tabs.New" xml:space="preserve">
+    <value>新增檔案</value>
+  </data>
+  <data name="Tabs.Others" xml:space="preserve">
+    <value>關閉其他索引標籤</value>
+  </data>
+  <data name="Tabs.Right" xml:space="preserve">
+    <value>向右捲動索引標籤</value>
+  </data>
+  <data name="Theme.Air" xml:space="preserve">
+    <value>風</value>
+  </data>
+  <data name="Theme.Autumn" xml:space="preserve">
+    <value>秋季</value>
+  </data>
+  <data name="Theme.BlackWhite" xml:space="preserve">
+    <value>黑白</value>
+  </data>
+  <data name="Theme.Christmas" xml:space="preserve">
+    <value>聖誕節</value>
+  </data>
+  <data name="Theme.City" xml:space="preserve">
+    <value>城市</value>
+  </data>
+  <data name="Theme.Classic" xml:space="preserve">
+    <value>經典</value>
+  </data>
+  <data name="Theme.Countryside" xml:space="preserve">
+    <value>鄉村</value>
+  </data>
+  <data name="Theme.DOSBlue" xml:space="preserve">
+    <value>DOS 藍</value>
+  </data>
+  <data name="Theme.Dark" xml:space="preserve">
+    <value>深色</value>
+  </data>
+  <data name="Theme.Desert" xml:space="preserve">
+    <value>沙漠</value>
+  </data>
+  <data name="Theme.Earth" xml:space="preserve">
+    <value>土</value>
+  </data>
+  <data name="Theme.Easter" xml:space="preserve">
+    <value>復活節</value>
+  </data>
+  <data name="Theme.Elements" xml:space="preserve">
+    <value>元素</value>
+  </data>
+  <data name="Theme.Fire" xml:space="preserve">
+    <value>火</value>
+  </data>
+  <data name="Theme.Forest" xml:space="preserve">
+    <value>森林</value>
+  </data>
+  <data name="Theme.GreenPhosphor" xml:space="preserve">
+    <value>螢光綠</value>
+  </data>
+  <data name="Theme.Halloween" xml:space="preserve">
+    <value>萬聖節</value>
+  </data>
+  <data name="Theme.Holidays" xml:space="preserve">
+    <value>節日</value>
+  </data>
+  <data name="Theme.Light" xml:space="preserve">
+    <value>淺色</value>
+  </data>
+  <data name="Theme.Midnight" xml:space="preserve">
+    <value>午夜</value>
+  </data>
+  <data name="Theme.Mountain" xml:space="preserve">
+    <value>山脈</value>
+  </data>
+  <data name="Theme.NewYear" xml:space="preserve">
+    <value>元旦</value>
+  </data>
+  <data name="Theme.Places" xml:space="preserve">
+    <value>地點</value>
+  </data>
+  <data name="Theme.SaintValentine" xml:space="preserve">
+    <value>情人節</value>
+  </data>
+  <data name="Theme.Sea" xml:space="preserve">
+    <value>海洋</value>
+  </data>
+  <data name="Theme.Seasons" xml:space="preserve">
+    <value>四季</value>
+  </data>
+  <data name="Theme.Sepia" xml:space="preserve">
+    <value>棕褐色</value>
+  </data>
+  <data name="Theme.Spring" xml:space="preserve">
+    <value>春季</value>
+  </data>
+  <data name="Theme.Summer" xml:space="preserve">
+    <value>夏季</value>
+  </data>
+  <data name="Theme.Title" xml:space="preserve">
+    <value>佈景主題色彩</value>
+  </data>
+  <data name="Theme.Water" xml:space="preserve">
+    <value>水</value>
+  </data>
+  <data name="Theme.Winter" xml:space="preserve">
+    <value>冬季</value>
+  </data>
+  <data name="Transform.Addprefix" xml:space="preserve">
+    <value>新增字首</value>
+  </data>
+  <data name="Transform.Addsuffix" xml:space="preserve">
+    <value>新增字尾</value>
+  </data>
+  <data name="Transform.Base64decode" xml:space="preserve">
+    <value>Base64 解碼</value>
+  </data>
+  <data name="Transform.Base64encode" xml:space="preserve">
+    <value>Base64 編碼</value>
+  </data>
+  <data name="Transform.Changed" xml:space="preserve">
+    <value>文件已變更。請重新執行轉換。</value>
+  </data>
+  <data name="Transform.Depth" xml:space="preserve">
+    <value>JSON 巢狀超過 512 層。</value>
+  </data>
+  <data name="Transform.Encode" xml:space="preserve">
+    <value>編碼和解碼</value>
+  </data>
+  <data name="Transform.Escape" xml:space="preserve">
+    <value>百分號逸出無效。</value>
+  </data>
+  <data name="Transform.EscapeJSONstring" xml:space="preserve">
+    <value>逸出 JSON 字串</value>
+  </data>
+  <data name="Transform.FormatJSON" xml:space="preserve">
+    <value>格式化 JSON</value>
+  </data>
+  <data name="Transform.FormatXML" xml:space="preserve">
+    <value>格式化 XML</value>
+  </data>
+  <data name="Transform.Invalid" xml:space="preserve">
+    <value>第 {0} 個字元處的 JSON 無效。</value>
+  </data>
+  <data name="Transform.Lines" xml:space="preserve">
+    <value>行</value>
+  </data>
+  <data name="Transform.Lowercase" xml:space="preserve">
+    <value>轉為小寫</value>
+  </data>
+  <data name="Transform.MinifyJSON" xml:space="preserve">
+    <value>壓縮 JSON</value>
+  </data>
+  <data name="Transform.MinifyXML" xml:space="preserve">
+    <value>壓縮 XML</value>
+  </data>
+  <data name="Transform.Quoted" xml:space="preserve">
+    <value>請選擇帶引號的 JSON 字串。</value>
+  </data>
+  <data name="Transform.Removeduplicatelines" xml:space="preserve">
+    <value>刪除重複行</value>
+  </data>
+  <data name="Transform.Removeemptylines" xml:space="preserve">
+    <value>刪除空行</value>
+  </data>
+  <data name="Transform.Removeprefix" xml:space="preserve">
+    <value>移除字首</value>
+  </data>
+  <data name="Transform.Removesuffix" xml:space="preserve">
+    <value>移除字尾</value>
+  </data>
+  <data name="Transform.Sortascending" xml:space="preserve">
+    <value>遞增排序</value>
+  </data>
+  <data name="Transform.Sortdescending" xml:space="preserve">
+    <value>遞減排序</value>
+  </data>
+  <data name="Transform.Spacestotabs" xml:space="preserve">
+    <value>將空格轉換為定位字元</value>
+  </data>
+  <data name="Transform.Structured" xml:space="preserve">
+    <value>JSON 和 XML</value>
+  </data>
+  <data name="Transform.Tabstospaces" xml:space="preserve">
+    <value>將定位字元轉換為空格</value>
+  </data>
+  <data name="Transform.Text" xml:space="preserve">
+    <value>文字和空白字元</value>
+  </data>
+  <data name="Transform.Trimtrailingwhitespace" xml:space="preserve">
+    <value>刪除行尾空白字元</value>
+  </data>
+  <data name="Transform.URLdecode" xml:space="preserve">
+    <value>URL 解碼</value>
+  </data>
+  <data name="Transform.URLencode" xml:space="preserve">
+    <value>URL 編碼</value>
+  </data>
+  <data name="Transform.UnescapeJSONstring" xml:space="preserve">
+    <value>取消 JSON 字串逸出</value>
+  </data>
+  <data name="Transform.Uppercase" xml:space="preserve">
+    <value>轉為大寫</value>
+  </data>
+  <data name="View.Close" xml:space="preserve">
+    <value>關閉資料夾</value>
+  </data>
+  <data name="View.CloseFolder" xml:space="preserve">
+    <value>關閉資料夾窗格</value>
+  </data>
+  <data name="View.Highlight" xml:space="preserve">
+    <value>醒目提示選取的文字</value>
+  </data>
+  <data name="View.Horizontal" xml:space="preserve">
+    <value>水平</value>
+  </data>
+  <data name="View.Single" xml:space="preserve">
+    <value>單窗格</value>
+  </data>
+  <data name="View.Spell" xml:space="preserve">
+    <value>檢查拼字</value>
+  </data>
+  <data name="View.Split" xml:space="preserve">
+    <value>分割編輯器</value>
+  </data>
+  <data name="View.Vertical" xml:space="preserve">
+    <value>垂直</value>
+  </data>
+  <data name="View.White" xml:space="preserve">
+    <value>顯示空白字元</value>
+  </data>
+  <data name="View.Wrap" xml:space="preserve">
+    <value>自動換行</value>
+  </data>
+</root>

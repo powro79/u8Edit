@@ -1,0 +1,9 @@
+{
+  "1.0.0": "Flikar, delad vy, reguljära uttryck och export av Markdown och Mermaid offline.",
+  "1.1.0": "Pastellteman, kompakt statusfält och matchande förhandsgranskning.",
+  "1.2.0": "Filer från Utforskaren eller kommandoraden öppnas i det aktiva fönstret.",
+  "1.3.0": "Snabbsökning, Unicode-information, flikjämförelse, 24 paletter och valfritt kommando i Utforskaren.",
+  "1.4.0": "Windows mappväljare, versionsnummer och inställningar i profilen.",
+  "1.5.0": "Kontrollera kodningen och gå till tecknet. Korrigeringar för BOM i loggar och blanksteg i XML.",
+  "1.6.0": "Dra flikarna på en rad och rulla med hjulet eller pilarna. Peka på ett namn i listan för att se sökvägen. Omvandling av tabbar och blanksteg mitt på raden har rättats."
+}

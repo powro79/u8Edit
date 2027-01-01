@@ -7,6 +7,10 @@
     <Reference Include="u8Edit"><HintPath>..\bin\Release\u8Edit.exe</HintPath></Reference>
     <Reference Include="..\lib\*.dll"><Private>false</Private></Reference>
     <Compile Include="Tests.cs"/>
+    <Compile Include="LocalizationTests.cs"/>
+    <Compile Include="CatalogTests.cs"/>
+    <Compile Include="VisualTests.cs"/>
+    <Compile Include="GalleryTests.cs"/>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets"/>
 </Project>

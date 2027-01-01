@@ -1,3 +1,4 @@
+using EditorIntegration;
 using System;
 using System.Linq;
 using System.Security.Cryptography;
@@ -37,7 +38,7 @@ namespace U8Edit
                 return Convert.FromBase64String(value);
             string hex = string.Concat(value.Where(c => !char.IsWhiteSpace(c)));
             if (hex.Length % 2 != 0 || hex.Any(c => !Uri.IsHexDigit(c)))
-                throw new FormatException("Invalid hexadecimal value.");
+                throw new FormatException(Ui.Text["Crypto.InvalidHex"]);
             byte[] b = new byte[hex.Length / 2];
             for (int i = 0; i < b.Length; i++)
                 b[i] = Convert.ToByte(hex.Substring(2 * i, 2), 16);
@@ -60,16 +61,18 @@ namespace U8Edit
             if (name == "Nonce" && b.Length >= 8 && b.Length <= 128)
                 return b;
             if (name == "Salt" ? b.Length < 8 || b.Length > 1024 : b.Length != size)
-                throw new FormatException(name + (name == "Salt" ? " must be 8–1024 bytes." : " must be " + size + " bytes."));
+                throw new FormatException(name == "Salt" ? Ui.Text["Crypto.SaltLength"] :
+                    name == "Nonce" ? Ui.Text["Crypto.NonceLength"] :
+                    Ui.Text.Format(name == "IV" ? "Crypto.IvLength" : "Crypto.TagLength", size));
             return b;
         }
 
         public static string Transform(string input, CryptoOptions o, bool encrypt)
         {
             if (!CryptoOptions.Algorithms.Contains(o.Algorithm))
-                throw new ArgumentException("Choose a supported algorithm.");
+                throw new ArgumentException(Ui.Text["Crypto.Unsupported"]);
             if (o.Secret.Length == 0)
-                throw new FormatException("Enter a key or password.");
+                throw new FormatException(Ui.Text["Crypto.Secret"]);
             byte[] key = null, data = null, output = null;
             try
             {
@@ -78,20 +81,21 @@ namespace U8Edit
                 else
                 {
                     if (o.Iterations < 1 || o.Iterations > 10000000)
-                        throw new FormatException("Iterations must be between 1 and 10,000,000.");
+                        throw new FormatException(Ui.Text["Crypto.IterationsRange"]);
                     var salt = Parameter(ref o.Salt, 16, encrypt, "Salt");
                     using (var kdf = new Rfc2898DeriveBytes(o.Secret, salt, o.Iterations, new HashAlgorithmName(o.Prf)))
                         key = kdf.GetBytes(o.KeySize);
                 }
 
                 if (key.Length != o.KeySize && !(o.Algorithm == "Triple DES" && key.Length == 16))
-                    throw new FormatException("The selected algorithm requires " + o.KeySize + " key bytes" + (o.Algorithm == "Triple DES" ? " (or 16 for two-key 3DES)" : "") + ".");
+                    throw new FormatException(Ui.Text.Format(o.Algorithm == "Triple DES" ?
+                        "Crypto.TripleLength" : "Crypto.KeyLength", o.KeySize));
                 byte[] iv = Parameter(ref o.IV, o.IvSize, encrypt, o.Gcm ? "Nonce" : "IV");
                 data = encrypt ? Transforms.Utf8.GetBytes(input) : Decode(input, o.OutputFormat);
                 if (o.Gcm)
                 {
                     if (o.TagBytes < 12 || o.TagBytes > 16)
-                        throw new FormatException("GCM tags must contain 12–16 bytes.");
+                        throw new FormatException(Ui.Text["Crypto.GcmLength"]);
                     var g = new GcmBlockCipher(new AesEngine());
                     g.Init(encrypt, new AeadParameters(new KeyParameter(key), o.TagBytes * 8, iv, Decode(o.AssociatedData, "Hex")));
                     byte[] tag = encrypt ? null : Parameter(ref o.Tag, o.TagBytes, false, "Authentication tag");
@@ -124,11 +128,11 @@ namespace U8Edit
             }
             catch (InvalidCipherTextException)
             {
-                throw new FormatException("Authentication failed. Check the key, nonce, tag and ciphertext.");
+                throw new FormatException(Ui.Text["Crypto.Authentication"]);
             }
             catch (CryptographicException)
             {
-                throw new FormatException("Cryptographic operation failed. Check key strength, IV, length and padding.");
+                throw new FormatException(Ui.Text["Crypto.Failure"]);
             }
             finally
             {

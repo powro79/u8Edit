@@ -1,0 +1,943 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="About.Description" xml:space="preserve">
+    <value>Szövegszerkesztő Windowsra</value>
+  </data>
+  <data name="About.Notices" xml:space="preserve">
+    <value>Licencinformációk</value>
+  </data>
+  <data name="Character.Bytes" xml:space="preserve">
+    <value>Kódolt bájtok</value>
+  </data>
+  <data name="Character.End" xml:space="preserve">
+    <value>Dokumentum vége</value>
+  </data>
+  <data name="Character.Inspect" xml:space="preserve">
+    <value>Karakter vizsgálata</value>
+  </data>
+  <data name="Character.NoName" xml:space="preserve">
+    <value>Nincs hozzárendelt név</value>
+  </data>
+  <data name="Character.Surrogate" xml:space="preserve">
+    <value>Pár nélküli helyettesítő kódegység</value>
+  </data>
+  <data name="Character.Unsupported" xml:space="preserve">
+    <value>Ez a karakter nem ábrázolható</value>
+  </data>
+  <data name="Common.About" xml:space="preserve">
+    <value>Névjegy – {0}</value>
+  </data>
+  <data name="Common.Apply" xml:space="preserve">
+    <value>Alkalmazás</value>
+  </data>
+  <data name="Common.Browse" xml:space="preserve">
+    <value>Tallózás…</value>
+  </data>
+  <data name="Common.Cancel" xml:space="preserve">
+    <value>Mégse</value>
+  </data>
+  <data name="Common.Close" xml:space="preserve">
+    <value>Bezárás</value>
+  </data>
+  <data name="Common.Email" xml:space="preserve">
+    <value>E-mail</value>
+  </data>
+  <data name="Common.Folder" xml:space="preserve">
+    <value>Mappa</value>
+  </data>
+  <data name="Common.GoTo" xml:space="preserve">
+    <value>Ugrás</value>
+  </data>
+  <data name="Common.License" xml:space="preserve">
+    <value>Az MIT-licenc feltételei szerint terjeszthető.</value>
+  </data>
+  <data name="Common.Next" xml:space="preserve">
+    <value>Következő</value>
+  </data>
+  <data name="Common.None" xml:space="preserve">
+    <value>Nincs</value>
+  </data>
+  <data name="Common.Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Common.Previous" xml:space="preserve">
+    <value>Előző</value>
+  </data>
+  <data name="Common.Text" xml:space="preserve">
+    <value>Szöveg</value>
+  </data>
+  <data name="Common.Website" xml:space="preserve">
+    <value>Webhely</value>
+  </data>
+  <data name="Compare.Added" xml:space="preserve">
+    <value>Hozzáadva (zöld)</value>
+  </data>
+  <data name="Compare.Choose" xml:space="preserve">
+    <value>Fájl kiválasztása a lemezen</value>
+  </data>
+  <data name="Compare.Disk" xml:space="preserve">
+    <value>{0} (lemez)</value>
+  </data>
+  <data name="Compare.Left" xml:space="preserve">
+    <value>Bal oldal · aktuális lap</value>
+  </data>
+  <data name="Compare.Removed" xml:space="preserve">
+    <value>Eltávolítva (piros)</value>
+  </data>
+  <data name="Compare.Right" xml:space="preserve">
+    <value>Jobb oldal · megnyitott lap vagy lemezen lévő fájl</value>
+  </data>
+  <data name="Compare.Run" xml:space="preserve">
+    <value>Összehasonlítás</value>
+  </data>
+  <data name="Compare.Tab" xml:space="preserve">
+    <value>{0} (megnyitott lap)</value>
+  </data>
+  <data name="Compare.Title" xml:space="preserve">
+    <value>Fájlok összehasonlítása</value>
+  </data>
+  <data name="Crypto.Algorithm" xml:space="preserve">
+    <value>Algoritmus</value>
+  </data>
+  <data name="Crypto.Associated" xml:space="preserve">
+    <value>Társított adatok (opcionális, hex.)</value>
+  </data>
+  <data name="Crypto.Authenticated" xml:space="preserve">
+    <value>Hitelesített titkosítás. A létrehozott nonce 96 bites. Ugyanazzal a kulccsal minden titkosításhoz új nonce értéket használjon.</value>
+  </data>
+  <data name="Crypto.Authentication" xml:space="preserve">
+    <value>A hitelesítés sikertelen. Ellenőrizze a kulcsot, a nonce értékét, a címkét és a titkosított szöveget.</value>
+  </data>
+  <data name="Crypto.Cbc" xml:space="preserve">
+    <value>A CBC nem végez hitelesítést. Nem képes megbízhatóan észlelni az illetéktelen módosítást vagy a hibás kulcsot.</value>
+  </data>
+  <data name="Crypto.Complete" xml:space="preserve">
+    <value>A titkosítás befejeződött. Az Alkalmazás gomb megnyomása előtt mentse a paramétereket. A másolat sem a kulcsot, sem a jelszót nem tartalmazza.</value>
+  </data>
+  <data name="Crypto.Copy" xml:space="preserve">
+    <value>Paraméterek másolása</value>
+  </data>
+  <data name="Crypto.Decrypt" xml:space="preserve">
+    <value>Visszafejtés</value>
+  </data>
+  <data name="Crypto.DecryptText" xml:space="preserve">
+    <value>Szöveg visszafejtése</value>
+  </data>
+  <data name="Crypto.Encrypt" xml:space="preserve">
+    <value>Titkosítás</value>
+  </data>
+  <data name="Crypto.EncryptText" xml:space="preserve">
+    <value>Szöveg titkosítása</value>
+  </data>
+  <data name="Crypto.Error" xml:space="preserve">
+    <value>A művelet sikertelen. Ellenőrizze a kulcsot, a titkosított szöveget és a paramétereket.</value>
+  </data>
+  <data name="Crypto.Failure" xml:space="preserve">
+    <value>A kriptográfiai művelet sikertelen. Ellenőrizze a kulcs erősségét, az IV-t, a hosszt és a kitöltést.</value>
+  </data>
+  <data name="Crypto.GcmLength" xml:space="preserve">
+    <value>A GCM-címkék hossza 12–16 bájt legyen.</value>
+  </data>
+  <data name="Crypto.Generate" xml:space="preserve">
+    <value>Az üresen hagyott só és IV/nonce mezők véletlenszerű értéket kapnak. Alkalmazás előtt mentse ezeket a paramétereket és a különálló GCM-címkét. A szöveg helyére csak a titkosított szöveg kerül.</value>
+  </data>
+  <data name="Crypto.Hash" xml:space="preserve">
+    <value>PBKDF2-kivonat</value>
+  </data>
+  <data name="Crypto.Hex" xml:space="preserve">
+    <value>Hexadecimális</value>
+  </data>
+  <data name="Crypto.History" xml:space="preserve">
+    <value>A nyílt szöveg megmaradhat a visszavonási előzményekben, a korábban mentett fájlokban, a biztonsági másolatokban vagy a vágólap előzményeiben.</value>
+  </data>
+  <data name="Crypto.Input" xml:space="preserve">
+    <value>Jelszó vagy nyers kulcs</value>
+  </data>
+  <data name="Crypto.Integer" xml:space="preserve">
+    <value>Az ismétlések számaként egész számot adjon meg.</value>
+  </data>
+  <data name="Crypto.InvalidHex" xml:space="preserve">
+    <value>Érvénytelen hexadecimális érték.</value>
+  </data>
+  <data name="Crypto.Iterations" xml:space="preserve">
+    <value>Ismétlések száma</value>
+  </data>
+  <data name="Crypto.IterationsRange" xml:space="preserve">
+    <value>Az ismétlések száma 1 és 10 000 000 közé essen.</value>
+  </data>
+  <data name="Crypto.Iv" xml:space="preserve">
+    <value>Nonce GCM-hez / IV CBC-hez (hex.)</value>
+  </data>
+  <data name="Crypto.IvLength" xml:space="preserve">
+    <value>Az IV hossza pontosan {0} bájt legyen.</value>
+  </data>
+  <data name="Crypto.KeyFormat" xml:space="preserve">
+    <value>Nyers kulcs ábrázolása</value>
+  </data>
+  <data name="Crypto.KeyLength" xml:space="preserve">
+    <value>A kiválasztott algoritmushoz {0} bájtos kulcs szükséges.</value>
+  </data>
+  <data name="Crypto.KeySource" xml:space="preserve">
+    <value>Kulcs forrása</value>
+  </data>
+  <data name="Crypto.Legacy" xml:space="preserve">
+    <value>Elavult algoritmus.</value>
+  </data>
+  <data name="Crypto.NonceLength" xml:space="preserve">
+    <value>A nonce hossza 8–128 bájt lehet.</value>
+  </data>
+  <data name="Crypto.Original" xml:space="preserve">
+    <value>Adja meg az eredeti paramétereket. A GCM-címke különálló a titkosított szövegtől.</value>
+  </data>
+  <data name="Crypto.Output" xml:space="preserve">
+    <value>Titkosított szöveg ábrázolása</value>
+  </data>
+  <data name="Crypto.Padding" xml:space="preserve">
+    <value>CBC-kitöltés</value>
+  </data>
+  <data name="Crypto.Password" xml:space="preserve">
+    <value>Jelszó (PBKDF2)</value>
+  </data>
+  <data name="Crypto.Range" xml:space="preserve">
+    <value>A titkosításhoz vagy visszafejtéshez összefüggő szövegrészt jelöljön ki.</value>
+  </data>
+  <data name="Crypto.RawKey" xml:space="preserve">
+    <value>Nyers kulcs</value>
+  </data>
+  <data name="Crypto.Salt" xml:space="preserve">
+    <value>PBKDF2-só (hex.)</value>
+  </data>
+  <data name="Crypto.SaltLength" xml:space="preserve">
+    <value>A só hossza 8–1024 bájt lehet.</value>
+  </data>
+  <data name="Crypto.Secret" xml:space="preserve">
+    <value>Adjon meg egy kulcsot vagy jelszót.</value>
+  </data>
+  <data name="Crypto.Tag" xml:space="preserve">
+    <value>GCM hitelesítési címke (hex.)</value>
+  </data>
+  <data name="Crypto.TagBits" xml:space="preserve">
+    <value>GCM-címke hossza (bit)</value>
+  </data>
+  <data name="Crypto.TagLength" xml:space="preserve">
+    <value>A hitelesítési címke hossza pontosan {0} bájt legyen.</value>
+  </data>
+  <data name="Crypto.TripleLength" xml:space="preserve">
+    <value>A kiválasztott algoritmushoz {0} bájtos kulcs szükséges (kétkulcsos 3DES esetén 16 is lehet).</value>
+  </data>
+  <data name="Crypto.Unsupported" xml:space="preserve">
+    <value>Válasszon támogatott algoritmust.</value>
+  </data>
+  <data name="Edit.Copy" xml:space="preserve">
+    <value>Másolás</value>
+  </data>
+  <data name="Edit.Cut" xml:space="preserve">
+    <value>Kivágás</value>
+  </data>
+  <data name="Edit.Indent" xml:space="preserve">
+    <value>Kijelölt sorok behúzása</value>
+  </data>
+  <data name="Edit.Paste" xml:space="preserve">
+    <value>Beillesztés</value>
+  </data>
+  <data name="Edit.Redo" xml:space="preserve">
+    <value>Ismét</value>
+  </data>
+  <data name="Edit.SelectAll" xml:space="preserve">
+    <value>Az összes kijelölése</value>
+  </data>
+  <data name="Edit.Undo" xml:space="preserve">
+    <value>Visszavonás</value>
+  </data>
+  <data name="Edit.Unindent" xml:space="preserve">
+    <value>Kijelölt sorok behúzásának csökkentése</value>
+  </data>
+  <data name="Embedded.Loader" xml:space="preserve">
+    <value>Nem sikerült ellenőrizni a kibontott WebView2-betöltőt.</value>
+  </data>
+  <data name="Embedded.Missing" xml:space="preserve">
+    <value>Hiányzó beágyazott erőforrás</value>
+  </data>
+  <data name="Encoding.Change" xml:space="preserve">
+    <value>Kódolás módosítása…</value>
+  </data>
+  <data name="Encoding.Changed" xml:space="preserve">
+    <value>A dokumentum megváltozott. Ellenőrizze újra a kódolást.</value>
+  </data>
+  <data name="Encoding.Check" xml:space="preserve">
+    <value>Mentési kódolás ellenőrzése</value>
+  </data>
+  <data name="Encoding.Choice" xml:space="preserve">
+    <value>Kódolás neve vagy Windows-kódlap</value>
+  </data>
+  <data name="Encoding.Edit" xml:space="preserve">
+    <value>Szerkessze a szöveget, vagy válasszon másik kódolást az Eszközök → Kódolás módosítása menüpontban.</value>
+  </data>
+  <data name="Encoding.First" xml:space="preserve">
+    <value>Az első {0:N0} találat látható.</value>
+  </data>
+  <data name="Encoding.Go" xml:space="preserve">
+    <value>Ugrás karakterre</value>
+  </data>
+  <data name="Encoding.NotSaved" xml:space="preserve">
+    <value>A fájlt nem sikerült menteni.</value>
+  </data>
+  <data name="Encoding.ReloadChanged" xml:space="preserve">
+    <value>A szöveg megváltozott újratöltés közben.</value>
+  </data>
+  <data name="Encoding.Reopen" xml:space="preserve">
+    <value>Újranyitás adott kódolással</value>
+  </data>
+  <data name="Encoding.Save" xml:space="preserve">
+    <value>Mentési kódolás módosítása</value>
+  </data>
+  <data name="Encoding.Still" xml:space="preserve">
+    <value>A mentési kódolás továbbra is {0}.</value>
+  </data>
+  <data name="Encoding.Supported" xml:space="preserve">
+    <value>A(z) {0} a jelenlegi dokumentum összes karakterét képes kódolni.</value>
+  </data>
+  <data name="Encoding.Unsupported" xml:space="preserve">
+    <value>Nem támogatott karakterek a(z) {0} kódolásban: {1:N0}</value>
+  </data>
+  <data name="Encoding.UnsupportedLabel" xml:space="preserve">
+    <value>Nem támogatott karakterek</value>
+  </data>
+  <data name="Ending.Change" xml:space="preserve">
+    <value>Sorvégek módosítása</value>
+  </data>
+  <data name="Ending.Mixed" xml:space="preserve">
+    <value>Vegyes</value>
+  </data>
+  <data name="Explorer.Add" xml:space="preserve">
+    <value>Parancs hozzáadása vagy frissítése a Fájlkezelőben</value>
+  </data>
+  <data name="Explorer.EditWith" xml:space="preserve">
+    <value>Szerkesztés ezzel: {0}</value>
+  </data>
+  <data name="Explorer.Remove" xml:space="preserve">
+    <value>Parancs eltávolítása a Fájlkezelőből</value>
+  </data>
+  <data name="Export.Action" xml:space="preserve">
+    <value>{0} exportálása…</value>
+  </data>
+  <data name="Export.Files" xml:space="preserve">
+    <value>{0} fájlok</value>
+  </data>
+  <data name="File.All" xml:space="preserve">
+    <value>Minden fájl</value>
+  </data>
+  <data name="File.Busy" xml:space="preserve">
+    <value>Ez a dokumentum írásvédett vagy foglalt.</value>
+  </data>
+  <data name="File.ChangedTail" xml:space="preserve">
+    <value>A dokumentum megváltozott. Kapcsolja be újra a fájlvég követését.</value>
+  </data>
+  <data name="File.ClearHistory" xml:space="preserve">
+    <value>Előzmények törlése</value>
+  </data>
+  <data name="File.Destination" xml:space="preserve">
+    <value>A cél megváltozott. Válasszon másik célt, vagy töltse újra a fájlt.</value>
+  </data>
+  <data name="File.Directory" xml:space="preserve">
+    <value>Tartalmazó mappa megnyitása</value>
+  </data>
+  <data name="File.Discard" xml:space="preserve">
+    <value>A nem mentett módosítások elvesznek.</value>
+  </data>
+  <data name="File.Duplicate" xml:space="preserve">
+    <value>Ez a fájl már meg van nyitva egy másik lapon.</value>
+  </data>
+  <data name="File.Exit" xml:space="preserve">
+    <value>Kilépés</value>
+  </data>
+  <data name="File.Explorer" xml:space="preserve">
+    <value>Fájlkezelő-integráció</value>
+  </data>
+  <data name="File.External" xml:space="preserve">
+    <value>Külső módosítás</value>
+  </data>
+  <data name="File.Folder" xml:space="preserve">
+    <value>Mappa megnyitása…</value>
+  </data>
+  <data name="File.Max" xml:space="preserve">
+    <value>A fájl szövege meghaladja a szerkesztő által címezhető méretet.</value>
+  </data>
+  <data name="File.Monitor" xml:space="preserve">
+    <value>Fájlfigyelés</value>
+  </data>
+  <data name="File.New" xml:space="preserve">
+    <value>Új</value>
+  </data>
+  <data name="File.NotOpen" xml:space="preserve">
+    <value>Olyan célt válasszon, amely nem megnyitott dokumentum.</value>
+  </data>
+  <data name="File.Open" xml:space="preserve">
+    <value>Megnyitás…</value>
+  </data>
+  <data name="File.Overwrite" xml:space="preserve">
+    <value>A fájl megváltozott a lemezen. Felülírja a szerkesztő tartalmával?</value>
+  </data>
+  <data name="File.Path" xml:space="preserve">
+    <value>Fájl elérési útjának másolása</value>
+  </data>
+  <data name="File.ReadOnly" xml:space="preserve">
+    <value>Válasszon másik célt ehhez az írásvédett fájlhoz.</value>
+  </data>
+  <data name="File.Recent" xml:space="preserve">
+    <value>Legutóbbi fájlok</value>
+  </data>
+  <data name="File.RecentError" xml:space="preserve">
+    <value>A fájl megnyílt, de a legutóbbi fájlok listáját nem sikerült menteni.</value>
+  </data>
+  <data name="File.Recreate" xml:space="preserve">
+    <value>A fájlt eltávolították. Létrehozza újra?</value>
+  </data>
+  <data name="File.Reload" xml:space="preserve">
+    <value>A következő fájl megváltozott a lemezen: {0}. Újratölti?</value>
+  </data>
+  <data name="File.Removed" xml:space="preserve">
+    <value>A következő fájlt eltávolították: {0}. A szövege továbbra is meg van nyitva.</value>
+  </data>
+  <data name="File.Save" xml:space="preserve">
+    <value>Mentés</value>
+  </data>
+  <data name="File.SaveAs" xml:space="preserve">
+    <value>Mentés másként…</value>
+  </data>
+  <data name="File.SaveBeforeTail" xml:space="preserve">
+    <value>A fájlvég követése előtt mentsen vagy nyisson meg egy fájlt.</value>
+  </data>
+  <data name="File.SaveChanges" xml:space="preserve">
+    <value>Menti a következő dokumentum módosításait: {0}?</value>
+  </data>
+  <data name="File.SaveFirst" xml:space="preserve">
+    <value>Előbb mentse ezt a dokumentumot.</value>
+  </data>
+  <data name="File.Tail" xml:space="preserve">
+    <value>Fájlvég követése</value>
+  </data>
+  <data name="File.Untitled" xml:space="preserve">
+    <value>Névtelen {0}</value>
+  </data>
+  <data name="File.Window" xml:space="preserve">
+    <value>Új ablak</value>
+  </data>
+  <data name="Language.Menu" xml:space="preserve">
+    <value>Nyelv</value>
+  </data>
+  <data name="Language.System" xml:space="preserve">
+    <value>A Windows nyelvének használata</value>
+  </data>
+  <data name="Markdown.Copy" xml:space="preserve">
+    <value>Megjelenített formázott szöveg másolása</value>
+  </data>
+  <data name="Markdown.Empty" xml:space="preserve">
+    <value>Nem található Markdown-címsor.</value>
+  </data>
+  <data name="Markdown.Heading" xml:space="preserve">
+    <value>Címsor</value>
+  </data>
+  <data name="Markdown.Headings" xml:space="preserve">
+    <value>Markdown-címsorok</value>
+  </data>
+  <data name="Markdown.Preview" xml:space="preserve">
+    <value>Markdown-előnézet</value>
+  </data>
+  <data name="Markdown.Titles" xml:space="preserve">
+    <value>Címsorok</value>
+  </data>
+  <data name="Menu.Edit" xml:space="preserve">
+    <value>Szerkesztés</value>
+  </data>
+  <data name="Menu.File" xml:space="preserve">
+    <value>Fájl</value>
+  </data>
+  <data name="Menu.Help" xml:space="preserve">
+    <value>Súgó</value>
+  </data>
+  <data name="Menu.Search" xml:space="preserve">
+    <value>Keresés</value>
+  </data>
+  <data name="Menu.Tools" xml:space="preserve">
+    <value>Eszközök</value>
+  </data>
+  <data name="Menu.View" xml:space="preserve">
+    <value>Nézet</value>
+  </data>
+  <data name="Open.InvalidRequest" xml:space="preserve">
+    <value>Érvénytelen megnyitási kérelem.</value>
+  </data>
+  <data name="Open.RequestRejected" xml:space="preserve">
+    <value>A futó szerkesztő nem fogadta el a megnyitási kérelmet.</value>
+  </data>
+  <data name="Preview.Changed" xml:space="preserve">
+    <value>A szöveg megváltozott megjelenítés közben. Exportálja újra.</value>
+  </data>
+  <data name="Preview.Close" xml:space="preserve">
+    <value>Előnézet bezárása</value>
+  </data>
+  <data name="Preview.Diagram" xml:space="preserve">
+    <value>Mermaid-diagram</value>
+  </data>
+  <data name="Preview.Disabled" xml:space="preserve">
+    <value>A diagrambeállítások és az interaktív műveletek le vannak tiltva.</value>
+  </data>
+  <data name="Preview.Invalid" xml:space="preserve">
+    <value>Hibás diagramszintaxis.</value>
+  </data>
+  <data name="Preview.Load" xml:space="preserve">
+    <value>Előnézet betöltése…</value>
+  </data>
+  <data name="Preview.MermaidLoad" xml:space="preserve">
+    <value>Nem sikerült betölteni a mellékelt Mermaid könyvtárat.</value>
+  </data>
+  <data name="Preview.Pdf" xml:space="preserve">
+    <value>Sikertelen PDF-exportálás.</value>
+  </data>
+  <data name="Preview.Rendering" xml:space="preserve">
+    <value>Megjelenítés…</value>
+  </data>
+  <data name="Preview.Stopped" xml:space="preserve">
+    <value>A Markdown-megjelenítő leállt. Nyissa meg újra az előnézetet.</value>
+  </data>
+  <data name="Preview.Timeout" xml:space="preserve">
+    <value>A Markdown-megjelenítő túllépte az időkorlátot. Zárja be, majd nyissa meg újra az előnézetet.</value>
+  </data>
+  <data name="Preview.Unavailable" xml:space="preserve">
+    <value>Az előnézet nem érhető el</value>
+  </data>
+  <data name="Print.Action" xml:space="preserve">
+    <value>Nyomtatás…</value>
+  </data>
+  <data name="Print.Preview" xml:space="preserve">
+    <value>Nyomtatási kép</value>
+  </data>
+  <data name="Search.Advanced" xml:space="preserve">
+    <value>Speciális keresés…</value>
+  </data>
+  <data name="Search.All" xml:space="preserve">
+    <value>Az összes cseréje</value>
+  </data>
+  <data name="Search.Case" xml:space="preserve">
+    <value>Kis- és nagybetűk megkülönböztetése</value>
+  </data>
+  <data name="Search.Changed" xml:space="preserve">
+    <value>Egy dokumentum megváltozott. Ismételje meg a keresést.</value>
+  </data>
+  <data name="Search.Confirm" xml:space="preserve">
+    <value>Lecseréli az összes találatot? Találatok: {0:N0} · Dokumentumok: {1:N0}</value>
+  </data>
+  <data name="Search.Count" xml:space="preserve">
+    <value>Számlálás</value>
+  </data>
+  <data name="Search.Current" xml:space="preserve">
+    <value>Aktuális dokumentum</value>
+  </data>
+  <data name="Search.Empty" xml:space="preserve">
+    <value>Nincs találat</value>
+  </data>
+  <data name="Search.Find" xml:space="preserve">
+    <value>Keresés</value>
+  </data>
+  <data name="Search.FindAll" xml:space="preserve">
+    <value>Összes keresése</value>
+  </data>
+  <data name="Search.Folder" xml:space="preserve">
+    <value>Válasszon meglévő mappát.</value>
+  </data>
+  <data name="Search.GoTo" xml:space="preserve">
+    <value>Ugrás sorra és oszlopra…</value>
+  </data>
+  <data name="Search.InFolder" xml:space="preserve">
+    <value>Keresés mappában…</value>
+  </data>
+  <data name="Search.InvalidPosition" xml:space="preserve">
+    <value>Adjon meg egy sort és egy oszlopot a dokumentumon belül.</value>
+  </data>
+  <data name="Search.Limit" xml:space="preserve">
+    <value>Csak az első {0:N0} találat szerepel a listában.</value>
+  </data>
+  <data name="Search.LineColumn" xml:space="preserve">
+    <value>Sor, oszlop</value>
+  </data>
+  <data name="Search.Matches.one" xml:space="preserve">
+    <value>{0:N0} találat</value>
+  </data>
+  <data name="Search.Matches.other" xml:space="preserve">
+    <value>{0:N0} találat</value>
+  </data>
+  <data name="Search.Next" xml:space="preserve">
+    <value>Következő keresése</value>
+  </data>
+  <data name="Search.Open" xml:space="preserve">
+    <value>Minden megnyitott dokumentum</value>
+  </data>
+  <data name="Search.Previous" xml:space="preserve">
+    <value>Előző keresése</value>
+  </data>
+  <data name="Search.ReadOnly" xml:space="preserve">
+    <value>A mappában végzett keresés csak olvasást enged. A cseréhez nyissa meg a fájlt.</value>
+  </data>
+  <data name="Search.Regex" xml:space="preserve">
+    <value>Reguláris kifejezés</value>
+  </data>
+  <data name="Search.Replace" xml:space="preserve">
+    <value>Csere</value>
+  </data>
+  <data name="Search.Replaced.one" xml:space="preserve">
+    <value>{0:N0} csere</value>
+  </data>
+  <data name="Search.Replaced.other" xml:space="preserve">
+    <value>{0:N0} csere</value>
+  </data>
+  <data name="Search.Required" xml:space="preserve">
+    <value>Adja meg a keresett szöveget.</value>
+  </data>
+  <data name="Search.Result" xml:space="preserve">
+    <value>Ez a találat megváltozott. Ismételje meg a keresést.</value>
+  </data>
+  <data name="Search.Scope" xml:space="preserve">
+    <value>Keresés helye</value>
+  </data>
+  <data name="Search.Searching" xml:space="preserve">
+    <value>Keresés…</value>
+  </data>
+  <data name="Search.Select" xml:space="preserve">
+    <value>Ehhez a keresési tartományhoz a keresés megnyitása előtt jelöljön ki szöveget.</value>
+  </data>
+  <data name="Search.Selected" xml:space="preserve">
+    <value>A kijelölt szöveg összes előfordulásának keresése</value>
+  </data>
+  <data name="Search.Selection" xml:space="preserve">
+    <value>Kijelölés</value>
+  </data>
+  <data name="Search.Skipped" xml:space="preserve">
+    <value>Kihagyott bejegyzések: {0:N0}</value>
+  </data>
+  <data name="Search.Text" xml:space="preserve">
+    <value>Szöveg keresése</value>
+  </data>
+  <data name="Search.Title" xml:space="preserve">
+    <value>Keresés és csere</value>
+  </data>
+  <data name="Search.With" xml:space="preserve">
+    <value>Csere erre</value>
+  </data>
+  <data name="Search.Word" xml:space="preserve">
+    <value>Teljes szó</value>
+  </data>
+  <data name="Search.Wrapped" xml:space="preserve">
+    <value>Folytatás a másik végéről</value>
+  </data>
+  <data name="Settings.Busy" xml:space="preserve">
+    <value>A beállításfájl foglalt.</value>
+  </data>
+  <data name="Settings.Font" xml:space="preserve">
+    <value>Betűcsalád</value>
+  </data>
+  <data name="Settings.Invalid" xml:space="preserve">
+    <value>Válasszon betűtípust, 6–72 pontos méretet és 1–16 közötti tabulátorszélességet.</value>
+  </data>
+  <data name="Settings.Size" xml:space="preserve">
+    <value>Betűméret (pont)</value>
+  </data>
+  <data name="Settings.Tab" xml:space="preserve">
+    <value>Tabulátorszélesség</value>
+  </data>
+  <data name="Settings.Theme" xml:space="preserve">
+    <value>Téma</value>
+  </data>
+  <data name="Settings.Title" xml:space="preserve">
+    <value>Beállítások</value>
+  </data>
+  <data name="Spell.Available" xml:space="preserve">
+    <value>A helyesírás-ellenőrzés egyszerű szöveghez és Markdownhoz érhető el.</value>
+  </data>
+  <data name="Spell.Install" xml:space="preserve">
+    <value>Telepítse a Windows saját nyelvéhez vagy az amerikai angolhoz tartozó helyesírási szótárát.</value>
+  </data>
+  <data name="Stats.Bytes" xml:space="preserve">
+    <value>Bájtok</value>
+  </data>
+  <data name="Stats.Characters" xml:space="preserve">
+    <value>Karakterek</value>
+  </data>
+  <data name="Stats.Document" xml:space="preserve">
+    <value>Dokumentumstatisztika</value>
+  </data>
+  <data name="Stats.Title" xml:space="preserve">
+    <value>Statisztika</value>
+  </data>
+  <data name="Stats.Words" xml:space="preserve">
+    <value>Szavak</value>
+  </data>
+  <data name="Status.Dirty" xml:space="preserve">
+    <value>{0}, módosítva</value>
+  </data>
+  <data name="Status.Modified" xml:space="preserve">
+    <value>Módosítva</value>
+  </data>
+  <data name="Status.Position" xml:space="preserve">
+    <value>{0}. sor, {1}. oszlop</value>
+  </data>
+  <data name="Status.ReadOnly" xml:space="preserve">
+    <value>Írásvédett</value>
+  </data>
+  <data name="Status.Saved" xml:space="preserve">
+    <value>Mentve</value>
+  </data>
+  <data name="Status.Selected" xml:space="preserve">
+    <value>Kijelölve: {0:N0}</value>
+  </data>
+  <data name="Status.Tail" xml:space="preserve">
+    <value>Fájlvég követése</value>
+  </data>
+  <data name="Tabs.All" xml:space="preserve">
+    <value>Minden megnyitott fájl</value>
+  </data>
+  <data name="Tabs.Close" xml:space="preserve">
+    <value>Lap bezárása</value>
+  </data>
+  <data name="Tabs.CloseAll" xml:space="preserve">
+    <value>Az összes lap bezárása</value>
+  </data>
+  <data name="Tabs.Left" xml:space="preserve">
+    <value>Lapok görgetése balra</value>
+  </data>
+  <data name="Tabs.New" xml:space="preserve">
+    <value>Új fájl</value>
+  </data>
+  <data name="Tabs.Others" xml:space="preserve">
+    <value>Többi lap bezárása</value>
+  </data>
+  <data name="Tabs.Right" xml:space="preserve">
+    <value>Lapok görgetése jobbra</value>
+  </data>
+  <data name="Theme.Air" xml:space="preserve">
+    <value>Levegő</value>
+  </data>
+  <data name="Theme.Autumn" xml:space="preserve">
+    <value>Ősz</value>
+  </data>
+  <data name="Theme.BlackWhite" xml:space="preserve">
+    <value>Fekete-fehér</value>
+  </data>
+  <data name="Theme.Christmas" xml:space="preserve">
+    <value>Karácsony</value>
+  </data>
+  <data name="Theme.City" xml:space="preserve">
+    <value>Város</value>
+  </data>
+  <data name="Theme.Classic" xml:space="preserve">
+    <value>Klasszikus</value>
+  </data>
+  <data name="Theme.Countryside" xml:space="preserve">
+    <value>Vidék</value>
+  </data>
+  <data name="Theme.DOSBlue" xml:space="preserve">
+    <value>DOS-kék</value>
+  </data>
+  <data name="Theme.Dark" xml:space="preserve">
+    <value>Sötét</value>
+  </data>
+  <data name="Theme.Desert" xml:space="preserve">
+    <value>Sivatag</value>
+  </data>
+  <data name="Theme.Earth" xml:space="preserve">
+    <value>Föld</value>
+  </data>
+  <data name="Theme.Easter" xml:space="preserve">
+    <value>Húsvét</value>
+  </data>
+  <data name="Theme.Elements" xml:space="preserve">
+    <value>Elemek</value>
+  </data>
+  <data name="Theme.Fire" xml:space="preserve">
+    <value>Tűz</value>
+  </data>
+  <data name="Theme.Forest" xml:space="preserve">
+    <value>Erdő</value>
+  </data>
+  <data name="Theme.GreenPhosphor" xml:space="preserve">
+    <value>Zöld foszfor</value>
+  </data>
+  <data name="Theme.Halloween" xml:space="preserve">
+    <value>Halloween</value>
+  </data>
+  <data name="Theme.Holidays" xml:space="preserve">
+    <value>Ünnepek</value>
+  </data>
+  <data name="Theme.Light" xml:space="preserve">
+    <value>Világos</value>
+  </data>
+  <data name="Theme.Midnight" xml:space="preserve">
+    <value>Éjfél</value>
+  </data>
+  <data name="Theme.Mountain" xml:space="preserve">
+    <value>Hegy</value>
+  </data>
+  <data name="Theme.NewYear" xml:space="preserve">
+    <value>Újév</value>
+  </data>
+  <data name="Theme.Places" xml:space="preserve">
+    <value>Helyek</value>
+  </data>
+  <data name="Theme.SaintValentine" xml:space="preserve">
+    <value>Valentin-nap</value>
+  </data>
+  <data name="Theme.Sea" xml:space="preserve">
+    <value>Tenger</value>
+  </data>
+  <data name="Theme.Seasons" xml:space="preserve">
+    <value>Évszakok</value>
+  </data>
+  <data name="Theme.Sepia" xml:space="preserve">
+    <value>Szépia</value>
+  </data>
+  <data name="Theme.Spring" xml:space="preserve">
+    <value>Tavasz</value>
+  </data>
+  <data name="Theme.Summer" xml:space="preserve">
+    <value>Nyár</value>
+  </data>
+  <data name="Theme.Title" xml:space="preserve">
+    <value>Színtéma</value>
+  </data>
+  <data name="Theme.Water" xml:space="preserve">
+    <value>Víz</value>
+  </data>
+  <data name="Theme.Winter" xml:space="preserve">
+    <value>Tél</value>
+  </data>
+  <data name="Transform.Addprefix" xml:space="preserve">
+    <value>Előtag hozzáadása</value>
+  </data>
+  <data name="Transform.Addsuffix" xml:space="preserve">
+    <value>Utótag hozzáadása</value>
+  </data>
+  <data name="Transform.Base64decode" xml:space="preserve">
+    <value>Base64-dekódolás</value>
+  </data>
+  <data name="Transform.Base64encode" xml:space="preserve">
+    <value>Base64-kódolás</value>
+  </data>
+  <data name="Transform.Changed" xml:space="preserve">
+    <value>A dokumentum megváltozott. Futtassa újra az átalakítást.</value>
+  </data>
+  <data name="Transform.Depth" xml:space="preserve">
+    <value>A JSON beágyazási mélysége meghaladja az 512 szintet.</value>
+  </data>
+  <data name="Transform.Encode" xml:space="preserve">
+    <value>Kódolás és dekódolás</value>
+  </data>
+  <data name="Transform.Escape" xml:space="preserve">
+    <value>Érvénytelen százalékos kódolás.</value>
+  </data>
+  <data name="Transform.EscapeJSONstring" xml:space="preserve">
+    <value>JSON-karakterlánc speciális karaktereinek kódolása</value>
+  </data>
+  <data name="Transform.FormatJSON" xml:space="preserve">
+    <value>JSON formázása</value>
+  </data>
+  <data name="Transform.FormatXML" xml:space="preserve">
+    <value>XML formázása</value>
+  </data>
+  <data name="Transform.Invalid" xml:space="preserve">
+    <value>Érvénytelen JSON a(z) {0}. karakternél.</value>
+  </data>
+  <data name="Transform.Lines" xml:space="preserve">
+    <value>Sorok</value>
+  </data>
+  <data name="Transform.Lowercase" xml:space="preserve">
+    <value>Kisbetűk</value>
+  </data>
+  <data name="Transform.MinifyJSON" xml:space="preserve">
+    <value>JSON tömörítése</value>
+  </data>
+  <data name="Transform.MinifyXML" xml:space="preserve">
+    <value>XML tömörítése</value>
+  </data>
+  <data name="Transform.Quoted" xml:space="preserve">
+    <value>Jelöljön ki egy idézőjelek közötti JSON-karakterláncot.</value>
+  </data>
+  <data name="Transform.Removeduplicatelines" xml:space="preserve">
+    <value>Ismétlődő sorok eltávolítása</value>
+  </data>
+  <data name="Transform.Removeemptylines" xml:space="preserve">
+    <value>Üres sorok eltávolítása</value>
+  </data>
+  <data name="Transform.Removeprefix" xml:space="preserve">
+    <value>Előtag eltávolítása</value>
+  </data>
+  <data name="Transform.Removesuffix" xml:space="preserve">
+    <value>Utótag eltávolítása</value>
+  </data>
+  <data name="Transform.Sortascending" xml:space="preserve">
+    <value>Növekvő rendezés</value>
+  </data>
+  <data name="Transform.Sortdescending" xml:space="preserve">
+    <value>Csökkenő rendezés</value>
+  </data>
+  <data name="Transform.Spacestotabs" xml:space="preserve">
+    <value>Szóközök tabulátorokká</value>
+  </data>
+  <data name="Transform.Structured" xml:space="preserve">
+    <value>JSON és XML</value>
+  </data>
+  <data name="Transform.Tabstospaces" xml:space="preserve">
+    <value>Tabulátorok szóközökké</value>
+  </data>
+  <data name="Transform.Text" xml:space="preserve">
+    <value>Szöveg és üres karakterek</value>
+  </data>
+  <data name="Transform.Trimtrailingwhitespace" xml:space="preserve">
+    <value>Sorvégi üres karakterek törlése</value>
+  </data>
+  <data name="Transform.URLdecode" xml:space="preserve">
+    <value>URL-dekódolás</value>
+  </data>
+  <data name="Transform.URLencode" xml:space="preserve">
+    <value>URL-kódolás</value>
+  </data>
+  <data name="Transform.UnescapeJSONstring" xml:space="preserve">
+    <value>JSON-karakterlánc speciális karaktereinek visszaállítása</value>
+  </data>
+  <data name="Transform.Uppercase" xml:space="preserve">
+    <value>Nagybetűk</value>
+  </data>
+  <data name="View.Close" xml:space="preserve">
+    <value>Mappa bezárása</value>
+  </data>
+  <data name="View.CloseFolder" xml:space="preserve">
+    <value>Mappaablak bezárása</value>
+  </data>
+  <data name="View.Highlight" xml:space="preserve">
+    <value>Kijelölt szöveg kiemelése</value>
+  </data>
+  <data name="View.Horizontal" xml:space="preserve">
+    <value>Vízszintes</value>
+  </data>
+  <data name="View.Single" xml:space="preserve">
+    <value>Egyetlen ablaktábla</value>
+  </data>
+  <data name="View.Spell" xml:space="preserve">
+    <value>Helyesírás-ellenőrzés</value>
+  </data>
+  <data name="View.Split" xml:space="preserve">
+    <value>Szerkesztő felosztása</value>
+  </data>
+  <data name="View.Vertical" xml:space="preserve">
+    <value>Függőleges</value>
+  </data>
+  <data name="View.White" xml:space="preserve">
+    <value>Üres karakterek megjelenítése</value>
+  </data>
+  <data name="View.Wrap" xml:space="preserve">
+    <value>Automatikus sortörés</value>
+  </data>
+</root>

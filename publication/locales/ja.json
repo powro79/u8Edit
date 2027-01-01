@@ -1,0 +1,45 @@
+{
+  "shortDescription": "文字コードと改行コードを維持して編集。保存できない文字を探し、Markdown を書きながら仕上がりを確認できます。",
+  "description": [
+    "選んだ文字コードですべての文字を保存できますか？ u8Edit は表現できない文字を検出します。レポートで行番号、列番号、コードポイント、Unicode 名（割り当てがある場合）を確認できます。",
+    "本文の横で Markdown や Mermaid 図をプレビュー。ファイルの比較、正規表現によるフォルダー内検索、ログの追尾もできます。",
+    "Windows 11 ではファイルを右クリックして「{explorer}」を選びます。アカウントは不要です。Markdown のプレビューとエクスポートには Microsoft Edge WebView2 Runtime が必要です。"
+  ],
+  "features": {
+    "save": "文字コードと改行コードを保持",
+    "encoding": "保存できない文字に移動",
+    "markdown": "Markdown と Mermaid をプレビューして HTML や PDF に出力",
+    "search": "開いているファイルを正規表現で検索・置換",
+    "views": "ファイルの比較と分割表示",
+    "inspect": "Unicode 文字の詳細表示とログの追尾"
+  },
+  "keywords": [
+    "テキストエディター",
+    "正規表現",
+    "ログビューアー",
+    "ファイル比較",
+    "文字コード",
+    "Markdown",
+    "Unicode"
+  ],
+  "captions": {
+    "markdown": "Markdown とプレビューを並べて表示",
+    "encoding": "文字コードに対応しない文字の一覧",
+    "compare": "追加行と削除行の比較",
+    "regex": "置換前に検索結果を確認",
+    "split": "同じ JSON ファイルの別の箇所を表示",
+    "dark": "ダークモードのプレビュー"
+  },
+  "web": {
+    "slogan": "一文字ずつ、確かめて保存。",
+    "free": "Windows 10・11 で無料",
+    "store": "Microsoft Store から入手",
+    "enlarge": "拡大",
+    "whatsNew": "{version} の新機能",
+    "features": "主な機能",
+    "privacy": "プライバシー",
+    "contact": "お問い合わせ",
+    "source": "ソースコード",
+    "explore": "エディターの紹介"
+  }
+}

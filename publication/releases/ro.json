@@ -1,0 +1,9 @@
+{
+  "1.0.0": "File, vizualizare divizată, expresii regulate și export offline Markdown și Mermaid.",
+  "1.1.0": "Teme pastelate, bară de stare compactă și previzualizare asortată.",
+  "1.2.0": "Fișierele din Explorer sau linia de comandă se deschid în editorul activ.",
+  "1.3.0": "Căutare rapidă, detalii Unicode, compararea filelor, 24 de palete și comandă opțională în Explorer.",
+  "1.4.0": "Selector de foldere Windows, numărul versiunii și setări în profil.",
+  "1.5.0": "Verificarea codificării cu salt la caracter. Corecții pentru detectarea BOM în jurnale și spațiile din XML.",
+  "1.6.0": "Trageți filele pe un singur rând și derulați cu rotița sau săgețile. Indicați un nume în listă pentru a vedea calea. S-a corectat conversia tabulărilor și spațiilor la mijlocul liniei."
+}

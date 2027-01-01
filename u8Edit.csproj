@@ -14,6 +14,17 @@
     <Reference Include="ReachFramework"/><Reference Include="System.Printing"/>
     <Reference Include="lib\*.dll"><Private>false</Private></Reference>
     <Compile Include="src\*.cs"/>
+    <EmbeddedResource Include="docs\help\*.md">
+      <WithCulture>false</WithCulture>
+      <LogicalName>help/%(Filename).md</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="localization\locales.xml">
+      <LogicalName>localization/locales.xml</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="localization\strings\*.resx">
+      <WithCulture>false</WithCulture>
+      <LogicalName>localization/%(Filename).resources</LogicalName>
+    </EmbeddedResource>
     <EmbeddedResource Include="lib\*.dll">
       <LogicalName>managed/%(Filename)%(Extension)</LogicalName>
     </EmbeddedResource>

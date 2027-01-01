@@ -146,11 +146,45 @@ def compare(expected, actual, codes):
     print("Inspect image contents and caption order separately.")
 
 
+def batches(directory, codes):
+    """Check prepared folders offline. Never open paths supplied by the CSV."""
+    expected = listings(directory / "expected.csv", codes)
+    seen = set()
+    for path in sorted(directory.glob("*/listings.csv")):
+        folder = path.parent
+        with path.open(encoding="utf-8-sig", newline="") as stream:
+            tags = {s.lower() for s in next(csv.reader(stream))[4:]}
+        require(tags and tags <= codes and not tags & seen, f"Unexpected or repeated markets in {folder.name}")
+        seen.update(tags)
+        assets = set()
+        for tag, fields in listings(path, tags).items():
+            require(fields.keys() == expected[tag].keys(), f"Missing or extra fields in {tag}")
+            for field, value in fields.items():
+                source = expected[tag][field]
+                if re.fullmatch(r"DesktopScreenshot\d+|StoreLogo\d+x\d+", field) and not source.startswith("https://"):
+                    parts = value.replace("\\", "/").split("/")
+                    require(len(parts) == 2 and parts[0] == folder.name and
+                            parts[1].lower().endswith(".png"), f"Invalid local media in {tag}/{field}")
+                    assets.add(parts[1])
+                else:
+                    require(value == source, f"Changed {tag}/{field} in {folder.name}")
+        files = list(folder.iterdir())
+        require(all(p.is_file() and not p.is_symlink() for p in files) and
+                {p.name for p in files} == assets | {"listings.csv"}, f"Check files in {folder.name}")
+        for image in files:
+            if image.name in assets:
+                with image.open("rb") as stream:
+                    require(stream.read(8) == b"\x89PNG\r\n\x1a\n", f"Not a PNG: {image.name}")
+    require(seen == codes, "Missing Store batches")
+    print(f"Checked import folders for {len(seen)} markets")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--suite", type=Path, help="directory with the three sibling repositories")
     parser.add_argument("--msix", type=Path)
     parser.add_argument("--portable", type=Path)
+    parser.add_argument("--batches", type=Path, help="directory with expected.csv and CSV/PNG subfolders")
     parser.add_argument("--store", nargs=2, type=Path, metavar=("EXPECTED", "EXPORTED"))
     args = parser.parse_args()
     codes, _ = registry(ROOT)
@@ -160,6 +194,8 @@ def main():
         parser.error("--portable requires --msix")
     if args.msix:
         package(args.msix, codes, args.portable)
+    if args.batches:
+        batches(args.batches, codes)
     if args.store:
         compare(*args.store, codes)
     print("OK: 53 locales, 52 Store languages")

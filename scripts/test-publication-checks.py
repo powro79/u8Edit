@@ -44,6 +44,15 @@ class ListingTests(unittest.TestCase):
                 self.write(self.csv, [row])
                 self.compare()
 
+    def test_batch_coverage_and_extra_files(self):
+        folder = self.expected.parent / "part1"
+        folder.mkdir()
+        self.write(folder / "listings.csv")
+        check["batches"](self.expected.parent, self.codes)
+        (folder / "unrelated.txt").write_text("extra", encoding="utf-8")
+        with self.assertRaises(ValueError):
+            check["batches"](self.expected.parent, self.codes)
+
     def test_missing_market(self):
         self.header[-1] = "EN-US"
         self.write(self.csv)

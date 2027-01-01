@@ -99,6 +99,9 @@ def listings(path, codes):
     tags = [s.lower() for s in header[4:]]
     require(header[0] == "Field" and len(tags) == len(codes) and set(tags) == codes,
             "Unexpected or duplicate Store columns")
+    # Partner Center inserts unnamed separator rows between groups of fields.
+    require(all(r[0] or not any(r[4:]) for r in rows), "Unnamed field with localized values")
+    rows = [r for r in rows if r[0]]
     require(len({r[0] for r in rows}) == len(rows) and all(len(r) == len(header) for r in rows),
             "Repeated field or ragged CSV")
     return {tag: {r[0]: " ".join(r[i].split()) for r in rows if r[i].strip()}

@@ -1,6 +1,6 @@
 # u8Edit publication sources
 
-**[u8Edit 1.7.0](https://github.com/powro79/u8Edit/releases/tag/v1.7.0) · 1 January 2027.** The portable and Store editions include the editor and offline guide in 53 locales. The [website](https://powro79.github.io/u8Edit/) and [privacy policy](https://powro79.github.io/privacy-policies/u8edit/) use the same language registry. The [phase 10 report](../docs/phase-10-publication.md) describes the candidate before publication.
+**[u8Edit 1.7.0](https://github.com/powro79/u8Edit/releases/tag/v1.7.0) · 1 January 2027.** The portable and Store editions include the editor and offline guide in 53 locales. The [privacy policy](https://powro79.github.io/privacy-policies/u8edit/) uses the same language registry. The [phase 10 report](../docs/phase-10-publication.md) describes the candidate before publication.
 
 ## Preview offline
 
@@ -66,7 +66,7 @@ Omit `-Language` for all 53. Use `-Resume` only during an interrupted run of the
 | --- | --- |
 | [GitHub](https://github.com/powro79/u8Edit/releases/tag/v1.7.0) | Tag `v1.7.0` points to [21423f9](https://github.com/powro79/u8Edit/commit/21423f98b8ce9faaab746851dbb084169c26a925). The [archived release](history/github/v1.7.0.md) contains the download instructions and all 53 summaries. The published `u8Edit.exe` has SHA-256 `dbead8647a73af04cf58997f44225f87a664e32c9fa8825e436f5b3dde0e536d`. |
 | [Microsoft Store](https://apps.microsoft.com/detail/9NLVNH1NRFT0) | Submission 5 included 50 listings and 300 desktop screenshots. The final Partner Center export matched 1,150 text fields. The public catalog returned the x64 package `1.7.0.0` in France, Belgium, the United States and Japan. Some web listings still showed earlier notes at the time of the check. |
-| [Website](https://powro79.github.io/u8Edit/) | The `gh-pages` branch serves 53 localized pages and 318 screenshots. GitHub Pages is the published URL. No custom domain is required. |
+| Website | The GitHub Pages site has been removed. The 53 pages and 318 screenshots remain available for offline preview. The existing domain redirects to the project repository. |
 | [Privacy](https://powro79.github.io/privacy-policies/u8edit/) | All 53 notices take effect on 1 January 2027. They cover both Windows editions, including the saved language, local settings, recent files, printing, clipboard and Markdown preview. |
 
 The [language table](platforms.md) explains why `my`, `pa-Guru` and `tl` have no separate Store listing. Check a fresh Partner Center export before any future import. A text comparison cannot verify image contents, Store certification or which listing a visitor sees.

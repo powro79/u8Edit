@@ -40,7 +40,7 @@ For 1.7.0, the listings were imported in small batches. Keep features and search
 ## Other channels
 
 - [GitHub Releases](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository) has a title and Markdown body per release. It has no separate Store-style language fields. Keep one original per tag and link to localized summaries by version. The local output never overwrites a GitHub release or executable.
-- The [project website](https://powro79.github.io/u8Edit/) is served from `gh-pages`. Full identifiers, native names, document direction and named scenes work offline. The [public privacy page](https://powro79.github.io/privacy-policies/u8edit/) is served from its own repository.
+- The project website is available for offline preview only. Full identifiers, native names, document direction and named scenes work offline. The [public privacy page](https://powro79.github.io/privacy-policies/u8edit/) is served from its own repository.
 - No Google Play, Apple App Store, Xbox or mobile distribution target exists in this project. Those platforms are inapplicable to all rows.
 
 ## Source index

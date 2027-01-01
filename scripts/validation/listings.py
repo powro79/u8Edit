@@ -19,7 +19,7 @@ POLICY_TERMS = {"processing": ("u8Edit", "Windows"), "preview": ("WebView2",),
 TOKENS = {"description.3": "{explorer}", "web.whatsNew": "{version}", "files": "{explorer}",
           "control": "{recent} {clear}", "services": "{contact} {about}"}
 # Pin the approved destinations. A syntactically valid URL may point to a different application.
-ENDPOINTS = {"support": "info@u8edit.com", "site": "https://powro79.github.io/u8Edit/",
+ENDPOINTS = {"support": "info@u8edit.com", "site": "https://www.u8edit.com",
              "repository": "https://github.com/powro79/u8Edit",
              "privacy": "https://powro79.github.io/privacy-policies/u8edit/"}
 MICROSOFT = "https://privacy.microsoft.com/privacystatement"

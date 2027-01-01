@@ -2,7 +2,7 @@
 
 u8Edit is a text editor for Windows. Edit files in their original encoding, search across documents, and preview Markdown as you write. Version 1.7.0 includes the interface and offline guide in 53 locales across 47 languages.
 
-[Download u8Edit 1.7.0](https://github.com/powro79/u8Edit/releases/tag/v1.7.0) · [Microsoft Store](https://apps.microsoft.com/detail/9NLVNH1NRFT0) · [Website](https://powro79.github.io/u8Edit/) · [Privacy policy](https://powro79.github.io/privacy-policies/u8edit/)
+[Download u8Edit 1.7.0](https://github.com/powro79/u8Edit/releases/tag/v1.7.0) · [Microsoft Store](https://apps.microsoft.com/detail/9NLVNH1NRFT0) · [Privacy policy](https://powro79.github.io/privacy-policies/u8edit/)
 
 ![u8Edit showing Markdown field notes alongside their live preview](docs/editor.png)
 
@@ -119,13 +119,12 @@ Choose **View → Language** to switch languages while editing. Select **Use Win
 
 See the [localization guide](docs/localization.md) for the registry, resource format, terminology and tests. The test profiles require Python 3.10 or later for [offline validation (French)](docs/validation.md). Run `.\scripts\validate.ps1` to check translations and publication sources without building the editor.
 
-The [publication guide](publication/README.md) records the release, the 50 localized Store listings, and the 53 sets of website pages, screenshots and privacy notices.
+The [publication guide](publication/README.md) records the release, the 50 localized Store listings, and the screenshots and privacy notices for all 53 locales.
 
 The [maintenance guide](docs/maintenance-localisation.md) explains how to compare translations with a reviewed local Git commit and record a second review of changed wording. The [coverage report](docs/phase-9-bilan.md) lists the checks and outstanding decisions at the end of phase 9. Both documents are in French.
 
 ## Contact
 
-- Website — [u8Edit on GitHub Pages](https://powro79.github.io/u8Edit/)
 - Email — [info@u8edit.com](mailto:info@u8edit.com)
 
 ## License

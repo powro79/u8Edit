@@ -641,7 +641,7 @@
     <value>Pesquisa retomada na outra extremidade</value>
   </data>
   <data name="Settings.Busy" xml:space="preserve">
-    <value>O ficheiro de definições está em uso.</value>
+    <value>O ficheiro de definições está a ser utilizado.</value>
   </data>
   <data name="Settings.Font" xml:space="preserve">
     <value>Tipo de letra</value>

@@ -578,13 +578,13 @@
     <value>{0:N0} zadetka</value>
   </data>
   <data name="Search.Next" xml:space="preserve">
-    <value>Najdi naslednje</value>
+    <value>Najdi naslednji zadetek</value>
   </data>
   <data name="Search.Open" xml:space="preserve">
     <value>Vsi odprti dokumenti</value>
   </data>
   <data name="Search.Previous" xml:space="preserve">
-    <value>Najdi prejšnje</value>
+    <value>Najdi prejšnji zadetek</value>
   </data>
   <data name="Search.ReadOnly" xml:space="preserve">
     <value>Iskanje po mapah je samo za branje. Če želite zamenjati zadetke, odprite datoteko.</value>

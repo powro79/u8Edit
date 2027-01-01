@@ -6,5 +6,6 @@
   "1.4.0": "De Windows-mapkiezer, versienummer in het informatievenster en instellingen in je Windows-profiel.",
   "1.5.0": "Versie 1.5.0 voegt ‘Check save encoding’ toe aan het menu Tools. Het rapport telt alle tekens die niet in de codering passen en toont de eerste 2.000 gevallen. Dubbelklik om naar een teken te gaan. Het rapport verschijnt ook als de codering het opslaan verhindert.",
   "1.6.0": "In versie 1.6.0 staan de tabbladen op één rij. Sleep ze om ze te verplaatsen. Scrol met het muiswiel of de pijlen. Klik op de pijl omlaag voor alle open bestanden. Wijs een naam aan om het pad te zien. Tabs en spaties worden ook midden in een regel juist omgezet.",
-  "1.7.0": "Wissel tijdens het bewerken van taal. Voor de interface en de offline handleiding heb je de keuze uit 53 taal- en regiovarianten."
+  "1.7.0": "Wissel tijdens het bewerken van taal. Voor de interface en de offline handleiding heb je de keuze uit 53 taal- en regiovarianten.",
+  "1.7.1": "De taalkeuze is verbeterd en de namen van menuopties zijn op elkaar afgestemd."
 }

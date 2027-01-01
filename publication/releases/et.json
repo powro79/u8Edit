@@ -6,5 +6,6 @@
   "1.4.0": "Windowsi kaustavalik, versiooniteave ja sätted kasutajaprofiilis.",
   "1.5.0": "Kontrolli kodeeringut ja liigu märgini. Parandatud logide BOM-i tuvastus ja XML-i tühikud.",
   "1.6.0": "Lohista vahekaarte ühel real ja keri hiireratta või nooltega. Failitee nägemiseks osuta loendis nimele. Parandatud tabeldusmärkide ja tühikute teisendamine rea keskel.",
-  "1.7.0": "Muuda kasutajaliidese keelt töö käigus. Liidesel ja võrguühenduseta juhendil on 53 keelevarianti."
+  "1.7.0": "Muuda kasutajaliidese keelt töö käigus. Liidesel ja võrguühenduseta juhendil on 53 keelevarianti.",
+  "1.7.1": "Täiustasime keelevalikut ja ühtlustasime menüükäskude nimetusi."
 }

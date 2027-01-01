@@ -413,7 +413,7 @@
     <value>అనుసరణ మోడ్ ఆన్ చేసే ముందు ఫైల్ సేవ్ చేయండి లేదా తెరవండి.</value>
   </data>
   <data name="File.SaveChanges" xml:space="preserve">
-    <value>{0}లో చేసిన మార్పులను సేవ్ చేయాలా?</value>
+    <value>{0} ఫైల్‌లో చేసిన మార్పులను సేవ్ చేయాలా?</value>
   </data>
   <data name="File.SaveFirst" xml:space="preserve">
     <value>ముందు పత్రం సేవ్ చేయండి.</value>

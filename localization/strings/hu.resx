@@ -53,7 +53,7 @@
     <value>Ugrás</value>
   </data>
   <data name="Common.License" xml:space="preserve">
-    <value>Az MIT-licenc feltételei szerint terjeszthető.</value>
+    <value>Kiadva az MIT-licenc feltételei szerint.</value>
   </data>
   <data name="Common.Next" xml:space="preserve">
     <value>Következő</value>
@@ -413,7 +413,7 @@
     <value>A fájlvég követése előtt mentsen vagy nyisson meg egy fájlt.</value>
   </data>
   <data name="File.SaveChanges" xml:space="preserve">
-    <value>Menti a következő dokumentum módosításait: {0}?</value>
+    <value>Menti a következő fájl módosításait: {0}?</value>
   </data>
   <data name="File.SaveFirst" xml:space="preserve">
     <value>Előbb mentse ezt a dokumentumot.</value>

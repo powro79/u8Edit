@@ -626,7 +626,7 @@
     <value>Etsi ja korvaa</value>
   </data>
   <data name="Search.With" xml:space="preserve">
-    <value>Korvaava teksti</value>
+    <value>Korvaa tällä</value>
   </data>
   <data name="Search.Word" xml:space="preserve">
     <value>Koko sana</value>
@@ -755,7 +755,7 @@
     <value>Pääsiäinen</value>
   </data>
   <data name="Theme.Elements" xml:space="preserve">
-    <value>Alkuaineet</value>
+    <value>Elementit</value>
   </data>
   <data name="Theme.Fire" xml:space="preserve">
     <value>Tuli</value>

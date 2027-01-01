@@ -6,5 +6,6 @@
   "1.4.0": "Windows-mappaválasztó, verziószám és profilban tárolt beállítások.",
   "1.5.0": "Kódolásellenőrzés ugrással a karakterre. Javult a BOM felismerése naplókban és a szóközkezelés XML-ben.",
   "1.6.0": "A lapok egy sorban húzhatók és görgővel vagy nyilakkal görgethetők. A listában a névre mutatva látható az útvonal. Javult a tabulátorok és szóközök átalakítása sor közben.",
-  "1.7.0": "Szerkesztés közben is válthat nyelvet. A felület és az offline útmutató 53 nyelvi változatban érhető el."
+  "1.7.0": "Szerkesztés közben is válthat nyelvet. A felület és az offline útmutató 53 nyelvi változatban érhető el.",
+  "1.7.1": "Javítottunk a nyelvválasztáson, és egységesítettük a menüpontok elnevezését."
 }

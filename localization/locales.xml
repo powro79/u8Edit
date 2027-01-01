@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Application languages and integer plural rules. Space-separated aliases
-     describe Windows language preferences. Store exceptions are for editorial review only. -->
+     describe Windows language preferences. Store codes map regional variants to their application catalogs. -->
 <locales reference="en-US" cldr="49">
   <locale tag="ar" plural="arabic" script="Arab" dir="rtl" name="العربية" />
   <locale tag="bg" plural="one" script="Cyrl" name="Български" />
@@ -9,7 +9,7 @@
   <locale tag="da" plural="one" script="Latn" name="Dansk" />
   <locale tag="de" plural="one" listing="de-DE" script="Latn" name="Deutsch" />
   <locale tag="el" plural="one" script="Grek" name="Ελληνικά" />
-  <locale tag="en-GB" plural="one" script="Latn" name="English (United Kingdom)" aliases="en-IE en-AU en-NZ en-ZA" />
+  <locale tag="en-GB" plural="one" script="Latn" name="English (United Kingdom)" aliases="en-IE en-AU en-NZ en-ZA en-IN" />
   <locale tag="en-US" plural="one" script="Latn" name="English (United States)" aliases="en" />
   <locale tag="es-419" plural="oneMillion" script="Latn" name="Español (Latinoamérica)"
           aliases="es-AR es-BO es-BR es-BZ es-CL es-CO es-CR es-CU es-DO es-EC es-GT es-HN es-MX es-NI es-PA es-PE es-PR es-PY es-SV es-US es-UY es-VE" />
@@ -34,7 +34,7 @@
   <locale tag="my" plural="other" script="Mymr" name="မြန်မာဘာသာ" store="unlisted" />
   <locale tag="nl" plural="one" listing="nl-NL" script="Latn" name="Nederlands" />
   <locale tag="pa-Arab" plural="zeroOne" script="Arab" dir="rtl" name="پنجابی (شاہ مکھی)" aliases="pa-PK" />
-  <locale tag="pa-Guru" plural="zeroOne" script="Guru" name="ਪੰਜਾਬੀ (ਗੁਰਮੁਖੀ)" aliases="pa pa-IN" store="review" candidate="pa-IN" />
+  <locale tag="pa-Guru" plural="zeroOne" script="Guru" name="ਪੰਜਾਬੀ (ਗੁਰਮੁਖੀ)" aliases="pa pa-IN" listing="pa-IN" />
   <locale tag="pl" plural="polish" script="Latn" name="Polski" />
   <locale tag="pt-BR" plural="zeroOneMillion" script="Latn" name="Português (Brasil)" />
   <locale tag="pt-PT" plural="oneMillion" script="Latn" name="Português (Portugal)" aliases="pt" />
@@ -47,7 +47,7 @@
   <locale tag="ta" plural="one" script="Taml" name="தமிழ்" />
   <locale tag="te" plural="one" script="Telu" name="తెలుగు" />
   <locale tag="th" plural="other" script="Thai" name="ไทย" />
-  <locale tag="tl" plural="tagalog" script="Latn" name="Tagalog" store="review" candidate="fil-PH" />
+  <locale tag="tl" plural="tagalog" script="Latn" name="Tagalog" aliases="fil" listing="fil-PH" />
   <locale tag="tr" plural="one" script="Latn" name="Türkçe" />
   <locale tag="uk" plural="eastSlavic" script="Cyrl" name="Українська" />
   <locale tag="ur" plural="one" script="Arab" dir="rtl" name="اردو" />

@@ -35,13 +35,13 @@ SCRIPTS = {
     "Hans": {"zh-Hans"}, "Hant": {"zh-Hant"},
 }
 ALIASES = {
-    "en-GB": "en-IE en-AU en-NZ en-ZA", "en-US": "en",
+    "en-GB": "en-IE en-AU en-NZ en-ZA en-IN", "tl": "fil", "en-US": "en",
     "es-419": "es-AR es-BO es-BR es-BZ es-CL es-CO es-CR es-CU es-DO es-EC es-GT es-HN es-MX es-NI es-PA es-PE es-PR es-PY es-SV es-US es-UY es-VE",
     "es-ES": "es", "pa-Arab": "pa-PK", "pa-Guru": "pa pa-IN", "pt-PT": "pt", "uz-Latn": "uz uz-UZ",
     "zh-Hans": "zh zh-CN zh-SG zh-MY zh-CHS", "zh-Hant": "zh-TW zh-HK zh-MO zh-CHT",
 }
-LISTINGS = {"fr": "fr-FR", "de": "de-DE", "nl": "nl-NL"}
-PENDING = {"my": ("unlisted", None), "tl": ("review", "fil-PH"), "pa-Guru": ("review", "pa-IN")}
+LISTINGS = {"tl": "fil-PH", "pa-Guru": "pa-IN", "fr": "fr-FR", "de": "de-DE", "nl": "nl-NL"}
+PENDING = {"my": ("unlisted", None)}
 TECH = re.compile(r"Windows|MIT|CBC|IV|GCM|PBKDF2|3DES|WebView2|Markdown|Mermaid|PDF|DOS|Base64|JSON|XML|URL")
 SHORTCUTS = re.compile(r"Ctrl\+(?:Shift\+)?[A-Z]|(?:Shift\+)?F3|Microsoft Edge WebView2 Runtime|"
                        r"Microsoft Store|Markdown|Mermaid|HTML|PDF|GCM|Windows")
@@ -86,7 +86,7 @@ def registry(report):
                 require(code.lower() not in codes, f"duplicate Store column {code}")
                 codes.add(code.lower())
             report.rows[tag]["store"] = code or entry["store"]
-    require(len(codes) == 50, "expected 50 documented Store columns")
+    require(len(codes) == 52, "expected 52 documented Store columns")
     return locales
 
 

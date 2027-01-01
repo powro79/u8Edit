@@ -338,7 +338,7 @@
     <value>Hujjat oʻzgardi. Kuzatish rejimini qayta yoqing.</value>
   </data>
   <data name="File.ClearHistory" xml:space="preserve">
-    <value>Tarixni tozalash</value>
+    <value>Oxirgi fayllar roʻyxatini tozalash</value>
   </data>
   <data name="File.Destination" xml:space="preserve">
     <value>Maqsadli fayl oʻzgardi. Boshqa manzil tanlang yoki faylni qayta yuklang.</value>
@@ -707,7 +707,7 @@
     <value>Barcha varaqlarni yopish</value>
   </data>
   <data name="Tabs.Left" xml:space="preserve">
-    <value>Varaqlarni chapga surish</value>
+    <value>Varaqlar qatorini chapga surish</value>
   </data>
   <data name="Tabs.New" xml:space="preserve">
     <value>Yangi fayl</value>
@@ -716,7 +716,7 @@
     <value>Boshqa varaqlarni yopish</value>
   </data>
   <data name="Tabs.Right" xml:space="preserve">
-    <value>Varaqlarni oʻngga surish</value>
+    <value>Varaqlar qatorini oʻngga surish</value>
   </data>
   <data name="Theme.Air" xml:space="preserve">
     <value>Havo</value>

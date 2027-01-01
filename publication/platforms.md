@@ -1,6 +1,6 @@
 # Publication channels and requirements
 
-The [1.7.0 release record](README.md#release-record-for-170) covers the editor, guides, website and privacy policy in 53 locales. Partner Center submission 5 used 50 listing codes and six screenshots per listing. The three exceptions below apply only to Store listings.
+Version 1.7.1 has 53 app locales, 52 Store listings and six screenshots per listing. See the [release checks](../docs/release-checks.md).
 
 ## Microsoft Store · MSIX
 
@@ -25,8 +25,8 @@ Sources include [listing fields](https://learn.microsoft.com/en-us/windows/apps/
 Use the [supported code table](https://learn.microsoft.com/en-us/windows/apps/publish/publish-your-app/msix/app-package-requirements#supported-languages) case-insensitively and preserve full BCP 47 tags internally. Retain the current regional columns for French, German and Dutch. The package can use the supported neutral tags for those languages. For actual submission packages, the builder excludes languages flagged in the registry from Windows resource qualifiers. The native Explorer labels, editor catalogs and guides stay available. Local MSIX tests retain every qualifier.
 
 - **Burmese** has no confirmed Store entry. Keep `my` in the application, website, guides, notes and editorial review.
-- **Punjabi** in Shahmukhi has `pa-Arab`. Verify Gurmukhi and market coverage separately before considering `pa-IN`. Never reuse the Shahmukhi listing as Gurmukhi.
-- **Tagalog** stays `tl`. Review the Filipino market and terminology before considering `fil-PH`. A Windows alias is not permission to change the listing language.
+- **Punjabi** uses separate Shahmukhi (pa-Arab) and Gurmukhi (pa-IN) listings.
+- **Tagalog** keeps its application tag tl. The fil-PH listing uses [Filipino wording](platforms/fil-PH.json).
 - Omit unresolved columns. The site links to the English Store page in those three cases. Store presentation depends on Microsoft's own matching. The app follows its saved preference or Windows, then uses US English when necessary.
 
 ### Safe offline review
@@ -80,7 +80,7 @@ Each row has a listing, eight release summaries, six desktop screenshots, a guid
 | [my](locales/my.json) | မြန်မာဘာသာ | — | No listed code | [Notes](releases/my.json) · [Guide](../docs/help/my.md) · [Privacy](privacy/my.json) · [Images](media/desktop/my/) |
 | [nl](locales/nl.json) | Nederlands | `nl-NL` | Existing listing | [Notes](releases/nl.json) · [Guide](../docs/help/nl.md) · [Privacy](privacy/nl.json) · [Images](media/desktop/nl/) |
 | [pa-Arab](locales/pa-Arab.json) | پنجابی (شاہ مکھی) | `pa-Arab` | Listed | [Notes](releases/pa-Arab.json) · [Guide](../docs/help/pa-Arab.md) · [Privacy](privacy/pa-Arab.json) · [Images](media/desktop/pa-Arab/) |
-| [pa-Guru](locales/pa-Guru.json) | ਪੰਜਾਬੀ (ਗੁਰਮੁਖੀ) | — | Hold for review · `pa-IN` | [Notes](releases/pa-Guru.json) · [Guide](../docs/help/pa-Guru.md) · [Privacy](privacy/pa-Guru.json) · [Images](media/desktop/pa-Guru/) |
+| [pa-Guru](locales/pa-Guru.json) | ਪੰਜਾਬੀ (ਗੁਰਮੁਖੀ) | pa-IN | Mapped | [Notes](releases/pa-Guru.json) · [Guide](../docs/help/pa-Guru.md) · [Privacy](privacy/pa-Guru.json) · [Images](media/desktop/pa-Guru/) |
 | [pl](locales/pl.json) | Polski | `pl` | Listed | [Notes](releases/pl.json) · [Guide](../docs/help/pl.md) · [Privacy](privacy/pl.json) · [Images](media/desktop/pl/) |
 | [pt-BR](locales/pt-BR.json) | Português (Brasil) | `pt-BR` | Listed | [Notes](releases/pt-BR.json) · [Guide](../docs/help/pt-BR.md) · [Privacy](privacy/pt-BR.json) · [Images](media/desktop/pt-BR/) |
 | [pt-PT](locales/pt-PT.json) | Português (Portugal) | `pt-PT` | Listed | [Notes](releases/pt-PT.json) · [Guide](../docs/help/pt-PT.md) · [Privacy](privacy/pt-PT.json) · [Images](media/desktop/pt-PT/) |
@@ -93,7 +93,7 @@ Each row has a listing, eight release summaries, six desktop screenshots, a guid
 | [ta](locales/ta.json) | தமிழ் | `ta` | Listed | [Notes](releases/ta.json) · [Guide](../docs/help/ta.md) · [Privacy](privacy/ta.json) · [Images](media/desktop/ta/) |
 | [te](locales/te.json) | తెలుగు | `te` | Listed | [Notes](releases/te.json) · [Guide](../docs/help/te.md) · [Privacy](privacy/te.json) · [Images](media/desktop/te/) |
 | [th](locales/th.json) | ไทย | `th` | Listed | [Notes](releases/th.json) · [Guide](../docs/help/th.md) · [Privacy](privacy/th.json) · [Images](media/desktop/th/) |
-| [tl](locales/tl.json) | Tagalog | — | Hold for review · `fil-PH` | [Notes](releases/tl.json) · [Guide](../docs/help/tl.md) · [Privacy](privacy/tl.json) · [Images](media/desktop/tl/) |
+| [tl](locales/tl.json) | Tagalog | fil-PH | Mapped | [Notes](releases/tl.json) · [Guide](../docs/help/tl.md) · [Privacy](privacy/tl.json) · [Images](media/desktop/tl/) |
 | [tr](locales/tr.json) | Türkçe | `tr` | Listed | [Notes](releases/tr.json) · [Guide](../docs/help/tr.md) · [Privacy](privacy/tr.json) · [Images](media/desktop/tr/) |
 | [uk](locales/uk.json) | Українська | `uk` | Listed | [Notes](releases/uk.json) · [Guide](../docs/help/uk.md) · [Privacy](privacy/uk.json) · [Images](media/desktop/uk/) |
 | [ur](locales/ur.json) | اردو | `ur` | Listed | [Notes](releases/ur.json) · [Guide](../docs/help/ur.md) · [Privacy](privacy/ur.json) · [Images](media/desktop/ur/) |

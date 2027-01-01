@@ -6,5 +6,6 @@
   "1.4.0": "Výběr složky ve Windows, číslo verze a nastavení v profilu.",
   "1.5.0": "Kontrola kódování s přechodem na znak. Opravy rozpoznání BOM v protokolech a mezer v XML.",
   "1.6.0": "Karty v jednom řádku přetahujte a posouvejte kolečkem nebo šipkami. Ukázáním na název v seznamu zobrazíte cestu. Opraven převod tabulátorů a mezer uprostřed řádku.",
-  "1.7.0": "Jazyk rozhraní můžete změnit za chodu. Rozhraní i příručka bez připojení mají 53 jazykových variant."
+  "1.7.0": "Jazyk rozhraní můžete změnit za chodu. Rozhraní i příručka bez připojení mají 53 jazykových variant.",
+  "1.7.1": "Vylepšili jsme výběr jazyka a sjednotili názvy příkazů v nabídkách."
 }

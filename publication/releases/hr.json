@@ -6,5 +6,6 @@
   "1.4.0": "Odabir mape u sustavu Windows, broj inačice i postavke u profilu.",
   "1.5.0": "Provjera kodiranja sa skokom na znak. Ispravci za BOM u dnevnicima i razmake u XML-u.",
   "1.6.0": "Povucite kartice u jednom retku i pomičite ih kotačićem ili strelicama. Zadržite pokazivač na nazivu na popisu za prikaz putanje. Ispravljena je pretvorba tabulatora i razmaka usred retka.",
-  "1.7.0": "Promijenite jezik sučelja i čitajte vodič izvan mreže. Dostupne su 53 jezične inačice."
+  "1.7.0": "Promijenite jezik sučelja i čitajte vodič izvan mreže. Dostupne su 53 jezične inačice.",
+  "1.7.1": "Poboljšali smo odabir jezika i ujednačili nazive naredbi u izbornicima."
 }

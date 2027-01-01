@@ -620,7 +620,7 @@
     <value>検索と置換</value>
   </data>
   <data name="Search.With" xml:space="preserve">
-    <value>置換後の文字列</value>
+    <value>置換後</value>
   </data>
   <data name="Search.Word" xml:space="preserve">
     <value>単語単位</value>

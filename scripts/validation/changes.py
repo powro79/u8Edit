@@ -16,6 +16,7 @@ from checks import ROOT, REFERENCE, read_json, require, unique
 OUTPUT = ROOT / "bin/Validation"
 SOURCES = ("localization/locales.xml", "localization/strings", "docs/help", "PRIVACY.md",
            "publication/locales", "publication/privacy", "publication/releases",
+           "publication/policy-text.json", "publication/platforms",
            "publication/product.json", "publication/history/github", "publication/store-fields.csv")
 POLICY = {"processing": (0, 1, 2, 3), "files": (2, 3, 4), "preview": (2, 5),
           "preferences": (6, 7, 8), "control": (6, 8, 9), "services": (10, 11, 12)}
@@ -126,7 +127,12 @@ def inventory(files):
                                                enumerate(raw.rstrip("\n").split("\n\n"))})
         elif path.endswith(".json"):
             data = json.loads(raw, object_pairs_hook=unique)
-            if path == "publication/product.json":
+            if path == "publication/policy-text.json":
+                for locale, headings in data.items():
+                    result.setdefault(locale, {}).update(unique(flatten("privacy.web", headings)))
+            elif path.startswith("publication/platforms/"):
+                shared.update(dict(flatten("store." + tag, data)))
+            elif path == "publication/product.json":
                 shared.update(dict(flatten("product", data)))
             elif path == "publication/releases/unreleased.json":
                 for locale, draft in data.items():
@@ -267,7 +273,7 @@ def main():
     args = parser.parse_args()
     commit = revision(args.base)
     rows = changes(inventory(archived(commit)), inventory(working()))
-    review(rows, OUTPUT / "reviews" / (commit + ".json"), args.review, args.note)
+    review(rows, ROOT / "localization/reviews" / (commit + ".json"), args.review, args.note)
     remaining = report(commit, rows, OUTPUT)
     if args.check:
         import validate

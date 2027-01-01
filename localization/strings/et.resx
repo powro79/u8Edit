@@ -626,7 +626,7 @@
     <value>Otsi ja asenda</value>
   </data>
   <data name="Search.With" xml:space="preserve">
-    <value>Asendustekst</value>
+    <value>Asenda järgmisega</value>
   </data>
   <data name="Search.Word" xml:space="preserve">
     <value>Terve sõna</value>

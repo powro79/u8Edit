@@ -1,4 +1,5 @@
 # u8Edit privacy policy
+[Published privacy policy in 53 locales](https://powro79.github.io/privacy-policies/u8edit/) · Effective 2027-01-01.
 
 This policy covers the Microsoft Store and portable Windows editions of u8Edit. You can use the editor without an account. u8Edit has no advertising or built-in analytics and does not send your documents, recent files or preferences to the publisher.
 

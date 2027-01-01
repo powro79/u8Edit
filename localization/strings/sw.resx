@@ -338,7 +338,7 @@
     <value>Hati imebadilika. Washa tena hali ya ufuatiliaji.</value>
   </data>
   <data name="File.ClearHistory" xml:space="preserve">
-    <value>Futa historia</value>
+    <value>Futa orodha ya faili za hivi karibuni</value>
   </data>
   <data name="File.Destination" xml:space="preserve">
     <value>Lengwa limebadilika. Chagua lingine au pakia faili upya.</value>
@@ -413,7 +413,7 @@
     <value>Hifadhi au fungua faili kabla ya kuwasha ufuatiliaji.</value>
   </data>
   <data name="File.SaveChanges" xml:space="preserve">
-    <value>Uhifadhi mabadiliko ya {0}?</value>
+    <value>Ungependa kuhifadhi mabadiliko ya {0}?</value>
   </data>
   <data name="File.SaveFirst" xml:space="preserve">
     <value>Hifadhi hati hii kwanza.</value>

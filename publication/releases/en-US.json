@@ -6,5 +6,6 @@
   "1.4.0": "A native folder picker, the version in About and settings in your Windows profile.",
   "1.5.0": "Version 1.5.0 adds “Check save encoding” to the Tools menu. The report counts incompatible characters and lists the first 2,000 occurrences. Double-click a result to jump to the character. The same report helps when a save fails because of the encoding.",
   "1.6.0": "Version 1.6.0 keeps tabs on one row. Drag to reorder or scroll with the wheel or arrows. Click the down arrow for all open files. Hover over a name to see its full path. Converting tabs and spaces now respects tab stops when a selection starts partway through a line.",
-  "1.7.0": "Change the interface language while you edit. The editor and offline guide now offer 53 language and regional options."
+  "1.7.0": "Change the interface language while you edit. The editor and offline guide now offer 53 language and regional options.",
+  "1.7.1": "Improved language selection and made menu labels more consistent."
 }

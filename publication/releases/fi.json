@@ -6,5 +6,6 @@
   "1.4.0": "Windowsin kansionvalitsin, versiotieto ja asetukset käyttäjäprofiilissa.",
   "1.5.0": "Tarkista koodaus ja siirry merkkiin. Lokien BOM-tunnistus ja XML-välilyönnit korjattiin.",
   "1.6.0": "Vedä välilehtiä yhdellä rivillä ja vieritä rullalla tai nuolilla. Näet polun osoittamalla nimeä luettelossa. Sarkainten ja välilyöntien muunnos kesken rivin korjattiin.",
-  "1.7.0": "Vaihda kieltä kesken muokkauksen. Käyttöliittymästä ja offline-oppaasta on 53 kieliversiota."
+  "1.7.0": "Vaihda kieltä kesken muokkauksen. Käyttöliittymästä ja offline-oppaasta on 53 kieliversiota.",
+  "1.7.1": "Kielen valintaa on parannettu ja valikkojen tekstejä yhtenäistetty."
 }

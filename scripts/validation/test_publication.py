@@ -80,7 +80,7 @@ class ExportTests(unittest.TestCase):
             self.assertIn(b"u8Edit.exe", files["github/98.0.0/release.md"])
             self.assertEqual(records["fr"]["note"], build.drafts["fr"]["note"])
             self.assertEqual(len(records["fr"]["fields"]), 30)
-            self.assertIsNone(records["tl"]["store"])
+            self.assertEqual(records["tl"]["store"], "fil-PH")
 
     def test_selection_rejected(self):
         for tags in [["fr-FR"], ["fr", "fr"], ["../fr"], ["fil-PH"]]:
@@ -115,7 +115,7 @@ class ExportTests(unittest.TestCase):
             self.assertEqual(rows[1][-1], build.load("releases/fr")[version])
 
     def test_manual_locales_never_in_store_csv(self):
-        manual = ["my", "tl", "pa-Guru"]
+        manual = ["my"]
         files, records = build.generate(["store"], manual)
         self.assertFalse(any(k.startswith(("u8Edit-draft/", "site/", "github/")) for k in files))
         for tag in manual:
@@ -132,14 +132,15 @@ class ExportTests(unittest.TestCase):
         self.assertEqual(files["site/fr.html"].count(b"<option "), 2)
         self.assertNotIn(b'value="index.html"', files["site/fr.html"])
         self.assertIn(b'value="tl.html"', files["site/fr.html"])
-        self.assertIn(b"hl=en-US", files["site/tl.html"])
+        self.assertIn(b"hl=fil-PH", files["site/tl.html"])
         self.assertEqual(records["fr"]["store"], "fr-FR")
         rows = list(csv.reader(io.StringIO(files["u8Edit-draft/listings.csv"].decode("utf-8-sig"))))
-        self.assertEqual(rows[0][4:], ["fr-fr"])
+        self.assertEqual(rows[0][4:], ["fil-ph", "fr-fr"])
         for row in rows[1:]:
-            self.assertEqual(row[4], records["fr"]["fields"][row[0]])
-            if row[2] != "Text":
-                self.assertIn(row[4], files)
+            for i, tag in enumerate(["tl", "fr"], 4):
+                self.assertEqual(row[i], records[tag]["fields"][row[0]])
+                if row[2] != "Text":
+                    self.assertIn(row[i], files)
 
     def test_published_release_includes_current_media_and_original_notes(self):
         with patch.object(build, "candidate", None):

@@ -1,0 +1,373 @@
+{
+  "ar": {
+    "files": "ملفاتك",
+    "preferences": "التفضيلات والملفات الأخيرة",
+    "services": "خدمات أخرى والتواصل",
+    "date": "تاريخ السريان",
+    "hosting": "تسجّل خدمة GitHub Pages عناوين IP لزوّار الموقع العام لأغراض أمنية."
+  },
+  "bg": {
+    "files": "Вашите файлове",
+    "preferences": "Предпочитания и последни файлове",
+    "services": "Други услуги и контакт",
+    "date": "В сила от",
+    "hosting": "GitHub Pages записва IP адресите на посетителите на публичния сайт за целите на сигурността."
+  },
+  "bn": {
+    "files": "আপনার ফাইল",
+    "preferences": "পছন্দ ও সাম্প্রতিক ফাইল",
+    "services": "অন্যান্য পরিষেবা ও যোগাযোগ",
+    "date": "কার্যকর হওয়ার তারিখ",
+    "hosting": "নিরাপত্তার জন্য GitHub Pages পাবলিক সাইটের দর্শকদের আইপি ঠিকানা সংরক্ষণ করে।"
+  },
+  "cs": {
+    "files": "Vaše soubory",
+    "preferences": "Předvolby a naposledy použité soubory",
+    "services": "Další služby a kontakt",
+    "date": "Platí od",
+    "hosting": "GitHub Pages zaznamenává IP adresy návštěvníků veřejného webu z bezpečnostních důvodů."
+  },
+  "da": {
+    "files": "Dine filer",
+    "preferences": "Indstillinger og seneste filer",
+    "services": "Andre tjenester og kontakt",
+    "date": "Gælder fra",
+    "hosting": "GitHub Pages registrerer din IP-adresse af sikkerhedshensyn ved besøg på det offentlige websted."
+  },
+  "de": {
+    "files": "Ihre Dateien",
+    "preferences": "Einstellungen und zuletzt verwendete Dateien",
+    "services": "Weitere Dienste und Kontakt",
+    "date": "Gültig ab",
+    "hosting": "Beim Besuch der öffentlichen Website protokolliert GitHub Pages Ihre IP-Adresse zu Sicherheitszwecken."
+  },
+  "el": {
+    "files": "Τα αρχεία σας",
+    "preferences": "Προτιμήσεις και πρόσφατα αρχεία",
+    "services": "Άλλες υπηρεσίες και επικοινωνία",
+    "date": "Ημερομηνία έναρξης ισχύος",
+    "hosting": "Το GitHub Pages καταγράφει τις διευθύνσεις IP των επισκεπτών του δημόσιου ιστοτόπου για λόγους ασφαλείας."
+  },
+  "en-GB": {
+    "files": "Your files",
+    "preferences": "Preferences and recent files",
+    "services": "Other services and contact",
+    "date": "Effective date",
+    "hosting": "GitHub Pages logs visitors’ IP addresses for security on the public site."
+  },
+  "en-US": {
+    "files": "Your files",
+    "preferences": "Preferences and recent files",
+    "services": "Other services and contact",
+    "date": "Effective date",
+    "hosting": "When you visit the public site, GitHub Pages logs your IP address for security."
+  },
+  "es-419": {
+    "files": "Tus archivos",
+    "preferences": "Preferencias y archivos recientes",
+    "services": "Otros servicios y contacto",
+    "date": "Fecha de entrada en vigor",
+    "hosting": "GitHub Pages registra tu dirección IP por seguridad cuando visitas el sitio público."
+  },
+  "es-ES": {
+    "files": "Tus archivos",
+    "preferences": "Preferencias y archivos recientes",
+    "services": "Otros servicios y contacto",
+    "date": "Fecha de entrada en vigor",
+    "hosting": "Al visitar el sitio público, GitHub Pages registra tu dirección IP por seguridad."
+  },
+  "et": {
+    "files": "Teie failid",
+    "preferences": "Eelistused ja hiljutised failid",
+    "services": "Muud teenused ja kontakt",
+    "date": "Kehtib alates",
+    "hosting": "GitHub Pages logib avaliku saidi külastajate IP-aadresse turvalisuse huvides."
+  },
+  "fa": {
+    "files": "فایل‌های شما",
+    "preferences": "تنظیمات و فایل‌های اخیر",
+    "services": "سایر خدمات و راه‌های تماس",
+    "date": "تاریخ اجرا",
+    "hosting": "GitHub Pages برای امنیت، نشانی IP بازدیدکنندگان وب‌سایت عمومی را ثبت می‌کند."
+  },
+  "fi": {
+    "files": "Tiedostosi",
+    "preferences": "Asetukset ja viimeksi käytetyt tiedostot",
+    "services": "Muut palvelut ja yhteydenotot",
+    "date": "Voimassa alkaen",
+    "hosting": "GitHub Pages kirjaa julkisen sivuston kävijöiden IP-osoitteet turvallisuussyistä."
+  },
+  "fr": {
+    "files": "Vos fichiers",
+    "preferences": "Préférences et fichiers récents",
+    "services": "Autres services et contact",
+    "date": "Date d’effet",
+    "hosting": "Lors d’une visite sur le site public, GitHub Pages enregistre votre adresse IP à des fins de sécurité."
+  },
+  "ga": {
+    "files": "Do chuid comhad",
+    "preferences": "Sainroghanna agus comhaid le déanaí",
+    "services": "Seirbhísí eile agus teagmháil",
+    "date": "Dáta éifeachta",
+    "hosting": "Logálann GitHub Pages seoltaí IP cuairteoirí ar an suíomh poiblí ar mhaithe le slándáil."
+  },
+  "ha": {
+    "files": "Fayilolinku",
+    "preferences": "Zaɓuɓɓuka da fayilolin baya-bayan nan",
+    "services": "Sauran ayyuka da tuntuɓarmu",
+    "date": "Ranar fara aiki",
+    "hosting": "Don tsaro, GitHub Pages yana rubuta adiresoshin IP na masu ziyartar shafin jama'a."
+  },
+  "hi": {
+    "files": "आपकी फ़ाइलें",
+    "preferences": "प्राथमिकताएँ और हाल की फ़ाइलें",
+    "services": "अन्य सेवाएँ और संपर्क",
+    "date": "लागू होने की तारीख",
+    "hosting": "सुरक्षा के लिए GitHub Pages सार्वजनिक वेबसाइट पर आने वालों के आईपी पते दर्ज करता है।"
+  },
+  "hr": {
+    "files": "Vaše datoteke",
+    "preferences": "Postavke i nedavne datoteke",
+    "services": "Ostale usluge i kontakt",
+    "date": "Na snazi od",
+    "hosting": "GitHub Pages iz sigurnosnih razloga bilježi IP adrese posjetitelja javnog web-mjesta."
+  },
+  "hu": {
+    "files": "Az Ön fájljai",
+    "preferences": "Beállítások és legutóbbi fájlok",
+    "services": "Egyéb szolgáltatások és kapcsolat",
+    "date": "Hatálybalépés dátuma",
+    "hosting": "A GitHub Pages biztonsági célból naplózza a nyilvános webhely látogatóinak IP-címét."
+  },
+  "id": {
+    "files": "File Anda",
+    "preferences": "Preferensi dan file terbaru",
+    "services": "Layanan lain dan kontak",
+    "date": "Tanggal berlaku",
+    "hosting": "GitHub Pages mencatat alamat IP pengunjung situs publik untuk keamanan."
+  },
+  "it": {
+    "files": "I tuoi file",
+    "preferences": "Preferenze e file recenti",
+    "services": "Altri servizi e contatti",
+    "date": "In vigore dal",
+    "hosting": "Per sicurezza GitHub Pages registra l’indirizzo IP di chi visita il sito pubblico."
+  },
+  "ja": {
+    "files": "ファイルの取り扱い",
+    "preferences": "設定と最近使ったファイル",
+    "services": "その他のサービスとお問い合わせ",
+    "date": "発効日",
+    "hosting": "GitHub Pages はセキュリティのため、公開サイトへの訪問者の IP アドレスを記録します。"
+  },
+  "ko": {
+    "files": "파일 처리",
+    "preferences": "환경 설정 및 최근 파일",
+    "services": "기타 서비스 및 문의",
+    "date": "시행일",
+    "hosting": "GitHub Pages는 보안을 위해 공개 사이트 방문자의 IP 주소를 기록합니다."
+  },
+  "lt": {
+    "files": "Jūsų failai",
+    "preferences": "Nuostatos ir naujausi failai",
+    "services": "Kitos paslaugos ir kontaktai",
+    "date": "Įsigaliojimo data",
+    "hosting": "Saugumo sumetimais „GitHub Pages“ registruoja viešos svetainės lankytojų IP adresus."
+  },
+  "lv": {
+    "files": "Jūsu faili",
+    "preferences": "Iestatījumi un nesenie faili",
+    "services": "Citi pakalpojumi un saziņa",
+    "date": "Spēkā no",
+    "hosting": "Drošības nolūkos GitHub Pages reģistrē publiskās vietnes apmeklētāju IP adreses."
+  },
+  "mr": {
+    "files": "तुमच्या फाइल्स",
+    "preferences": "प्राधान्ये आणि अलीकडील फाइल्स",
+    "services": "इतर सेवा आणि संपर्क",
+    "date": "लागू होण्याची तारीख",
+    "hosting": "सुरक्षिततेसाठी GitHub Pages सार्वजनिक संकेतस्थळाला भेट देणाऱ्यांचे आयपी पत्ते नोंदवते."
+  },
+  "mt": {
+    "files": "Il-fajls tiegħek",
+    "preferences": "Preferenzi u fajls reċenti",
+    "services": "Servizzi oħra u kuntatt",
+    "date": "Data tad-dħul fis-seħħ",
+    "hosting": "Għas-sigurtà, GitHub Pages jirreġistra l-indirizzi IP ta’ min iżur is-sit pubbliku."
+  },
+  "my": {
+    "files": "သင့်ဖိုင်များ",
+    "preferences": "စိတ်ကြိုက်ဆက်တင်များနှင့် လတ်တလောဖိုင်များ",
+    "services": "အခြားဝန်ဆောင်မှုများနှင့် ဆက်သွယ်ရန်",
+    "date": "စတင်အကျိုးသက်ရောက်သည့်ရက်",
+    "hosting": "လုံခြုံရေးအတွက် GitHub Pages သည် အများပြည်သူသုံးဝက်ဘ်ဆိုက်သို့ လာရောက်သူများ၏ IP လိပ်စာများကို မှတ်တမ်းတင်ပါသည်။"
+  },
+  "nl": {
+    "files": "Je bestanden",
+    "preferences": "Voorkeuren en recente bestanden",
+    "services": "Andere diensten en contact",
+    "date": "Ingangsdatum",
+    "hosting": "Als u de openbare site bezoekt, registreert GitHub Pages uw IP-adres voor beveiligingsdoeleinden."
+  },
+  "pa-Arab": {
+    "files": "تہاڈیاں فائلاں",
+    "preferences": "پسنداں تے حالیہ فائلاں",
+    "services": "ہور خدمتاں تے رابطہ",
+    "date": "لاگو ہون دی تاریخ",
+    "hosting": "حفاظت لئی GitHub Pages عوامی سائٹ اُتے آؤن والیاں دے IP پتے درج کردا اے۔"
+  },
+  "pa-Guru": {
+    "files": "ਤੁਹਾਡੀਆਂ ਫ਼ਾਈਲਾਂ",
+    "preferences": "ਤਰਜੀਹਾਂ ਅਤੇ ਹਾਲੀਆ ਫ਼ਾਈਲਾਂ",
+    "services": "ਹੋਰ ਸੇਵਾਵਾਂ ਅਤੇ ਸੰਪਰਕ",
+    "date": "ਲਾਗੂ ਹੋਣ ਦੀ ਮਿਤੀ",
+    "hosting": "ਸੁਰੱਖਿਆ ਲਈ GitHub Pages ਜਨਤਕ ਸਾਈਟ ਦੇ ਦਰਸ਼ਕਾਂ ਦੇ IP ਪਤੇ ਦਰਜ ਕਰਦਾ ਹੈ।"
+  },
+  "pl": {
+    "files": "Twoje pliki",
+    "preferences": "Preferencje i ostatnie pliki",
+    "services": "Inne usługi i kontakt",
+    "date": "Obowiązuje od",
+    "hosting": "Ze względów bezpieczeństwa GitHub Pages rejestruje adresy IP osób odwiedzających publiczną witrynę."
+  },
+  "pt-BR": {
+    "files": "Seus arquivos",
+    "preferences": "Preferências e arquivos recentes",
+    "services": "Outros serviços e contato",
+    "date": "Data de vigência",
+    "hosting": "Por segurança, o GitHub Pages registra seu IP nas visitas ao site público."
+  },
+  "pt-PT": {
+    "files": "Os seus ficheiros",
+    "preferences": "Preferências e ficheiros recentes",
+    "services": "Outros serviços e contacto",
+    "date": "Data de entrada em vigor",
+    "hosting": "Por segurança, o GitHub Pages regista o seu endereço IP quando visita o site público."
+  },
+  "ro": {
+    "files": "Fișierele dvs.",
+    "preferences": "Preferințe și fișiere recente",
+    "services": "Alte servicii și contact",
+    "date": "În vigoare de la",
+    "hosting": "Din motive de securitate, GitHub Pages înregistrează adresele IP ale vizitatorilor site-ului public."
+  },
+  "ru": {
+    "files": "Ваши файлы",
+    "preferences": "Настройки и недавние файлы",
+    "services": "Другие службы и контакты",
+    "date": "Дата вступления в силу",
+    "hosting": "Для безопасности GitHub Pages регистрирует IP-адреса посетителей общедоступного сайта."
+  },
+  "sk": {
+    "files": "Vaše súbory",
+    "preferences": "Predvoľby a nedávne súbory",
+    "services": "Ďalšie služby a kontakt",
+    "date": "Účinnosť od",
+    "hosting": "GitHub Pages z bezpečnostných dôvodov zaznamenáva IP adresy návštevníkov verejného webu."
+  },
+  "sl": {
+    "files": "Vaše datoteke",
+    "preferences": "Nastavitve in nedavne datoteke",
+    "services": "Druge storitve in stik",
+    "date": "Velja od",
+    "hosting": "GitHub Pages zaradi varnosti beleži naslove IP obiskovalcev javnega spletnega mesta."
+  },
+  "sv": {
+    "files": "Dina filer",
+    "preferences": "Inställningar och senaste filer",
+    "services": "Andra tjänster och kontakt",
+    "date": "Gäller från",
+    "hosting": "GitHub Pages loggar din IP-adress av säkerhetsskäl när du besöker den offentliga webbplatsen."
+  },
+  "sw": {
+    "files": "Faili zako",
+    "preferences": "Mapendeleo na faili za hivi karibuni",
+    "services": "Huduma nyingine na mawasiliano",
+    "date": "Tarehe ya kuanza kutumika",
+    "hosting": "GitHub Pages hurekodi anwani za IP za wanaotembelea tovuti ya umma kwa usalama."
+  },
+  "ta": {
+    "files": "உங்கள் கோப்புகள்",
+    "preferences": "விருப்பங்களும் சமீபத்திய கோப்புகளும்",
+    "services": "பிற சேவைகளும் தொடர்பும்",
+    "date": "நடைமுறைக்கு வரும் தேதி",
+    "hosting": "பாதுகாப்புக்காகப் பொதுத் தளத்திற்கு வருவோரின் IP முகவரிகளை GitHub Pages பதிவு செய்கிறது."
+  },
+  "te": {
+    "files": "మీ ఫైళ్లు",
+    "preferences": "ప్రాధాన్యతలు మరియు ఇటీవలి ఫైళ్లు",
+    "services": "ఇతర సేవలు మరియు సంప్రదింపు",
+    "date": "అమలులోకి వచ్చే తేదీ",
+    "hosting": "భద్రత కోసం పబ్లిక్ సైట్ సందర్శకుల IP చిరునామాలను GitHub Pages నమోదు చేస్తుంది."
+  },
+  "th": {
+    "files": "ไฟล์ของคุณ",
+    "preferences": "การตั้งค่าและไฟล์ล่าสุด",
+    "services": "บริการอื่น ๆ และการติดต่อ",
+    "date": "วันที่มีผลบังคับใช้",
+    "hosting": "GitHub Pages บันทึกที่อยู่ IP ของผู้เข้าชมเว็บไซต์สาธารณะเพื่อความปลอดภัย"
+  },
+  "tl": {
+    "files": "Mga file mo",
+    "preferences": "Mga kagustuhan at kamakailang file",
+    "services": "Iba pang serbisyo at pakikipag-ugnayan",
+    "date": "Petsa ng pagkakabisa",
+    "hosting": "Itinatala ng GitHub Pages ang mga IP address ng bumibisita sa pampublikong site para sa seguridad."
+  },
+  "tr": {
+    "files": "Dosyalarınız",
+    "preferences": "Tercihler ve son dosyalar",
+    "services": "Diğer hizmetler ve iletişim",
+    "date": "Yürürlük tarihi",
+    "hosting": "GitHub Pages, herkese açık siteyi ziyaret edenlerin IP adreslerini güvenlik amacıyla kaydeder."
+  },
+  "uk": {
+    "files": "Ваші файли",
+    "preferences": "Налаштування й нещодавні файли",
+    "services": "Інші служби та зв’язок",
+    "date": "Дата набрання чинності",
+    "hosting": "З міркувань безпеки GitHub Pages реєструє IP-адреси відвідувачів загальнодоступного сайту."
+  },
+  "ur": {
+    "files": "آپ کی فائلیں",
+    "preferences": "ترجیحات اور حالیہ فائلیں",
+    "services": "دیگر خدمات اور رابطہ",
+    "date": "نفاذ کی تاریخ",
+    "hosting": "GitHub Pages سکیورٹی کے لیے عوامی سائٹ پر آنے والوں کے IP پتے درج کرتا ہے۔"
+  },
+  "uz-Cyrl": {
+    "files": "Файлларингиз",
+    "preferences": "Созламалар ва сўнгги файллар",
+    "services": "Бошқа хизматлар ва алоқа",
+    "date": "Кучга кириш санаси",
+    "hosting": "GitHub Pages хавфсизлик учун очиқ сайтга кирганларнинг IP манзилларини қайд этади."
+  },
+  "uz-Latn": {
+    "files": "Fayllaringiz",
+    "preferences": "Sozlamalar va soʻnggi fayllar",
+    "services": "Boshqa xizmatlar va aloqa",
+    "date": "Kuchga kirish sanasi",
+    "hosting": "GitHub Pages xavfsizlik uchun ochiq sayt tashrifchilarining IP manzillarini qayd etadi."
+  },
+  "vi": {
+    "files": "Tệp của bạn",
+    "preferences": "Tùy chọn và tệp gần đây",
+    "services": "Các dịch vụ khác và thông tin liên hệ",
+    "date": "Ngày có hiệu lực",
+    "hosting": "GitHub Pages ghi lại địa chỉ IP của khách truy cập trang web công khai vì mục đích bảo mật."
+  },
+  "zh-Hans": {
+    "files": "你的文件",
+    "preferences": "偏好设置和最近使用的文件",
+    "services": "其他服务与联系方式",
+    "date": "生效日期",
+    "hosting": "出于安全考虑，GitHub Pages 会记录公开网站访问者的 IP 地址。"
+  },
+  "zh-Hant": {
+    "files": "你的檔案",
+    "preferences": "偏好設定與最近使用的檔案",
+    "services": "其他服務與聯絡方式",
+    "date": "生效日期",
+    "hosting": "為維護安全，GitHub Pages 會記錄公開網站訪客的 IP 位址。"
+  }
+}

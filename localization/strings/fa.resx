@@ -98,7 +98,7 @@
     <value>{0} (زبانهٔ باز)</value>
   </data>
   <data name="Compare.Title" xml:space="preserve">
-    <value>مقایسهٔ پرونده‌ها</value>
+    <value>مقایسهٔ فایل‌ها</value>
   </data>
   <data name="Crypto.Algorithm" xml:space="preserve">
     <value>الگوریتم</value>
@@ -233,7 +233,7 @@
     <value>الگوریتم پشتیبانی‌شده‌ای انتخاب کنید.</value>
   </data>
   <data name="Edit.Copy" xml:space="preserve">
-    <value>رونوشت</value>
+    <value>کپی</value>
   </data>
   <data name="Edit.Cut" xml:space="preserve">
     <value>برش</value>
@@ -329,7 +329,7 @@
     <value>پرونده‌های {0}</value>
   </data>
   <data name="File.All" xml:space="preserve">
-    <value>همهٔ پرونده‌ها</value>
+    <value>همهٔ فایل‌ها</value>
   </data>
   <data name="File.Busy" xml:space="preserve">
     <value>سند فقط خواندنی یا در حال استفاده است.</value>
@@ -356,7 +356,7 @@
     <value>خروج</value>
   </data>
   <data name="File.Explorer" xml:space="preserve">
-    <value>یکپارچگی با کاوشگر پرونده</value>
+    <value>یکپارچگی با کاوشگر فایل</value>
   </data>
   <data name="File.External" xml:space="preserve">
     <value>تغییر بیرونی</value>
@@ -389,7 +389,7 @@
     <value>برای این پروندهٔ فقط خواندنی مقصد دیگری انتخاب کنید.</value>
   </data>
   <data name="File.Recent" xml:space="preserve">
-    <value>پرونده‌های اخیر</value>
+    <value>فایل‌های اخیر</value>
   </data>
   <data name="File.RecentError" xml:space="preserve">
     <value>پرونده باز شد ولی ذخیرهٔ فهرست پرونده‌های اخیر ممکن نیست.</value>
@@ -455,7 +455,7 @@
     <value>ویرایش</value>
   </data>
   <data name="Menu.File" xml:space="preserve">
-    <value>پرونده</value>
+    <value>فایل</value>
   </data>
   <data name="Menu.Help" xml:space="preserve">
     <value>راهنما</value>
@@ -635,7 +635,7 @@
     <value>جست‌وجو از انتهای دیگر ادامه یافت</value>
   </data>
   <data name="Settings.Busy" xml:space="preserve">
-    <value>پروندهٔ تنظیمات در حال استفاده است.</value>
+    <value>فایل تنظیمات در حال استفاده است.</value>
   </data>
   <data name="Settings.Font" xml:space="preserve">
     <value>خانوادهٔ قلم</value>
@@ -698,7 +698,7 @@
     <value>پیگیری</value>
   </data>
   <data name="Tabs.All" xml:space="preserve">
-    <value>همهٔ پرونده‌های باز</value>
+    <value>همهٔ فایل‌های باز</value>
   </data>
   <data name="Tabs.Close" xml:space="preserve">
     <value>بستن زبانه</value>
@@ -710,7 +710,7 @@
     <value>پیمایش زبانه‌ها به چپ</value>
   </data>
   <data name="Tabs.New" xml:space="preserve">
-    <value>پروندهٔ جدید</value>
+    <value>فایل جدید</value>
   </data>
   <data name="Tabs.Others" xml:space="preserve">
     <value>بستن زبانه‌های دیگر</value>

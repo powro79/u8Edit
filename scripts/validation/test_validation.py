@@ -101,8 +101,9 @@ class ValidationTests(unittest.TestCase):
     def test_coverage_and_store_mapping(self):
         with self.assertRaises(ValueError):
             exact((TAGS.keys() - {"uz-Cyrl"}) | {"uz"}, TAGS, "locales")
-        self.assertIsNone(listing("tl", {"store": "review", "candidate": "fil-PH"}))
-        for tag, record in (("tl", {"listing": "fil-PH"}), ("my", {}), ("fr", {"listing": "fr-CA"}),
+        self.assertEqual(listing("tl", {"listing": "fil-PH"}), "fil-PH")
+        self.assertEqual(listing("pa-Guru", {"listing": "pa-IN"}), "pa-IN")
+        for tag, record in (("tl", {"listing": "pa-IN"}), ("my", {}), ("fr", {"listing": "fr-CA"}),
                             ("pa-Guru", {"store": "review", "candidate": "pa-Arab"})):
             with self.assertRaises(ValueError):
                 listing(tag, record)

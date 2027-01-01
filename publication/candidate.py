@@ -67,7 +67,7 @@ def verify_package(data, local, exe, version):
         require([node.get("Name") for node in doc.findall("{*}Capabilities/*")] == ["runFullTrust"],
                 "Unexpected capabilities")
         languages = [r.attrib["Language"] for r in doc.findall("{*}Resources/{*}Resource")]
-        expected = [tag for tag, item in build.locales.items() if local or "store" not in item]
+        expected = [tag if local else item.get("listing", tag) for tag, item in build.locales.items() if local or "store" not in item]
         require(sorted(languages) == sorted(expected), "Wrong package language qualifiers")
         return len(languages), blocks
 

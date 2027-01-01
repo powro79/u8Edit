@@ -13,7 +13,8 @@ namespace EditorIntegration
         {
             var locales = UiLocale.All;
             var resources = typeof(UserGuide).Assembly.GetManifestResourceNames();
-            bool hex = resources.Contains("ZeroXEdit.LICENSE");
+            bool hex = typeof(UserGuide).Assembly.GetType("ZeroXEdit.MainForm") != null;
+            if (hex) check(resources.Contains("ZeroXEdit.LICENSE"), "Embedded 0xEdit license");
             string[] shortcuts = { "Ctrl+O", "Ctrl+N", "Ctrl+S", "Ctrl+Shift+S", "Ctrl+Z",
                                    "Ctrl+Y", "Ctrl+F", "Ctrl+H", "Microsoft Store" };
             string[] technical = hex
@@ -67,7 +68,7 @@ namespace EditorIntegration
             check(UiLocale.Resolve(null, "pa-Deva-IN", "zh-Latn", "uz-AF", "fr").Tag == "fr",
                   "Unsupported or ambiguous scripts do not select a different script");
             check(UiLocale.Resolve(null, "fil-PH", "tl-PH").Tag == "tl" &&
-                  UiLocale.Resolve("fil-PH", "it").Tag == "it", "Store candidates are not language aliases");
+                  UiLocale.Resolve("fil-PH", "it").Tag == "tl" && UiLocale.Resolve("en-IN").Tag == "en-GB", "Regional display languages");
 
             CheckCounts(check);
             CheckLanguageSelection(check);

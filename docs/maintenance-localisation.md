@@ -19,12 +19,12 @@ Le sélecteur propose les noms natifs du registre. La préférence reconnue `uiL
 
 ## Limiter les modifications à ce qui a changé
 
-1. Choisir le dernier commit **intégralement relu** qui contient les catalogues. Conserver son identifiant complet jusqu’à la clôture du lot, même si des commits intermédiaires sont créés. Le point de départ local pour le prochain lot est `local/u8edit-phase-9`. Si le nom de branche n’est pas disponible, employer l’identifiant du commit relu présent dans cette copie. La branche de travail peut avoir un autre historique.
+1. Utiliser le tag v1.7.0 pour reproduire la revue de 1.7.1. Pour le lot suivant, prendre le tag de la dernière version relue. Conserver son identifiant jusqu’à la clôture du lot.
 2. Modifier d’abord la référence `en-US`. Garder la clé pour la même action. Une nouvelle action reçoit une clé stable, son contexte, ses paramètres et un appel via le service de localisation. Pour une suppression, retirer les usages et les valeurs devenues inutiles. Une clé renommée apparaît comme une suppression et un ajout. Conserver les anciennes notes de version liées à un comportement historique.
 3. Établir la liste des textes concernés avec [changes.py](../scripts/validation/changes.py). L’outil lit la révision Git locale et les fichiers actuels, y compris les ajouts non indexés. Il ne fait ni récupération distante, ni changement de branche, ni réécriture des traductions.
 
 ```powershell
-$base = git rev-parse --verify "local/u8edit-phase-9^{commit}"
+$base = git rev-parse --verify "v1.7.0^{commit}"
 py -3 -B -X utf8 scripts/validation/changes.py --base $base
 ```
 
@@ -53,7 +53,7 @@ py -3 -B -X utf8 scripts/validation/changes.py --base $base --review fr listing.
 py -3 -B -X utf8 scripts/validation/changes.py --base $base --check
 ```
 
-`--review` peut être répété pour des décisions de même nature. Le justificatif indique le type de relecture, y compris ses limites. Les décisions locales sont liées au commit et à l’empreinte des valeurs comparées dans `bin/Validation/reviews/`. Un nouveau changement invalide la décision. Effacer le dossier ou changer de poste oblige à reconstituer les décisions du lot. Ne pas y inscrire de secret. Reporter dans le bilan versionné les points importants et les arbitrages avant de retenir un nouveau commit de référence.
+`--review` peut être répété pour des décisions de même nature. Le justificatif indique le type de relecture, y compris ses limites. Les décisions versionnées sont liées au commit et à l’empreinte des valeurs comparées dans `localization/reviews/`. Un nouveau changement invalide la décision. Conserver les décisions avec les sources. Ne pas y inscrire de secret. Reporter dans le bilan versionné les points importants et les arbitrages avant de retenir un nouveau commit de référence.
 
 `--check` échoue si une relecture reste en attente, en cas d’erreur technique ou d’avertissement. Il utilise le [validateur complet](validation.md). Un résultat vide par rapport à une base identique prouve uniquement l’absence de différence. Les contrôles ne certifient ni la qualité idiomatique ni la conformité juridique.
 

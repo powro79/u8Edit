@@ -6,5 +6,6 @@
   "1.4.0": "Windows folder picker, version in About and preferences in your user profile.",
   "1.5.0": "Check the encoding and jump to unsupported characters. Fixes for log byte order marks and XML spacing.",
   "1.6.0": "Drag tabs along a single row. Scroll with the wheel or arrows and point to a file in the list to see its path. Converting tabs and spaces now respects tab stops mid-line.",
-  "1.7.0": "Switch the interface language as you work. Choose from 53 language and regional options for the editor and its offline guide."
+  "1.7.0": "Switch the interface language as you work. Choose from 53 language and regional options for the editor and its offline guide.",
+  "1.7.1": "Improved language selection and made menu labels more consistent."
 }

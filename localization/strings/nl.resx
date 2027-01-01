@@ -707,7 +707,7 @@
     <value>Alle tabbladen sluiten</value>
   </data>
   <data name="Tabs.Left" xml:space="preserve">
-    <value>Tabbladen naar links schuiven</value>
+    <value>Tabbladen naar links scrollen</value>
   </data>
   <data name="Tabs.New" xml:space="preserve">
     <value>Nieuw bestand</value>
@@ -716,7 +716,7 @@
     <value>Andere tabbladen sluiten</value>
   </data>
   <data name="Tabs.Right" xml:space="preserve">
-    <value>Tabbladen naar rechts schuiven</value>
+    <value>Tabbladen naar rechts scrollen</value>
   </data>
   <data name="Theme.Air" xml:space="preserve">
     <value>Lucht</value>

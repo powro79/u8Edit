@@ -1,10 +1,12 @@
 # u8Edit publication sources
 
-**[u8Edit 1.7.0](https://github.com/powro79/u8Edit/releases/tag/v1.7.0) · 1 January 2027.** The portable and Store editions include the editor and offline guide in 53 locales. The [privacy policy](https://powro79.github.io/privacy-policies/u8edit/) uses the same language registry. The [phase 10 report](../docs/phase-10-publication.md) describes the candidate before publication.
+Generate the [standalone policy](policy.py) with `python publication/policy.py` from the project root. Compare the HTML and icon under `bin/Publication/policy` with the u8edit directory of the shared privacy repository. Verify all 53 language links, the effective date, and any changes to local storage or third-party services. The product domain redirects to GitHub. Keep promotional previews offline.
+
+**[u8Edit 1.7.1](https://github.com/powro79/u8Edit/releases/tag/v1.7.1) · 1 January 2027.** The portable and Store editions include the editor and offline guide in 53 locales. The [privacy policy](https://powro79.github.io/privacy-policies/u8edit/) uses the same language registry. See [release checks](../docs/release-checks.md) for the package hashes and Store comparison.
 
 ## Preview offline
 
-For a selected platform, version or language group, use [the local export and comparison workflow](phase-8.md). `py -3 publication/prepare.py plan --platform all --version 1.7.0` runs strict checks and simulates all 53 localizations. Replace `plan` with `export` to create a new folder with an interactive `index.html`. Neither command contacts a service. The full preview below remains available.
+For a selected platform, version or language group, use [the local export and comparison workflow](phase-8.md). `py -3 publication/prepare.py plan --platform all --version 1.7.1` runs strict checks and simulates all 53 localizations. Replace `plan` with `export` to create a new folder with an interactive `index.html`. Neither command contacts a service. The full preview below remains available.
 
 Run `.\scripts\validate.ps1` at the repository root to check the source files, images, Store fields and in-memory pages. The [validation guide (French)](../docs/validation.md) explains the reports and exclusions.
 
@@ -22,7 +24,7 @@ Open `bin/Publication/site/index.html` or `bin/Publication/site/fr.html`. Use th
 | `review/<tag>.json` | Named fields and paths to the local images, including the three editorial exceptions. |
 | `site/` | One HTML page per full BCP 47 identifier. US English uses `index.html`. Existing `fr.html`, `nl.html` and `de.html` paths remain valid. |
 | `github/<version>/<tag>.md` | Localized summaries by released version. Drafts appear only when new notes exist. |
-| `u8Edit-draft/` | Offline simulation of a Partner Center folder, with 50 columns, relative asset paths and a common app tile. |
+| `u8Edit-draft/` | Offline simulation of a Partner Center folder, with 52 columns, relative asset paths and a common app tile. |
 
 These files are disposable. Edit the sources below. The builder does not contact a service, install anything, sign packages, create releases, import a CSV or publish pages. Never import this review folder as a test. Partner Center can save imported changes immediately.
 
@@ -33,7 +35,7 @@ These files are disposable. Edit the sources below. The builder does not contact
 | [Product](product.json) | Reserved name, publisher, platform, URLs, contact, paths, latest published version, privacy effective date and stable scene order. Keep **u8Edit** unchanged. |
 | [Registry](../localization/locales.xml) · [Terminology](../localization/glossary.md) · [Language notes](../localization/locale-notes.md) | Language names, writing direction and Store decisions. The application and website use the same local registry. |
 | [Source listing](locales/en-US.json) · [French example](locales/fr.json) | Short description, long paragraphs in reading order, named features, seven search terms, scene captions, slogan and site labels. The Store and website share copy. The website alone uses the slogan. |
-| [Release notes](releases/) · [Unreleased changes](releases/unreleased.json) | Eight releases per locale, from 1.0.0 to 1.7.0. Keep the published history intact. The draft file retains the translated preview badges. Add a new `note` in every locale before exporting `unreleased`. |
+| [Release notes](releases/) · [Unreleased changes](releases/unreleased.json) | Nine releases per locale, from 1.0.0 to 1.7.1. Keep the published history intact. The draft file retains the translated preview badges. Add a new `note` in every locale before exporting `unreleased`. |
 | [English privacy policy](../PRIVACY.md) · [Localized policies](privacy/) | One English source and 52 localized notices. Render menu tokens, contact and Windows paths from maintained data. |
 | [Guide index](../docs/user-guides.md) · [Catalogs](../localization/strings/) | Reuse the in-app guides, command labels, language selector and gallery actions. Context menu commands depend on the language of Windows. |
 | [Store fields](store-fields.csv) · [Certification](../store/Listing.md) | Only field names, IDs, types and empty default cells from the earlier product export. Reviewer instructions and restricted capability rationale stay outside customer copy. |
@@ -69,7 +71,7 @@ Omit `-Language` for all 53. Use `-Resume` only during an interrupted run of the
 | Website | The GitHub Pages site has been removed. The 53 pages and 318 screenshots remain available for offline preview. The existing domain redirects to the project repository. |
 | [Privacy](https://powro79.github.io/privacy-policies/u8edit/) | All 53 notices take effect on 1 January 2027. They cover both Windows editions, including the saved language, local settings, recent files, printing, clipboard and Markdown preview. |
 
-The [language table](platforms.md) explains why `my`, `pa-Guru` and `tl` have no separate Store listing. Check a fresh Partner Center export before any future import. A text comparison cannot verify image contents, Store certification or which listing a visitor sees.
+The [language table](platforms.md) records the current 52 mappings. Check a fresh Partner Center export before any future import.
 
 ## Rebuild the privacy page offline
 

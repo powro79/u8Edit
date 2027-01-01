@@ -6,5 +6,6 @@
   "1.4.0": "Selector de foldere Windows, numărul versiunii și setări în profil.",
   "1.5.0": "Verificarea codificării cu salt la caracter. Corecții pentru detectarea BOM în jurnale și spațiile din XML.",
   "1.6.0": "Trageți filele pe un singur rând și derulați cu rotița sau săgețile. Indicați un nume în listă pentru a vedea calea. S-a corectat conversia tabulărilor și spațiilor la mijlocul liniei.",
-  "1.7.0": "Schimbați limba în timpul editării. Interfața și ghidul offline oferă 53 de variante lingvistice și regionale."
+  "1.7.0": "Schimbați limba în timpul editării. Interfața și ghidul offline oferă 53 de variante lingvistice și regionale.",
+  "1.7.1": "Am îmbunătățit selectarea limbii și am uniformizat denumirile opțiunilor din meniuri."
 }

@@ -338,7 +338,7 @@
     <value>Takardar ta canza. Sake kunna yanayin bibiyar ƙari.</value>
   </data>
   <data name="File.ClearHistory" xml:space="preserve">
-    <value>Share tarihin jerin fayiloli</value>
+    <value>Share jerin fayilolin baya-bayan nan</value>
   </data>
   <data name="File.Destination" xml:space="preserve">
     <value>Wurin adanawa ya canza. Zaɓi wani wuri ko sake loda fayil ɗin.</value>
@@ -470,7 +470,7 @@
     <value>Duba</value>
   </data>
   <data name="Open.InvalidRequest" xml:space="preserve">
-    <value>Buƙatar buɗewa ba ta inganta ba.</value>
+    <value>Buƙatar buɗewa ba daidai ba ce.</value>
   </data>
   <data name="Open.RequestRejected" xml:space="preserve">
     <value>Editan da ke aiki bai karɓi buƙatar buɗewa ba.</value>
@@ -746,7 +746,7 @@
     <value>Mai duhu</value>
   </data>
   <data name="Theme.Desert" xml:space="preserve">
-    <value>Sahara</value>
+    <value>Hamada</value>
   </data>
   <data name="Theme.Earth" xml:space="preserve">
     <value>Ƙasa</value>
@@ -794,7 +794,7 @@
     <value>Teku</value>
   </data>
   <data name="Theme.Seasons" xml:space="preserve">
-    <value>Yanayi</value>
+    <value>Lokutan shekara</value>
   </data>
   <data name="Theme.Sepia" xml:space="preserve">
     <value>Sepia</value>

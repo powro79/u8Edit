@@ -338,7 +338,7 @@
     <value>Ҳужжат ўзгарди. Кузатиш режимини қайта ёқинг.</value>
   </data>
   <data name="File.ClearHistory" xml:space="preserve">
-    <value>Тарихни тозалаш</value>
+    <value>Охирги файллар рўйхатини тозалаш</value>
   </data>
   <data name="File.Destination" xml:space="preserve">
     <value>Мақсадли файл ўзгарди. Бошқа манзил танланг ёки файлни қайта юкланг.</value>
@@ -707,7 +707,7 @@
     <value>Барча варақларни ёпиш</value>
   </data>
   <data name="Tabs.Left" xml:space="preserve">
-    <value>Варақларни чапга суриш</value>
+    <value>Варақлар қаторини чапга суриш</value>
   </data>
   <data name="Tabs.New" xml:space="preserve">
     <value>Янги файл</value>
@@ -716,7 +716,7 @@
     <value>Бошқа варақларни ёпиш</value>
   </data>
   <data name="Tabs.Right" xml:space="preserve">
-    <value>Варақларни ўнгга суриш</value>
+    <value>Варақлар қаторини ўнгга суриш</value>
   </data>
   <data name="Theme.Air" xml:space="preserve">
     <value>Ҳаво</value>

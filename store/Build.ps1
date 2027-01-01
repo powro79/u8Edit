@@ -92,6 +92,7 @@ try {
         $tag = $locale.tag
         $summary = [IO.File]::ReadAllLines("$root\docs\help\$tag.md")[2]
         if ([string]::IsNullOrWhiteSpace($summary)) { throw "Missing application description for $tag" }
+        if ($outputKind -eq 'Submission' -and $locale.listing) { $tag = $locale.listing }
         # A bare "ha" folder is indexed as unqualified by MakePRI.
         $strings = [IO.Directory]::CreateDirectory("$stage\Strings\language-$tag")
         $resw = [xml]'<root><data name="AppDescription" xml:space="preserve"><value /></data></root>'

@@ -707,7 +707,7 @@
     <value>সব ট্যাব বন্ধ করুন</value>
   </data>
   <data name="Tabs.Left" xml:space="preserve">
-    <value>ট্যাবগুলি বাঁয়ে স্ক্রল করুন</value>
+    <value>ট্যাবের সারি বাঁয়ে স্ক্রল করুন</value>
   </data>
   <data name="Tabs.New" xml:space="preserve">
     <value>নতুন ফাইল</value>
@@ -716,7 +716,7 @@
     <value>অন্য ট্যাবগুলি বন্ধ করুন</value>
   </data>
   <data name="Tabs.Right" xml:space="preserve">
-    <value>ট্যাবগুলি ডানে স্ক্রল করুন</value>
+    <value>ট্যাবের সারি ডানে স্ক্রল করুন</value>
   </data>
   <data name="Theme.Air" xml:space="preserve">
     <value>বায়ু</value>

@@ -338,7 +338,7 @@
     <value>دستاویز بدل گئی۔ پیروی والا موڈ فیر چلاؤ۔</value>
   </data>
   <data name="File.ClearHistory" xml:space="preserve">
-    <value>ریکارڈ صاف کرو</value>
+    <value>پچھلیاں فائلاں دی فہرست صاف کرو</value>
   </data>
   <data name="File.Destination" xml:space="preserve">
     <value>سنبھالن والی تھاں بدل گئی۔ ہور تھاں چُنو یا فائل مُڑ لوڈ کرو۔</value>
@@ -707,7 +707,7 @@
     <value>سارے ٹیب بند کرو</value>
   </data>
   <data name="Tabs.Left" xml:space="preserve">
-    <value>ٹیب کھبے پاسے سرکاؤ</value>
+    <value>ٹیباں دی قطار کھبے سرکاؤ</value>
   </data>
   <data name="Tabs.New" xml:space="preserve">
     <value>نویں فائل</value>
@@ -716,7 +716,7 @@
     <value>باقی ٹیب بند کرو</value>
   </data>
   <data name="Tabs.Right" xml:space="preserve">
-    <value>ٹیب سجے پاسے سرکاؤ</value>
+    <value>ٹیباں دی قطار سجے سرکاؤ</value>
   </data>
   <data name="Theme.Air" xml:space="preserve">
     <value>ہوا</value>

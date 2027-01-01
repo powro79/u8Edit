@@ -6,5 +6,6 @@
   "1.4.0": "Sélecteur de dossiers Windows, version dans la fenêtre À propos et paramètres dans le profil Windows.",
   "1.5.0": "La version 1.5.0 ajoute « Check save encoding » au menu Tools. Le rapport compte les caractères incompatibles et répertorie les 2 000 premières occurrences. Un double-clic mène au caractère concerné. Le rapport apparaît aussi si l’encodage empêche l’enregistrement.",
   "1.6.0": "Version 1.6.0. Les onglets restent sur une ligne. Déplacez-les par glisser-déposer ou faites-les défiler avec la molette ou les flèches. Dans la liste des fichiers, survolez un nom pour voir son chemin. Conversion des tabulations et espaces corrigée en milieu de ligne.",
-  "1.7.0": "Changez de langue pendant l’édition. L’interface et le guide hors ligne proposent 53 variantes linguistiques et régionales."
+  "1.7.0": "Changez de langue pendant l’édition. L’interface et le guide hors ligne proposent 53 variantes linguistiques et régionales.",
+  "1.7.1": "La sélection de la langue a été améliorée et les libellés des menus ont été harmonisés."
 }

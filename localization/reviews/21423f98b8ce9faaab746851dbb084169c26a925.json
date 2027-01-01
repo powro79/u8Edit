@@ -1,0 +1,2294 @@
+{
+  "bn": {
+    "ui.Tabs.Left": {
+      "digest": "b319e47df5831654fc5900c6f385183fca3bccf76fb2e45dc8a9c0ab07166428",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.Tabs.Right": {
+      "digest": "8bda8f46d162fb603c59619c29d6f05f6e7f8fcbb088d01c08219c064af9631f",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "privacy.web.date": {
+      "digest": "f7fb460d63f2fea2125be433cfa9272e4db002ce16f5e6a5b22db9156a3ad1f6",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "2c9455b174937db5fbfbaf69f8e352c96841371b7591846536fbfef28c19ba24",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "ef5437a9c74a3117d99d825e83da7f9547736104cc0388bbe2983fa18a28d0ea",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "79aeed168b8c1d2e2b8690aaad76e80d3823aeac11c4259fa5ab9ba9f3e569ed",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "38eca682c47985ee6a65cf6f4b4da2243807a9998983c23c70385085e9f34c41",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "94e218e0852a9ba9997c3ccf7b19255521323943e815278a2722d2a9dee9acd3",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "0257ba2411e04da4194fba66f900c3ccae31d2b23c9c3e143495a7401afbc8c5",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "a2e21bc152a531ebe83318320a3eea92bd6637f6eff9212ec5c62031433f9298",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "1d9b93c0d5e923d67f047f351506be8036cb2f2ec34490b3c9f5d848dde9c79f",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "et": {
+    "ui.Search.With": {
+      "digest": "54292449c386485792952b0c8ee4e59b225766ac3db78dfee73b6840cb34074b",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "privacy.web.date": {
+      "digest": "a6dc96727000c2273bdad6a04add6d2ed03d820ccb91b609cf38ac62d955c19d",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "803af05e5ebb6cbfb85adb825d364d28415db881dd5df06be95f462f94fc02be",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "15ee3229b4545c974d5fdb602f54e729f965ea68a0303d570d23e31f0c3fd9e1",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "a2159e9dc388a58c740ba714811185e1a06d1cf5245158bb40d08578aa7dc0c4",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "861eae14348087e7a5d19dbcf99f0d8b5751f2996f68ac053defd3475a846cb5",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "d714c7e3320337d241375d94f26184d970788aebb802da12624119475e7afa6b",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "27825ccb16aa8d296d550af580342aea92e05cafc139cb2ec79ce446206803a7",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "9f1f286cb24eec9daeb85450c05f87c300786463a7bc52a2ca7b5c822873588d",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "cbfb43e07d478f803524a95a5e4bdab4380ea739783215d8f4e6adc424a0ca22",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "fa": {
+    "ui.Compare.Title": {
+      "digest": "97d0e3af43441d760d83b14651cfd0571dcc969f17b74cf7b6d2b202e5b95fb6",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.Edit.Copy": {
+      "digest": "0de55a536bd81e88c51ae01152f569e46d4365a8a71b8f3e7c3952a7919255bf",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.File.All": {
+      "digest": "97e98f65c7573af9c582b36e58eefa246981ed940ae13bb660448957d57b9956",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.File.Explorer": {
+      "digest": "377a063c80c62409449760c39794e8aecc524f0336adb7da9498ee1853701d02",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.File.Recent": {
+      "digest": "62cffc17fc64e486e6b3229230589dd7bde283b0d894e8f25e054645ebd5095c",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.Menu.File": {
+      "digest": "052817742baf6de1a64a6e5e70e73792f3193d4323f6602e948fecc4739cac77",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.Settings.Busy": {
+      "digest": "d5d291a05a4764497ac2802cae653512c25bc477d96983f14ebfd6b2605116ff",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.Tabs.All": {
+      "digest": "9ecd8d76cbf1678bef79987ff24d895222684a1c7f5ab6b6e05e5f41c5e601ce",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.Tabs.New": {
+      "digest": "933f04a3931635bbadc4bb4431e877792e32e0fba520ff90ff8391e58e621160",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "privacy.web.date": {
+      "digest": "a95e24be70481f6739e3cc5850a3a41f9bdd56eefeaa03344fc32ca4eb0fdbdd",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "b96db666ce97b3af280f980e6f05ad2379ab4d1c05884a04eda0adb3ded1cb62",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "bd9d424513718f0bc8872403adaae2e1db561be9feab8feb9a2885467c5e9c5a",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "5ba52c7ca03affafa06200c1f57e7b6a388fb0bb6d47c7a1112248167299dd11",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "68fc049073d60ed2db58a0ef789d2cd9c5c28de10a5a19fc442a3cd8c2b6ce6e",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "4c16853f8c1548d6f6cc908edb2b8817a42c075b89078623b357bf4c45c54f94",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "cc97e4f878d9b63cdcf34c6b28830a573a4406027c95ba023a8a9f810c6669c6",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "ca7f790f95323f655f93ab6ab6a1c4bf73b34de32d0fdea723ab25839c64a647",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "5bae2f7a170f771249406ce77e21354147b20dfa1301fc0459d7c04498e0fe7c",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "fi": {
+    "ui.Search.With": {
+      "digest": "33ff4933db57e975ac4bb28d2b088d208dbead12ca8341f1008b167a022435a8",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.Theme.Elements": {
+      "digest": "fafe9c73bd63103fb290efebce7c641564d0d8556423f23b1c331099fc939687",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "privacy.web.date": {
+      "digest": "12302a2d2e05bde12b7b82a715c650ea2c04d16a7a34146c53504b61246eb88c",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "72b4b33d3a3d6b72b48296a474ab11941f08f89ece738a847cf6cccb68f50376",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "85bc53c4e81102d2ba6e8ea718fa029d2197253b9b4c9acc056c6d5c74724561",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "67f29510890de4d40a88378afdb83f5e25f58110ebfa0a3406b2bba71a9bc6f2",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "a22c7aa2082535e5ac516331415aab8d1eccf511577a8c4accb99592b36a4218",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "23f8b1d24b7e0a9e5d26dc1b205ed62afc5c168b2120e0ff1e10e0e5a8014cfe",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "956bb49f12c6eab747280c70046b7a52e089c86db5d1fe840defba17c5516143",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "4c93263b9127982f58cda3ee3e3a7bf74f2ce71be873bf4a061f028c2bebd03e",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "b960439dff8f6869e1e038221bde4b9acd74ba65f1ebc7c5dce7b146c0053d9b",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "fr": {
+    "ui.Search.Next": {
+      "digest": "fbaada22b6747cbf70f960b9bf963d1dd57ae3938d97ff6db9a6e0ec4014b09c",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.Search.Previous": {
+      "digest": "f0cc26a82cf1d0019ffb05b0a2cd5f489d3462ba87936e4927de029f48e6265d",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "privacy.web.date": {
+      "digest": "f9126c79c1442e2d7f6635e49ed000b66ec3b364fb895455f0db13f967e41388",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "f7e6230945f46f0c89ceff7c10595846afed913dd5a91f1bd0279fec52cbfcd7",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "2a3bd104fda5f45811291b461911bf9efb50029f5d7e501d3e2baf5ba8a4c874",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "3c6f4276de93424fb91f1314503d5eb75b62dd41f05c6992550162497cd9d936",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "d0bdd54c9473a0b15d656d6ab775e898653839096aac6688ad0857edaff6c406",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "5a591fa120aaf62069a373f62bfe76a8aea448e1a90f8e9b373f5c4210403d9b",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "52ef0eb6c9868d16ec1b8dec3b556e32bbf389dad44464cdf4c5bc2bb23ecbc2",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "695ba438c059ac3422fd33bdc92d6d0f43e88a74159a95c6dfe86b1c2b14f103",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "0dacad591bb0c8b9710b4f620906074f500d089af5d4ed5d04d5c66ed2e6327f",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "ga": {
+    "ui.Search.All": {
+      "digest": "250a1575e7d74e8f22abb7ab0b04908c717781f76f772df40456d513361bfd88",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.Search.Previous": {
+      "digest": "cab9be19a590c86a5c0d5e55476fe2ae44b18c5012e70868aa44e3937d1c2273",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "privacy.web.date": {
+      "digest": "2f9e639dcdbb55f12a5ddff4c97f41e8f78e4f99988ade73daf59b75185e5726",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "bc21510f8be2bffcaf3e13622e59dbd72fe12db36006fd7b6d503f5e0b5fb8c0",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "f3c3ab14f8b42973814638615469ec53f25d8b5df4ce0bbdbfa4fe70ab84c3af",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "466ad41cd8b3cec4fcc5eb42b556d60dc3210f9a1561fdab87ef1bb173d15e9a",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "d4b5fc24b45d40e44c087729707afbb7f6b6dbcbed40d484028f784ce4b54d65",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "e0e536f549676f581df8c51c4ef81e25fc4eaaad6ed9f94f5bfa62df7be8d711",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "f77914b699bf88923ea147d5868ff17ff9bf3dcb6123c2d604e9fd3712a7e2a3",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "e850d98cf7d3c423e64a3e28088303e739c79e24f38764e2a8a0433a004287e2",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "b6f6fd1376fdc6750a0d3c6228b182f02e98e60246f5ce139e466487774be050",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "ha": {
+    "ui.File.ClearHistory": {
+      "digest": "dfda6c2f336afedc37002ed937756f34c6b43d72cf2f38aba984e972e3edbb38",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.Open.InvalidRequest": {
+      "digest": "73540ab36a187040c4b72bc320154c42d0497ee946d92099455e9fbf4b71bc13",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.Theme.Desert": {
+      "digest": "6b18e73b214277ab23092a56f1769057c7328e87237811de7d7370bc2114f460",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.Theme.Seasons": {
+      "digest": "0b3b6c8316158bbe05bc76485702863b87cf2660d3394ef58004f1c296c91d94",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "privacy.web.date": {
+      "digest": "02baa1c840bc5bd1c3b922052f595cd7d9e3cfd58707de3a6909e394318d47c5",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "27a94b86a9b66ac85cde36b9ec184295244cef83e1d24758b0a2e1729cfe6981",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "46864078e4023dcac342539d99011cbe2d873a8cc907d383c979cb7b6c9cd315",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "ca8222b672205d97f81222c5616af7c6d9421c6aad25d666a0443a63a964273e",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "4c4b49a65e2e47f5556b42cb3d71f65aba11caa83d3bd3a4f0b35c7b7a0c8ce6",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "cbdcca8a0a94d6ee6adc305b450764943c8596b29e43cd062082143677ddd3d6",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "05817d9672dfa7c66f81c5e1e03c07f885fb743841a38353e612c57d565b5c71",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "a8bb7f8c6b84930124905a27daf34278ae8be709b47d33f06e3a8e9537874a42",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "543a9996356ae559ddf6da1295ffc5a747ed4044d174a34a6130c597b187b95b",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "hi": {
+    "ui.File.SaveChanges": {
+      "digest": "d97d3d9cb40447d0b9a15ec099c6c9f0e72cb1756c1018b4c2fcaba354a9d647",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "privacy.web.date": {
+      "digest": "9dfcd6d17821e74d0a431f2339e6f87d78844db068228a9d36e8b08edf2abaed",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "09d1de545ea1eb3d8732bf32977dbede83253989b318bb4173bd973732ecb66d",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "2dcca581e594333a3baa8ed205ee2ef39b881feae98a313d7c2ce397313b3ecc",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "398a79f98836476cebf67a549e79c9539d1e552ffaff67f6e1958d12f9b6e61d",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "e7ecc66b6396b2261108fb93fd3b9cdedcfa752576ea2ded7638cc2a44f53b0c",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "4205fe5ef17a3bc26459ee13225b6dd389176e9de3b6352238a29233d4379d41",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "c3be7877946c63d5f539c03a7a2d0d60b03f574903b33f1a3fd71cf605a303bf",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "10c7ebe24a9905641802f0dd131e0f64abfe480478390e82f90170f5e8813675",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "2a2f1464454e031d787f61ba3ef819e801596ba636ed1b15a1f67b8f057397e1",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "hu": {
+    "ui.Common.License": {
+      "digest": "edc902579b435cd3d97aab0ce7f5ea756fbeb8185ad2112f792012e810c70153",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.File.SaveChanges": {
+      "digest": "c14fedd1d7e68301e36efaa64404330bc525fd0d13116c898f00ce1d1f1ce46f",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "privacy.web.date": {
+      "digest": "d084355fb494a0560f45ebfdf62dbd67e96282cfc88d7e623b317d44b3aaab68",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "00d430665a72f4c98b2f37741d847344956e3d2020b319b5681bf5560a189ee9",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "d936ce47ec505da7846d94cf84b3a87d530a372eba0a2702b49fffe497f15ebe",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "1f4e42e7c1da26d3b9dfa3af0f4106533f0f6e0f7e13e675da9089b4f634daac",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "c7e9fc69763adfbd12cd0f9b4b2c66401913c3d6e83003b5d853af9516ae8ce6",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "f9ac457e8438e688dc9ea9f5a3128f79f4f2cf054100276f024ca2d54a868cac",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "e78d0bb25cd0d972ee3a621f060a6599a09e3d10b670c8faed721bf0216685b0",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "1d7831b153409a90ab096d81d8b3b4d3026997fe40d80cf53a70f692eb8481f0",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "790909f3afdba773d09fb8b0e573308f54f0ce0588bbca86ee38068e6959958a",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "ja": {
+    "ui.Search.With": {
+      "digest": "2f19da02e17a294478bdaaf7fe3665d5d701c32eb44976f7412c2e6c07759d79",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "privacy.web.date": {
+      "digest": "0ca40aa86d1e0db9eef4c11015200acd9c28f4e298014a4dc662326e9ac0f184",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "85b2e874b50851aa18921ebc31adf42f15113c98a7703fb67a0faabb1e7c5454",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "5d012afa58f672b7972b474fb86d6bd955af027cc879955a1ae5c41cfef3bea1",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "5d6649ac990600fd6bb4039ad89f090f233c1e95f0ec67573af1837b073e1e6d",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "d30d484f320603200b531368f28cf89cdff5240812cd06afcbbd30f02a8e4d69",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "7168a2b9910aec086d9000afb9c86b3bea400caedd269f4872e055eba331a42b",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "4a4d2f6729f2291057d2a547265a792790074ddf782be0c78935ac11a174b69a",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "5ac6027c5b411fc358ada313d3173e6c0da7a67c7c31b89afffa85147ca55ba9",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "897a2b77cd20cbe542b265a66cdb251e51b69ff349bc77aff5908c8bd393f47a",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "mt": {
+    "ui.File.ClearHistory": {
+      "digest": "8d79fea0ae43350dc9c055dbb765be5709da2f3657c31a834cc7b56735a8e385",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.Search.With": {
+      "digest": "f0619baa926ec09cae6aae159f701c26a2f75416fe6c082808684c04572bb6cd",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "privacy.web.date": {
+      "digest": "5ec81f247f7c6a6d591029c21825024356e865dad3ba179b23939a628d7e0433",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "932623f9ae39869c5d0990a3a2e2e95775fef90901006f75a2ec33bc12d1bece",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "cfd02f2cd8defac0308bc70ae74ae663fea76fb2125e888bec75e091c4eb6bb8",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "4743950121c3b60921bb4f2c601416135aca69cb57b6072bcb8c263dc53a9a57",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "3b4433786b806b502b4f57307ff8b0d54c97b636245ebf4acc8aaa0602c51a22",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "448bc86733c871b0a450ce145340d6c2c9a5823afd00a403cf4d4c8d5c4dce61",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "c71d02f7650110aee0c8afd3491e86e83c5fea55f585bce98e8b2e1ae5bcf810",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "86d009e87574effd13f02623f3c648ac43bbdc181baeb0e528ba306fc960dcc6",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "99be6bc6f280eeaedce0408e0f1b612800fceeb77b62fc0526dea57d72472bfd",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "my": {
+    "ui.Explorer.Add": {
+      "digest": "43029d850ac6aab1864361b312dfbb14d64e8958711a8c58e60ebe6b3c603f3f",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.Explorer.Remove": {
+      "digest": "378e9a36eeadc38e7a7af96e49de57a974501e406ec0b081bf060499ef95c099",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.File.ClearHistory": {
+      "digest": "d7cef118d745d933f8e8785f5c762eec8c83fe7570baa44ddbd1af785bde3e0e",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.File.Explorer": {
+      "digest": "04c0e86a18af4e886da593f29298e528b74f1e50a1ba913bd57a2e14ef73d756",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.File.Recent": {
+      "digest": "e37268fc430897733991d91a0e48e3d4cd36d599ba727df8ad96b1bcca6d18a6",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "privacy.web.date": {
+      "digest": "55ef286c3ff5ccafccbd2959aa6aee3f2c135556370d498d5da92d77d4335c83",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "9b295a79a54a18b74df458743c869e0472f73e447d9c42894535c0836289fce1",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "ae3ebe12332f1438a1ddbda9fd23bea7ab311b635ebfc841fdd7373180d8c7db",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "199990e7e915492afa9210880c23658efda453ae9b4c35632b81030f6f314b52",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "dad1e1add6c39018e1c964408c8d216c07a436854c29f73663bfa0bed7eb2099",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "0be4cc4c5f0c3534c62c62c64184e9ef09975ce8dfa4b92b7b9884ad95be1c38",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "336c57d5ef73da2de78d0c374b73a4e7212e2b0d166833feb56a0a46719d1399",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "7162b0a14e664d3d6d760db6c767b4e13c50d22aced486f09ebfca4263c74be5",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "7fd9f14e6c456434a03ba74b0fbe957b8d0e4bce528abfa20e21bbc471fac16a",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "nl": {
+    "ui.Tabs.Left": {
+      "digest": "7aadba8d20241eb9ff25d10650e9e3b95a06b51a0111a7d92153fe75b4d9f0a9",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.Tabs.Right": {
+      "digest": "e5cbd10e4ebca748628b54d64932d537e88bd3f767aea3d1bced7490f366e84f",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "privacy.web.date": {
+      "digest": "13b867f21f43be8b295f42a404e97d840ae3e316d5a5430dfca2fdb024979c23",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "6a0ca732e567b04d5d776d4481cb680b90bc9ff36f2b66688849bb08008741f9",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "d1bc029a3cd7daaa12a33430dff4482a95e3fdb3afa12467abff35c30c4c087e",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "3c8730bf8aa1f86ab70566381b30a19fdaf31632617f4f8f7f907128c0d6b38c",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "b97aa3370b9f17ad62a96d9e1b9522b09aed16b2cf3da7417aecbcaac3953338",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "b03a0dac19ba9f3a68be25005b4500b9f332353eedee622beb309526bdddc1fe",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "666360fd2acee050733de6344203558029ae222e8e3af03a74481a8064e58f0c",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "5eecd777cd7e0cbc6ca5986a9f248d90dd86e38e72a64b394e4cda62fdf55382",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "9293f273943d241dab62e1023adad2e81053879b363b3df7c80f69c7c5a8a73b",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "pa-Arab": {
+    "ui.File.ClearHistory": {
+      "digest": "0a40be328d77fc4f534a7a4726110231499572b5d9103be1e03a79d5f7e11ebb",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.Tabs.Left": {
+      "digest": "c8590f9b018d0135c000f71842a2b0ef15179c0c804eb24422fbd84bda5d9527",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.Tabs.Right": {
+      "digest": "d348c7ebf47f88aa0bc85c425c797c2e71624f544d28c0a0dd6352989f546245",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "privacy.web.date": {
+      "digest": "8befa33ac8866dcbb72b78908ed330566da2da1aae31fb38609f77c4e5b950f2",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "4ab45b81b4eb9be56b26c86b67561065fe9b5d3c859f2a68a22bfdbe5a19e5a1",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "c70f4dc76f253d5c8e00beabc7c214177abdb0e0c94636bb8b9d04ad78b145ea",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "bd786e6d1f48b00c9327bde829de66db7b035d5ddb0c2d351ac383404afe3a11",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "43639e27bb54c5b9d11981af16c0c27755f63df725b532a61c97a17190fc2991",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "8f1ccfd36b8f7d8c8ad7ed123ceb8d7b7b3c77ef2d00462d2a3c81c5e0551c49",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "ad4d9659ad875fc1b9e7f4bff9463b829751eded6ec726e5c0bfd73d785d3143",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "b863ecaf0dc81e04d42ecfb9a22402ecca00883f237a946a83f2e19960e55697",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "b43944b3a1ae3fcd23b5f8ce2ab17d34cb7535cb55bd743d80044a8565b7a974",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "pa-Guru": {
+    "ui.File.ClearHistory": {
+      "digest": "386c0983194492468ab9ec13a34b71475feb4927c4ce17bc48dc0db9f115d0e5",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "privacy.web.date": {
+      "digest": "6347f946064dcbca6657294a18b97a24c62739e35062feb35b46e3084653423e",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "8d80f776aade641da9fec0be69e9dcf2792c4094e04e4715e9058c995d3661c4",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "2ae6897b0e08b0d610dc250147f55f93db216d8a5ae24af6d7bcfce0974a2b2c",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "3b84062d1804ad5a4918bc61f1542c53480f69ac12cc76b143380ba4c4f3f3e5",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "4ebd1674dfab9db06d6a69d75a0378f4ea7b2c9f35c6e2b16ef4ab08c21dc1cc",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "084eab9a6d6ad96c7b6bc13939bfa99ab077784db510ca52e73b750cf4c748d2",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "4adcd083ee985b8bbc138ca9de3eee4400bf6118643b15db6412fe5290d5c57c",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "7066011c02e8171988a5b2e4f704666bb310671af156e790d286a1706a9830e9",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "7487f46bc40fa53a41c93bd18763aa6c43c28d0470ddeca58d6ac16b63f72fb6",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "pt-PT": {
+    "ui.Settings.Busy": {
+      "digest": "61d439a3f8093fe1e2444425df51e46162a2a4be0a953e9ef6a3f258a7176b3d",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "privacy.web.date": {
+      "digest": "3042cb9cbfa666f702c4c3c90ac40561f7a722f7691b3487e779bf24f5af2b26",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "1c49a87898a8d8ad4f22a97bf393dddee5e837a54daa70eeae867b4c07f1ec6f",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "b683d6642768950a27a35ccb565f52bca7f66e2f75f7c4877220b37a1365beef",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "9a11eab60018a27aaa2faaf5d177f6dbf1285e410121ef16326b834d2007a292",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "52c3a0cf075ff2285228649ee0b1d35eea2bfe6820390a482de86b149116b695",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "97297b2e3d39f00c704d7d3fc81d90d4e6ce9f24f15008acb51094281e0c4d50",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "8b86f5e8317300d5e35c47a872995e503cd443abeb789fcbc5f1f91d0af0f5e6",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "f080748ce77a753b3e46f725e8f528384bd89dfedc6e8d612889ec2bee4d838c",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "7bbe29c2c752315d1f68fcaa3c79afcf9f5785772d192c0ffccf321c358104af",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "sl": {
+    "ui.Search.Next": {
+      "digest": "0abd35f4e7e4f3170a30605e3189d30e07969c3e18a3d21691d5000b70a579dd",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.Search.Previous": {
+      "digest": "b52bf5aa4fc7ff18cf58f91ea34537b8498707cf0b5a79a3ec142d462838403d",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "privacy.web.date": {
+      "digest": "b5b1379a0ecb031c2ed111d1f334a761b8a6a96882a42bc1dbfd3eeb735a0c1c",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "4bab6bc36ca637a42117788cb204815c5ef3070d4eff313a694274939513a1be",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "1f50f8379ac28a27cf63aee9006244258d0a0e045f9859ab1e90fc7316f1eb69",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "f50cd5b4c9c8a31cf3d7a9dd2af8972c5b82462d0762f3dec3cbc6e96fa9fca9",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "183d631456e8edcf4e52250e4ee709f0ebcf199eda9b9e5507cccae2faa5215e",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "fc7c7a57cee5b17149e8e1b67e499866bd7881e60bd827bf1c8ed82086e74090",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "35d70b4c1b9b53a616535977033b642f9a4855614af1f343ee723ff167a1c501",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "f93ab66638256e6f3212cff9fd8da10460a80cda701fbec24fe49bb738e93bd4",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "80d8ae3ed32f4dc9033e462f95293a91651bc37a23680956ef4a4c24cba9ca9f",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "sw": {
+    "ui.File.ClearHistory": {
+      "digest": "3b86547cbcfefeaab70aa86d02a4102fede5aec126d829c2a1de6eb3f5285f29",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.File.SaveChanges": {
+      "digest": "8089a9628af03496fa2f6fdf5344861e519cfa39227ec8c7f5d8603bcddc5786",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "privacy.web.date": {
+      "digest": "36565e0ad8de4bd0eed142b8efc7ab346319c3775e08327a6d7b7e25f9c6a62a",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "2bc8955edf3bf8e660fa408680a317e85ce176dcd5a5ce7e0494c792e081d2f9",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "380ccd2e149b7a215ee5dbb573ce67830fd0bc29eeff567ce66520f12e212a9c",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "f644c1b0b28255f9b2f3c158c0fd45015c0d3ab21bd17630292683ce543c6e12",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "33a215cb2746d485e604d6c84707eb56ad7c0fa098a3bc8046b9c62be7a22e55",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "a1082374b8b56583210ec2b5149077e437e998b602706facd1984088951a387a",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "a05722967d2b8b4d84e5c7e7c3546dc12dc5401474718b52eb92d21cc101a46d",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "11632078121011d3f5acc35262470375ee94e12fe81ff5546c1cf01495a8a557",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "2d14159e160ed10efccd7458b337f71929a15ae08a1751a999d7ebbcd5368cdd",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "ta": {
+    "ui.File.SaveChanges": {
+      "digest": "c0ba952894ec21208b62b36786d3e066cdff7744cb7a6602efeb2ae57f35a36b",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.Search.With": {
+      "digest": "ba2b15c43e3caeb78ada93fb4256e31f3121b02fda7fc085e000e44620c36f7c",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.Status.Saved": {
+      "digest": "9a3f47c07f692698efa03866c44c9f682887a759a322727bc0407f74fddc1518",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "privacy.web.date": {
+      "digest": "1a3bc827d26038a3b5b386312c54d4aae6a07317f5a9cb1a3d490c27f62f22e8",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "f5024197621890f8e87776a0dbe4d492f1eb3743de0b4476d8ef8d0ea91587ec",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "05cb076f0112164629a49096b96937dafc5ed0c186137d663e4ff987e1c60499",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "5fc4c8dde8ad7d7f02a6fb0e5718b551e17f7319e05013d82d1e1a631bf12b34",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "e8f1eb1f085a7cf1ac7afcc667075ed9755ada403bd04ee0a42c8f471406bf73",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "890c90a351357afa3be27e97b9aaf605a90f2aec2b602d3f743d5fb716a09abc",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "bbfbdff21cc534efdc9031447fb703685fc5bac34533c971054d626c6249e9aa",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "74affe81a75b04b87d118453f2bef70d164977c1c80f678bcf129a71e47a4213",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "bb335cffde1c3af058da1d81c968db57aa1917cb504db81f05f1ff10f2b5d11f",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "te": {
+    "ui.File.SaveChanges": {
+      "digest": "17cd49b715b319627e405c88747e682d2c75a1cef6c0e7f875a37fc622661706",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "privacy.web.date": {
+      "digest": "a03ca52826a128cc6ffd06c7c3cbcba8c2aa0a5c17bf9c62b53ed49c317f7611",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "eca3b02d63eb39ae5118da132ff90d7ab5e9dde157fd9badb2ad6179b336282a",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "781338b72e784826bc6f059a599bd67ab11db9ee2f5af7c6819045dd1a6fbe0c",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "99afbe33ea1204c2c59a9dbc0665f97d0f5c4aaeb049a6ec458826c89c300c44",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "7fa1cab946154aa2a0aaf437acb26162fb27c1165d9228f6113d5687466d8429",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "88c1779167b46adcb5c79f2c1bb862d6f55bc88be9592173a2dc9d09fdbb163f",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "4e8b59657ef8f41e3d7075e6cea0352812804d2d08ffac17c0ed3b8952d68630",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "dc71575d12941b035a383b18b0850b9787e6964edd3f534b5fc96e4f23d1c3c1",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "4df635e171f4606b70df0cab779d2cfa5a7bc22013c633ae7085acc44cec0e1e",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "tl": {
+    "ui.Search.All": {
+      "digest": "d14404f633fac43cf7c0577478da49e63aa272db9b5de882aaeaf83154985c32",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "privacy.web.date": {
+      "digest": "d6860d7c2a30cb51e33b13a85b6e8de07dab9ce2804da5cba86a8cf6ab845174",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "c7d89b0de0e9b54c3aae7076fe41cdc23674c5ae4e2de2a0ce83eaaf35674f70",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "15e3bcb6c9babdf1635213f17fe4724448b0476ac10cca8344e211d854c9be2f",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "f6797cbea76a142f5a6445f34608c5f98076f055138e77e65cbf425998d29066",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "9c56fb79deed44b9a573ef7416018e8fc505d422d39acecbbf877af56c2465d7",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "c5f484f0fe1da0d6535a3326a58fa85cbf03a45149637845efe914518278d8d6",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "088fc14dbfabdfe0164f59551e2c52e7b7d153102dc10738bd62a55dc089873d",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "9a7f6e40d7d45c03230d3d78d5747f9287fd8616f515faea144eb98ecd56a553",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "cd986ecdd59ccdf867e1e06884264fc73f7eaf69223bf8b9f0faede4ca7c727d",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "tr": {
+    "ui.Common.Browse": {
+      "digest": "931dc481e16b91f76f57dc111d4981eb0e528de49255ed3d827c75f106f0edda",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.Explorer.Add": {
+      "digest": "4461670a41392fab2b5fed543c00e0d20aceea558682232ce341180bc47bf49a",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.Explorer.Remove": {
+      "digest": "d440b20d5afb62d55520a39494abc24199252ffde17d1b1850c3f083dbd03f5a",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "privacy.web.date": {
+      "digest": "fa6281738e7bdc043a47ec53ffd50e0abb2e5a6d6f767b652082b235763bf54a",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "57456cbd0c2854e13e03f24caf568ce95babac9afb49042ecce7ca9a1e5c38e2",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "56a313dca9b6e397766b5a6e876ec4108a216f573497efd2d1ebff1c389711e9",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "7e570416ccb5b79636b61d717c214a639f91cafc6a10d25620788df9db8cb80e",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "344ad9caf0475a2f91e3d0e1693f77d868c3c7d5cc57ef9a9777df4e40e7f3e8",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "cbf14fb779f4ec7484f796eb7de9aac3b289402c7d43a0542e4cd2125b33c404",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "76c34dfce660789e1062f78aebd92c3866e2df29490110c34b032351d9ef52d8",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "dc8e90782f289e3259d88dae4d3588cf9a4e2f1aa04db7dc6e61daf9497ec499",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "39802bbf232634a8c95eb4d11fd70b9031852966debd18ec00dd4000bb491d17",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "uz-Cyrl": {
+    "ui.File.ClearHistory": {
+      "digest": "3e8c95d40789d011d517ceccb22a1bdcb3054fb806a8bd834781795676e93fee",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.Tabs.Left": {
+      "digest": "9f9af24f4628551a08a215f42974ed8ace2051f9f035c54d81e67d233b05d262",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.Tabs.Right": {
+      "digest": "9650dafb72813be7a2734e0b81aa8c3d001fdf1c61186feda1fcde6ed45bec79",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "privacy.web.date": {
+      "digest": "6d993002df9b9ec5d4f7f53d6df88eb517d81cd36a0465ce3963d4c159976042",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "4ed3622c31ecfdd1830974be256a2ac60958063da738c21f92cfab7c303f4a4f",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "9012ffab3a0066ca6308eeba908edbe0596cc08b545867470a02d7ea21f60eb6",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "81358f46f1d0f69f724e0265be91b52a30e495f9a4c21c99211b2b3e888c4a72",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "0b647db5b3952c5620b499f6c3d2fa19ef1fd75052e5127af12325c6a3a69c0f",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "fc14de1158b2c64c2e8ca8d994a80695ef1923011bd13ee262420ea257290614",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "f52ae7d6219ed591620d5e6f3f101fce509ef6b8ad0d29986524ccddedcf51a7",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "d79aa561b965a9187519e72bb3ee34cbf591c1c2348348174244f2abdb4913f4",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "23fff2d7b1f0f61af81d470148d6073bbbe5683deefa4e0a20d86c00c139dfd1",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "uz-Latn": {
+    "ui.File.ClearHistory": {
+      "digest": "3168c49298f78021de2658442381f13b3c31465cf1ad3544f405518f3b029d2b",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.Tabs.Left": {
+      "digest": "2159b9fe01080a000267b90c88825ddd60f71b21ba8f5963f14250d51b3cd76c",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.Tabs.Right": {
+      "digest": "8a1ffb410878fc698b0c382ad25d0dcf893d1691bfc134e75c08be4d844c8a9a",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "privacy.web.date": {
+      "digest": "6b441df0b44371c947af27e158189781e4b362fa5e407c32f8ead6c19d560d45",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "66caf2602a6f574ae1aa2ce8ae77c972ffa155435161d152a3c950cbcb8803f9",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "c4768e2b92892a8ff71857a4d62f7beeeeaa690cf7f6b715e6abb1ec92b81e95",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "b014d5ec3a4ffc7cd3dd76b033771c388e1af1fd0515413adc06bc28f273c1bb",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "ef7d8b90c4849bdde5cb945dc6474b4d6f6dc4ce6dfe23b93ffee7ad0d5d0664",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "0b68c284f26e920e5de8cb06d569463a0cdb79175bee54db386fabebe8481029",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "6e914f6ead5a69f1dfe6458d315cd9517bdec9377c492260a2ebb6eab3328210",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "e40842b2b92dbd82be54dc951867cbea15caba9b953aa26d341f0665e67bb762",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "6e9d85ddab4097ac412a6fc6dc195bc7a55d0ff94c05efa90c3b1fde91e6f53e",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "vi": {
+    "ui.Search.Previous": {
+      "digest": "28d043d326bff4e093940c03a402dcfbfd663545e0b06c6a2fde3a91f090b984",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "ui.Settings.Busy": {
+      "digest": "fad8f3eb4f14e928d8faff11fcb489f9c464393d23fce9a6ca9fcb608bd6cd87",
+      "note": "AI and automated review. Compared the command in both editors using the English context and the shared glossary. Product-specific commands remain separate."
+    },
+    "privacy.web.date": {
+      "digest": "89da6d401e6c696f2c7d71dd8253fae1db25440692e08d4f5fa5e64846651d62",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "b1ec8c74af5529d3bc7480f6cf31aa4f659148522af9a6c6d5dfb45ed63fc0b9",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "1c3022f9ef4ba80eeb498303321efb6c6d938cf85c18e5936fcb586d158f5d8e",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "880b5ea6c0a91362d5a42ff8060d1ada031f5a7cabbe7d10fe2047fd20475356",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "c115a0f0f8057185fdbbe671857629f079e18e4d2978123f6e61e84b25ed3e75",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "be2b48c77894db0ff4d0b1d3c19d7e1f4f2e2ed5a0528f049058cd77f55b862d",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "c91e8a52e8a6cbb7c2ea38c362e29507d74dc4415c4d329f8f7e690eedbde5b9",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "cae01ce82984da13f75a4d8f4415b419001904760aec7806fbb171c787e8e040",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "dc1cc6f1ab6224db4df082ace222787716b1875998779c7828e359e784c36fa9",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "ar": {
+    "privacy.web.date": {
+      "digest": "8ee317d29344aab96a9fb51ea34e6ccba6b5930183845e3cbda93ae3f2c2680b",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "c346a4ed81bc782b41cc74454bd7b9500b3f7fd313d06de242be8e6231daa233",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "a721aba1ac9829aefc2d4d6034a3107c8f975621021cb8aa534dab4610a3e69a",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "f0bb4c328f7b34c98d3c9a28bca78b6515e54402a029226833129e241cf8a437",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "74a2fc66dff206beaeeff1d404fe2d1e07f3d242cb26046cb1fbed8ae24269db",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "fa7e65e6d892e69dc6006f1afd9ae287741c816089e997267bafc1a49fea097f",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "22875114420ce936ec61926bbf963b1159512236051c4af97aeab477a91c64d9",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "5e7dfb2f9d4a00df5c90e1e0db0a7687d4d08a490b3a8ef171885597a4b718d2",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "8eb12387dbe6eb1ab532f35b9c3cb07c414c7cc99290174912831d441972a662",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "bg": {
+    "privacy.web.date": {
+      "digest": "7f9bd468a4d140557c3adc10db04a775ff2ef63b0c17bc5813611d9b7f7d2217",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "4cde7543528e8497dd59c794a58a6e9c93fe25af640206adccf748162f916a35",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "9a2ca643b802bc8965a242e430481cf82a28dc20d8911607c38f8ef621d1f3b5",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "7cbdd48776ec537e105688e9a39a74a75f9668c84af9d4afc72ea9f4caae6601",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "7484df43357ea4962db902626e31a0bb3acb661e72aff2853b6a416971660e1f",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "46484ad8b736ee7ca2260f38c5f807f446895fecdb4d23f2f6b27c9c1f838998",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "d4276ea8d371c79dd9c7e97beb14d070a36c44438781202400a6358ede7ef210",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "79c0b9ef177403fa3b532676a73827def05c853a60259dbc08b90ea64f3e6880",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "17b53a42464a90653ed08ffd9822b8b5772dc9b6f0930d2442b4ee5e72903a31",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "cs": {
+    "privacy.web.date": {
+      "digest": "c6f7412365120b2bb0be2efcb2d4ded2aa7e655d95123ff05cf9878590450da3",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "9878de31b2495dd1322e2c038d369908ea4b50e52fa15e750a3657d82b0ad78a",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "71199125e869989850693acfb3becd7775b4d7c7cdf0a37a84564a812e124b69",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "7c7f2ad2499b8b6b375e541daa85c23427b28e2e5773d92f9d66f4a5b6ece6a5",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "96a83bf86d0547d8354d7feec61efaa01713af26d377644047cc53b3a8788119",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "6c1266b2b7c80af5fe269b71f9520e0a6372ef493c66411168cf5472f1887205",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "c6bca499367ead7f8f9d5b0ab9f7d89737e8e3544c242bc2aedd8f134304d97f",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "f1ad8c6ec6772f68d4e7caad91afa8f66fead665b7aff60db6db85bfdf8d752a",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "8259cb0668d271c9c88507b5c9cc29a2a71ffe0423448573c8ebbb3ac107bdb6",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "da": {
+    "privacy.web.date": {
+      "digest": "01a12ef859c54ce3c15430e43164140a9b50cb24a68fd34053492349c4353db3",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "19f2b91b5ad2a60f14f1c8560adaa87f19d371cfd97cf7b62324f99ade617dad",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "5799952e0e0fbfce0b0606e554101bcd585ed2d062b0b2dd33f2805b01585285",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "0c141a72253a66c0d93b2cafed0338d5ab1238b14b6e02856ca96eea6ba7f600",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "f8f716636cefba7935779e52ef629880fdcd83ee69f1d496d4f666d783d81dc0",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "33239e4dadf1f9ff0d308f82062c354d28dc19c7e4a44561c710b19e43f07e3a",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "9a9f7d0fdea1e06aba2dd8b8dc0aba4da468bd240f7b8d2e3e7df7c040424c03",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "003c806930f6fcc0de1f6c3ee8c2bb4924b40b31bdf7fe592a512aee5af1a78e",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "ae0109b20aa4ff965696f89ec99cf0c452464c50ac38cf1cf0544ca0418dfbde",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "de": {
+    "privacy.web.date": {
+      "digest": "b18722c210d5094db3e4ae9ccd91150fd03f44956854bfa9f451eff059c859f7",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "b2bbae2cb70019cb798ca624e5d2dc57050f23d2e46414a2c05d9c66957f884b",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "958560633adcaa06f825f458c4c899b2f25b5b88b36f83fd28219f6541e6fa30",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "68c1d9d15634c414d129dd2551d51a82d48ed3569b795a387b2e4aa4458f9db5",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "f17ddb5abfbe53990bd9493d37a4d166dce2a5e834da85141e97ac3b351ad315",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "8847e07d1984a07aadac7488c680219ea534e74b111c2da01679f667f25efadb",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "bd73dbed7aab376a04305c6919ed60384093122b34d4e8020fcd7531a90515a1",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "df3a1d703505be240f173f3cf643f070a95cb5a97a1a3fce442d46e44a1cdce0",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "f32cf247967a3fba3c5ac6f4c9cc89cf82a3f7937d84a66e8df4eb435bb7f882",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "el": {
+    "privacy.web.date": {
+      "digest": "734fb98bd969f1ea1faa26740deaf43aac9af75c320fbde9a6fc5c72bc7c0717",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "37dc1f57984553d7d2d5fc610f7793833b2788ddc5d698d059b08117df77b53b",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "9db10786a68fbba29049e464721a93b419850a41eae8e7919df2988f7aaaf1ea",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "7871a51c02008b4b0a9841245237a795eedd2f2c5c8f288f6a51b3cf14f3282e",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "50f6ccf258386f336be4f0922d27f4da401c3b777a15c8569ea7ccd9767f02a9",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "094e939c5671513c1c2b9040821a1a678aa524cf9e940e60ab97400c1ae338aa",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "1d48cc39d3d38be825865d0037c6f14265178cfbc4d96277659eb7333e23aab9",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "062d416f8eedef917e777dbcc8a459e7d24fd62c4e4140592e12516466b3daa4",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "8825f248fb5b9f6be98378fb8de1971b45d1fe66fe944842659013ef56e49d0c",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "en-GB": {
+    "privacy.web.date": {
+      "digest": "8ffd33b96640bbe3f52ddd25c41613448a0ecbe08487903fa208a8959a1a236f",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "3897a0465e6d22a48041da28b8f284ad624d247a1f0af118d514812aa590f695",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "88102164c729a18d8ad7cdfcf26c19699e17226d925afd2326a06153daa9b7ab",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "a658153aee243e857a4f5b533c1085e826f43025bb11c449c7491dfb32226c33",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "6d42049ba41acce9ff635cc5e8f7318222ddd344809a51376579e9a3f7d63adf",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "595d22c269cb144cb07b65450480bc55ce66dfa14fa6e9d0ef2ec5fd7fc19a25",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "5fcc794eaf6e71cdd1f4a0572847bc84b65962891c5ce72b5577d13530960c86",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "82f3bcdbb913fca468b550fef454486c05bf69bfcb4bec83d9290ffd20f655c8",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "2e35ec8149126fce0291bfc6c70aa4765dd47d8c907bc4dc19b56f956cf0936d",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "en-US": {
+    "privacy.web.date": {
+      "digest": "1fc26264375baf4f80ebd56455b7488612671b1ce9ab642e8dc580e979505e08",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "906d1250759d58c93ff937543f22b1ba38a3af1c16636246f5a231ab592f15d3",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "a310af83b61782040217a4401a66499ebe37328607a2849b8064ed6fa0c6df7d",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "8f5515f72169ada3be44250f037bbd2ec9cf2ded09970d9ddbfcd3e3e3247f8c",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "c1181e8bd4ef2d3df07ace5dfbde7bc36e1120745a411a69f04560e00bd59fa5",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "3bac568e7d234e41f6c7df5e19b36839c8cf9f0273b8767a819d79f30731fbcc",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "aecb6211bf4cf1faf5cfdac1810d2c38b863d9ad5d671000a58ac3e93c703141",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "394eb2b40aa5563be8ed203b94f9f77da8ccda51b4c7914e186d045fefe61fdb",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "draft.note": {
+      "digest": "edabbddb2ae9b82d30ab26f29c8af739b6462c6c36a15dcc660420780841a299",
+      "note": "AI and automated review. The previous draft is now in the numbered history. Preserve the localized badge."
+    },
+    "privacy.processing": {
+      "digest": "05961e068cd9354ab9bba9ffbf4102fd27c74a983eaf054eec42c472f348544f",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "es-419": {
+    "privacy.web.date": {
+      "digest": "c1fb45df13e9f461bbaa4d750444584882a60c05345859462f1743f328b41a3d",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "0c7a889262ca7e72dbd4058dd5803b2194d776f47bb05f0c5be93423aa29324e",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "75403896100d21214f4e9d968782f7eaf18c5cdc0261b9d56dfa849c62b1b4f9",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "18be02f7ae7613d11efa4b4d44155aa5df7a9eeaee93daa2624d3f53b58faad1",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "c97725f3af6dc7dab19d83a87018f68ca055e131d93ceaf17f5d3a29effd9ecd",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "dc0fe7f086a8234343c653d6e845dbd9e8903612ee5e6a76a41fdd460996a0bf",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "66f128fe1bf56883157669aef329031d01c44ad8fcce0de53dda1ccd32df156f",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "af997f05c9053ee20f6ef6821433bf36841c67af678ed5088455df4ce7aa3c49",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "9acbf40ea8660ea99662129b4793eaec99b6df7dcce04f220132117d60966c65",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "es-ES": {
+    "privacy.web.date": {
+      "digest": "449604db36408f9c9121022c78b1b1e052b381e8551e179767f720802d2ed835",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "7eac6c1161b5396ccb93b125bae75c505243061758c3e33b600c4e7af8f0b0b9",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "e13af39a155e31baaab5a4490b23f9ef47cb3bd1ee7f42f850bb5b8eb780f713",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "ef9c0bbed961e21c603d942178cb3d01bce9339228d3eb23ee0672f14a15112b",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "2e74f2392eb5d0eb2a1ba6402383571d5cf806e5e35f7e51b31354bf37010ecc",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "91451f080527c8add3c6ac9fe03f2a7691a05f32b11b9d6c3db80e2a5594008b",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "993fb0815e000b7c8dadb579086925728233cb8659195f44335f2cff5be38cbc",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "bc9308f6f325b77fe3fcc991f49ca947b751199eedc79c80facea4721c7a36bb",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "49107d07aa79bcb29ed243c22b466012224fcd0b47c22e80bade677c32afec7c",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "hr": {
+    "privacy.web.date": {
+      "digest": "a0a7192f932121966f997d30077100609fb0805fd08801f7d4adc4743df313d9",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "12f0d0572bafcc3b0feeee184a26bcc2a208e706073bbbf1b670918eb386fb4f",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "e95f2c5140c0739037fbd2018df4905b1d8118f4996a84bacdbf78254db037b4",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "8a0743e7b4152732ef01dcb0247a0e2e6637315b38b360fb12af1cf4153e1cd7",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "820cb9f671429bc9f0c7be189394cdb316df0c32c8e7d8401fcc6d8dc82b8919",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "0341a670649cacc7ab18106cf4d2f33c22ce176e31d497973dfd6a1e7fa04bcf",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "473ce1631da5a08e62d8f3d0ddbb4a89837daa838bde2c2f9f7ba04ffedb4e54",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "b770f1ac99471903720a581e4b53a3303b2f879ffa6e59059bdbce5f9498a65f",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "8ebccf6f764bc52b7091b3596e46c66de63659258b91dd172623b9845431eaae",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "id": {
+    "privacy.web.date": {
+      "digest": "21adea86e462a1787d4d78b66098ba445a7cc0182d58fed0b009970b0ace5800",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "76669c9545d4567c5f7340afef39e914b5518ce521fdca535a173bb5148d24f3",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "2bda5bf1321c1c4df41b24b0b764eea9cfcb6467a789be7065a5eea48850cc41",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "d46e2bfbabb9ae86d046cdf96db16d2b52665efaf60f61075914860c92569328",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "c366fcccb50ecbe70b89deadbabf0d42420f5af87bb5629988a8cb0409ae7535",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "f3723a8783c575cfc5682d546cdf191c63897ab6e0dd01b0d6e5c745723253a2",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "402c3bba7d4cb5f1bb3f7926619cfe1700f0b8159c0d33ca31666aca1e2bd208",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "2346fe43c40ed6b591cde7b4f1666cb53d45a26c68b2d1696ebee691486c57ac",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "7e24714f6611922736e07034747322ff6f2bcedf33322ad521fde1fa64d0b23f",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "it": {
+    "privacy.web.date": {
+      "digest": "d3c233e8eec4e1285947a6fe6da1bc93fed1945222ddc5febfd62069127da9a0",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "2d38858c450202c114c755967e8820b07596e9ec621abb59424c46f0dfbce5dd",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "a493d3eff985ab7572e02bc52e96c84b5bd075a37777ce4e1fee341485f033f9",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "8a87053e92c7e49bd4822de32d60f09736cb219cc9ec97de54d6ddd391a29915",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "aaef3e07ebdde74fcf6b9bc667df17858e39732a7eac4f272428dc46603d5dc4",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "2b6ce0221658f6efdeca5d855a27aa64ff597d96e84f672f57a44d0982e1125d",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "bf68e3fe43155a9a05b4d27377217b39e65c12923d4c8d927b8b999695f6471b",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "0b5f47ddfad59fa886dcfc7a46e816a2ba632cd4af826fe57fb9518bc1669ef8",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "fe7658e15455c0bff5fad04f977bccdb2d9c1698fae253f11ac88be575d60f31",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "ko": {
+    "privacy.web.date": {
+      "digest": "87121ff103870bb664facb635924b12bc3c8db968ee3eef8ccdad78afc294088",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "13a7dd66d6d811cae4d94dcad979d8f0391b3c931284ab9ffe7fa249f520b020",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "f4df81b9a7bed8d9fed1e46c386b4a48f9e28b3372f0f053949397efb0dc6ec9",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "acf93851ff67ce692aeee6bba7b8f9b2c76e45db70eb32439e6e2b6726b5b6cf",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "dacd801671f61a19606f88c4d965dafb91510f66412b0e600bf790b8bea56ec7",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "a241653276f5ba22aa6f28804d068c15c7161cd1deb51e2d34418100181ccebc",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "7dd0e29a20177aec8aa3dd14e8303c7fcff32910ba43d5d735dae3588476b943",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "15b910b9fb283838c3479ace4e037e884179d93be5fa7197a332225605275067",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "1485aee1e77d99ef9daad3b700912471103718111c818d22c2745ace37f9ca14",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "lt": {
+    "privacy.web.date": {
+      "digest": "a1e1954a6ff9d09ee58a705765c94556304554bfb200cf9a7c6126d2cfbf919c",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "476c0cde7405927deca92572856a7a00dd73ba3ad9403ab799f6c34946d3eb97",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "3ae73a10df46f6b7f33fa596c47caeacc458ce839ad18e83b8818e094c8c4a34",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "b2973be21b773facce36f411bdb7cc3e7f5ebd71591be6b03634dc92a208b8f1",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "ca36f35abe272d4e88b66f7764c4420cfe255e82e907c43be69c827bec500660",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "36e4e6ddddbe93c7f8283872b7213d6a99f3be6fde60ff051c6d5e361cb4e71c",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "23a13635e86409ad9daf1fb6985555b08317006925e623dab902145371857892",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "dc1a21846f21480c6f0766480fe5736e889e47a60b53d1497763172451b02404",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "bcf033d8120a920895756df2f6ee46dd43ddd9eee85ddded36c84660e5beb264",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "lv": {
+    "privacy.web.date": {
+      "digest": "febc6770c49cdd2c0a6c9d9fb732a8afbd0fc8bbde6049ca8abed3412f88c18c",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "b1e0902be3ab6201269c56426dab31b4f00d9a344839d6434e40412f964531a1",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "631194d47384dc2398d570b7ccb9dc62065ab6e70b96bf515d7c0d968263d4e1",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "05c53cfdf0f23dfb3d3b1d7a53f95c9deaf7ddec06be14a0903c3b3781a9a541",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "6ced9cba1b8487f850305e8763f396cd82a0371c225f3bdf644dc1608831c4f7",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "e726d5615d767402032e4d89a09b45a6925f2dacf3033a56d85acfcd4b7aac78",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "b7b24a85f620b3ade081e6b67a4f24c740b5630b62449ce321eb0859450fadcd",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "8b1c8d4c0ceb3af8041371beeb9cfdc312e5a11b03d51a84c06874447faff57e",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "1149f6f6397ec1093866eafa1f1dfc0fc8eabad988f9f29d72941f5c2a1a9928",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "mr": {
+    "privacy.web.date": {
+      "digest": "84b4f69d52bab4e8a01700cfd847eb4a90d83ec22777e2dffa8f84b49813ebdc",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "3d0a299f7e976c0da3f53c02875f47067c2001dca9383764488a57f92e86060b",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "1b8aab2183481d4934e90f9a2ad43e4439266a5f034a6a705e9c9aa2daeaec5a",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "fcb2f6d7543fb507699cc042451dd0acb3bb50d5c1510b5b6a0f7bee109e0f2b",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "d552737cb991975bd86ada2a4b1ac0f9c3d9b20ed0bd833f3d9b5a445751d640",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "1ec99cf69447bbbbba009c1049b230cffa3a434323b51e8f2adc3403819b8bf5",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "c7c0a26976e148cf466279b575899c2236a6eaeaf9e10850ecc51a3c5303890d",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "64de242e530f21e16fd5201ad313b6c08506b772bc2e6cf149e84cef68a250fe",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "0bc2a00352f588b4837c7e014502927396994e5ad13a1e6001ebbcef4731e4bc",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "pl": {
+    "privacy.web.date": {
+      "digest": "b0669d0ff8f4c2bc967ee83cb3b8bb4689fcd0fad206da05d50f0437778ba4ed",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "bd96ab04e3153580b0bbfd9e3cadbc2959c1ef1caee953b147504b104b9fd757",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "bdd1c7947824ec67ae274e3640f562129a451ce466682f13420c94158f9b21f6",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "90f5f16a25d94f4756bf620c4389725f2965d1cdc6c08bd8a6f6b4e2d0ae6566",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "95c939b83a603b2036b589ece6f331934ce895c5e87fa952a8377605e8b25a09",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "a914e419585c4bf5eb7b82f8cc5aa71b3f48b2e4c9e20c493a8465da16f52b8d",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "00c30f4c107d9d831a598ad2494e1e0208e229a36740ed3c839ee20ce489a44d",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "beb3a83cbea82963111310eca0316f8609926a98d5bcc31cd488b518c44e3e01",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "6aeb09957a2afb49820664b85fd0dfd163540dd72356ce86917a67e18b6f8f71",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "pt-BR": {
+    "privacy.web.date": {
+      "digest": "8ffefec5074e8ad3bfc70d720dab7b0efa4cab2f193ce47d53bd3c62c3dd3f61",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "704eedb58c8a1384b0122d39fe23847e511ea5581e06069aa2df70fbfa388705",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "7cdaa71831d3c7301a3b3d2ba94c1d5fbf0ea79d92c1e935e0b26727dc5d1e0e",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "d4f94f95c922271996fcf324b2cf0ad0e5db971479e01d0c3099d839cdda5914",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "aa845e788357140a39cee552ed4d1fb5fdf4980233e34c3685cac00135a22ace",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "3e33a3d991ea7e858d657f56f1ceb4721b41332fbef2f9a3312a557413e0b09b",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "9a08dd34d485966dfd21ae97445703ba13c0905dd2cca1d3420ae1af43fcd417",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "1decf6282771440e2cd20071d492f69f92b0b5d84c53705d73ee9058c43f674b",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "5942d27dec9ebed9d9d5653e9bf3214ea8a2ac6c1592d99d2aa9230d61e50e80",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "ro": {
+    "privacy.web.date": {
+      "digest": "738de061f2c90ec1564ffc866edee6ef8f280bd10016b320be5c18e65eb66eac",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "f8e94494ce45c6b0d71729080bec05a7e0e93259cc6d8afe37dbd330667b8ff2",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "edc4557113a42f0aa6c3c58d64f4577ff8a225def9473bb7361f68de3e07d5d6",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "e0c17264718f6e9f19fac5e8c64fc21c44b0e66a05d771e6f07201137cd22647",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "e9d884baba58f5fdad11f141085ec559a7c3a1fe2dfcf886bfe4f2987faa4383",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "5558a738af9513e3aad0c0f15b0eed9f788879ee490baec176eacb2594408b66",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "82212ebae465f4dcb5e9615c3682cbdab59acad8ed568c419d5e0ef84a37daaf",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "6a73e4e1415d41e8ed40558894570a94f41eb0ae36ca623a847c4f8276dc7c34",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "21c64a80253aae6235eb8349683ebeeb6fa938f0de72ae30168dbbdb5b50523c",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "ru": {
+    "privacy.web.date": {
+      "digest": "06a2eec126ca6eb64300268cc31efc77c6aebf53c05e81ede0b06246cf922608",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "527fe02293ee498ca8dacbb58c4bc9085966266b6743d292f4f8c1f4cf2bb64e",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "a2d67af726009acd461fd6ac604a520dc6ec724cdd1dd12c22d2ff0553fdb46b",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "b385efffd7be835820c11229d8d961729164edb38cf602b613513f4219703968",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "03f97477291f4418e49372ea2b96bc5639d02c81ea16b6ee72f4c0481b805c0c",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "4be6dd75929e5a6d0130b9b3674b93f164ab45245c822d8b54a19749b8d8df59",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "f5c774c3c250b600f5d019bda79fd4e78096cd85d8f0ffeecb2d4f19d4758695",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "6ed538f5292187725eb8135dfdca821d2cd7dd239d2a8d87a4151660a134e0d4",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "c2dc290fd2c37ce609e2fae755823259337eab8c888741e8a55ff1dc1a2cff66",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "sk": {
+    "privacy.web.date": {
+      "digest": "be28f82976949ffa0edba43748166fd305bdff15e097eb0c023bf1082135f467",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "d395e3ba925d7442f72411df3bc7f87b43a2ce128863cf03613213e31cfbbc41",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "9ba486a53beff9cde1fada9ca73595d8d95a1462b947ccf7ab5eebb759ab5ad5",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "5dbd9789f7dd38b78aded07c168dfcae15244ce4e80c810e70f640a9040a5fd7",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "39c825943c7380df88b336c67f85dd46eb6d7db99c215b71e4a6b085f49d8d22",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "49f561cd585f9d97fb6c4826245ef8e67b9e44bffb724cd27a465f8003394c4a",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "6681e998439bccf579ff1094edc31e7f27ee2375af58ec06754a17121d1aef64",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "cc6e0a70db07329436e9241692425b0f0d2d7ca3d9e5106c255fe8f39b786894",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "ab9d1fd5a18bd41d1c4850b9e292eb2b9a16527aed2ff5565d2c585c261b23a3",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "sv": {
+    "privacy.web.date": {
+      "digest": "99b95e7e000c5de569041632105ea4da7a93db2d933be02ed582f6dfd1ecab7d",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "eabe58a50d1bcf630cb287702a1cf8c5eba366b0558daada1a179b09ac77a899",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "2153379659300ec6fa89cf6e3a5e637133c282fe73a11f531359595561b9a975",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "5b33720bed7f441534841650eb97a35497726476f45c6a6f50b30673b03b2940",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "f0f37cdc048018a4efac4f4252832ebad16569bc18ed5f446cc4c24fdc1651a6",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "cbac323d8d91690f49f5895486509ce6dbafeec5fd544b6ab6f2e8d6ab8dcb10",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "cb7af57502291701c2c89fa995d3cb774d6d7ecb485e55f802546e87eeb348b6",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "9d5a12abd17f5d884db3152f993b419f75f0f54ef1b8330d20133b7d9834dfd8",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "3facfe6250e9a53a5feb9c3c330de2cc5304ca7889c77f90bdda77addf9a6403",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "th": {
+    "privacy.web.date": {
+      "digest": "3dd711b7798430f51ccfafe729f9cf1edc9262bfa104e20bab287f5ee6664621",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "4cd4f08521f74027482f1d77c864af75966d841e611964a6eac91ff486532df0",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "56251e2d5ba4e56cc7aa54325637a6505735089464c484b7b4e207b0b1b3f06a",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "0e0fb7dcce05e05908321d6f021f96500a1599f86c9563ca1230e44f12e29d32",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "25c8c17c16728c0b337e8b2b2ac474d2b52f465a5fba922e0e856b984c388488",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "38e78923d07dbd81a123a2d61fda6d737df73b685b927287dbad861cada71233",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "d3d30c0c94b3145b5dfb816687d3983ad80bdfba1b4461b7a65ce4ff9ece8b0c",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "82bbda1e747572664f42848e2ed371eb8446ee81c48a0c0cf6de14eacf1079d4",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "95b26fc6030852389354f8946de49d7fe09a5419d37fe100e3f44959ddac7c9c",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "uk": {
+    "privacy.web.date": {
+      "digest": "a37c1947c58554850a6df994962f2afd55fe82edf84106e4c40a475e4067bb93",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "d4aafb3872a9c2406cc78bee2301258c10f3fa49e6a87c07619992dab4c5ae09",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "3a00288c18911283e1e897c62b591cf1da3dc5a6e4cce7e6a708961a582eb8ee",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "9b7289f8172fd095e49501d6093262d7dc50ecf80cc5f5b4304b467e6d0e9116",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "b09512c29dc1a7240ebd135f0f05b48833e7db70c6396548e8636d98c1144999",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "92b8441acd1e668cd778b0f511b120c4e516fb71a8f4d92720275769997d1ac7",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "9f9362f372ff50a064edca52ebdfee1e3a4d46b4db856fa5178534cb6aa3c40e",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "c0c0b5e9635d1a6fbaae81e4191e1a42a9f02dcc38d5ace4df61edc7ac092d72",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "91a8e96761acb5b00d4fd6730593e34e6734b21a8f609518c296dadee80d682f",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "ur": {
+    "privacy.web.date": {
+      "digest": "90d5f158eaa12497e778750282f6cd55f28555b0d2147d09eb2257195e2342e3",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "972b834124e7f88012ee04f6695711ab3b39b5cf3d24efa7c53751dad8ba726a",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "539771a1271195c87e7c48724db61b45f2e290d2b582d97d89298b3dd56ddb0e",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "bf299211b9267fd0b271db89360033de2de876eb87b9758a4a415f02a2887cc1",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "447d9b6a3c3f6a7f4f5ba20c30dc74940e78dc042ce483d857eb47d68d30ee71",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "1a2ac7c5b786395e26807459e672b6fa7e281226ffe1ff740e8872de3934bbc6",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "f64e4811d7e1db967e3d61f3fc1d64cb0a60dc56e634e3a2c45bc227de0b7b8b",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "771122725f47d9c5df997dab41f56ba447fc758b73598e6fa7eb6fee802e11ef",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "c229b2c9e861cd1b0cd6dfd62e5842ea571e0ddcb1bf819e0eed11aca35a79f2",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "zh-Hans": {
+    "privacy.web.date": {
+      "digest": "68a23430477bf22405dd647487fe3d1e230ba734bf94ba5c27cbf2de7804c0f3",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "3343ed7084a15a70f7bef7c3f1edcd0f0fbc9600ed9281fd9a4cd4f20cef51d2",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "c671809138dcd5288c902966587740f2cb9274e83ebbcde4d7e1e4195f67b647",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "f898cc226f98a77836e8caef14a7b301b08ee716d6495ab0e943e0d3b18e3f00",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "752d07b8b1774be9b3421f7a30e30c9ee3f1e8bdc8c51c52ba9e862723d17ba6",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "aaf20ec9c0fdd7b2819011447b00de764990da0a96905db5fd9cabecac8638db",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "1b0963ff7b3ec3b5cf1492776ff33229c1183b4c6f8590ddd440af4be1159076",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "748f23657c81d6118b3397e52cb18ad624bdf95dcac05401c2e1ea3fd9c8c7f1",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "e25e48e6c4e56a9930f92a2657c84fd44f796b9889314f96ee56b15961abe29e",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "zh-Hant": {
+    "privacy.web.date": {
+      "digest": "998cd321430e3c41bd7cb0a883885b6c29bf17d1d5befecec77fbde05e67a6e7",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.files": {
+      "digest": "250f5ce9e08e0cd8c6af991426286aa46cf10cf812c24ebead703d7630e261c1",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.hosting": {
+      "digest": "7a8d941a4825f2b18344576e7d4d79d318fb22e12b2f63333e0cee792f534d95",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.preferences": {
+      "digest": "8a93c4c74d119f7da45636c8dc7413440f3e571256d81cb1efd856dc2e09c7f5",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "privacy.web.services": {
+      "digest": "03a2b77805442765f3adb676ed5ec0cfadaeb06e843eed77bf11b0953390d601",
+      "note": "AI and automated review. Verified section headings, date labels and GitHub Pages hosting text against the published localized policy and the other editor. No legal sign-off."
+    },
+    "listing.web.effectiveDate": {
+      "digest": "afc7a766128ebb4ef700bfca0579c197de5f891709220defd91468f168df3878",
+      "note": "AI and automated review. Verified the localized policy date heading against the rendered page."
+    },
+    "release.1.7.0": {
+      "digest": "9949c8c7707aa8396a643d5811f2114f7acc26a0eb0551aa4411cfbd25a4e163",
+      "note": "AI and automated review. Matched the published localization update and archived v1.7.0 notes."
+    },
+    "release.1.7.1": {
+      "digest": "7aa9eeb88377b41b717e0ce861b3b5a5ade10b92a330d7fdaf8ab9bd191acc24",
+      "note": "AI and automated review. Matched the language selection and menu changes against the common release notes."
+    },
+    "privacy.processing": {
+      "digest": "f55e3e04b75d2302f9d4cf9803f08232df57cb69dbc55868e78a03b048789225",
+      "note": "AI and automated review. Only the English source header links to the effective notice. Rendered HTML for all 53 locales remains identical."
+    }
+  },
+  "shared": {
+    "original.1.7.0": {
+      "digest": "7bca089c11485ca9e2d891dcad21f8bfed4eac081b8cd97688c4558191a212e5",
+      "note": "AI and automated review. Checked version, download text and 53 summaries in the archived GitHub body."
+    },
+    "original.1.7.1": {
+      "digest": "600d82b1207d9b24489da76cfd790cfcdcdc14f738c7a9b94da9459611f30353",
+      "note": "AI and automated review. Checked version, download text and 53 summaries in the archived GitHub body."
+    },
+    "registry.en-GB": {
+      "digest": "ca2c093d43e23e00011670da6dfe5a32344bdaf0f25c99211b6fba727e93a6b2",
+      "note": "AI and automated review. Checked the alias and Store mapping against both editors and the 52-language package."
+    },
+    "registry.pa-Guru": {
+      "digest": "9cf385347bc2ecb1b5c97164df230319dd78ff844c307e4783a30d9cd52cf333",
+      "note": "AI and automated review. Checked the alias and Store mapping against both editors and the 52-language package."
+    },
+    "registry.tl": {
+      "digest": "236d223c611139aa0a0c829af44d541722e8752ffa435d0ab92016624a7c3a74",
+      "note": "AI and automated review. Checked the alias and Store mapping against both editors and the 52-language package."
+    },
+    "product.latestPublished": {
+      "digest": "aa519fc7c042c1c7a0fab38146ee9ec4cce553dacb95a4dff0633e9431d9acc2",
+      "note": "AI and automated review. Checked the publication version and policy date against the release inputs."
+    },
+    "product.privacyEffective": {
+      "digest": "6c5b8a69aea1cdda73513c11a9b8337208dc2b61137d3792e06f638b73697151",
+      "note": "AI and automated review. Checked the publication version and policy date against the release inputs."
+    },
+    "store.fil-PH.shortDescription": {
+      "digest": "d9ef08979c4fd7ab6bab5b9c256aecc35356188440127fa803bcc75d876d9634",
+      "note": "AI and automated review. Checked the Filipino adaptation for encoding, line endings and Markdown against the editor features."
+    }
+  }
+}

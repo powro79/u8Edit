@@ -6,5 +6,6 @@
   "1.4.0": "Għażla ta’ fowlder permezz ta’ Windows, numru tal-verżjoni u settings fil-profil.",
   "1.5.0": "Iċċekkja l-kodifikazzjoni u mur sal-karattru. Saru korrezzjonijiet għall-BOM fir-reġistri u l-ispazji fl-XML.",
   "1.6.0": "Kaxkar it-tabs f’ringiela waħda u skrollja bir-rota jew bil-vleġeġ. Ipponta lejn isem fil-lista biex tara l-mogħdija. Ġiet ikkoreġuta l-konverżjoni tat-tabs u l-ispazji f’nofs linja.",
-  "1.7.0": "Ibdel il-lingwa waqt l-editjar. L-interfaċċa u l-gwida offline joffru 53 għażla ta’ lingwa u reġjun."
+  "1.7.0": "Ibdel il-lingwa waqt l-editjar. L-interfaċċa u l-gwida offline joffru 53 għażla ta’ lingwa u reġjun.",
+  "1.7.1": "Tejjibna l-għażla tal-lingwa u għamilna l-ismijiet tal-għażliet fil-menus aktar konsistenti."
 }

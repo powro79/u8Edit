@@ -138,7 +138,8 @@ def limit(value, length, context):
 def store_fields(tag, data, description, order, note=None):
     if note is None:
         note = release_note(tag, review_version(), load("releases/" + tag))
-    fields = {"Title": product["title"], "ShortDescription": limit(data["shortDescription"], 1000, tag),
+    short = load("platforms/fil-PH")["shortDescription"] if tag == "tl" else data["shortDescription"]
+    fields = {"Title": product["title"], "ShortDescription": limit(short, 1000, tag),
               "Description": limit(description, 10000, tag),
               "ReleaseNotes": limit(note, 1500, tag),
               "StoreLogo300x300": f"{FOLDER.name}/icon.png"}
@@ -176,8 +177,11 @@ def privacy(tag, labels):
     tokens = {k: "<bdi>" + h(v) + "</bdi>" for k, v in labels.items()}
     tokens["contact"] = f'<a href="mailto:{product["support"]}">{product["support"]}</a>'
     fields = ("processing", "files", "preview", "preferences", "control", "services")
+    headings = load("policy-text")[tag]
     html = []
     for key in fields:
+        if key in ("files", "preferences", "services"):
+            html.append("<h3>" + h(headings[key]) + "</h3>")
         html.append("<p>" + h(msg[key]).format_map(tokens) + "</p>")
         if key == "preferences":
             for edition, path in product["preferences"].items():

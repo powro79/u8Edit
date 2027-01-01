@@ -521,7 +521,7 @@
     <value>Ardchuardach…</value>
   </data>
   <data name="Search.All" xml:space="preserve">
-    <value>Ionadaigh uile</value>
+    <value>Ionadaigh gach toradh</value>
   </data>
   <data name="Search.Case" xml:space="preserve">
     <value>Déan idirdhealú idir cásanna</value>
@@ -587,7 +587,7 @@
     <value>Gach cáipéis oscailte</value>
   </data>
   <data name="Search.Previous" xml:space="preserve">
-    <value>Aimsigh an ceann roimhe</value>
+    <value>Aimsigh an ceann roimhe seo</value>
   </data>
   <data name="Search.ReadOnly" xml:space="preserve">
     <value>Ní cheadaítear ach léamh i gcuardach fillteáin. Oscail comhad chun torthaí a ionadú.</value>

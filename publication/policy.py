@@ -21,6 +21,7 @@ def render():
         language = h(ui["Language.Menu"], quote=True)
         text = build.privacy(tag, build.ui_labels(ui, tag))
         # Keep the original Store and directory fragments, including #en for en-US.
+        text += "<p>" + h(build.load("policy-text")[tag]["hosting"]) + "</p>"
         alias = ' id="en"' if tag == build.reference else ""
         links.append(f'<a href="#{tag}" lang="{tag}" dir="auto">{name}</a>')
         articles.append(f"""<article id="{tag}" lang="{tag}" dir="{locale.get('dir', 'ltr')}" data-language="{language}">

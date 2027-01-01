@@ -314,13 +314,13 @@
     <value>ရောနေသည်</value>
   </data>
   <data name="Explorer.Add" xml:space="preserve">
-    <value>အိတ်စ်ပလော်ရာ အမိန့်ထည့်ရန် သို့မဟုတ် မွမ်းမံရန်</value>
+    <value>File Explorer အမိန့် ထည့်ရန် သို့မဟုတ် မွမ်းမံရန်</value>
   </data>
   <data name="Explorer.EditWith" xml:space="preserve">
     <value>{0} ဖြင့် တည်းဖြတ်ရန်</value>
   </data>
   <data name="Explorer.Remove" xml:space="preserve">
-    <value>အိတ်စ်ပလော်ရာ အမိန့်ဖယ်ရန်</value>
+    <value>File Explorer အမိန့် ဖယ်ရန်</value>
   </data>
   <data name="Export.Action" xml:space="preserve">
     <value>{0} အဖြစ် ထုတ်ယူရန်…</value>
@@ -338,7 +338,7 @@
     <value>စာတမ်းပြောင်းသွားသည်။ စောင့်ကြည့်မုဒ်ကို ပြန်ဖွင့်ပါ။</value>
   </data>
   <data name="File.ClearHistory" xml:space="preserve">
-    <value>မှတ်တမ်းရှင်းရန်</value>
+    <value>လတ်တလောဖိုင်စာရင်း ရှင်းရန်</value>
   </data>
   <data name="File.Destination" xml:space="preserve">
     <value>သိမ်းမည့်နေရာ ပြောင်းသွားသည်။ အခြားနေရာရွေးပါ သို့မဟုတ် ဖိုင်ကို ပြန်ဖတ်ပါ။</value>
@@ -356,7 +356,7 @@
     <value>ထွက်ရန်</value>
   </data>
   <data name="File.Explorer" xml:space="preserve">
-    <value>ဖိုင်အိတ်စ်ပလော်ရာနှင့် ချိတ်ဆက်မှု</value>
+    <value>File Explorer နှင့် ချိတ်ဆက်မှု</value>
   </data>
   <data name="File.External" xml:space="preserve">
     <value>ပြင်ပပြောင်းလဲမှု</value>
@@ -389,7 +389,7 @@
     <value>ဤဖတ်ရန်သာဖြစ်သော ဖိုင်အတွက် အခြားသိမ်းမည့်နေရာ ရွေးပါ။</value>
   </data>
   <data name="File.Recent" xml:space="preserve">
-    <value>မကြာသေးမီက ဖိုင်များ</value>
+    <value>လတ်တလောဖိုင်များ</value>
   </data>
   <data name="File.RecentError" xml:space="preserve">
     <value>ဖိုင်ကိုဖွင့်ပြီးဖြစ်သော်လည်း မကြာသေးမီက ဖိုင်စာရင်းကို မသိမ်းနိုင်ပါ။</value>

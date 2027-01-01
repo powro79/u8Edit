@@ -6,5 +6,6 @@
   "1.4.0": "„Windows“ aplankų parinkiklis, versijos informacija ir nuostatos profilyje.",
   "1.5.0": "Koduotės patikra su perėjimu prie ženklo. Pataisytas BOM aptikimas žurnaluose ir XML tarpų tvarkymas.",
   "1.6.0": "Vilkite korteles vienoje eilėje, slinkite ratuku ar rodyklėmis. Užvedę žymeklį ant pavadinimo sąraše matysite kelią. Pataisytas tabuliacijos ir tarpų keitimas eilutės viduryje.",
-  "1.7.0": "Keiskite sąsajos kalbą ir skaitykite vadovą be interneto. Galimi 53 kalbos ir regiono variantai."
+  "1.7.0": "Keiskite sąsajos kalbą ir skaitykite vadovą be interneto. Galimi 53 kalbos ir regiono variantai.",
+  "1.7.1": "Patobulinome kalbos pasirinkimą ir suvienodinome meniu punktų pavadinimus."
 }

@@ -6,5 +6,6 @@
   "1.4.0": "Selector de carpetas de Windows, versión en Acerca de y ajustes en el perfil.",
   "1.5.0": "Comprueba la codificación y salta a los caracteres incompatibles. Correcciones de la marca BOM en registros y los espacios de XML.",
   "1.6.0": "Arrastra las pestañas de una sola fila y desplázate con la rueda o las flechas. Pasa el puntero por la lista para ver la ruta. Se ha corregido la conversión entre tabulaciones y espacios a mitad de línea.",
-  "1.7.0": "Cambia el idioma mientras editas. La interfaz y la guía sin conexión están disponibles en 53 variantes lingüísticas."
+  "1.7.0": "Cambia el idioma mientras editas. La interfaz y la guía sin conexión están disponibles en 53 variantes lingüísticas.",
+  "1.7.1": "Hemos mejorado la selección de idioma y unificado los nombres de las opciones de menú."
 }

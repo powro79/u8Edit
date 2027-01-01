@@ -338,7 +338,7 @@
     <value>Id-dokument inbidel. Erġa’ attiva l-modalità ta’ monitoraġġ.</value>
   </data>
   <data name="File.ClearHistory" xml:space="preserve">
-    <value>Ħassar il-kronoloġija</value>
+    <value>Naddaf il-lista tal-fajls reċenti</value>
   </data>
   <data name="File.Destination" xml:space="preserve">
     <value>Id-destinazzjoni nbidlet. Agħżel oħra jew erġa’ tella’ l-fajl.</value>
@@ -644,7 +644,7 @@
     <value>Sib u ibdel</value>
   </data>
   <data name="Search.With" xml:space="preserve">
-    <value>Ibdel ma’</value>
+    <value>Ibdel bi</value>
   </data>
   <data name="Search.Word" xml:space="preserve">
     <value>Kelma sħiħa</value>

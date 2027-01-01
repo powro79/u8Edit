@@ -6,5 +6,6 @@
   "1.4.0": "Pemilih folder Windows, nomor versi, dan pengaturan di profil pengguna.",
   "1.5.0": "Periksa pengodean dan buka posisi karakter. Deteksi BOM pada log dan spasi XML diperbaiki.",
   "1.6.0": "Seret tab dalam satu baris dan gulir dengan roda tetikus atau panah. Arahkan penunjuk ke nama dalam daftar untuk melihat jalur. Konversi tab dan spasi di tengah baris diperbaiki.",
-  "1.7.0": "Ubah bahasa saat menyunting. Antarmuka dan panduan luring tersedia dalam 53 pilihan bahasa dan wilayah."
+  "1.7.0": "Ubah bahasa saat menyunting. Antarmuka dan panduan luring tersedia dalam 53 pilihan bahasa dan wilayah.",
+  "1.7.1": "Pemilihan bahasa disempurnakan dan nama opsi menu dibuat lebih konsisten."
 }

@@ -6,5 +6,6 @@
   "1.4.0": "Výber priečinka vo Windowse, číslo verzie a nastavenia v profile.",
   "1.5.0": "Kontrola kódovania s prechodom na znak. Opravené rozpoznávanie BOM v denníkoch a medzery v XML.",
   "1.6.0": "Karty v jednom riadku premiestňujte potiahnutím a posúvajte kolieskom alebo šípkami. Ukážte na názov v zozname a zobrazí sa cesta. Opravený prevod tabulátorov a medzier uprostred riadka.",
-  "1.7.0": "Meňte jazyk rozhrania počas úprav. Rozhranie a príručka dostupná offline ponúkajú 53 jazykových variantov."
+  "1.7.0": "Meňte jazyk rozhrania počas úprav. Rozhranie a príručka dostupná offline ponúkajú 53 jazykových variantov.",
+  "1.7.1": "Vylepšili sme výber jazyka a zjednotili názvy príkazov v ponukách."
 }

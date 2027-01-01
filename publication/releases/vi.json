@@ -6,5 +6,6 @@
   "1.4.0": "Hộp chọn thư mục Windows, số phiên bản và cài đặt trong hồ sơ người dùng.",
   "1.5.0": "Kiểm tra bảng mã và chuyển đến ký tự. Sửa lỗi nhận diện BOM trong nhật ký và khoảng trắng XML.",
   "1.6.0": "Kéo thẻ trên một hàng và cuộn bằng con lăn hoặc mũi tên. Trỏ vào tên trong danh sách để xem đường dẫn. Đã sửa lỗi chuyển đổi tab và dấu cách giữa dòng.",
-  "1.7.0": "Đổi ngôn ngữ khi đang chỉnh sửa. Giao diện và hướng dẫn ngoại tuyến có 53 lựa chọn về ngôn ngữ và khu vực."
+  "1.7.0": "Đổi ngôn ngữ khi đang chỉnh sửa. Giao diện và hướng dẫn ngoại tuyến có 53 lựa chọn về ngôn ngữ và khu vực.",
+  "1.7.1": "Đã cải thiện tính năng chọn ngôn ngữ và thống nhất cách đặt tên các mục trong trình đơn."
 }

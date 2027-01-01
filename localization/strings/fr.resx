@@ -575,13 +575,13 @@
     <value>{0:N0} occurrences</value>
   </data>
   <data name="Search.Next" xml:space="preserve">
-    <value>Rechercher le suivant</value>
+    <value>Rechercher l’occurrence suivante</value>
   </data>
   <data name="Search.Open" xml:space="preserve">
     <value>Tous les documents ouverts</value>
   </data>
   <data name="Search.Previous" xml:space="preserve">
-    <value>Rechercher le précédent</value>
+    <value>Rechercher l’occurrence précédente</value>
   </data>
   <data name="Search.ReadOnly" xml:space="preserve">
     <value>La recherche dans un dossier est en lecture seule. Ouvrez un fichier pour remplacer des occurrences.</value>

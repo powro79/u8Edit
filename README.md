@@ -1,8 +1,8 @@
 # u8Edit
 
-u8Edit is a text editor for Windows. Edit files in their original encoding, search across documents, and preview Markdown as you write. Version 1.7.0 includes the interface and offline guide in 53 locales across 47 languages.
+u8Edit is a text editor for Windows. Edit files in their original encoding, search across documents, and preview Markdown as you write. Version 1.7.1 includes the interface and offline guide in 53 locales across 47 languages.
 
-[Download u8Edit 1.7.0](https://github.com/powro79/u8Edit/releases/tag/v1.7.0) · [Microsoft Store](https://apps.microsoft.com/detail/9NLVNH1NRFT0) · [Privacy policy](https://powro79.github.io/privacy-policies/u8edit/)
+[Download u8Edit 1.7.1](https://github.com/powro79/u8Edit/releases/tag/v1.7.1) · [Microsoft Store](https://apps.microsoft.com/detail/9NLVNH1NRFT0) · [Privacy policy](https://powro79.github.io/privacy-policies/u8edit/) · [Release checks](docs/release-checks.md)
 
 ![u8Edit showing Markdown field notes alongside their live preview](docs/editor.png)
 
@@ -125,6 +125,7 @@ The [maintenance guide](docs/maintenance-localisation.md) explains how to compar
 
 ## Contact
 
+- The u8edit.com domain redirects to this GitHub repository. The public privacy notice is hosted separately on GitHub Pages.
 - Email — [info@u8edit.com](mailto:info@u8edit.com)
 
 ## License

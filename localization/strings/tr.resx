@@ -35,7 +35,7 @@
     <value>Uygula</value>
   </data>
   <data name="Common.Browse" xml:space="preserve">
-    <value>Gözat…</value>
+    <value>Göz at…</value>
   </data>
   <data name="Common.Cancel" xml:space="preserve">
     <value>İptal</value>
@@ -314,13 +314,13 @@
     <value>Karışık</value>
   </data>
   <data name="Explorer.Add" xml:space="preserve">
-    <value>Gezgin komutu ekle veya güncelle</value>
+    <value>Dosya Gezgini komutunu ekle veya güncelle</value>
   </data>
   <data name="Explorer.EditWith" xml:space="preserve">
     <value>{0} ile düzenle</value>
   </data>
   <data name="Explorer.Remove" xml:space="preserve">
-    <value>Gezgin komutunu kaldır</value>
+    <value>Dosya Gezgini komutunu kaldır</value>
   </data>
   <data name="Export.Action" xml:space="preserve">
     <value>{0} olarak dışarı aktar…</value>

@@ -413,7 +413,7 @@
     <value>फ़ाइल का अंत ट्रैक करने से पहले फ़ाइल सहेजें या खोलें।</value>
   </data>
   <data name="File.SaveChanges" xml:space="preserve">
-    <value>{0} में किए बदलाव सहेजें?</value>
+    <value>{0} में किए गए बदलाव सहेजें?</value>
   </data>
   <data name="File.SaveFirst" xml:space="preserve">
     <value>पहले यह दस्तावेज़ सहेजें।</value>

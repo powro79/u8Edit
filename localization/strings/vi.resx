@@ -578,7 +578,7 @@
     <value>Tất cả tài liệu đang mở</value>
   </data>
   <data name="Search.Previous" xml:space="preserve">
-    <value>Tìm trước</value>
+    <value>Tìm kết quả trước</value>
   </data>
   <data name="Search.ReadOnly" xml:space="preserve">
     <value>Khi tìm trong thư mục, bạn chỉ có thể đọc tệp. Hãy mở tệp để thay thế văn bản tìm được.</value>
@@ -635,7 +635,7 @@
     <value>Đã tìm tiếp từ đầu hoặc cuối tài liệu</value>
   </data>
   <data name="Settings.Busy" xml:space="preserve">
-    <value>Tệp cài đặt đang bận.</value>
+    <value>Tệp cài đặt đang được sử dụng.</value>
   </data>
   <data name="Settings.Font" xml:space="preserve">
     <value>Họ phông chữ</value>

@@ -6,5 +6,6 @@
   "1.4.0": "Windows mappväljare, versionsnummer och inställningar i profilen.",
   "1.5.0": "Kontrollera kodningen och gå till tecknet. Korrigeringar för BOM i loggar och blanksteg i XML.",
   "1.6.0": "Dra flikarna på en rad och rulla med hjulet eller pilarna. Peka på ett namn i listan för att se sökvägen. Omvandling av tabbar och blanksteg mitt på raden har rättats.",
-  "1.7.0": "Byt språk medan du redigerar. Gränssnittet och offlineguiden finns i 53 språkvarianter."
+  "1.7.0": "Byt språk medan du redigerar. Gränssnittet och offlineguiden finns i 53 språkvarianter.",
+  "1.7.1": "Vi har förbättrat språkvalet och gjort namnen på menyalternativen mer enhetliga."
 }

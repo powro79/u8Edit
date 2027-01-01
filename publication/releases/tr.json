@@ -6,5 +6,6 @@
   "1.4.0": "Windows klasör seçicisi, sürüm bilgisi ve kullanıcı profilinde ayarlar.",
   "1.5.0": "Kodlama raporundan karaktere gidin. Günlüklerde BOM algılama ve XML dosyalarında boşluk işleme hataları düzeltildi.",
   "1.6.0": "Tek sıradaki sekmeleri sürükleyin, tekerlek veya oklarla kaydırın. Yolu görmek için listedeki adın üzerine gelin. Satır ortasında sekme ve boşluk dönüşümü düzeltildi.",
-  "1.7.0": "Düzenleme sırasında dili değiştirin. Arayüz ve çevrimdışı kılavuz için 53 dil ve bölge seçeneği sunuluyor."
+  "1.7.0": "Düzenleme sırasında dili değiştirin. Arayüz ve çevrimdışı kılavuz için 53 dil ve bölge seçeneği sunuluyor.",
+  "1.7.1": "Dil seçimi iyileştirildi ve menü öğelerinin adları daha tutarlı hâle getirildi."
 }

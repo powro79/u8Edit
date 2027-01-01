@@ -413,7 +413,7 @@
     <value>கண்காணிப்பை இயக்கும் முன் கோப்பைச் சேமிக்கவும் அல்லது திறக்கவும்.</value>
   </data>
   <data name="File.SaveChanges" xml:space="preserve">
-    <value>{0} ஆவணத்தில் செய்த மாற்றங்களைச் சேமிக்கவா?</value>
+    <value>{0} கோப்பில் செய்த மாற்றங்களைச் சேமிக்கவா?</value>
   </data>
   <data name="File.SaveFirst" xml:space="preserve">
     <value>முதலில் இந்த ஆவணத்தைச் சேமிக்கவும்.</value>
@@ -626,7 +626,7 @@
     <value>தேடி மாற்று</value>
   </data>
   <data name="Search.With" xml:space="preserve">
-    <value>மாற்று உரை</value>
+    <value>இதனால் மாற்று</value>
   </data>
   <data name="Search.Word" xml:space="preserve">
     <value>முழுச் சொல்</value>
@@ -689,7 +689,7 @@
     <value>படிக்க மட்டும்</value>
   </data>
   <data name="Status.Saved" xml:space="preserve">
-    <value>சேமித்தது</value>
+    <value>சேமிக்கப்பட்டது</value>
   </data>
   <data name="Status.Selected" xml:space="preserve">
     <value>தேர்வு: {0:N0}</value>

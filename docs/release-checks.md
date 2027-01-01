@@ -22,6 +22,8 @@ The [reference table](../localization/publication.tsv) is shared across the proj
 
 ## Publication record
 
+Microsoft published submission 6 on 1 January 2027. The Belgian and US catalogs returned x64 version 1.7.1.0. In the Canadian catalog, all 52 listing languages, descriptions, release notes, features and screenshot captions matched the final export, including caption order. Some other storefronts still returned earlier release notes at the time of this check.
+
 The downloaded GitHub executable matched the local SHA-256 digest. The final Partner Center re-export matched all 52 language columns, text fields and caption sets. It contained 312 screenshot references in total and three logo formats per listing. The review checked links and captions together for reused images. Microsoft can reorder media. New images still require a visual check on the storefront.
 
 The shared checks cover 53 app locales, with storefront language codes adapted to the package. The editors retain their legacy .NET aliases for simplified and traditional Chinese. The live privacy pages were compared with local output. All 53 language choices were tested in a browser at a width of 390 pixels.

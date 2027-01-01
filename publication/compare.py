@@ -70,6 +70,9 @@ def listing_columns(path):
             columns = {code: {} for code in names[4:]}
             seen = set()
             for row in rows:
+                # Partner Center separates field groups with rows of empty cells.
+                if len(row) == len(names) and not any(row):
+                    continue
                 if len(row) != len(names) or not row[0] or row[0] in seen:
                     raise ValueError("Invalid or duplicate Store CSV row")
                 field = row[0]

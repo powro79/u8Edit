@@ -5,5 +5,6 @@
   "1.3.0": "Szybkie wyszukiwanie, dane Unicode, porównanie kart, 24 palety i opcjonalne polecenie Eksploratora.",
   "1.4.0": "Wybór folderu w oknie Windows, numer wersji i ustawienia w profilu.",
   "1.5.0": "Sprawdzanie kodowania z przejściem do znaku. Poprawki wykrywania BOM w dziennikach i odstępów w XML.",
-  "1.6.0": "Przeciągaj karty w jednym rzędzie i przewijaj kółkiem lub strzałkami. Wskaż nazwę na liście, by zobaczyć ścieżkę. Poprawiono zamianę tabulatorów i spacji w środku wiersza."
+  "1.6.0": "Przeciągaj karty w jednym rzędzie i przewijaj kółkiem lub strzałkami. Wskaż nazwę na liście, by zobaczyć ścieżkę. Poprawiono zamianę tabulatorów i spacji w środku wiersza.",
+  "1.7.0": "Zmieniaj język w trakcie edycji. Interfejs i przewodnik offline są dostępne w 53 wariantach językowych i regionalnych."
 }

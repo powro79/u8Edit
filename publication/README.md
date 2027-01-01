@@ -1,10 +1,10 @@
 # u8Edit publication sources
 
-**Local release candidate · 1.7.0.** The multilingual build is under review. The [public Store product](https://apps.microsoft.com/detail/9NLVNH1NRFT0) and [GitHub download](https://github.com/powro79/u8Edit/releases/tag/v1.6.0) still describe 1.6.0 with an English interface. Run `py -3 publication/prepare.py export --platform all --version 1.7.0` for the numbered candidate. The [phase 10 report](../docs/phase-10-publication.md) records the release checks and open decisions.
+**[u8Edit 1.7.0](https://github.com/powro79/u8Edit/releases/tag/v1.7.0) · 1 January 2027.** The portable and Store editions include the editor and offline guide in 53 locales. The [website](https://powro79.github.io/u8Edit/) and [privacy policy](https://powro79.github.io/privacy-policies/u8edit/) use the same language registry. The [phase 10 report](../docs/phase-10-publication.md) describes the candidate before publication.
 
 ## Preview offline
 
-For a selected platform, version or language group, use [the local export and comparison workflow](phase-8.md). `py -3 publication/prepare.py plan --platform all --version unreleased` runs strict checks and simulates all 53 localizations. Replace `plan` with `export` to create a new folder with an interactive `index.html`. Neither command contacts a service. The full preview below remains available.
+For a selected platform, version or language group, use [the local export and comparison workflow](phase-8.md). `py -3 publication/prepare.py plan --platform all --version 1.7.0` runs strict checks and simulates all 53 localizations. Replace `plan` with `export` to create a new folder with an interactive `index.html`. Neither command contacts a service. The full preview below remains available.
 
 Run `.\scripts\validate.ps1` at the repository root to check the source files, images, Store fields and in-memory pages. The [validation guide (French)](../docs/validation.md) explains the reports and exclusions.
 
@@ -14,14 +14,14 @@ From this repository root, use Python 3.10 or later with the standard library. T
 py -3 publication/build.py
 ```
 
-Open `bin/Publication/site/index.html` or `bin/Publication/site/fr.html`. Use the native language list, gallery, version history, guide and draft policy. Store, GitHub, support and published policy links are external. Pages, images, styles and scripts load locally. A preview label separates the next interface from the language of the current download.
+Open `bin/Publication/site/index.html` or `bin/Publication/site/fr.html`. Use the native language list, gallery, version history, guide and privacy notice. Store, GitHub, support and published policy links are external. Pages, images, styles and scripts load locally. The local preview keeps `noindex` and links to the published executable.
 
 | Generated under `bin/Publication/` | Use |
 | --- | --- |
 | `coverage.csv` | All 53 locale codes, native names, Store mapping or exception, page and screenshot count. |
 | `review/<tag>.json` | Named fields and paths to the local images, including the three editorial exceptions. |
 | `site/` | One HTML page per full BCP 47 identifier. US English uses `index.html`. Existing `fr.html`, `nl.html` and `de.html` paths remain valid. |
-| `github/<version>/<tag>.md` | Localized summaries by released version and separate unreleased drafts. |
+| `github/<version>/<tag>.md` | Localized summaries by released version. Drafts appear only when new notes exist. |
 | `u8Edit-draft/` | Offline simulation of a Partner Center folder, with 50 columns, relative asset paths and a common app tile. |
 
 These files are disposable. Edit the sources below. The builder does not contact a service, install anything, sign packages, create releases, import a CSV or publish pages. Never import this review folder as a test. Partner Center can save imported changes immediately.
@@ -30,11 +30,11 @@ These files are disposable. Edit the sources below. The builder does not contact
 
 | Source | Responsibility |
 | --- | --- |
-| [Product](product.json) | Reserved name, publisher, platform, URLs, contact, paths, latest published version and stable scene order. Keep **u8Edit** unchanged. |
+| [Product](product.json) | Reserved name, publisher, platform, URLs, contact, paths, latest published version, privacy effective date and stable scene order. Keep **u8Edit** unchanged. |
 | [Registry](../localization/locales.xml) · [Terminology](../localization/glossary.md) · [Language notes](../localization/locale-notes.md) | Language names, writing direction and Store decisions. The application and website use the same local registry. |
 | [Source listing](locales/en-US.json) · [French example](locales/fr.json) | Short description, long paragraphs in reading order, named features, seven search terms, scene captions, slogan and site labels. The Store and website share copy. The website alone uses the slogan. |
-| [Release notes](releases/) · [Unreleased changes](releases/unreleased.json) | Each locale has seven version keys. Keep the published history intact. Draft copy about language selection and offline help has no invented version or release date. |
-| [English privacy policy](../PRIVACY.md) · [Localized policies](privacy/) | One active English source and 52 localized drafts. Render menu tokens, contact and Windows paths from maintained data. |
+| [Release notes](releases/) · [Unreleased changes](releases/unreleased.json) | Eight releases per locale, from 1.0.0 to 1.7.0. Keep the published history intact. The draft file retains the translated preview badges. Add a new `note` in every locale before exporting `unreleased`. |
+| [English privacy policy](../PRIVACY.md) · [Localized policies](privacy/) | One English source and 52 localized notices. Render menu tokens, contact and Windows paths from maintained data. |
 | [Guide index](../docs/user-guides.md) · [Catalogs](../localization/strings/) | Reuse the in-app guides, command labels, language selector and gallery actions. Context menu commands depend on the language of Windows. |
 | [Store fields](store-fields.csv) · [Certification](../store/Listing.md) | Only field names, IDs, types and empty default cells from the earlier product export. Reviewer instructions and restricted capability rationale stay outside customer copy. |
 | [Website](site/) · [Builder](build.py) | Responsive local preview, keyboard navigation, right-to-left layouts, image alternatives and locale-specific outputs. |
@@ -60,11 +60,19 @@ py -3 publication/build.py
 
 Omit `-Language` for all 53. Use `-Resume` only during an interrupted run of the same build. Check the actual dialog, text direction, glyphs, both JSON panes and preview contents before accepting a new image. The current images are 1732 × 1078. Retain the source images with their locale and scene. Ignore generated copies in `bin/`.
 
-## Published baseline and limits
+## Release record for 1.7.0
 
-On 1 January 2027 the four public pages matched the earlier verified short and long descriptions, six features and six captions per language. The public notes described 1.6.0. The archive's 1.5.0 notes are retained separately. The seven terms per language match the previously verified export. Public pages do not expose saved search terms. No signed-in export, new submission or import was performed in this phase.
+| Channel | Verified on 1 January 2027 |
+| --- | --- |
+| [GitHub](https://github.com/powro79/u8Edit/releases/tag/v1.7.0) | Tag `v1.7.0` points to [21423f9](https://github.com/powro79/u8Edit/commit/21423f98b8ce9faaab746851dbb084169c26a925). The [archived release](history/github/v1.7.0.md) contains the download instructions and all 53 summaries. The published `u8Edit.exe` has SHA-256 `dbead8647a73af04cf58997f44225f87a664e32c9fa8825e436f5b3dde0e536d`. |
+| [Microsoft Store](https://apps.microsoft.com/detail/9NLVNH1NRFT0) | Submission 5 included 50 listings and 300 desktop screenshots. The final Partner Center export matched 1,150 text fields. The public catalog returned the x64 package `1.7.0.0` in France, Belgium, the United States and Japan. Some web listings still showed earlier notes at the time of the check. |
+| [Website](https://powro79.github.io/u8Edit/) | The `gh-pages` branch serves 53 localized pages and 318 screenshots. GitHub Pages is the published URL. No custom domain is required. |
+| [Privacy](https://powro79.github.io/privacy-policies/u8edit/) | All 53 notices take effect on 1 January 2027. They cover both Windows editions, including the saved language, local settings, recent files, printing, clipboard and Markdown preview. |
 
-- [United States](https://apps.microsoft.com/detail/9nlvnh1nrft0?hl=en-US&gl=US) · [France](https://apps.microsoft.com/detail/9nlvnh1nrft0?hl=fr-FR&gl=FR) · [Netherlands](https://apps.microsoft.com/detail/9nlvnh1nrft0?hl=nl-NL&gl=NL) · [Germany](https://apps.microsoft.com/detail/9nlvnh1nrft0?hl=de-DE&gl=DE).
-- [www.u8edit.com](https://www.u8edit.com) redirected to the project repository. The local website is a preview. Support uses the existing email and guides. There is no separate FAQ, subtitle or custom terms page. Preserve [MIT and third-party notices](../README.md#license).
-- The [published policy](https://powro79.github.io/privacy-policies/u8edit/) is dated 25 December 2026. Preserve its public address and `#en`, `#fr`, `#nl` and `#de` links. The new drafts include the saved display language, printing and localized menu names. No effective date is assigned to them. **Legal and native-language review are pending.** Do not update the legal host from this preview.
-- See [platform requirements and exceptions](platforms.md). Before any authorized submission, compare with a fresh product export, verify the release build and check current platform requirements.
+The [language table](platforms.md) explains why `my`, `pa-Guru` and `tl` have no separate Store listing. Check a fresh Partner Center export before any future import. A text comparison cannot verify image contents, Store certification or which listing a visitor sees.
+
+## Rebuild the privacy page offline
+
+Run `py -3 publication/policy.py` at the repository root. Open `bin/Publication/policy/index.html` and check the language selector, contact, effective date and right-to-left layouts. Each language also works without JavaScript via an anchor, for example [French](https://powro79.github.io/privacy-policies/u8edit/#fr) or [Arabic](https://powro79.github.io/privacy-policies/u8edit/#ar). Keep the original `#en`, `#fr`, `#nl` and `#de` links.
+
+The generator writes only local output. The [privacy repository](https://github.com/powro79/privacy-policies/tree/main/u8edit) serves its own static `index.html` and `icon.png`. Review and publish its files separately. Neither repository needs a checkout of the other to build or serve its content. Technical checks do not establish legal compliance or independent native-language review.

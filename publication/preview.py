@@ -28,7 +28,7 @@ def comparisons(reports):
             parts.append('<p class="notice">Comparaison limitée aux champs visibles des fiches publiques. '
                          'Une langue sans référence distincte reste à vérifier dans Partner Center.</p>')
         if platform == "github":
-            parts.append("<p>Texte publié comparé à l’archive Git. Les résumés proposés figurent séparément.</p>")
+            parts.append("<p>Texte publié comparé à l’archive Git. Les résumés sélectionnés figurent séparément.</p>")
             if not changes:
                 parts.append('<div class="block">' + text(report["original"]) + '</div>')
         for change in changes:
@@ -67,6 +67,8 @@ def listing(tag, fields, files):
 def render(version, records, files, reports):
     draft = build.is_preview(version)
     title = "Prochaine version · Brouillon" if draft else f"v{version} · Notes de version"
+    if build.is_current(version):
+        title = f"u8Edit {version} · Version publiée"
     if version == build.candidate:
         title = f"u8Edit {version} · Version candidate"
     scope = f'Sélection de {len(records)} sur {len(build.locales)} localisations validées'
@@ -77,7 +79,8 @@ def render(version, records, files, reports):
         if count:
             links.append(f'<a href="{build.FOLDER.name}/listings.csv">CSV Store à vérifier</a>')
     if "github" in reports:
-        links.append(f'<a href="github/{version}/release.md">Proposition GitHub</a>')
+        label = "Proposition GitHub" if draft else "Résumés GitHub"
+        links.append(f'<a href="github/{version}/release.md">{label}</a>')
         if not draft:
             links.append(f'<a href="github/{version}/original.md">Archive originale</a>')
     if any(reports.values()):
@@ -100,7 +103,8 @@ def render(version, records, files, reports):
                 code = locale.get("candidate")
                 reason = "Code à confirmer · " + h(code) if code else "Aucun code confirmé"
                 card.append(f'<p class="notice">{reason}. Fiche exclue du CSV Store.</p>')
-        card.append(f'<nav>{"".join(nav)}</nav><h3>Notes proposées</h3>')
+        heading = "Notes proposées" if draft else "Notes de version"
+        card.append(f'<nav>{"".join(nav)}</nav><h3>{heading}</h3>')
         card.append(f'<div class="block" lang="{tag}">{text(record["note"])}</div>')
         if draft:
             previous = build.load("releases/" + tag)[build.latest]

@@ -4,13 +4,6 @@ const dialog = document.querySelector('dialog')
 const picker = document.querySelector('select')
 let index = 0
 
-// Show the shipping edition's language, separately from the preview gallery.
-const available = by('available')
-const locale = document.documentElement.lang
-if (Intl.DisplayNames?.supportedLocalesOf([locale]).length) {
-  available.textContent = new Intl.DisplayNames(locale, {type: 'language'}).of(available.dataset.locale)
-}
-
 function show(i) {
   index = (i + tiles.length) % tiles.length
   const tile = tiles[index]

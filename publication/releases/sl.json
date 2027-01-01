@@ -5,5 +5,6 @@
   "1.3.0": "Hitro iskanje, podatki Unicode, primerjava zavihkov, 24 palet in izbirni ukaz Raziskovalca.",
   "1.4.0": "Izbira mape v sistemu Windows, številka različice in nastavitve v profilu.",
   "1.5.0": "Preverjanje kodiranja s skokom na znak. Popravki zaznave BOM v dnevnikih in presledkov XML.",
-  "1.6.0": "Povlecite zavihke v eni vrstici in se pomikajte s kolescem ali puščicami. Za pot pokažite na ime na seznamu. Pretvorba tabulatorjev in presledkov sredi vrstice je popravljena."
+  "1.6.0": "Povlecite zavihke v eni vrstici in se pomikajte s kolescem ali puščicami. Za pot pokažite na ime na seznamu. Pretvorba tabulatorjev in presledkov sredi vrstice je popravljena.",
+  "1.7.0": "Med urejanjem zamenjajte jezik. Vmesnik in priročnik brez povezave ponujata 53 jezikovnih različic."
 }

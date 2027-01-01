@@ -46,7 +46,7 @@ def save(report, output):
         values = [tag]
         for key in ("strings", "guide", "fields", "store", "screenshots", "page", "privacy", "versions", "draft"):
             value = row.get(key, "—")
-            values.append("OK" if value is True else str(value))
+            values.append("OK" if value is True else "None" if key == "draft" and value is False else str(value))
         values.extend(str(sum(e["tag"] == tag for e in items)) for items in (report.errors, report.warnings))
         lines.append("| " + " | ".join(values) + " |")
     (output / "report.md").write_text("\n".join(lines) + "\n", encoding="utf-8", errors="backslashreplace")

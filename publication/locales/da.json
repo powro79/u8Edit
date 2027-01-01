@@ -38,6 +38,7 @@
     "whatsNew": "Nyt i {version}",
     "features": "Funktioner",
     "privacy": "Privatliv",
+    "effectiveDate": "Gælder fra",
     "contact": "Kontakt",
     "source": "Kildekode",
     "explore": "Se nærmere på editoren"

@@ -5,5 +5,6 @@
   "1.3.0": "Pesquisa rápida, detalhes Unicode, comparação de separadores, 24 paletas e comando opcional do Explorador.",
   "1.4.0": "Seletor de pastas do Windows, versão em Acerca de e definições no perfil.",
   "1.5.0": "Verificação da codificação com acesso ao caráter. Correções na deteção da marca BOM nos registos e nos espaços em XML.",
-  "1.6.0": "Arraste os separadores numa única fila ou percorra-os com a roda do rato ou as setas. Aponte para um nome na lista para ver o caminho. Corrigida a conversão entre tabulações e espaços a meio da linha."
+  "1.6.0": "Arraste os separadores numa única fila ou percorra-os com a roda do rato ou as setas. Aponte para um nome na lista para ver o caminho. Corrigida a conversão entre tabulações e espaços a meio da linha.",
+  "1.7.0": "Altere o idioma durante a edição. A interface e o guia offline disponibilizam 53 variantes linguísticas e regionais."
 }

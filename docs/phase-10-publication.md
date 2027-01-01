@@ -1,5 +1,7 @@
 # u8Edit 1.7.0 · Préparation à la publication
 
+> **Archive de préparation.** Les constats, commandes et décisions ci-dessous correspondent aux sources du [tag v1.7.0](https://github.com/powro79/u8Edit/tree/v1.7.0), avant les publications. Consulter le [bilan de publication](../publication/README.md#release-record-for-170) pour l’état des quatre destinations et le [guide des exports](../publication/phase-8.md) pour les commandes actuelles.
+
 **1er janvier 2027 · Version candidate locale.** Les contrôles techniques ont réussi. La publication reste en attente d’une autorisation explicite. Aucun envoi Git, tag de version, brouillon distant, import, soumission Store, mise en ligne du site ou changement de politique publique n’a été effectué.
 
 La version `1.7.0` suit la série mineure du produit et introduit la sélection de langue et l’aide hors ligne. Les fichiers Windows et les deux MSIX sont en `1.7.0.0`. L’identité d’assembly reste `1.0.0.0`. La [release publique v1.6.0](https://github.com/powro79/u8Edit/releases/tag/v1.6.0) reste la référence de `latestPublished` et du téléchargement présenté dans les pages de prévisualisation.
@@ -135,4 +137,4 @@ Pour reproduire les écarts de la machine de préparation, ajouter à la command
 
 L’historique détaillé se termine sur `local/u8edit-phase-10`. La branche locale `local/u8edit-1.7.0` offre le même contenu consolidé en un commit à partir de `416ec1c`. Les instantanés des phases précédentes sont conservés. La branche `main`, son index et les tags existants restent inchangés.
 
-**Décisions restantes.** Faire relire les contenus sensibles, confirmer les trois exceptions de langue, examiner la soumission réelle et les visuels, puis décider séparément du dépôt GitHub, de la release, du Store et des pages publiques. Avant de mettre en ligne des pages, adapter les mentions de prévisualisation et la référence de téléchargement à la version réellement disponible. Ne déclencher aucune écriture distante ou soumission sans accord explicite.
+**Décisions en attente à la clôture de la phase 10.** Faire relire les contenus sensibles, confirmer les trois exceptions de langue, examiner la soumission réelle et les visuels, puis décider séparément du dépôt GitHub, de la release, du Store et des pages publiques. Avant de mettre en ligne des pages, adapter les mentions de prévisualisation et la référence de téléchargement à la version réellement disponible. Ne déclencher aucune écriture distante ou soumission sans accord explicite.

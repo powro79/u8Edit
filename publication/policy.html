@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="$reference">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>u8Edit · Privacy policy</title>
+<link rel="icon" href="icon.png">
+<style>
+:root{font:17px/1.65 "Segoe UI",system-ui,sans-serif;background:#f6faf8;color:#193334;overflow-wrap:anywhere}
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(100%,52rem);padding:clamp(1rem,4vw,2.4rem)}
+header,.brand,label{display:flex;align-items:center;gap:1rem}
+header{flex-wrap:wrap;justify-content:space-between;margin-block:1rem 2rem}
+.brand{direction:ltr}
+img{width:3.6rem;height:auto;border-radius:.9rem}
+h1,h2,h3{line-height:1.28;margin:0;text-wrap:balance}
+h1{font-size:1.85rem;letter-spacing:-.04em}
+h2{font-size:clamp(1.45rem,4vw,1.9rem)}
+h2 span{font-size:.72em;font-weight:450;color:#40615d}
+h3{margin-block:1.8rem .7rem;font-size:1.18rem;color:#17664f}
+nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:.5rem}
+[hidden]{display:none}
+label{flex-wrap:wrap;gap:.45rem;max-width:100%;font-size:.9rem}
+select{max-width:100%;padding:.55rem;border:1px solid #87aca3;border-radius:.5rem;background:white;color:inherit;font:inherit}
+article{border:1px solid #cfe0da;border-block-start:5px solid #25816a;border-radius:1rem;background:white;padding:clamp(1rem,5vw,3rem);margin-block:1.5rem;scroll-margin:1rem}
+.date,footer,small{font-size:.88rem;color:#405f5a}
+.date{border-block-end:1px solid #d6e5df;padding-block-end:1.3rem;margin-block:.6rem 1.6rem}
+code{font-size:.91em;unicode-bidi:isolate;direction:ltr}
+a{color:#08634c;text-underline-offset:.2em}
+a:focus-visible,select:focus-visible{outline:3px solid #1667c0;outline-offset:3px}
+footer{text-align:center}
+@media print{body{padding:0}label,nav{display:none}article{border:0;padding:0}}
+</style>
+</head>
+<body>
+<header>
+<div class="brand"><img src="icon.png" alt="" width="300" height="300"><div><h1>u8Edit</h1><small>$publisher · Windows</small></div></div>
+<label hidden><span></span><select></select></label>
+</header>
+<nav>
+$links
+</nav>
+<main>
+$articles
+</main>
+<footer dir="ltr">u8Edit $version · Microsoft Store · <code>$store</code></footer>
+<script>
+const languages = document.querySelector('nav')
+const control = document.querySelector('label')
+const picker = control.querySelector('select')
+const articles = [...document.querySelectorAll('article')]
+for (const link of languages.querySelectorAll('a')) {
+  const option = new Option(link.textContent, link.lang)
+  option.lang = link.lang
+  option.dir = 'auto'
+  picker.add(option)
+}
+function showLanguage() {
+  const tag = location.hash.slice(1)
+  const chosen = articles.find(item => item.lang === tag) || articles[0]
+  for (const article of articles) article.hidden = article !== chosen
+  document.documentElement.lang = picker.value = chosen.lang
+  document.documentElement.dir = chosen.dir
+  document.title = 'u8Edit · ' + chosen.querySelector('h2').textContent
+  control.querySelector('span').textContent = chosen.dataset.language
+  window.scrollTo(0, 0)
+}
+picker.addEventListener('change', () => { location.hash = picker.value })
+window.addEventListener('hashchange', showLanguage)
+window.addEventListener('pageshow', showLanguage)
+showLanguage()
+languages.hidden = true
+control.hidden = false
+</script>
+</body>
+</html>

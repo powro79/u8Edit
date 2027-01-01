@@ -36,7 +36,7 @@ Get-AppxPackage -Name 'LocalTest.U8Edit' | Remove-AppxPackage
 
 ## Prepare the privacy policy
 
-The [public privacy URL](https://powro79.github.io/privacy-policies/u8edit/) is already in use. Review the [English source](../PRIVACY.md) and [localized drafts](../publication/privacy/) with a qualified reviewer before changing the hosted policy. Preserve the existing URL and its language anchors. See [Microsoft Store policy 10.5](https://learn.microsoft.com/en-us/windows/apps/publish/store-policies#105-personal-information).
+The [public privacy policy](https://powro79.github.io/privacy-policies/u8edit/) covers both Windows editions in 53 locales. [Generate the page offline](../publication/README.md#rebuild-the-privacy-page-offline) to review changes. Review the [English source](../PRIVACY.md) and [localized notices](../publication/privacy/) with a qualified reviewer before changing the hosted policy. Preserve the existing URL and its language anchors. See [Microsoft Store policy 10.5](https://learn.microsoft.com/en-us/windows/apps/publish/store-policies#105-personal-information).
 
 ## Build for Partner Center
 

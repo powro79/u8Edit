@@ -1,6 +1,6 @@
 # Publication channels and requirements
 
-Checked on 1 January 2027 for u8Edit on Windows desktop. Supply all 53 languages in the editor and local previews. The Store folder uses the 50 documented matches. This measures preparation against the published language table. Partner Center has yet to validate those columns for this product.
+The [1.7.0 release record](README.md#release-record-for-170) covers the editor, guides, website and privacy policy in 53 locales. Partner Center submission 5 used 50 listing codes and six screenshots per listing. The three exceptions below apply only to Store listings.
 
 ## Microsoft Store · MSIX
 
@@ -33,19 +33,21 @@ Use the [supported code table](https://learn.microsoft.com/en-us/windows/apps/pu
 
 [Microsoft import and export instructions](https://learn.microsoft.com/en-us/windows/apps/publish/publish-your-app/msix/import-and-export-store-listings) describe UTF-8 CSV and folder import. The local draft keeps the product's first four columns and field IDs. Each image path includes the root folder name. The default field stays empty. New columns are lowercase Store codes. The draft omits unedited rows. A blank included text cell can clear a value or inherit a default. Trailer rows have special deletion behavior.
 
-Compare every field, language, image and trailer with a fresh export from the active submission before considering any import. Do not copy old submission IDs, tokens, signed URLs or obsolete notes. Importing can immediately change a submission. No write operation is part of this phase.
+Compare every field, language, image and trailer with a fresh export from the active submission before considering any import. Do not copy old submission IDs, tokens, signed URLs or obsolete notes. Importing can immediately change a submission. The offline tools only prepare files.
+
+For 1.7.0, the listings were imported in small batches. Keep features and search terms together with the other text fields when updating a language. Re-export each batch and compare the saved text, image order, captions and retained artwork before submission.
 
 ## Other channels
 
 - [GitHub Releases](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository) has a title and Markdown body per release. It has no separate Store-style language fields. Keep one original per tag and link to localized summaries by version. The local output never overwrites a GitHub release or executable.
-- The project website has no external listing schema. Full identifiers, native names, document direction and named scenes work offline. Its language picker, guide, support link and policy preview are separate from the public Windows download.
+- The [project website](https://powro79.github.io/u8Edit/) is served from `gh-pages`. Full identifiers, native names, document direction and named scenes work offline. The [public privacy page](https://powro79.github.io/privacy-policies/u8edit/) is served from its own repository.
 - No Google Play, Apple App Store, Xbox or mobile distribution target exists in this project. Those platforms are inapplicable to all rows.
 
 ## Source index
 
-Each row has local copy, seven historical notes, an unreleased note, six desktop screenshots, a guide and a draft policy. **Listed** means a documented code. **Existing listing** records an observed public page.
+Each row has a listing, eight release summaries, six desktop screenshots, a guide and a privacy notice. **Listed** identifies a code used in submission 5. **Existing listing** identifies the four codes retained from the previous release and included in that submission.
 
-| Draft | Language | Store | Mapping | Other sources |
+| Locale | Language | Store | Mapping | Other sources |
 | --- | --- | --- | --- | --- |
 | [ar](locales/ar.json) | العربية | `ar` | Listed | [Notes](releases/ar.json) · [Guide](../docs/help/ar.md) · [Privacy](privacy/ar.json) · [Images](media/desktop/ar/) |
 | [bg](locales/bg.json) | Български | `bg` | Listed | [Notes](releases/bg.json) · [Guide](../docs/help/bg.md) · [Privacy](privacy/bg.json) · [Images](media/desktop/bg/) |

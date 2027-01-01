@@ -5,6 +5,7 @@ import csv
 import hashlib
 import io
 import json
+import re
 from pathlib import Path
 import sys
 import tempfile
@@ -18,6 +19,7 @@ sys.path.insert(0, str(PUB))
 import build
 import candidate
 import compare
+import policy
 import prepare
 import preview
 import read_published as reader
@@ -28,6 +30,23 @@ def options(*args):
 
 
 class ExportTests(unittest.TestCase):
+    def test_standalone_privacy_page(self):
+        page = policy.render()
+        sections = re.findall(r'<article id="([^"]+)" lang="([^"]+)" dir="([^"]+)"[^>]*>(.*?)</article>', page, re.S)
+        self.assertCountEqual([row[0] for row in sections], build.locales)
+        self.assertEqual(sections[0][0], build.reference)
+        self.assertIn('<h2 id="en">', sections[0][3])
+        for tag, lang, direction, article in sections:
+            with self.subTest(tag=tag):
+                self.assertEqual(lang, tag)
+                self.assertEqual(direction, build.locales[tag].get("dir", "ltr"))
+                self.assertIn(f'<a href="#{tag}" lang="{tag}"', page)
+                self.assertIn(f'<time datetime="{build.product["privacyEffective"]}"', article)
+                self.assertIn('href="mailto:' + build.product["support"] + '"', article)
+                self.assertIn('href="https://privacy.microsoft.com/privacystatement"', article)
+                self.assertEqual(article.count("settings.xml"), 2)
+                self.assertNotRegex(article, r"\{[a-z]+\}")
+
     def test_candidate_detects_invalid_payload_blocks(self):
         body = b"u" * 65536 + b"8"
         hashes = [base64.b64encode(hashlib.sha256(part).digest()).decode() for part in (body[:-1], body[-1:])]
@@ -47,7 +66,8 @@ class ExportTests(unittest.TestCase):
                         candidate.verify_blocks(package)
 
     def test_candidate_uses_the_draft_without_fabricating_a_published_release(self):
-        with patch.object(build, "candidate", "98.0.0"):
+        drafts = {tag: dict(d, note="Demo " + tag) for tag, d in build.drafts.items()}
+        with patch.object(build, "candidate", "98.0.0"), patch.object(build, "drafts", drafts):
             args = options("all", "--version", "98.0.0", "--locales", "fr", "tl")
             files, records, _ = prepare.plan(args, build)
             manifest = json.loads(files["manifest.json"])
@@ -77,6 +97,8 @@ class ExportTests(unittest.TestCase):
 
     def test_archive_has_no_draft_or_unselected_pages(self):
         for version in build.versions:
+            if build.is_current(version):
+                continue
             args = options("all", "--version", version, "--locales", "ar", "fr")
             files, records, _ = prepare.plan(args, build)
             self.assertEqual(list(records), ["ar", "fr"])
@@ -104,7 +126,7 @@ class ExportTests(unittest.TestCase):
                 if path.endswith(".png"):
                     self.assertIn(path.removeprefix("../"), files, key)
 
-    def test_draft_subset_site_and_store(self):
+    def test_full_subset_site_and_store(self):
         files, records = build.generate(["site", "store"], ["fr", "tl"])
         self.assertFalse(any(k.startswith("github/") for k in files))
         self.assertEqual(files["site/fr.html"].count(b"<option "), 2)
@@ -119,15 +141,44 @@ class ExportTests(unittest.TestCase):
             if row[2] != "Text":
                 self.assertIn(row[4], files)
 
+    def test_published_release_includes_current_media_and_original_notes(self):
+        with patch.object(build, "candidate", None):
+            version = build.latest
+            files, records, _ = prepare.plan(options("all", "--version", version, "--locales", "fr", "ar"), build)
+            self.assertEqual(json.loads(files["manifest.json"])["content"], "current")
+            for tag in records:
+                page = files[f"site/{tag}.html"].decode()
+                self.assertIn(f"/download/v{version}/u8Edit.exe", page)
+                self.assertIn(build.product["privacy"] + "#" + tag, page)
+                self.assertNotIn('id="available"', page)
+                self.assertEqual(records[tag]["fields"]["ReleaseNotes"], build.load("releases/" + tag)[version])
+                self.assertEqual(page.count('class="thumb"'), 6)
+            self.assertIn(f"github/{version}/original.md", files)
+
+    def test_no_recycling_of_published_notes_as_pending(self):
+        with patch.object(build, "drafts", {"fr": {"badge": "Essai"}}):
+            with self.assertRaisesRegex(ValueError, "No pending release notes"):
+                prepare.plan(options("github", "--version", "unreleased", "--locales", "fr"), build)
+
+    def test_new_notes_are_separate_from_published_notes(self):
+        drafts = {tag: dict(d, note="Demo " + tag) for tag, d in build.drafts.items()}
+        with patch.object(build, "drafts", drafts), patch.object(build, "candidate", None):
+            self.assertEqual(build.review_version(), "unreleased")
+            for version, note in [("unreleased", "Demo fr"), (build.latest, build.load("releases/fr")[build.latest])]:
+                files, records, _ = prepare.plan(options("all", "--version", version, "--locales", "fr"), build)
+                self.assertEqual(records["fr"]["fields"]["ReleaseNotes"], note)
+                self.assertIn(note.encode(), files[f"github/{version}/release.md"])
+                self.assertEqual(b"Demo fr" in files["site/fr.html"], version == "unreleased")
+
     def test_plan_and_export(self):
         with tempfile.TemporaryDirectory() as name:
             root = Path(name)
             with patch.object(build, "OUTPUT", root), patch.object(build, "materialize", side_effect=AssertionError):
-                files, records, _ = prepare.plan(options("github", "--version", "unreleased"), build)
+                files, records, _ = prepare.plan(options("github", "--version", build.latest), build)
                 self.assertEqual(len(records), 53)
                 self.assertFalse(list(root.iterdir()))
                 self.assertFalse(any(k.startswith(("site/", "u8Edit-draft/", "review/")) for k in files))
-                self.assertEqual(files["github/unreleased/release.md"].decode().count("## "), 53)
+                self.assertEqual(files[f"github/{build.latest}/release.md"].decode().count("## "), 53)
             folder = prepare.export(root, "first", files, build)
             with self.assertRaises(FileExistsError):
                 prepare.export(root, "first", files, build)
@@ -186,6 +237,17 @@ class ComparisonTests(unittest.TestCase):
         self.assertNotIn("secret", rendered)
         self.assertNotIn("<script>", rendered)
         self.assertIn("&lt;script&gt;", rendered)
+
+    def test_only_empty_full_width_separator_rows_are_ignored(self):
+        path = self.root / "fields.csv"
+        header = "Field,ID,Type (Type),default,fr-fr\nTitle,4,Text,,u8Edit\n"
+        path.write_text(header + ",,,,\n", encoding="utf-8")
+        columns, _ = compare.listing_columns(path)
+        self.assertEqual(columns, {"fr-fr": {"Title": "u8Edit"}})
+        for separator in [",,,", ",,,,x", ",,,,,"]:
+            path.write_text(header + separator + "\n", encoding="utf-8")
+            with self.assertRaises(ValueError):
+                compare.listing_columns(path)
 
     def test_malformed_csv(self):
         path = self.root / "bad.csv"

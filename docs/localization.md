@@ -17,7 +17,7 @@ Use the [maintenance procedure (French)](maintenance-localisation.md) to track a
 | [Glossary](../localization/glossary.md) · [Guide](../localization/translation-guide.md) · [Locale notes](../localization/locale-notes.md) | Shared terminology and editorial decisions for the product, documentation, release notes and listing. |
 | [Localization.cs](../src/Localization.cs) · [Cardinals.cs](../src/Cardinals.cs) | Language negotiation, resource lookup, regional formatting and nonnegative integer counts. |
 | [Preferences.cs](../src/Preferences.cs) | Optional `uiLanguage` in the current XML profile. Omit it for automatic selection. |
-| [Publication sources](../publication/README.md) · [Packaging](../store/README.md) | Localized drafts, version history, language mapping and media. Compare the draft with a fresh Partner Center export before any import. |
+| [Publication sources](../publication/README.md) · [Packaging](../store/README.md) | Localized listings, privacy notices, version history, language mapping and media. Compare any proposed change with a fresh Partner Center export before any import. |
 
 This checkout owns the u8Edit registry, matching and plural code, tests, terminology, catalogs and publication data. The editor and publication previews build independently from these files. Changes here never require a synchronized change in another repository.
 

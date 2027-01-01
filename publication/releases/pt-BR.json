@@ -5,5 +5,6 @@
   "1.3.0": "Busca rápida, dados Unicode, comparação de guias, 24 paletas e comando opcional no Explorador.",
   "1.4.0": "Seletor de pastas do Windows, versão na janela Sobre e ajustes no perfil.",
   "1.5.0": "Verificação da codificação com acesso ao caractere. Correções na detecção de BOM em logs e nos espaços do XML.",
-  "1.6.0": "Arraste as guias em uma única linha. Role com a roda do mouse ou as setas. Passe o mouse sobre um nome na lista para ver o caminho. A conversão de tabulações e espaços no meio da linha foi corrigida."
+  "1.6.0": "Arraste as guias em uma única linha. Role com a roda do mouse ou as setas. Passe o mouse sobre um nome na lista para ver o caminho. A conversão de tabulações e espaços no meio da linha foi corrigida.",
+  "1.7.0": "Mude o idioma enquanto edita. A interface e o guia offline oferecem 53 opções de idioma e região."
 }

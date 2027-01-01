@@ -1,11 +1,12 @@
 {
   "title": "u8Edit",
   "publisher": "Andre Powroznik",
-  "site": "https://www.u8edit.com",
+  "site": "https://powro79.github.io/u8Edit/",
   "support": "info@u8edit.com",
   "privacy": "https://powro79.github.io/privacy-policies/u8edit/",
+  "privacyEffective": "2027-01-01",
   "repository": "https://github.com/powro79/u8Edit",
-  "latestPublished": "1.6.0",
+  "latestPublished": "1.7.0",
   "store": {
     "id": "9NLVNH1NRFT0",
     "category": "Developer tools",

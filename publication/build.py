@@ -50,7 +50,9 @@ def candidate_version():
             or ET.parse(ROOT / "app.manifest").find("{*}assemblyIdentity").get("version") != file_version
             or ET.parse(ROOT / "store/AppxManifest.xml").find("{*}Identity").get("Version") != file_version):
         raise ValueError("Application and MSIX versions must match")
-    return version if tuple(map(int, version.split("."))) > tuple(map(int, latest.split("."))) else None
+    if tuple(map(int, version.split("."))) < tuple(map(int, latest.split("."))):
+        raise ValueError("The application version predates the latest published release")
+    return None if version == latest else version
 
 
 candidate = candidate_version()
@@ -58,6 +60,23 @@ candidate = candidate_version()
 
 def is_preview(version):
     return version == "unreleased" or (candidate is not None and version == candidate)
+
+
+def is_current(version):
+    return version == latest and candidate is None
+
+
+def review_version():
+    pending = any(isinstance(row, dict) and "note" in row for row in drafts.values())
+    return "unreleased" if candidate or pending else latest
+
+
+def release_note(tag, version, notes):
+    if not is_preview(version):
+        return notes[version]
+    if not drafts[tag].get("note"):
+        raise ValueError(f"No pending release notes for {tag}. For the published version use {latest}.")
+    return drafts[tag]["note"]
 
 
 def page(tag):
@@ -116,10 +135,12 @@ def limit(value, length, context):
     return value
 
 
-def store_fields(tag, data, description, order):
+def store_fields(tag, data, description, order, note=None):
+    if note is None:
+        note = release_note(tag, review_version(), load("releases/" + tag))
     fields = {"Title": product["title"], "ShortDescription": limit(data["shortDescription"], 1000, tag),
               "Description": limit(description, 10000, tag),
-              "ReleaseNotes": limit(drafts[tag]["note"], 1500, tag),
+              "ReleaseNotes": limit(note, 1500, tag),
               "StoreLogo300x300": f"{FOLDER.name}/icon.png"}
     for index, key in enumerate(("save", "encoding", "markdown", "search", "views", "inspect"), 1):
         fields[f"Feature{index}"] = limit(data["features"][key], 200, tag + "/" + key)
@@ -146,7 +167,10 @@ def privacy(tag, labels):
             text = re.sub(r"\*\*(.*?)\*\*", r"<strong>\1</strong>", text)
             text = re.sub(r"`([^`]+)`", r"<code>\1</code>", text)
             text = re.sub(r"\[(.*?)\]\(((?:https://|mailto:)[^)]+)\)", r'<a href="\2">\1</a>', text)
-            parts.append("<p>" + text.replace("\n", "<br>") + "</p>")
+            if text.startswith("- "):
+                parts.append("<ul>" + "".join("<li>" + line[2:] + "</li>" for line in text.splitlines()) + "</ul>")
+            else:
+                parts.append("<p>" + text.replace("\n", "<br>") + "</p>")
         return "".join(parts)
     msg = load(f"privacy/{tag}")
     tokens = {k: "<bdi>" + h(v) + "</bdi>" for k, v in labels.items()}
@@ -164,12 +188,16 @@ def privacy(tag, labels):
     return "".join(html)
 
 
-def render(tag, ui, data, paragraphs, order, notes, labels, code, sizes, selection=None, version="unreleased"):
+def render(tag, ui, data, paragraphs, order, notes, labels, code, sizes, selection=None, version=None):
     w = {k: h(v) for k, v in data["web"].items()}
     lang = locales[tag]
-    draft = drafts[tag]
+    version = version or review_version()
+    current = is_current(version)
+    badge = f"u8Edit {latest}" if current else drafts[tag]["badge"]
     if version == candidate:
-        draft = dict(draft, badge=f"{draft['badge']} · {version}")
+        badge += f" · {version}"
+    heading = w["whatsNew"].format(version=latest) if current else h(badge)
+    note = release_note(tag, version, notes)
     links = []
     for identifier in selection or locales:
         item = locales[identifier]
@@ -186,7 +214,7 @@ def render(tag, ui, data, paragraphs, order, notes, labels, code, sizes, selecti
     instructions = "".join("<p>" + h(s) + "</p>" for s in guide[1:])
     history = "".join(f'<details><summary><bdi>{version}</bdi></summary><p>{h(notes[version])}</p>'
                       f'<a href="{product["repository"]}/releases/tag/v{version}">GitHub · v{version}</a></details>'
-                      for version in versions[1:])
+                      for version in versions)
     features = "".join("<li>" + h(v) + "</li>" for v in data["features"].values())
     description = "".join("<p>" + h(v) + "</p>" for v in paragraphs)
     store_url = f'https://apps.microsoft.com/detail/{store["id"]}?hl={code or reference}'
@@ -203,22 +231,22 @@ def render(tag, ui, data, paragraphs, order, notes, labels, code, sizes, selecti
 <main><section class="hero"><article><div class="kicker">{w['free']}</div>
 <h1>{w['slogan']}</h1><p>{h(data['shortDescription'])}</p>
 <a class="store" href="{store_url}">{w['store']} ↗</a>
-<small><bdi>Windows 10 (2004+) / 11 · {store['architecture']} · {latest}</bdi> ·
-{h(ui['Language.Menu'])} <bdi id="available" data-locale="{reference}">{h(locales[reference]['name'])}</bdi></small></article>
-<figure><div class="ruler"><span>{h(draft['badge'])}</span><span id="counter" dir="ltr">01 / 06</span></div>
+<small><bdi>Windows 10 (2004+) / 11 · {store['architecture']}</bdi> ·
+<a href="{product['repository']}/releases/download/v{latest}/u8Edit.exe"><bdi>u8Edit.exe · {latest}</bdi></a></small></article>
+<figure><div class="ruler"><span><bdi>{h(badge)}</bdi> · <bdi>{h(lang['name'])}</bdi></span><span id="counter" dir="ltr">01 / 06</span></div>
 <button id="enlarge" aria-label="{w['enlarge']}"><img id="shot" src="media/{tag}/{top}.png" alt="{h(data['captions'][top])}"></button>
 <figcaption><span aria-live="polite">{h(data['captions'][top])}</span>
 <button id="prev" aria-label="{h(ui['Common.Previous'])}">←</button><button id="next" aria-label="{h(ui['Common.Next'])}">→</button></figcaption>
 <div class="strip">{''.join(shots)}</div></figure></section>
-<section class="update"><h2>{h(draft['badge'])}</h2><div>{h(draft['note'])}<br>
+<section class="update"><h2>{heading}</h2><div>{h(note)}<br>
 <bdi>{h(ui['Menu.View'])} {labels['arrow']} {h(ui['Language.Menu'])}</bdi> · <a href="#guide">{guide_title}</a></div></section>
 <section class="columns"><article><h2>{w['explore']}</h2>{description}</article>
 <aside><h2>{w['features']}</h2><ol>{features}</ol></aside></section>
-<section class="history"><h2>{w['whatsNew'].format(version=latest)}</h2><p>{h(notes[latest])}</p>{history}</section>
+<section class="history"><h2><bdi>u8Edit · GitHub</bdi></h2>{history}</section>
 <details id="guide"><summary>{guide_title}</summary>{instructions}</details>
-<details id="privacy"><summary>{w['privacy']} · {h(draft['badge'])}</summary>{privacy(tag, labels)}</details></main>
+<details id="privacy"><summary>{w['privacy']}</summary>{privacy(tag, labels)}</details></main>
 <footer><strong>u8Edit · {h(product['publisher'])}</strong><a href="{product['repository']}">{w['source']}</a>
-<a href="mailto:{product['support']}">{w['contact']}</a><a href="{product['privacy']}">{w['privacy']} · {latest}</a></footer>
+<a href="mailto:{product['support']}">{w['contact']}</a><a href="{product['privacy']}#{tag}">{w['privacy']} · {product['privacyEffective']}</a></footer>
 <dialog><button id="close" aria-label="{h(ui['Common.Close'])}">×</button><img id="full" alt=""></dialog></body></html>"""
 
 
@@ -266,25 +294,26 @@ def listing_csv(columns):
                                    for row in rows if row[0] in fields])
 
 
-def generate(platforms, selection, version="unreleased", *, include_history=False):
+def generate(platforms, selection, version=None, *, include_history=False):
     """Plan all output in memory. Paths refer only to existing local assets."""
     files, columns, records = {}, {}, {}
     mapping = [["Locale", "Language", "Store", "Status", "Candidate", "Site", "Screenshots"]]
-    is_draft = is_preview(version)
+    version = version or review_version()
+    full = is_preview(version) or is_current(version)
     if "site" in platforms:
         files["site/site.css"] = BASE / "site/site.css"
-        if is_draft:
+        if full:
             files["site/site.js"] = BASE / "site/site.js"
             files["site/icon.png"] = MEDIA / "icon.png"
     for tag in selection:
         locale = locales[tag]
         code = None if locale.get("store") else locale.get("listing", tag)
         notes = load("releases/" + tag)
-        note = drafts[tag]["note"] if is_draft else notes[version]
+        note = release_note(tag, version, notes)
         order = store["order"].get(tag, gallery)
         fields = {}
         website = ""
-        if is_draft and ("site" in platforms or "store" in platforms):
+        if full and ("site" in platforms or "store" in platforms):
             data = load("locales/" + tag)
             ui = {item.attrib["name"]: item.findtext("value") for item in
                   ET.parse(ROOT / "localization/strings" / (tag + ".resx")).findall("data")}
@@ -297,10 +326,10 @@ def generate(platforms, selection, version="unreleased", *, include_history=Fals
                 if "site" in platforms:
                     files[f"site/media/{tag}/{image.name}"] = image
             if "store" in platforms:
-                fields = store_fields(tag, data, "\n\n".join(paragraphs), order)
+                fields = store_fields(tag, data, "\n\n".join(paragraphs), order, note)
             if "site" in platforms:
                 website = render(tag, ui, data, paragraphs, order, notes, labels, code, sizes, selection, version)
-        elif not is_draft:
+        elif not full:
             if "store" in platforms:
                 fields = {"ReleaseNotes": limit(note, 1500, tag + "/" + version)}
             if "site" in platforms:
@@ -314,7 +343,7 @@ def generate(platforms, selection, version="unreleased", *, include_history=Fals
                     raise ValueError("Duplicate Store column: " + code)
                 columns[code.lower()] = fields
             review = fields.copy()
-            if is_draft:
+            if full:
                 # A deferred locale must never create an import folder or a candidate column.
                 asset_root = FOLDER.name if code else "manual"
                 if code or not website:
@@ -325,18 +354,18 @@ def generate(platforms, selection, version="unreleased", *, include_history=Fals
                 review["StoreLogo300x300"] = f"../{logo}/icon.png"
                 for i, scene in enumerate(order, 1):
                     review[f"DesktopScreenshot{i}"] = f"../{directory}/{tag}/{scene}.png"
-            doc = dict(store=code, fields=review, gallery=order if is_draft else [])
+            doc = dict(store=code, fields=review, gallery=order if full else [])
             files[f"review/{tag}.json"] = (json.dumps(doc, ensure_ascii=False, indent=2) + "\n").encode()
             if not code:
                 fields = review
         if "github" in platforms:
-            summaries = {**notes, "unreleased": drafts[tag]["note"]} if include_history else {version: note}
+            summaries = {**notes, version: note} if include_history else {version: note}
             for release, text in summaries.items():
                 files[f"github/{release}/{tag}.md"] = release_markdown(tag, release, text).encode()
         records[tag] = dict(store=code, status=locale.get("store", "listed"), fields=fields, note=note)
         mapping.append([tag, locale["name"], code or "", locale.get("store", "listed"),
                         locale.get("candidate", ""), page(tag) if website else "",
-                        len(order) if is_draft and (website or fields) else 0])
+                        len(order) if full and (website or fields) else 0])
 
     if columns:
         files[FOLDER.name + "/listings.csv"] = listing_csv(columns)

@@ -5,5 +5,6 @@
   "1.3.0": "Tezkor qidiruv, Unicode maʼlumoti, varaqlarni solishtirish, 24 palitra va ixtiyoriy Explorer buyrugʻi.",
   "1.4.0": "Windows jild tanlash oynasi, versiya raqami va profildagi sozlamalar.",
   "1.5.0": "Kodlashni tekshirib belgiga oʻting. Jurnalda BOM aniqlash va XML boʻshliqlari tuzatildi.",
-  "1.6.0": "Varaqlarni bir qatorda sudrang, gʻildirak yoki strelkalar bilan aylantiring. Yoʻlni koʻrish uchun roʻyxatdagi nomga ishora qiling. Satr oʻrtasida tabulyatsiya va boʻshliqni almashtirish tuzatildi."
+  "1.6.0": "Varaqlarni bir qatorda sudrang, gʻildirak yoki strelkalar bilan aylantiring. Yoʻlni koʻrish uchun roʻyxatdagi nomga ishora qiling. Satr oʻrtasida tabulyatsiya va boʻshliqni almashtirish tuzatildi.",
+  "1.7.0": "Tahrir paytida tilni almashtiring. Interfeys va oflayn qoʻllanma uchun 53 ta til va hudud varianti bor."
 }

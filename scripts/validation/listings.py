@@ -1,5 +1,6 @@
 """Check publication sources and render draft pages in memory. Never contact an endpoint."""
 import csv
+from datetime import date
 from html.parser import HTMLParser
 import re
 import sys
@@ -11,14 +12,14 @@ PUB = ROOT / "publication"
 SCENES = "markdown encoding compare regex split dark".split()
 ART = {"icon": (300, 300), "square": (1080, 1080), "poster": (720, 1080)}
 FEATURES = "save encoding markdown search views inspect".split()
-WEB = "slogan free store enlarge whatsNew features privacy contact source explore".split()
+WEB = "slogan free store enlarge whatsNew features privacy effectiveDate contact source explore".split()
 PRIVACY = "processing files preview preferences control services".split()
 POLICY_TERMS = {"processing": ("u8Edit", "Windows"), "preview": ("WebView2",),
                 "preferences": ("Windows", "20"), "services": ("Windows", "WebView2")}
 TOKENS = {"description.3": "{explorer}", "web.whatsNew": "{version}", "files": "{explorer}",
           "control": "{recent} {clear}", "services": "{contact} {about}"}
 # Pin the approved destinations. A syntactically valid URL may point to a different application.
-ENDPOINTS = {"support": "info@u8edit.com", "site": "https://www.u8edit.com",
+ENDPOINTS = {"support": "info@u8edit.com", "site": "https://powro79.github.io/u8Edit/",
              "repository": "https://github.com/powro79/u8Edit",
              "privacy": "https://powro79.github.io/privacy-policies/u8edit/"}
 MICROSOFT = "https://privacy.microsoft.com/privacystatement"
@@ -26,7 +27,9 @@ STORE_ID = "9NLVNH1NRFT0"
 
 
 def product_info(product):
-    exact(product, [*ENDPOINTS, "title", "publisher", "latestPublished", "store", "preferences"], "product")
+    exact(product, [*ENDPOINTS, "title", "publisher", "latestPublished", "privacyEffective", "store", "preferences"], "product")
+    effective = product["privacyEffective"]
+    require(date.fromisoformat(effective).isoformat() == effective, "invalid privacy effective date")
     for field, url in ENDPOINTS.items():
         require(product[field] == url, f"invalid {field} destination")
     require(product["title"] == "u8Edit" and product["publisher"] == "Andre Powroznik", "product identity")
@@ -85,8 +88,8 @@ def copy_checks(report, area, tag, data, original):
             require(all(term in value for term in ("Markdown", "Mermaid", "HTML", "PDF")), f"{key} — missing format")
         if key == "description.3":
             require("Microsoft Edge WebView2 Runtime" in value, f"{key} — check runtime requirement")
-        if key == "note":
-            require(numbers(value) == str(len(TAGS)), "check locale count in draft notes")
+        if key == "1.7.0":
+            require(numbers(value) == str(len(TAGS)), "check locale count in 1.7.0 notes")
         require(not re.search(r"https?://|www\.|\]\(", value, re.I), f"{key} — unexpected link")
         if key.startswith("keywords."):
             if value in [v for k, v in original.items() if k.startswith("keywords.")]:
@@ -148,10 +151,11 @@ class Page(HTMLParser):
         require(self.options == pages and self.selected == [tag], "invalid language selector destinations")
         require({"guide", "privacy"} <= self.ids, "missing internal anchor")
         repo = ENDPOINTS["repository"]
-        required = {repo, ENDPOINTS["privacy"], "mailto:" + ENDPOINTS["support"], MICROSOFT,
+        required = {repo, ENDPOINTS["privacy"] + "#" + tag, "mailto:" + ENDPOINTS["support"], MICROSOFT,
+                    f"{repo}/releases/download/v{versions[0]}/u8Edit.exe",
                     f"https://apps.microsoft.com/detail/{STORE_ID}?hl={code or REFERENCE}",
                     "icon.png", "site.css", "site.js", "#guide", "#privacy", pages[tag]}
-        required.update(f"{repo}/releases/tag/v{v}" for v in versions[1:])
+        required.update(f"{repo}/releases/tag/v{v}" for v in versions)
         required.update(f"media/{tag}/{scene}.png" for scene in SCENES)
         exact(self.urls, required, "page links and media")
 
@@ -229,10 +233,11 @@ def publication(report, catalogs, locales):
         with report.inspect("publication/releases/unreleased.json", tag):
             draft = drafts[tag]
             require(isinstance(draft, dict), "expected draft object")
-            exact(draft, ("badge", "note"), "draft")
+            pending = build.review_version() == "unreleased"
+            exact(draft, ("badge", "note") if pending else ("badge",), "draft")
             require(isinstance(drafts[REFERENCE], dict), "invalid reference draft")
             copy_checks(report, "unreleased", tag, draft, drafts[REFERENCE])
-            row["draft"] = True
+            row["draft"] = pending
         notes = {}
         area = f"publication/releases/{tag}.json"
         with report.inspect(area, tag):
@@ -260,7 +265,7 @@ def publication(report, catalogs, locales):
                 require(values[f"DesktopScreenshot{i}"] == f"u8Edit-draft/{tag}/{scene}.png",
                         f"wrong path for {scene}")
             row["fields"] = len(values)
-            if len(sizes) == len(SCENES) and notes and row.get("draft") and row.get("privacy"):
+            if len(sizes) == len(SCENES) and notes and "draft" in row and row.get("privacy"):
                 with report.inspect("publication/site", tag):
                     code = listing(tag, locales[tag])
                     html = build.render(tag, ui, data, paragraphs, order, notes, labels, code, sizes)
